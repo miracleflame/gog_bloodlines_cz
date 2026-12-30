@@ -51,8 +51,8 @@
 {	117	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	171	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Odejdi od koryta, pašíku, a vyřiď ostatním pašíkům, ať sem nechodí jíst.	}
 {	118	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	191	}{	Seduction 5 & pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Ten Tommy Flayton! Mé srdce se muselo zastavit.	}
 {	119	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	181	}{	Seduction 5 & not pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Kdyby má děloha nebyla mrtvá, naplnila bych ji našimi dětmi.	}
-{	120	}{	Ne, díky. Jen jsem vás přišel pozdravit. Mějte se.	}{	Ne, díky. Jen jsem vás přišel pozdravit. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Tak a teď když máme práci z krku, nedáte si se mnou skleničku? Znám tu poblíž výborné místo...	}{	Tak a teď když máme práci z krku, nedáte si se mnou skleničku? Znám tu poblíž výborné místo...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	120	}{	Ne, díky. Jen jsem vás přišel pozdravit. Mějte se.	}{	Ne, díky. Jen jsem vás přišla pozdravit. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Tak a teď, když máme práci z krku, nedáte si se mnou skleničku? Znám tu poblíž výborné místo...	}{	Tak a teď, když máme práci z krku, nedáte si se mnou skleničku? Znám tu poblíž výborné místo...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	To si nechám ujít. Ale zavolám vám. Sbohem, Tommy.	}{	To si nechám ujít. Ale zavolám vám. Sbohem, Tommy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak mi to lichotí, že musím všude na svoje zdi nasprejovat váš obličej. Zatím sbohem.	}
 {	123	}{	Podívejte, kolik je hodin. Zítra brzy ráno mám schůzku. Snad jindy.	}{	Podívejte, kolik je hodin. Zítra brzy ráno mám schůzku. Snad jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem tam! Tedy pryč.	}
 {	124	}{	Napijeme se spolu hned teď.	}{	Napijeme se spolu hned teď.	}{	0	}{	G.Patch_Plus == 1	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Netřeba odcházet pro lahodný mok.	}

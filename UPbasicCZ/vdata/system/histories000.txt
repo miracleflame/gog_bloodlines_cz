@@ -1710,7 +1710,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Magor do okultizmu"
-			"Description"	"Kdo by si kdy pomyslel, že něco z toho může být skutečné? Dříve tě bavily temné fantazie a považuješ se za znalce okultizmu. Teď když jsi mezi našinci, zjišťuješ, že o některých věcech opravdu něco víš, a nemůžeš se dočkat, až se o svém novém stavu neživota dozvíš víc.
+			"Description"	"Kdo by si kdy pomyslel, že něco z toho může být skutečné? Dříve tě bavily temné fantazie a považuješ se za znalce okultizmu. Teď, když jsi mezi našinci, zjišťuješ, že o některých věcech opravdu něco víš, a nemůžeš se dočkat, až se o svém novém stavu neživota dozvíš víc.
 			Získáváš bonus do Vzdělanosti a do získávání bodů zkušenosti, ale ostatní tebou pohrdají, takže zvyšování Charizmatu tě stojí víc."	// changed by wesp
 			"ShortDescription"		"Výhody: +1 do Vzdělání, více bodů zkušenosti."
 			"ShortPenaltyDescription"	"Postih: Zvyšování Charizmatu stojí víc."

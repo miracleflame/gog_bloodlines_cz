@@ -113,7 +113,7 @@
 {	235	}{	Zajímá mě vaše práce.	}{	Zajímá mě vaše práce.	}{	551	}{	G.Arthur_BJ == 0	}{	}{	}{	}{	}{	}{	}{	}{	Povězte o lovení, klíčníku.	}
 {	236	}{	Chci se na něco zeptat.	}{	Chci se na něco zeptat.	}{	81	}{	G.Arthur_BJ == 1 and G.Arthur_BH == 0	}{	}{	}{	}{	}{	}{	}{	}{	Derou se mi z mozku otázky...	}
 {	237	}{	Nepotřebujete lovce odměn?	}{	Nepotřebujete lovce odměn?	}{	721	}{	G.Arthur_BJ == 1 and G.Arthur_BH >= 1 and G.Arthur_Knox == 0	}{	G.Player_Asked = 1	}{	}{	}{	}{	}{	}{	}{	Nevyužil byste mé lovecké schopnosti?	}
-{	238	}{	Nevíte, kde bych sehnal nějaký zbraně?	}{	Nevíte, kde bych sehnal nějaký zbraně?	}{	471	}{	G.Arthur_Muddy == 2 and G.Trip_Know < 4 and not G.Trip_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Asi budu potřebovat luk, co střílí kulky.	}
+{	238	}{	Nevíte, kde bych sehnal nějaký zbraně?	}{	Nevíte, kde bych sehnala nějaký zbraně?	}{	471	}{	G.Arthur_Muddy == 2 and G.Trip_Know < 4 and not G.Trip_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Asi budu potřebovat luk, co střílí kulky.	}
 {	239	}{	Chtěl bych se na něco zeptat, Arthure...	}{	Chtěla bych se na něco zeptat, Arthure...	}{	81	}{	G.Arthur_BJ == 1 and G.Arthur_BH >= 1 and G.Arthur_Knox >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Z hlavy mi lezou otázky...	}
 {	240	}{	Teď zrovna nic. Mějte se.	}{	Teď zrovna nic. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na mou věru, musím se přemístit jinam.	}
 {	241	}{	Cože? On se nevrátí? Co tím chcete říct, že se nevrátí?	}{	Cože? On se nevrátí? Co tím chcete říct, že se nevrátí?	}{	#	}{	npc.SetDisposition("Anger",1)	}{	G.Arthur_Knox = 4; pc.SetQuest("Arthur Knox", 4)	}{	}{	}{	}{	}{	}{	}{	}
@@ -194,7 +194,7 @@
 {	440	}{	Odcházím.	}{	Odcházím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	441	}{	Teď naposledy ho chytli jako komplice při velké krádeži autodílů. Měli tady v Santa Monice zašitej celej krám. Bylo to v novinách.	}{	Teď naposledy ho chytli jako komplice při velké krádeži autodílů. Měli tady v Santa Monice zašitej celej krám. Bylo to v novinách.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	442	}{	Aha, takže říkal jste nad zastavárnou, že?	}{	Aha, takže říkal jste nad zastavárnou, že?	}{	341	}{	G.Arthur_Muddy < 3	}{	}{	}{	}{	}{	}{	}{	}{	Odeberu se na místo zastavených věcí.	}
-{	443	}{	Ještě bych se zeptal na něco ve městě...	}{	Ještě bych se zeptal na něco ve městě...	}{	91	}{	G.Arthur_Muddy == 3	}{	}{	}{	}{	}{	}{	}{	}{	Povězte mi o dámě a jejích místech...	}
+{	443	}{	Ještě bych se zeptal na něco ve městě...	}{	Ještě bych se zeptala na něco ve městě...	}{	91	}{	G.Arthur_Muddy == 3	}{	}{	}{	}{	}{	}{	}{	}{	Povězte mi o dámě a jejích místech...	}
 {	450	}{	Díky. Ještě se uvidíme.	}{	Díky. Ještě se uvidíme.	}{	0	}{	G.Arthur_Muddy == 3	}{	}{	}{	}{	}{	}{	}{	}{	Musím se odebrat na odchod.	}
 {	451	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to sériový vrah.	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to sériový vrah.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Máte z toho strach?	}{	Máte z toho strach?	}{	461	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	A přepadl vás strach, tlustý pane?	}
@@ -359,7 +359,7 @@
 {	832	}{	V pohodě. Nepotřebujete výpomoc?	}{	V pohodě. Nepotřebujete výpomoc?	}{	741	}{	G.Arthur_Knox < 2	}{	G.Player_Asked = 1	}{	}{	}{	}{	}{	}{	}{	Jsem tu na výpomoc s kaucemi!	}
 {	833	}{	Pojďte blíž, něco vám ukážu...	}{	Pojďte blíž, něco vám ukážu...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	}
 {	840	}{	Tak nashle.	}{	Tak nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde úplně jinde.	}
-{	841	}{	[Slightly irritated]Tak proč po mě sakra chcete práci?	}{	[Slightly irritated]Tak proč po mě sakra chcete práci?	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	841	}{	[Slightly irritated]Tak proč po mně sakra chcete práci?	}{	[Slightly irritated]Tak proč po mně sakra chcete práci?	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	842	}{	Jen, aby ses nasral, tlusťochu.	}{	Jen, aby ses nasral, tlusťochu.	}{	751	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše tlustoprdost mě velikánsky baví.	}
 {	843	}{	Jen vtipkuju. Kde mám začít hledat?	}{	Jen vtipkuju. Kde mám začít hledat?	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj vtip je jen vtip. Kde mám hledat?	}
 {	850	}{	Padám odsud.	}{	Padám odsud.	}{	0	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Sbohem, tlustý pane.	}

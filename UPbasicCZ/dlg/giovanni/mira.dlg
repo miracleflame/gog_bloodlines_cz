@@ -6,7 +6,7 @@
 {	11	}{	Hmm... Mira. Mira Giovanni.	}{	Hmm... Mira. Mira Giovanni.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Mira_Introduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Co jste myslela tím komentářem o soutěži?	}{	Co jste myslela tím komentářem o soutěži?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Povězte pravidla této soutěže.	}
 {	13	}{	Mira... To je překrásné jméno. Sluší vám.	}{	Mira... To je překrásné jméno. Sluší vám.	}{	21	}{	Seduction 8	}{	}{	}{	}{	}{	}{	}{	}{	Vaše jméno by mělo nahradit slovo úžasné.	}
-{	21	}{	Prosím vás... Chlapi po mě pálili, už když mi bylo dvanáct. Už jsem to všechno slyšela.	}{	Cože? Va' a farti fottere[Vŕ afar-tea fot-tere]! Lesbo!	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	G.Mira_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Prosím vás... Chlapi po mně pálili, už když mi bylo dvanáct. Už jsem to všechno slyšela.	}{	Cože? Va' a farti fottere[Vŕ afar-tea fot-tere]! Lesbo!	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	G.Mira_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Chtěl jsem jen říct, že dnes vypadáte velmi elegantně. Mám vám co závidět.	}{	Chtěla jsem jen říct, že dnes vypadáte velmi elegantně. Mám vám co závidět.	}{	181	}{	Persuasion 6 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Máte zajímavou tvář, to myslím, že tím myslím.	}
 {	23	}{	A divíte se jim, krásko?	}{	Nezavrhujte, dokud jste nezkusila, zlato.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	To je rozkošný způsob, jak si říct o další...	}
 {	24	}{	A tohle jste také slyšela? Miro, vypadáte tak, jak si většina žen může jen přát.	}{	A tohle jste také slyšela? Miro, vypadáte tak, jak si většina žen může jen přát.	}{	41	}{	IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Významná většina žen se chce stát vámi.	}

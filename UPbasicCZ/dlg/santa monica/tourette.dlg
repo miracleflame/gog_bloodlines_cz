@@ -184,7 +184,7 @@
 {	651	}{	[Jeanette]... poznáme své nepřátele. To beru.	}{	[Jeanette]... poznáme své nepřátele. To beru.	}{	#	}{	pc.SetCamera("tJeanette") or npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	652	}{	Dej mi tu zbraň, Terezo.	}{	Dej mi tu zbraň, Terezo.	}{	661	}{	not pc.HasItem("item_w_thirtyeight")	}{	pc.GiveItem("item_w_thirtyeight")	}{	}{	}{	}{	}{	}{	}{	Odevzdej bouchací holi, temná dcero...	}
 {	653	}{	Dej mi tu zbraň, Terezo.	}{	Dej mi tu zbraň, Terezo.	}{	661	}{	pc.HasItem("item_w_thirtyeight")	}{	pc.GiveAmmo("item_w_thirtyeight", 6)	}{	}{	}{	}{	}{	}{	}{	Odevzdej bouchací holi, temná dcero...	}
-{	661	}{	[Therese]Tumáš. Už ji nechci ani vidět při pomyšlení, co jsem s ní málem udělala. Teď když jsme se s Žanetou dohodly, odvolám ten spor s Tungem.	}{	[Therese]Tumáš. Už ji nechci ani vidět při pomyšlení, co jsem s ní málem udělala. Teď když jsme se s Žanetou dohodly, odvolám ten spor s Tungem.	}{	#	}{	pc.SetCamera("tTherese") or npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	661	}{	[Therese]Tumáš. Už ji nechci ani vidět při pomyšlení, co jsem s ní málem udělala. Teď, když jsme se s Žanetou dohodly, odvolám ten spor s Tungem.	}{	[Therese]Tumáš. Už ji nechci ani vidět při pomyšlení, co jsem s ní málem udělala. Teď, když jsme se s Žanetou dohodly, odvolám ten spor s Tungem.	}{	#	}{	pc.SetCamera("tTherese") or npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	662	}{	(Auto-Link)	}{	(Auto-Link)	}{	671	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	663	}{	(Auto-Link)	}{	(Auto-Link)	}{	671	}{	G.Patch_Plus == 1	}{	FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	}	
 {	671	}{	[Jeanette]Bertram se schovává v té prázdné cisterně, co je u té staré benzínky. Dám mu vědět, že bude mít návštěvu a řeknu mu, aby byl extra milý.	}{	[Jeanette]Bertram se schovává v té prázdné cisterně, co je u té staré benzínky. Dám mu vědět, že bude mít návštěvu a řeknu mu, aby byl extra milý.	}{	#	}{	pc.SetCamera("tJeanette") or npc.SetDisposition("joy",1)	}{	G.Tourette_Wins = 1; pc.SetQuest("Tourette",5); pc.SetQuest("Warehouse",3)	}{	}{	}{	}{	}{	}{	}{	}	
@@ -228,7 +228,7 @@
 {	801	}{	[Jeanette]Nazdar, zlato.	}{	[Jeanette]Nazdar, zlato.	}{	#	}{	pc.SetCamera("tJeanette") or npc.SetDisposition("flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	802	}{	Tak jak vám to spolu jde?	}{	Tak jak vám to spolu jde?	}{	811	}{	G.Story_State >= 10 and G.Tourette_1 == 0	}{	G.Tourette_1 = 1	}{	}{	}{	}{	}{	}{	}{	Nalezly jste místo pro dva ve své bledé kůži?	}
 {	803	}{	Co nového v Santa Monice?	}{	Co nového v Santa Monice?	}{	841	}{	G.Story_State >= 20 and G.Tourette_2 == 0	}{	G.Tourette_2 = 1	}{	}{	}{	}{	}{	}{	}{	Povězte o dámě u moře...	}
-{	804	}{	Jen jdu kolem, tak jsem se zastavil. Sbohem.	}{	Jen jdu kolem, tak jsem se zastavil. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přijměte pozdravy od jiné vícečetné mysli...	}		
+{	804	}{	Jen jdu kolem, tak jsem se zastavil. Sbohem.	}{	Jen jdu kolem, tak jsem se zastavila. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přijměte pozdravy od jiné vícečetné mysli...	}		
 {	805	}{	Je dobrý vědět, že Azyl řídí šílenci. Sbohem.	}{	Je dobrý vědět, že Azyl řídí šílenci. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sbohem a sbohem.	}		
 {	811	}{	[Therese]Překlenujeme--	}{	[Therese]Překlenujeme--	}{	#	}{	pc.SetCamera("tTherese") or npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	812	}{	(Auto-Link)	}{	(Auto-Link)	}{	821	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			

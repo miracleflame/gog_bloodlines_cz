@@ -5,7 +5,7 @@
 {	5	}{	To se ti jen zdá. Spi...	}{	To se ti jen zdá. Spi...	}{	31	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	To se ti jen zdá. Spi...	}
 {	6	}{	I nejtlustější žába musí zpátky do vody... kvak, kvak...	}{	I nejtlustější žába musí zpátky do vody... kvak, kvak...	}{	41	}{	Dementation 3	}{	}{	}{	}{	}{	}{	}{	}{	I nejtlustější žába musí zpátky do vody... kvak, kvak...	}
 {	7	}{	No a?	}{	No a?	}{	51	}{	Humanity 5 & not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}
-{	8	}{	Jestli máš rád svůj život, kliď se mi z cesty.	}{	Jestli máš rád svůj život, kliď se mi z cesty.	}{	21	}{	Humanity -5 & not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Odhopkej, žabko, odhopkej.	}
+{	8	}{	Jestli máš rád svůj život, kliď se mi z cesty.	}{	Jestli máš ráda svůj život, kliď se mi z cesty.	}{	21	}{	Humanity -5 & not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Odhopkej, žabko, odhopkej.	}
 {	11	}{	Žádnej omyl! Viděl jsem tě! Cos mi to dal kurva do skříňky? Víš, kdo vůbec jsem? Chceš chcípnout, sráči?	}{	Žádnej omyl! Viděl jsem tě! Cos mi to dala kurva do skříňky? Víš, kdo vůbec jsem? Chceš chcípnout, děvko?	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Uklidněte se... Nic se nestalo, jen omyl. Omlouvám se.	}{	Uklidněte se... Nic se nestalo, jen omyl. Omlouvám se.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nehopkej tolik, žabko.	}
 {	13	}{	Hele, nemáš pocit, že to kapku přeháníš?	}{	Hele, nemáš pocit, že to kapku přeháníš?	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Dobře... Nemyslíš, že to třeba maličko přeháníš?	}

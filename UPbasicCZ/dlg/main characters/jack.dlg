@@ -244,7 +244,7 @@
 {	622	}{	Byl jsem prohlídnout Elizabeth Dane.	}{	Byla jsem prohlídnout Elizabeth Dane.	}{	498	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na lodi plné vraždění.	}
 {	623	}{	Ále... jen tak.	}{	Ále... jen tak.	}{	624	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Vím méně než nic.	}
 {	624	}{	Jo? Někde poblíž doků?	}{	Jo? Někde poblíž doků?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	625	}{	Jo, měl jsem prohlídnout tu loď, Elizabeth Dane.	}{	Jo, měl jsem prohlídnout tu loď, Elizabeth Dane.	}{	498	}{	}{	}{	}{	}{	}{	}{	}{	}{	Spíše poblíž lodi plné vraždění.	}
+{	625	}{	Jo, měl jsem prohlídnout tu loď, Elizabeth Dane.	}{	Jo, měla jsem prohlídnout tu loď, Elizabeth Dane.	}{	498	}{	}{	}{	}{	}{	}{	}{	}{	}{	Spíše poblíž lodi plné vraždění.	}
 {	626	}{	Proč se staráš?	}{	Proč se staráš?	}{	627	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Nač potřebuješ tu znalost?	}
 {	627	}{	To mi řekni ty.	}{	To mi řekni ty.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	628	}{	Byl jsem prohlídnout Elizabeth Dane.	}{	Byla jsem prohlídnout Elizabeth Dane.	}{	498	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé já bylo na lodi plné vraždění.	}
@@ -462,10 +462,10 @@
 {	1067	}{	Budu.	}{	Budu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už běžím.	}
 {	1071	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1072	}{	Proč princovi pomáhá?	}{	Proč princovi pomáhá?	}{	1081	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč starý vlk pomáhá šaškovi?	}
-{	1073	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
+{	1073	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našla toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
 {	1080	}{	Tak se měj.	}{	Tak se měj.	}{	1091	}{	}{	G.Jack_GTG = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	1081	}{	No, dá se říct, že Beckett je apolitik. Zajímá ho jen pravda o našem původu. Politika a všechno kolem ní jsou pro něj jen nepodstatné detaily.	}{	No, dá se říct, že Beckett je apolitik. Zajímá ho jen pravda o našem původu. Politika a všechno kolem ní jsou pro něj jen nepodstatné detaily.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1082	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
+{	1082	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našla toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
 {	1090	}{	Tak se měj.	}{	Tak se měj.	}{	1091	}{	}{	G.Jack_GTG = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	1091	}{	Prostě udělej, co musíš.	}{	Prostě udělej, co musíš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1092	}{	Nechci mu pomáhat, aby to otevřel.	}{	Nechci mu pomáhat, aby to otevřel.	}{	1101	}{	G.Jack_GTG == 0	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Nechci pomáhat při otvírání Pandořiny skříňky...	}
@@ -516,7 +516,7 @@
 {	1293	}{	Tak sem s nima.	}{	Tak sem s nima.	}{	1301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sežehnu je všechny do jednoho...	}
 {	1301	}{	Potřebuješ podporu, ochranu některé frakce. Zrovna teď potřebuješ přátele jako sůl. Ale odsud musíš každopádně zmizet.	}{	Potřebuješ podporu, ochranu některé frakce. Zrovna teď potřebuješ přátele jako sůl. Ale odsud musíš každopádně zmizet.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1302	}{	Ty to říkáš, jako by to byla hračka.	}{	Ty to říkáš, jako by to byla hračka.	}{	1311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ta cesta se mi jeví temně...	}
-{	1303	}{	A zůstane po mě jen hromádka popela...	}{	A zůstane po mě jen hromádka popela...	}{	1311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má zlost promluví z popela...	}
+{	1303	}{	A zůstane po mně jen hromádka popela...	}{	A zůstane po mně jen hromádka popela...	}{	1311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má zlost promluví z popela...	}
 {	1311	}{	Mám řidiče, co tě vezme, kam budeš potřebovat. Zajímavej týpek, bude se ti líbit. Ale tady to sledujou. Čeká na druhé straně Santa Moniky, u vrakoviště. Dostaň se tam a on tě odsud vyveze.	}{	Mám řidiče, co tě vezme, kam budeš potřebovat. Zajímavej týpek, bude se ti líbit. Ale tady to sledujou. Čeká na druhé straně Santa Moniky, u vrakoviště. Dostaň se tam a on tě odsud vyveze.	}{	#	}{	}{	pc.SetQuest("Bloodhunt",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	1312	}{	Ale kam potom?	}{	Ale kam potom?	}{	1316	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ale kam vede má cesta pak?	}
 {	1313	}{	To zní dobře.	}{	To zní dobře.	}{	1319	}{	}{	}{	}{	}{	}{	}{	}{	}{	Okej!	}
@@ -720,8 +720,8 @@
 {	1853	}{	To jsou tak tuzí?	}{	To jsou tak tuzí?	}{	1871	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1861	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1871	}{	Jo, kvůli nim přišli Anarchové o San Francisco. Jsou pěkně tuzí. Je těžký se na ně zaměřit. S našincema aspoň jeden ví, co může čekat, čeho jsou schopní. Kuei-jinové mají plno karet v rukávech.	}{	Jo, kvůli nim přišli Anarchové o San Francisco. Jsou pěkně tuzí. Je těžký se na ně zaměřit. S našincema aspoň jeden ví, co může čekat, čeho jsou schopní. Kuei-jinové mají plno karet v rukávech.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1872	}{	Jednu z nich jsem potkal. Nebyla tak špatná. Měla zajímavý názory.	}{	Jednu z nich jsem potkal. Nebyla tak špatná. Měla zajímavý názory.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znám jejich tajemnou vládkyni. Její slova probouzí zvědavost.	}
-{	1873	}{	Potkal jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	Potkal jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jejich démonská kněžka byla odporná...	}
+{	1872	}{	Jednu z nich jsem potkal. Nebyla tak špatná. Měla zajímavý názory.	}{	Jednu z nich jsem potkala. Nebyla tak špatná. Měla zajímavý názory.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znám jejich tajemnou vládkyni. Její slova probouzí zvědavost.	}
+{	1873	}{	Potkal jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	Potkala jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jejich démonská kněžka byla odporná...	}
 {	1874	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1880	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
 {	1881	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -730,7 +730,7 @@
 {	1900	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
 {	1901	}{	Páni, z vás já dostávám regulérní trému. Furt to vypadá, že víte o věcech mnohem víc, než byste měli. Naštěstí obvykle sami nevíte, co to melete. Jinak už bych si tu vykládal jen s kupkou popela.	}{	Páni, z vás já dostávám regulérní trému. Furt to vypadá, že víte o věcech mnohem víc, než byste měli. Naštěstí obvykle sami nevíte, co to melete. Jinak už bych si tu vykládal jen s kupkou popela.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1902	}{	Jak tvé uši zaslechly novinu o děsivém talismanu?	}{	Jak tvé uši zaslechly novinu o děsivém talismanu?	}{	1041	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1903	}{	Jeho tajemství radši ať stojí za tu námahu, co na mě spočívá...	}{	Jeho tajemství radši ať stojí za tu námahu, co na mě spočívá...	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1903	}{	Jeho tajemství radši ať stojí za tu námahu, co na mně spočívá...	}{	Jeho tajemství radši ať stojí za tu námahu, co na mně spočívá...	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1904	}{	Možná...	}{	Možná...	}{	1051	}{	G.Jack_Faction <= -3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1905	}{	Možná...	}{	Možná...	}{	1071	}{	G.Jack_Faction > -3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1911	}{	Sám se rozhodni, komu budeš věřit, kluku.	}{	Sama se rozhodni, komu budeš věřit, děvče.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

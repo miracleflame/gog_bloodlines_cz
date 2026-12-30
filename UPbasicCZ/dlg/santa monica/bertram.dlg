@@ -176,7 +176,7 @@
 {	345	}{	Chci se zeptat na nějaký klan...	}{	Chci se zeptat na nějaký klan...	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
 {	350	}{	Zatím.	}{	Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	361	}{	Já bych řekl, že Sabbati jsou úplně mimo. Maškaráda je jim naprosto ukradená a co se stane jim samým, zřejmě taky. Něco jako "Hej, pojďme rozpoutat peklo na Zemi, ať si můžem připadat jako drsní ranaři-- Hopla! Je po mě! Jak se to stalo?"	}{	Já bych řekl, že Sabbati jsou úplně mimo. Maškaráda je jim naprosto ukradená a co se stane jim samým, zřejmě taky. Něco jako "Hej, pojďme rozpoutat peklo na Zemi, ať si můžem připadat jako drsní ranaři-- Hopla! Je po mě! Jak se to stalo?"	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	Já bych řekl, že Sabbati jsou úplně mimo. Maškaráda je jim naprosto ukradená a co se stane jim samým, zřejmě taky. Něco jako "Hej, pojďme rozpoutat peklo na Zemi, ať si můžem připadat jako drsní ranaři-- Hopla! Je po mně! Jak se to stalo?"	}{	Já bych řekl, že Sabbati jsou úplně mimo. Maškaráda je jim naprosto ukradená a co se stane jim samým, zřejmě taky. Něco jako "Hej, pojďme rozpoutat peklo na Zemi, ať si můžem připadat jako drsní ranaři-- Hopla! Je po mně! Jak se to stalo?"	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	Chci se zeptat na nějaký klan...	}{	Chci se zeptat na nějaký klan...	}{	171	}{	G.Bertram_Clans == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
 {	363	}{	Chci se zeptat na jinou sektu.	}{	Chci se zeptat na jinou sektu.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
 {	364	}{	Chci se zeptat na nějaký klan...	}{	Chci se zeptat na nějaký klan...	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
@@ -256,8 +256,8 @@
 {	521	}{	[displeased]Hmm, no tak dobře. Vrať se, až budeš mít všechno vyřízený, ale moc se nedržuj, kluku. Tuhle akci jsme vážně neplánovali podle tvých časových možností.	}{	[displeased]Hmm, no tak dobře. Vrať se, až budeš mít všechno vyřízený, ale moc se nedržuj, děvče. Tuhle akci jsme vážně neplánovali podle tvých časových možností.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	Jasně.	}{	Jasně.	}{	511	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	523	}{	Jasně.	}{	Jasně.	}{	0	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	524	}{	Jestli to chcete po mě, budete muset počkat.	}{	Jestli to chcete po mě, budete muset počkat.	}{	511	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	525	}{	Jestli to chcete po mě, budete muset počkat.	}{	Jestli to chcete po mě, budete muset počkat.	}{	0	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	524	}{	Jestli to chcete po mně, budete muset počkat.	}{	Jestli to chcete po mně, budete muset počkat.	}{	511	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	525	}{	Jestli to chcete po mně, budete muset počkat.	}{	Jestli to chcete po mně, budete muset počkat.	}{	0	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	526	}{	Když to říkáš... Tak zatím.	}{	Když to říkáš... Tak zatím.	}{	0	}{	not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	531	}{	Fajn, že ses zastavil. Slyšel jsem, žes měl poslední dobou plný ruce práce. Moc zajímavý. Napadlo mě, jestli bys mi nemohl vypomoct. Ptáček mi zazpíval, že ses mihnul dole v Bludišti. Půjdeš tam zase někdy brzo?	}{	Fajn, že ses zastavila. Slyšel jsem, žes měla poslední dobou plný ruce práce. Moc zajímavý. Napadlo mě, jestli bys mi nemohla vypomoct. Ptáček mi zazpíval, že ses mihnula dole v Bludišti. Půjdeš tam zase někdy brzo?	}{	#	}{	npc.SetDisposition("joy",1)	}{	G.CD = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	532	}{	Možná. Co bys potřeboval?	}{	Možná. Co bys potřeboval?	}{	541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluv. Můj stín možná ještě padne na šoumenovo doupě...	}
@@ -265,9 +265,9 @@
 {	542	}{	To zní dobře. Podívám se po něm.	}{	To zní dobře. Podívám se po něm.	}{	561	}{	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu ulovit tvůj ROM.	}
 {	543	}{	Na to nemám čas, promiň.	}{	Na to nemám čas, promiň.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne. Mám méně času než mozku.	}
 {	551	}{	[displeased]Hm, to jsem nečekal. Myslel jsem, že skočíš po šanci naučit se něco od zkušeného...	}{	[displeased]Hm, to jsem nečekal. Myslel jsem, že skočíš po šanci naučit se něco od zkušeného...	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	552	}{	No tak jo. Udělám to pro tebe.	}{	No tak jo. Udělám to pro tebe.	}{	561	}{	G.CD == 2	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu ulovit tvůj ROM.	}
+{	552	}{	Máš pravdu.	}{	Máš pravdu.	}{	561	}{	G.CD == 2	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu ulovit tvůj ROM.	}
 {	553	}{	To vážně není nic pro mě...	}{	To vážně není nic pro mě...	}{	601	}{	G.CD == 2	}{	}{	}{	}{	}{	}{	}{	}{	Pardon. To není můj pohár čaje...	}
-{	554	}{	Možná bych ti to mohl někdy vynahradit.	}{	Možná bych ti to mohl někdy vynahradit.	}{	0	}{	G.Knox_Killed == 1	}{	G.Knox_Killed = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	554	}{	Možná bych ti to mohl někdy vynahradit.	}{	Možná bych ti to mohla někdy vynahradit.	}{	0	}{	G.Knox_Killed == 1	}{	G.Knox_Killed = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	561	}{	Bezva, bezva. Tak se vrať do Bludiště a najdi to cédo. Klidně se tam poptej, sám jsem tam už kvůli tomu otravoval. Hlavně ho najdi a přines.	}{	Bezva, bezva. Tak se vrať do Bludiště a najdi to cédo. Klidně se tam poptej, sám jsem tam už kvůli tomu otravoval. Hlavně ho najdi a přines.	}{	#	}{	npc.SetDisposition("sad",2)	}{	G.Bertram_RAM = 1; pc.SetQuest("BertramCD", 1)	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	Už se stalo. Tady máš.	}{	Už se stalo. Tady máš.	}{	591	}{	G.Patch_Plus == 1 and pc.HasItem("item_g_bertrams_cd")	}{	pc.RemoveItem("item_g_bertrams_cd"); pc.SetQuest("BertramCD", 2); pc.SetQuest("BertramCD", 3)	}{	}{	}{	}{	}{	}{	}{	Hotovo. Zde předávám, Vaše ohavnosti.	}
 {	563	}{	Už se stalo. Tady máš.	}{	Už se stalo. Tady máš.	}{	591	}{	G.Patch_Plus == 0 and pc.HasItem("item_g_bertrams_cd")	}{	pc.RemoveItem("item_g_bertrams_cd"); pc.SetQuest("BertramCD", 3)	}{	}{	}{	}{	}{	}{	}{	Hotovo. Zde předávám, Vaše ohavnosti.	}
@@ -340,7 +340,7 @@
 {	716	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
 {	719	}{	Zatím.	}{	Zatím.	}{	0	}{	G.Story_State >= 10 or G.Bertram_Ready < 2	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	720	}{	Zatím.	}{	Zatím.	}{	661	}{	G.Story_State < 10 and G.Bertram_Ready == 2	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
-{	721	}{	[chuckle]Ale no tak. Nikdy si nemysli, že jseš v téhle hře o krok napřed. Je jedno, co uděláš, nějaký našinec, kterého jsi ani nikdy neviděl, to už předvídal a našel způsob, jak toho využít.	}{	[chuckle]Ale no tak. Nikdy si nemysli, že jseš v téhle hře o krok napřed. Je jedno, co uděláš, nějaký našinec, kterého jsi ani nikdy neviděl, to už předvídal a našel způsob, jak toho využít.	}{	#	}{	npc.SetDisposition("sad",2)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	721	}{	[chuckle]Ale no tak. Nikdy si nemysli, že jseš v téhle hře o krok napřed. Je jedno, co uděláš, nějaký našinec, kterého jsi ani nikdy neviděl, to už předvídal a našel způsob, jak toho využít.	}{	[chuckle]Ale no tak. Nikdy si nemysli, že jseš v téhle hře o krok napřed. Je jedno, co uděláš, nějaký našinec, kterého jsi ani nikdy neviděla, to už předvídal a našel způsob, jak toho využít.	}{	#	}{	npc.SetDisposition("sad",2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	722	}{	Jsem o krok napřed nejmíň ve tvojí hře. Knoxe jsem prokouknul a vyrazil z něj celý váš plán.	}{	Jsem o krok napřed nejmíň ve tvojí hře. Knoxe jsem prokoukla a vyrazila z něj celý váš plán.	}{	751	}{	G.Knox_Fess == 1	}{	}{	}{	}{	}{	}{	}{	}{	Zlatý ghúl vyklopil své tajemství jako dítě...	}
 {	723	}{	Ale on potřeboval mou pomoc. Zabil jsem toho asijského vampíra, co ho pronásledoval...	}{	Ale on potřeboval mou pomoc. Zabila jsem toho asijského vampíra, co ho pronásledoval...	}{	731	}{	G.Knox_Quest > 5	}{	}{	}{	}{	}{	}{	}{	}{	Ale má ruka za něj porazila asijskou můru!	}
 {	726	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
@@ -364,21 +364,21 @@
 {	760	}{	To každopádně. Ale neboj, nikomu neřeknu, že jsem tě přechytračil.	}{	To každopádně. Ale neboj, nikomu neřeknu, že jsem tě přechytračila.	}{	781	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	}
 {	761	}{	[pissed]Podělaní Tremeři! Zasraní zlodějští mágové. Díky bohu, že vaše linie jde ve stopách dinosaurů.	}{	[pissed]Podělaní Tremeři! Zasraní zlodějští mágové. Díky bohu, že vaše linie jde ve stopách dinosaurů.	}{	#	}{	npc.SetDisposition("disgust",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	762	}{	Bez obav, stejně jsem to udělal.	}{	Bez obav, stejně jsem to udělala.	}{	781	}{	G.Knox_Quest > 5	}{	pc.SetQuest("Knox Asian", 6)	}{	}{	}{	}{	}{	}{	}{	}
-{	763	}{	Už to nikdy nezkoušej a já nikomu neřeknu, jak jsem tě přechytračil.	}{	Už to nikdy nezkoušej a já nikomu neřeknu, jak jsem tě přechytračil.	}{	781	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	}
+{	763	}{	Už to nikdy nezkoušej a já nikomu neřeknu, jak jsem tě přechytračil.	}{	Už to nikdy nezkoušej a já nikomu neřeknu, jak jsem tě přechytračila.	}{	781	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	}
 {	764	}{	[slow, building laugh]Ty můj kluku! Klan na tebe může být pyšnej, brácho.	}{	[slow, building laugh]Holka moje! Klan na tebe může být pyšnej, sestro.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	765	}{	Ten asijský vampír je po smrti.	}{	Ten asijský vampír je po smrti.	}{	771	}{	G.Knox_Quest > 5	}{	pc.SetQuest("Knox Asian", 6)	}{	}{	}{	}{	}{	}{	}{	}
 {	766	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	}
 {	767	}{	[pissed, was just one-upped]Hm. Tak si to užij, zelenáči.	}{	[pissed, was just one-upped]Hm. Tak si to užij, mláďátko.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	768	}{	Bez obav, stejně jsem to udělal.	}{	Bez obav, stejně jsem to udělala.	}{	771	}{	G.Knox_Quest > 5	}{	pc.SetQuest("Knox Asian", 6)	}{	}{	}{	}{	}{	}{	}{	Žádné obavy, skutek byl vykonán.	}
-{	769	}{	Neboj, nikomu neřeknu, že jsem tě přechytračil.	}{	Neboj, nikomu neřeknu, že jsem tě přechytračil.	}{	781	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	Mé rty zůstanou zamčeny, pokud jde o mé mimořádné mozkové závity.	}
-{	771	}{	Díky, pomohl jsi mně zbavit se špeha, aniž bych si já musel zašpinit ruce nebo vůbec vystrčil hlavu[chuckle].	}{	Díky, pomohl jsi mně zbavit se špeha, aniž bych si já musel zašpinit ruce nebo vůbec vystrčil hlavu[chuckle].	}{	#	}{	npc.SetDisposition("joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	769	}{	Neboj, nikomu neřeknu, že jsem tě přechytračil.	}{	Neboj, nikomu neřeknu, že jsem tě přechytračila.	}{	781	}{	G.Knox_Quest < 6	}{	pc.SetQuest("Knox Asian", 5)	}{	}{	}{	}{	}{	}{	}{	Mé rty zůstanou zamčeny, pokud jde o mé mimořádné mozkové závity.	}
+{	771	}{	Díky, pomohl jsi mně zbavit se špeha, aniž bych si já musel zašpinit ruce nebo vůbec vystrčit hlavu[chuckle].	}{	Díky, pomohla jsi mně zbavit se špeha, aniž bych si já musel zašpinit ruce nebo vůbec vystrčit hlavu[chuckle].	}{	#	}{	npc.SetDisposition("joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	772	}{	Chci se na někoho zeptat...	}{	Chci se na někoho zeptat...	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ty znáš lidi. Pověz!	}
-{	773	}{	Bezva. Ještě bych se na něco zeptal...	}{	Bezva. Ještě bych se na něco zeptal...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
+{	773	}{	Bezva. Ještě bych se na něco zeptal...	}{	Bezva. Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
 {	779	}{	Dík. A měj se.	}{	Dík. A měj se.	}{	0	}{	G.Story_State >= 10 or G.Bertram_Ready < 2	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už tu není.	}
 {	780	}{	Dík. A měj se.	}{	Dík. A měj se.	}{	661	}{	G.Story_State < 10 and G.Bertram_Ready == 2	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už tu není.	}
 {	781	}{	[none too grateful]No tak teda... dík.	}{	[none too grateful]No tak teda... dík.	}{	#	}{	npc.SetDisposition("anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	782	}{	Chci se na někoho zeptat...	}{	Chci se na někoho zeptat...	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ty znáš lidi. Pověz!	}
-{	783	}{	Bezva. Ještě bych se na něco zeptal...	}{	Bezva. Ještě bych se na něco zeptal...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
+{	783	}{	Bezva. Ještě bych se na něco zeptal...	}{	Bezva. Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
 {	789	}{	Měj se.	}{	Měj se.	}{	0	}{	G.Story_State >= 10 or G.Bertram_Ready < 2	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už tu není.	}
 {	790	}{	Měj se.	}{	Měj se.	}{	661	}{	G.Story_State < 10 and G.Bertram_Ready == 2	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už tu není.	}
 {	791	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

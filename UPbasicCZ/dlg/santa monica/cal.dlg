@@ -70,7 +70,7 @@
 {	164	}{	Hledám dcery Janusovy.	}{	Hledám dcery Janusovy.	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	165	}{	Co víš o dcerách boha dvou tváří?	}{	Co víš o dcerách boha dvou tváří?	}{	291	}{	G.Cal_Permission == 1 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	166	}{	Co víš o Tereze a Žanetě?	}{	Co víš o Tereze a Žanetě?	}{	181	}{	G.Cal_Permission == 1 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	167	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Je někde poblíž Knox?	}
+{	167	}{	Hledám chlápka jménem Knox, takovej hubenej, chová se potrhle...	}{	Hledám chlápka jménem Knox, takovej hubenej, chová se potrhle...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Najdu Knoxe za tvými dveřmi?	}
 {	168	}{	Jen si potřebuju s někým pokecat o svých problémech.	}{	Jen si potřebuju s někým pokecat o svých problémech.	}{	191	}{	G.Cal_Troubles == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	169	}{	S tou prací je mi to líto.	}{	S tou prací je mi to líto.	}{	151	}{	G.Cal_Quits == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ještě pro tebe roním slzy.	}
 {	170	}{	Ne. Nashle.	}{	Ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Být někde jinde.	}

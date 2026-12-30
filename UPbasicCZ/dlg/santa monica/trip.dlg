@@ -93,7 +93,7 @@
 {	151	}{	Nazdárek. Co se děje?	}{	Nazdárek. Co se děje?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	152	}{	Přinesl jsem ti něco z kliniky. Tady máš!	}{	Přinesla jsem ti něco z kliniky. Tady máš!	}{	301	}{	G.Trip_Discount > 0 and pc.HasItem("item_g_drugs_drug_box")	}{	G.Trip_Discount = 3	}{	}{	}{	}{	}{	}{	}{	Mám pro tebe balíček z léčivého domu!	}
 {	153	}{	Někdo mi řekl, že máš nejlepší sortiment zbraní v Santa Monice.	}{	Někdo mi řekl, že máš nejlepší sortiment zbraní v Santa Monice.	}{	21	}{	G.Trip_Know > 0 and G.Trip_Know < 4 and G.Trip_Guns == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkaly, že vedeš hromové hole s mým jménem na nich.	}	
-{	154	}{	Chtěl jsem se zeptat na nějaké zbraně.	}{	Chtěl jsem se zeptat na nějaké zbraně.	}{	161	}{	G.Trip_Know == 0 and G.Trip_Trust < 5 and G.Trip_Guns == 1 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Věděl bys, kde sehnat hromové hole?	}	
+{	154	}{	Chtěl jsem se zeptat na nějaké zbraně.	}{	Chtěla jsem se zeptat na nějaké zbraně.	}{	161	}{	G.Trip_Know == 0 and G.Trip_Trust < 5 and G.Trip_Guns == 1 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Věděl bys, kde sehnat hromové hole?	}	
 {	155	}{	Tripe, fakt potřebuju zbraně. Neznáš aspoň někoho, kdo prodává?	}{	Tripe, fakt potřebuju zbraně. Neznáš aspoň někoho, kdo prodává?	}{	171	}{	G.Trip_Name == 1 and G.Trip_Know == 0 and G.Trip_Trust > 3 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Tripe, Tripe, můžeš prozradit, kde najít hromové hole?	}	
 {	156	}{	Máš tu moc pěkný krám.	}{	Máš tu moc pěkný krám.	}{	191	}{	G.Trip_Flatter == 0 and G.Story_State < 100	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Takový nádherný obchod s nepotřebným zbožím.	}
 {	157	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Name == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}	
@@ -106,12 +106,12 @@
 {	164	}{	No dobře, dobře. Pojďme radši obchodovat.	}{	No dobře, dobře. Pojďme radši obchodovat.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme raději vyměňovat věci.	}	
 {	165	}{	To je fuk. Jak se vlastně jmenuješ?	}{	To je fuk. Jak se vlastně jmenuješ?	}{	181	}{	G.Trip_Name == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jaké je tvé jméno, obchodníče se smrtí?	}		
 {	166	}{	Myslíš, že se schoval do stínu?	}{	Myslíš, že se schoval do stínu?	}{	561	}{	G.Trip_Killer == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	168	}{	Říkal jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	Říkal jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám pouze pravdu a hromové hole. Sbohem.	}		
+{	168	}{	Říkal jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	Říkala jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám pouze pravdu a hromové hole. Sbohem.	}		
 {	171	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten sériový vrah, tak to se ale fakticky naseru.	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten sériový vrah, tak to se ale fakticky naseru.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_Guns = 3; TripStoryState()	}{	}{	}{	}{	}{	}{	}{	}	
 {	172	}{	Seriový vrah?	}{	Seriový vrah?	}{	221	}{	G.Trip_Killer == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	173	}{	Myslíš, že se schoval do stínu?	}{	Myslíš, že se schoval do stínu?	}{	561	}{	G.Trip_Killer == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	177	}{	Čestné slovo, že nejsem ten sériový vrah.	}{	Čestné slovo, že nejsem ten sériový vrah.	}{	81	}{	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Můj stín je jiný, než ten jeho.	}	
-{	178	}{	Veděl jsem, že si dáš říct. Tak ukaž, co máš.	}{	Veděl jsem, že si dáš říct. Tak ukaž, co máš.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ukaž mi ti práskací hole!	}		
+{	178	}{	Věděl jsem, že si dáš říct. Tak ukaž, co máš.	}{	Věděla jsem, že si dáš říct. Tak ukaž, co máš.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ukaž mi ty hromové hole!	}		
 {	181	}{	Říkají mi Trip. Tenhle obchod je můj.	}{	Říkají mi Trip. Tenhle obchod je můj.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_Name = 1	}{	}{	}{	}{	}{	}{	}{	}	
 {	182	}{	Trip. Jseš dobrej chlap, Tripe. Ukaž, jaký prodáváš zbraně.	}{	Trip. Jseš dobrej chlap, Tripe. Ukaž, jaký prodáváš zbraně.	}{	321	}{	G.Trip_Guns == 3	}{	}{	}{	}{	}{	}{	}{	}{	Tripe, ty jseš obchodník mezi zloději. Ukaž hromové hole.	}	
 {	183	}{	Rád tě poznávám, Tripe.	}{	Ráda tě poznávám, Tripe.	}{	191	}{	not IsClan(pc,"Malkavian")	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	}	
@@ -158,7 +158,7 @@
 {	238	}{	Aha. Sbohem.	}{	Aha. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}		
 {	241	}{	To nevím. Slyšel jsem, že na promenádě našli někoho na kusy, stejně jako toho chudáka v Long Beach pár dní zpět.	}{	To nevím. Slyšel jsem, že na promenádě našli někoho na kusy, stejně jako toho chudáka v Long Beach pár dní zpět.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	242	}{	To snad ne.	}{	To snad ne.	}{	261	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pravda umí být příšerná panna...	}	
-{	243	}{	Taky jsem slyšel.	}{	Taky jsem slyšela.	}{	261	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Příběhy o tom skutku ke mě dolehly.	}	
+{	243	}{	Taky jsem slyšel.	}{	Taky jsem slyšela.	}{	261	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Příběhy o tom skutku ke mně dolehly.	}	
 {	244	}{	Zajímavé.	}{	Zajímavé.	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hryzá to v mozku, že ano?	}		
 {	248	}{	Aha. Sbohem.	}{	Aha. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}		
 {	251	}{	Minulou noc našli toho chlápka na promenádě. Roztrhanýho stejně jako byl ten chudák v Long Beach. [disbelief]Roztrhanýho na kusy. Ani nemají páru, jak to ten vrah udělal.	}{	Minulou noc našli toho chlápka na promenádě. Roztrhanýho stejně jako byl ten chudák v Long Beach. [disbelief]Roztrhanýho na kusy. Ani nemají páru, jak to ten vrah udělal.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
@@ -171,7 +171,7 @@
 {	264	}{	Buď opatrný. Co máš dnes na prodej?	}{	Buď opatrný. Co máš dnes na prodej?	}{	311	}{	G.Extra_Lines == 1 and G.Trip_Name == 1 	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Opatruj se, obchodníku se smrtí. Pojďme si vyměnit víc než historky...	}
 {	268	}{	Dík za info.	}{	Dík za info.	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tento Trip mě mnohému naučil.	}		
 {	271	}{	Potřebuješ teda něco konkrétního nebo...?	}{	Potřebuješ teda něco konkrétního nebo...?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
-{	273	}{	Chtěl bych se podívat na zbraně.	}{	Chtěl bych se podívat na zbraně.	}{	321	}{	G.Trip_Guns == 3	}{	}{	}{	}{	}{	}{	}{	}{	Ukaž bouchací hole.	}	
+{	273	}{	Chtěl bych se podívat na zbraně.	}{	Chtěla bych se podívat na zbraně.	}{	321	}{	G.Trip_Guns == 3	}{	}{	}{	}{	}{	}{	}{	}{	Ukaž bouchací hole.	}	
 {	274	}{	Co máš na prodej?	}{	Co máš na prodej?	}{	311	}{	G.Trip_Guns < 3	}{	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za tvé zboží?	}	
 {	278	}{	Ne, díky. Už radši půjdu.	}{	Ne, díky. Už radši půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem zase jinde.	}		
 {	281	}{	Jedna, dvě... sakra! Jedna, dvě, tři, čtyři... uf, kašlu na to, vole...	}{	Jedna, dvě... sakra! Jedna, dvě, tři, čtyři... uf, kašlu na to, vole...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -196,7 +196,7 @@
 {	381	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	391	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	401	}{	Co pro tebe můžu udělat dál?	}{	Co pro tebe můžu udělat dál?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
-{	402	}{	Dík. Slyšel jsem, že se tu dají sehnat zbraně.	}{	Dík. Slyšel jsem, že se tu dají sehnat zbraně.	}{	21	}{	G.Trip_Know > 0 and G.Trip_Know < 4	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkaly, že vedeš hromové hole s mým jménem na nich.	}	
+{	402	}{	Dík. Slyšel jsem, že se tu dají sehnat zbraně.	}{	Dík. Slyšela jsem, že se tu dají sehnat zbraně.	}{	21	}{	G.Trip_Know > 0 and G.Trip_Know < 4	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkaly, že vedeš hromové hole s mým jménem na nich.	}	
 {	403	}{	Máš to tady moc pěkný.	}{	Máš to tady moc pěkný.	}{	191	}{	G.Trip_Flatter == 0	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Takový nádherný obchod s nepotřebným zbožím.	}
 {	404	}{	Co se dá v tomhle městě dělat?	}{	Co se dá v tomhle městě dělat?	}{	211	}{	G.Trip_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš mi povědět o dámě a jejích místech?	}	
 {	405	}{	Prodáváš zbraně?	}{	Prodáváš zbraně?	}{	51	}{	G.Trip_Know == 0 and G.Trip_Guns == 0	}{	}{	}{	}{	}{	}{	}{	}{	Víš, kde si obstarám hromovou hůl?	}	

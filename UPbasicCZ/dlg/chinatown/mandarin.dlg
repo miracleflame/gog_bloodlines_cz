@@ -61,7 +61,7 @@
 {	242	}{	(Auto-Link)	}{	(Auto-Link)	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	Prosím, odeberte se do další místnosti.	}{	Prosím, odeberte se do další místnosti.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	261	}{	[To lab assistant]Okamžik... zkontrolujte znovu ty hasící přístroje. Již vím, že oheň je pro váš druh nebezpečný. Zajímá mě více pokud jde o jeho psychologický účinek a jak jej proti vám využít.	}{	[To lab assistant]Okamžik... zkontrolujte znovu ty hasící přístroje. Již vím, že oheň je pro váš druh nebezpečný. Zajímá mě více pokud jde o jeho psychologický účinek a jak jej proti vám využít.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	261	}{	[To lab assistant]Okamžik... zkontrolujte znovu ty hasící přístroje. Již vím, že oheň je pro váš druh nebezpečný. Zajímá mě více, pokud jde o jeho psychologický účinek a jak jej proti vám využít.	}{	[To lab assistant]Okamžik... zkontrolujte znovu ty hasící přístroje. Již vím, že oheň je pro váš druh nebezpečný. Zajímá mě více, pokud jde o jeho psychologický účinek a jak jej proti vám využít.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	(Auto-Link)	}{	(Auto-Link)	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	271	}{	[To lab assistant]Hasící přístroje v pořádku, zapisovače v pořádku. Zapalte oheň.	}{	[To lab assistant]Hasící přístroje v pořádku, zapisovače v pořádku. Zapalte oheň.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

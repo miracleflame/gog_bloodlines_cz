@@ -192,7 +192,7 @@
 {	302	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Jo, ale já jsem SKUTEČNÁ žena. Myslím, že chceš Internet, tam je uvidíš nahý.	}{	Jo, ale já jsem SKUTEČNÁ žena. Myslím, že chceš Internet, tam je uvidíš nahý.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	321	}{	Odmítla bych tě slušně, ale řekla bych, na odmítnutí už si asi zvykáš.	}{	Odmítla bych tě slušně, ale řekla bych, na odmítnutí už si asi zvykáš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	321	}{	Odmítla bych tě šetrně, ale řekla bych, že na odmítnutí už si zvykáš.	}{	Odmítla bych tě šetrně, ale řekla bych, že na odmítnutí už si zvykáš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	331	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit.	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -21,14 +21,14 @@
 {	41	}{	[scared]No dobře. Promiňte. Nechci dělat potíže, pane. Co byste potřeboval?	}{	[scared]No dobře. Promiňte. Nechci dělat potíže, slečno. Co byste potřebovala?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Flynn_Bitch = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	To je lepší. Když mě teď budeš obskakovat, měl bych vědět, jak se jmenuješ...	}{	To je lepší. Když mě teď budeš obskakovat, měla bych vědět, jak se jmenuješ...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontaktu furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontaktu furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	Tak jo, promiň. Hele, chci se na něco zeptat...	}{	Tak jo, promiň. Hele, chci se na něco zeptat...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	Tak jo, promiň. Začneme znovu. Kdo jsi a co je to tu za místo?	}{	Tak jo, promiň. Začneme znovu. Kdo jsi a co je to tu za místo?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	Tak se ukaž, vepřová hlavo.	}{	Tak se ukaž, vepřová hlavo.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	Tady to stojí za hovno. Mizím odsud...	}{	Tady to stojí za hovno. Mizím odsud...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	61	}{	Jo? A co tě jako zajímá?	}{	Jo? A co tě jako zajímá?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Řekni mi něco o tomhle podniku.	}{	Řekni mi něco o tomhle podniku.	}{	71	}{	G.Flynn_Filth == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o Hříšném kýblu.	}
 {	63	}{	Řekni mi něco o Hollywoodu...	}{	Řekni mi něco o Hollywoodu...	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz příběh celuloidového města!	}
 {	64	}{	Říká ti něco Zrzavá labuť?	}{	Říká ti něco Zrzavá labuť?	}{	241	}{	G.PC_KnowsDMP == 0 and G.Ginger_Swan == 1 and pc.GetQuestState("Courier") < 5	}{	}{	}{	}{	}{	}{	}{	}{	Hledám Zrzavou labuť!	}
-{	65	}{	Říká ti něco Posmrtná maska?	}{	Říká ti něco Posmrtná maska?	}{	91	}{	G.Isaac_Quest == 1 and G.Flynn_HeardDMP == 0 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Masku smrti?	}
+{	65	}{	Říká ti něco Posmrtná maska?	}{	Říká ti něco Posmrtná maska?	}{	91	}{	G.Isaac_Quest == 1 and G.Flynn_HeardDMP == 0 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Posmrtnou masku?	}
 {	66	}{	Zopakuj mi, co víš o Masce smrti...	}{	Zopakuj mi, co víš o Masce smrti...	}{	121	}{	G.Flynn_HeardDMP == 1 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o Masce smrti!	}
 {	67	}{	Flynne, musím najít Masku smrti!	}{	Flynne, musím najít Masku smrti!	}{	171	}{	G.Flynn_Tapeknows == 1 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Musím odseknou Masku smrti, zvrhlý princi!	}
 {	68	}{	Sháním konkrétní číslo časáku Guy...	}{	Sháním konkrétní číslo časáku Guy...	}{	401	}{	G.Imalia_Guymag == 1 and G.Flynn_Guymag == 0 and G.Flynn_Sticky == 0	}{	G.Flynn_Guymag = 1	}{	}{	}{	}{	}{	}{	}{	Hledám jistý magazín Guy!	}
@@ -91,7 +91,7 @@
 {	182	}{	A co dál?	}{	A co dál?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	A pak?	}
 {	191	}{	Pak musíš říct 'co provází nocí děsivé démony'. Potom ti má říct, kde si vyzvednout kazetu. Ale nevím to jistě, nikdy jsem to nezkoušel. Běhá mi z toho mráz po zádech.	}{	Pak musíš říct 'co provází nocí děsivé démony'. Potom ti má říct, kde si vyzvednout kazetu. Ale nevím to jistě, nikdy jsem to nezkoušel. Běhá mi z toho mráz po zádech.	}{	#	}{	}{	G.Flynn_Message = 1; pc.SetQuest("Tape",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	To je fuk. Tak já mizím...	}{	To je fuk. Tak já mizím...	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jdu odstranit Masku smrti...	}
-{	193	}{	Dík za info. A dneska nechoď domů sám.	}{	Dík za info. A dneska nechoď domů sám.	}{	201	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	193	}{	Dík za info. A dneska nechoď domů sám.	}{	Dík za info. A dneska nechoď domů sama.	}{	201	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	194	}{	Tak nashle...	}{	Tak nashle...	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	201	}{	Ještě moment. Měl bys vědět tohle. PM to video prej ani nedělali. Jen ho distribuujou. Ani oni neví, odkud to je. To ti povídám, radši do toho nestrkej nos.	}{	Ještě moment. Měla bys vědět tohle. PM to video prej ani nedělali. Jen ho distribuujou. Ani oni neví, odkud to je. To ti povídám, radši do toho nestrkej nos.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	Byl bych rád, kdyby to šlo. Ale už nemám na vybranou. Zatím.	}{	Byla bych ráda, kdyby to šlo. Ale už nemám na vybranou. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tuto cestu mi vydláždil osud. Sbohem.	}
@@ -101,7 +101,7 @@
 {	221	}{	Cítím tady šunku? Nebo vepřový nudličky? Padej odsud, svině nemám zrovna v lásce.	}{	Cítím tady šunku? Nebo vepřový nudličky? Padej odsud, svině nemám zrovna v lásce.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	222	}{	Hele, já fakt nejsem policajt. Věř mi...	}{	Hele, já fakt nejsem policajt. Věř mi...	}{	331	}{	Persuasion 7	}{	}{	}{	}{	}{	}{	}{	}{	Já s koblihami nekoketuji. Říkám pravdu...	}
 {	223	}{	Hele, ještě jednou řekneš, že jsem fízl, a budem volat sanitku...	}{	Hele, ještě jednou řekneš, že jsem fízl, a budem volat sanitku...	}{	331	}{	Intimidate 7	}{	}{	}{	}{	}{	}{	}{	}{	Řekni ještě jednou, že jsem cítit po svini a udělám si předkrm z tvých vnitřností.	}
-{	224	}{	Fízl nejsem, ale možná bych ti mohla nasadit pouta...	}{	Fízl nejsem, ale možná bych ti mohla nasadit pouta...	}{	331	}{	Seduction 7 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Řekni, co víš a nechám tě, abys mě prohledal...	}
+{	224	}{	Fízl nejsem, ale možná bych ti mohl nasadit pouta...	}{	Fízl nejsem, ale možná bych ti mohla nasadit pouta...	}{	331	}{	Seduction 7 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Řekni, co víš a nechám tě, abys mě prohledal...	}
 {	225	}{	Nejsem policista. A teď mluv!	}{	Nejsem policistka. A teď mluv!	}{	331	}{	Dominate 4 | (getattr(pc,"base_dominate") >= 4 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	226	}{	Nenavlékej mi hadry koblihožroutů!	}{	Nenavlékej mi hadry koblihožroutů!	}{	331	}{	Dementation 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	230	}{	Fajn, tak já jdu.	}{	Fajn, tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá někam jinam.	}

@@ -30,7 +30,7 @@
 {	48	}{	Ne, asi ne. A teď se musím ujistit, že to na mě nikomu nevykecáš...	}{	Ne, asi ne. A teď se musím ujistit, že to na mě nikomu nevykecáš...	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Vím, ale ty jsi tu špatně. Připrav se na poslední odpočinek, krvavý lokaji...	}
 {	49	}{	Chceš tím říct, že chceš, abych odešel?	}{	Chceš tím říct, že chceš, abych odešla?	}{	51	}{	Seduction 6 & (G.Phil_Seduce < 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Přišla jsem si zahrát na doktory.	}
 {	51	}{	No... Vlastně... [to self]Hele, Phile, seber se... Nejsem si jist, zda tu máte co pohledávat.	}{	No... Vlastně... [to self]Hele, Phile, seber se... Nejsem si jist, zda tu máte co pohledávat.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	Vypadám snad, že bych ti lhala?	}{	Vypadám snad, že bych ti lhala?	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hrozně ráda dělám věci, které bych neměla...	}
+{	52	}{	Vypadám snad, že bych ti lhal?	}{	Vypadám snad, že bych ti lhala?	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hrozně ráda dělám věci, které bych neměla...	}
 {	53	}{	A co jako?	}{	A co jako?	}{	41	}{	}{	G.Phil_Seduce = 2	}{	}{	}{	}{	}{	}{	}{	Vypěstuj si páteř, ty zplihlá medúzo...	}
 {	54	}{	Oči mám trochu výš, kámo...	}{	Oči mám trochu výš, kámo...	}{	41	}{	not IsClan(pc,"Malkavian")	}{	G.Phil_Seduce = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	Ty prostě chceš, abych odešel, že jo?	}{	Ty prostě chceš, abych odešla, že jo?	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -1,6 +1,6 @@
 {	1	}{	[Looks down at the table, suspicious, anticipating an attack, but remains calm]Ayashi ne...?	}{	[Looks down at the table, suspicious, anticipating an attack, but remains calm]Ayashi ne...?	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Co?	}{	Co?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	He?	}
-{	3	}{	Cos to řekla?	}{	Cos to řekla?	}{	11	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Bla, bla, ble, ble?	}
+{	3	}{	Jak jsi mi to řekla?!?	}{	Jak jsi mi to řekla?!?	}{	11	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Bla, bla, ble, ble?	}
 {	4	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	11	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Voníš Východem.	}
 {	5	}{	Už je ti osmnáct, že jo?	}{	Už je ti osmnáct, že jo?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	No nejsi ty zlatíčko?	}
 {	11	}{	Viděla jsem tě vcházet do chrámu... podezřelé... Vím, co jsi zač...	}{	Viděla jsem tě vcházet do chrámu... podezřelé... Vím, co jsi zač...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -329,7 +329,7 @@
 {	520	}{	To je jedno. Sbohem.	}{	To je jedno. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}
 {	521	}{	Nabízím spirituální pomoc každému, kdo hledá.	}{	Nabízím spirituální pomoc každému, kdo hledá.	}{	#	}{	}{	G.Ming_Kindred = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	A to vám dobře slouží, že?	}{	A to vám dobře slouží, že?	}{	531	}{	pc.CalcFeat("inspection") >= 4 or pc.wits > 3	}{	}{	}{	}{	}{	}{	}{	}{	Vaše vedení vede nebezpečnou stezkou...	}
-{	523	}{	Jeho dcera byla unesena. Chce po mě abych jí našel.	}{	Jeho dcera byla unesena. Chce po mě abych jí našla.	}{	561	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vzali mu poklad a já ho teď hledám...	}
+{	523	}{	Jeho dcera byla unesena. Chce po mně, abych jí našel.	}{	Jeho dcera byla unesena. Chce po mně, abych jí našla.	}{	561	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vzali mu poklad a já ho teď hledám...	}
 {	524	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	530	}{	Žádné nehledám. Mějte se.	}{	Žádné nehledám. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}
 {	531	}{	Co se děje, má své opodstatnění. Všechno zapadá do plánu, který nás všechny přesahuje. To už by ti mělo být známo, vampíre.	}{	Co se děje, má své opodstatnění. Všechno zapadá do plánu, který nás všechny přesahuje. To už by ti mělo být známo, vampírko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -105,7 +105,7 @@
 {	255	}{	Já--	}{	Já--	}{	261	}{	G.Jeanette_Scorn == 0	}{	}{	}{	}{	}{	}{	}{	}{	Já--	}
 {	256	}{	Totiž...	}{	Totiž...	}{	261	}{	G.Extra_Lines == 1 and G.Jeanette_Scorn == 0	}{	}{	}{	}{	}{	}{	}{	}{	Totiž...	}
 {	257	}{	Pokud jde--	}{	Pokud jde--	}{	261	}{	G.Extra_Lines == 1 and G.Jeanette_Scorn == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pokud jde--	}
-{	261	}{	Jak jsi jí mohl dát tu věc z hotelu?! Víš, co s ní udělala??	}{	Jak jsi jí mohl dát tu věc z hotelu?! Víš, co s ní udělala??	}{	#	}{	npc.SetDisposition("Anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	261	}{	Jak jsi jí mohl dát tu věc z hotelu?! Víš, co s ní udělala??	}{	Jak jsi jí mohla dát tu věc z hotelu?! Víš, co s ní udělala??	}{	#	}{	npc.SetDisposition("Anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	Tak počka--	}{	Tak počka--	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Momen--	}
 {	263	}{	Já nic--	}{	Já nic--	}{	271	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Sklouz...	}
 {	264	}{	Co?	}{	Co?	}{	271	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Extra...	}
@@ -145,7 +145,7 @@
 {	342	}{	No dobře, dobře! Čím to můžu napravit?	}{	No dobře, dobře! Čím to můžu napravit?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jakým skutkem se musím kát?	}
 {	343	}{	Dávej si pozor na jazyk. Navážení si líbit nenechám.	}{	Dávej si pozor na jazyk. Navážení si líbit nenechám.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Skrze tvá slova vidím kosti a krev...	}
 {	351	}{	Nejsi první, koho svým pokrytectvím napálila. Ráda bych v tvém případě udělala výjimku, ale prostě to nejde. Pokud si to chceš u mě vyžehlit, je tu ještě něco, co bych potřebovala.	}{	Nejsi první, koho svým pokrytectvím napálila. Ráda bych v tvém případě udělala výjimku, ale prostě to nejde. Pokud si to chceš u mě vyžehlit, je tu ještě něco, co bych potřebovala.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	352	}{	A co?	}{	A co?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký další úkol?	}
+{	352	}{	Co mám udělat?	}{	Co mám udělat?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký další úkol, temná?	}
 {	353	}{	Milerád to napravím. Na Žanetu mám vztek.	}{	Mileráda to napravím. Na Žanetu mám vztek.	}{	371	}{	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Nechci nic jiného, než očistit se od bílé dcery...	}
 {	354	}{	Udělej si to sama. Ja pracuju pro prince.	}{	Udělej si to sama. Ja pracuju pro prince.	}{	321	}{	G.Therese_Prince == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mě zajímá pouze šaškův úkol...	}
 {	361	}{	Co?!? Už mi nemůžeš rozkazovat, otče! Už nikdy mi nebudeš říkat, co mám dělat!	}{	Co?!? Už mi nemůžeš rozkazovat, matko! Už nikdy mi nebudeš říkat, co mám dělat!	}{	#	}{	npc.SetDisposition("Therese",3)	}{	}{	}{	}{	}{	}{	}{	}{	}

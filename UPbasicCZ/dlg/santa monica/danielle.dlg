@@ -1,6 +1,6 @@
 {	1	}{	Bože, to je tady vždycky tak mrtvo?	}{	Bože, to je tady vždycky tak mrtvo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Danielle_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Smrtí teprve všechno začíná, krásko...	}{	Smrtí teprve všechno začíná, krásko...	}{	81	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	Teď když jsem tady, může pařba oficiálně začít.	}{	Teď když jsem tady, může pařba oficiálně začít.	}{	11	}{	Seduction 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	Teď, když jsem tady, může pařba oficiálně začít.	}{	Teď, když jsem tady, může pařba oficiálně začít.	}{	11	}{	Seduction 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	Víc, než si myslíš.	}{	Víc, než si myslíš.	}{	41	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	6	}{	Jak to mám vědět?	}{	Jak to mám vědět?	}{	41	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	7	}{	Jo, stojí to tu za hovno, jdu pryč.	}{	Jo, stojí to tu za hovno, jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jen, když tady strašíš ty. Sbohem.	}
@@ -18,7 +18,7 @@
 {	32	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	Myslela jsem, že tady v L.A. bude větší sranda než v Arizoně. Přece jsem sem nejela, aby mi tu nalívali vodou ředěný chlast.	}{	Myslela jsem, že tady v L.A. bude větší sranda než v Arizoně. Přece jsem sem nejela, aby mi tu nalívali vodou ředěný chlast.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Chlápek v krevní bance by pro tebe něco měl. Stačí mu říct, že jdeš 'darovat'.	}{	Chlápek v krevní bance by pro tebe něco měl. Stačí mu říct, že jdeš 'darovat'.	}{	121	}{	G.Vandal_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Krevní banka ukrývá jiné mámení, má krásko.	}
-{	43	}{	Teď když jsem tady, může pařba oficiálně začít.	}{	Teď když jsem tady, může pařba oficiálně začít.	}{	11	}{	Seduction 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	Teď, když jsem tady, může pařba oficiálně začít.	}{	Teď, když jsem tady, může pařba oficiálně začít.	}{	11	}{	Seduction 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	Tvé oči jsou jako vzpomínka na ztracené letní slunce...	}{	Tvé oči jsou jako vzpomínka na ztracené letní slunce...	}{	91	}{	Seduction 3 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	45	}{	Možná jsi přijela, abys tu potkala mě.	}{	Možná jsi přijela, abys tu potkala mě.	}{	51	}{	Seduction -3	}{	}{	}{	}{	}{	}{	}{	}{	Jsi jako měsíc pro mou sekanou...	}
 {	46	}{	Když se doslechnu, že se něco děje, zastavím se a dám vědět. Zatím.	}{	Když se doslechnu, že se něco děje, zastavím se a dám vědět. Zatím.	}{	0	}{	G.Vandal_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Snad později se vrátím s novinkami o avangardních slavnostech. Sbohem.	}

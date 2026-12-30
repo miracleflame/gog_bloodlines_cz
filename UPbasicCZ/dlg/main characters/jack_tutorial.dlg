@@ -19,7 +19,7 @@
 {	81	}{	[like the Fonz]Fajn.	}{	[like the Fonz]Fajn.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-Link)	}{	(Auto-Link)	}{	83	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	83	}{	[looking around at the other vampires in the room]Radši popojdeme o kus dál...	}{	[looking around at the other vampires in the room]Radši popojdeme o kus dál...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	84	}{	Tady se mi líbí. Aspoň už nejsem v tom divadle.	}{	Tady se mi líbí. Aspoň už nejsem v tom divadle.	}{	0	}{	}{	G.Tut_Jack = 1	}{	}{	}{	}{	}{	}{	}{	Jsem, kde jsem. A to není v divadle smrti.	}
+{	84	}{	Jo, pojďme z toho hroznýho místa pryč.	}{	Jo, pojďme z toho hroznýho místa pryč.	}{	0	}{	}{	G.Tut_Jack = 1	}{	}{	}{	}{	}{	}{	}{	Opusťme to divadlo hrůzy.	}
 {	85	}{	Páni, tam bylo dusno, co? Tohle je lepší.	}{	Páni, tam bylo dusno, co? Tohle je lepší.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	(Auto-Link)	}{	(Auto-Link)	}{	87	}{	}{	G.Tut_Patch = 2	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	87	}{	Nemáme sice kdoví kolik času, ale *někdo* by tě měl informovat aspoň o naprostých základech. Může ti to zachránit krk...	}{	Nemáme sice kdoví kolik času, ale *někdo* by tě měl informovat aspoň o naprostých základech. Může ti to zachránit krk...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

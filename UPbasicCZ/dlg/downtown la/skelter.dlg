@@ -305,7 +305,7 @@
 {	633	}{	Co je zač ta Damsel?	}{	Co je zač ta Damsel?	}{	371	}{	G.Damsel_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Kdo je ta počestná Damsel?	}
 {	634	}{	Co takhle Jack? Co o něm víš?	}{	Co takhle Jack? Co o něm víš?	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co Jack?	}
 {	640	}{	Ještě mám další dotaz...	}{	Ještě mám další dotaz...	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
-{	641	}{	Řekl jsem ti, ať mi jdeš z očí.	}{	Řekl jsem t,i ať mi jdeš z očí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	641	}{	Řekl jsem ti, ať mi jdeš z očí.	}{	Řekl jsem ti, ať mi jdeš z očí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	642	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	651	}{	Šašek? Cože? Co to k sakru vykládáš? Počkat... ty jseš Malkavian, že? Tak to jseš dvojnásob v hajzlu - nejen pošuk, ale ještě princův nohsled. Říkáš malý pěšák? To ses trefil. Možná nejseš tak mimo, jak vypadáš.	}{	Šašek? Cože? Co to k sakru vykládáš? Počkat... ty jseš Malkavianka, že? Tak to jseš dvojnásob v hajzlu - nejen pošuk, ale ještě princova služka. Říkáš malý pěšák? To ses trefila. Možná nejseš tak mimo, jak vypadáš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	652	}{	Hledám toho, kdo mám jméno z čísel.	}{	Hledám toho, kdo mám jméno z čísel.	}{	661	}{	G.Nines_Chat == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

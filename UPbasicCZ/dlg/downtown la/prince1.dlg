@@ -66,7 +66,7 @@
 {	251	}{	Žádné.	}{	Žádné.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	(Auto-Link)	}{	(Auto-Link)	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	261	}{	Ještě něco, doslechl jsem se, že ses již potkal s Ninesem Rodriguezem. Ten muž miluje neomaleně předvádět ten svůj kreténský šarm všude možně. Co přesně pan Rodriguez říkal?	}{	Ještě něco, doslechl jsem se, že ses již potkala s Ninesem Rodriguezem. Ten muž miluje neomaleně předvádět ten svůj kreténský šarm všude možně. Co přesně pan Rodriguez říkal?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	262	}{	Chtěl, abych se za ním zastavil v Poslední rundě.	}{	Chtěl, abych se za ním zastavila v Poslední rundě.	}{	271	}{	G.Nines_Chat == 0	}{	}{	}{	}{	}{	}{	}{	}{	Chce po mě najít Poslední rundu.	}
+{	262	}{	Chtěl, abych se za ním zastavil v Poslední rundě.	}{	Chtěl, abych se za ním zastavila v Poslední rundě.	}{	271	}{	G.Nines_Chat == 0	}{	}{	}{	}{	}{	}{	}{	}{	Chce po mně najít Poslední rundu.	}
 {	263	}{	No, říkal tohle...	}{	No, říkal tohle...	}{	291	}{	G.Nines_Chat == 1	}{	}{	}{	}{	}{	}{	}{	}{	Přečtu vám to ze své hlavy...	}
 {	264	}{	Nějaké blbosti o Anarších. Nedával jsem moc pozor.	}{	Nějaké blbosti o Anarších. Nedávala jsem moc pozor.	}{	301	}{	G.Nines_Chat == 1	}{	G.Prince_Reaction = G.Prince_Reaction +1	}{	}{	}{	}{	}{	}{	}{	Bla bla, haf haf...	}
 {	265	}{	Nic.	}{	Nic.	}{	311	}{	G.Nines_Chat == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ani slovo.	}
@@ -328,7 +328,7 @@
 {	902	}{	Leopoldova společnost?	}{	Leopoldova společnost?	}{	911	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kdo je Leopold?	}
 {	903	}{	Co je to štvanice?	}{	Co je to štvanice?	}{	1051	}{	G.Prince_Hunt == 0	}{	}{	}{	}{	}{	}{	}{	}{	Proč někteří loví krev?	}
 {	904	}{	Aha. Nyní můžu odjet do muzea.	}{	Aha. Nyní můžu odjet do muzea.	}{	931	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vyrazím tedy na výlet do muzea.	}
-{	905	}{	Musím se jít připravit na to muzeum.	}{	Musím se jít připravit na to muzeum.	}{	931	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tento úkol na mě počká jsem pryč.	}
+{	905	}{	Musím se jít připravit na to muzeum.	}{	Musím se jít připravit na to muzeum.	}{	931	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tento úkol na mě počká, jsem pryč.	}
 {	911	}{	Lovci čarodějnic. Zastaralý přežitek ze středověku. Jsou to inkvizitoři, které jejich fanatizmus přesvědčil o tom, že vymícením nadpřirozena spasí lidstvo a zajistí si teplé místečko v nebi.	}{	Lovci čarodějnic. Zastaralý přežitek ze středověku. Jsou to inkvizitoři, které jejich fanatizmus přesvědčil o tom, že vymícením nadpřirozena spasí lidstvo a zajistí si teplé místečko v nebi.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	912	}{	Co je to štvanice?	}{	Co je to štvanice?	}{	1051	}{	G.Prince_Hunt == 0	}{	}{	}{	}{	}{	}{	}{	}{	Proč někteří loví krev?	}
 {	913	}{	Aha. Nyní můžu odjet do muzea.	}{	Aha. Nyní můžu odjet do muzea.	}{	931	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vyrazím tedy na výlet do muzea.	}

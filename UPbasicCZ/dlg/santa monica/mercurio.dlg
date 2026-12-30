@@ -92,13 +92,13 @@
 {	183	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 0 and G.Mercurio_Loot == 0 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04")	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
 {	184	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 1 and G.Mercurio_Loot == 1 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04"); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
 {	185	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 1 and G.Mercurio_Loot == 0 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04"); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
-{	186	}{	Ne, promiň, nenašel jsem je.	}{	Ne, promiň, nenašel jsem je.	}{	821	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé ruce jsou prázdné jako má hlava.	}
+{	186	}{	Ne, promiň, nenašel jsem je.	}{	Ne, promiň, nenašela jsem je.	}{	821	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé ruce jsou prázdné jako má hlava.	}
 {	191	}{	Výborně, bezva, doufám, že pořádně trpěli. Máš i ty peníze?	}{	Výborně, bezva, doufám, že pořádně trpěli. Máš i ty peníze?	}{	#	}{	npc.SetDisposition("lay", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 0 and G.Mercurio_Loot == 1 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04")	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
 {	193	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 0 and G.Mercurio_Loot == 0 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04")	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
 {	194	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 1 and G.Mercurio_Loot == 1 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04"); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
 {	195	}{	Mám. Tady je máš.	}{	Mám. Tady je máš.	}{	201	}{	G.Patch_Plus == 1 and G.Mercurio_Loot == 0 and pc.CurrentMoney() >= 250	}{	pc.MoneyRemove(250); pc.AwardExperience("Astro04"); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Tumáš své zlato, Merkure.	}
-{	196	}{	Ne, promiň, nenašel jsem je.	}{	Ne, promiň, nenašel jsem je.	}{	821	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé ruce jsou prázdné jako má hlava.	}
+{	196	}{	Ne, promiň, nenašel jsem je.	}{	Ne, promiň, nenašela jsem je.	}{	821	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé ruce jsou prázdné jako má hlava.	}
 {	201	}{	Jseš můj zachránce. Možná je budu potřebovat na nový ledviny.	}{	Jseš má zachránkyně. Možná je budu potřebovat na nový ledviny.	}{	#	}{	npc.SetDisposition("lay", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	Co mám dělat teď?	}{	Co mám dělat teď?	}{	971	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kam mě nohy zanesou dál?	}
 {	203	}{	K čemu je vůbec ten Astrolit?	}{	K čemu je vůbec ten Astrolit?	}{	211	}{	}{	}{	}{	}{	}{	}{	}{	}{	S Astrolitem je legrace, že?	}
@@ -142,8 +142,8 @@
 {	314	}{	Hej, nulo, vstávej.	}{	Hej, nulo, vstávej.	}{	901	}{	pc.GetQuestState("Astrolite") == 4	}{	}{	}{	}{	}{	}{	}{	}{	Vstávej, ospalá mrtvolo...	}
 {	321	}{	A konkrétně?	}{	A konkrétně?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	Chci se zeptat na významné hráče v Santa Monice.	}{	Chci se zeptat na významné hráče v Santa Monice.	}{	331	}{	G.Story_State < 5	}{	}{	}{	}{	}{	}{	}{	}{	Ptám se na šachové figurky na desce dámy u moře.	}
-{	323	}{	Nevíš, u koho bych splašil zbraně?	}{	Nevíš, u koho bych splašil zbraně?	}{	361	}{	G.Trip_Know < 4 and G.Mercurio_Aid == 1 and G.Story_State < 5	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji hromové hole.	}
-{	324	}{	Nevíš, u koho bych splašil zbraně?	}{	Nevíš, u koho bych splašil zbraně?	}{	371	}{	G.Mercurio_Aid == 0 and G.Story_State < 5	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji hromové hole.	}
+{	323	}{	Nevíš, u koho bych splašil zbraně?	}{	Nevíš, u koho bych splašila zbraně?	}{	361	}{	G.Trip_Know < 4 and G.Mercurio_Aid == 1 and G.Story_State < 5	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji hromové hole.	}
+{	324	}{	Nevíš, u koho bych splašil zbraně?	}{	Nevíš, u koho bych splašila zbraně?	}{	371	}{	G.Mercurio_Aid == 0 and G.Story_State < 5	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji hromové hole.	}
 {	325	}{	Santa Monika.	}{	Santa Monika.	}{	701	}{	G.Story_State > 5	}{	}{	}{	}{	}{	}{	}{	}{	Na dámu u moře.	}
 {	326	}{	Centrum města.	}{	Centrum města.	}{	711	}{	G.Story_State >= 10	}{	}{	}{	}{	}{	}{	}{	}{	Na šaškův dvorec...	}
 {	327	}{	Hollywood.	}{	Hollywood.	}{	721	}{	G.Story_State >= 35	}{	}{	}{	}{	}{	}{	}{	}{	Na místo celuloidových snů.	}
@@ -208,7 +208,7 @@
 {	433	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	434	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	435	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl už je někde jinde.	}
-{	441	}{	Ty po mě chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	Ty po mě chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	441	}{	Ty po mně chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	Ty po mně chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	442	}{	Sháním nějakou jinou zbraň.	}{	Sháním nějakou jinou zbraň.	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji jinou hromovou hůl...	}
 {	443	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	444	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
@@ -315,7 +315,7 @@
 {	657	}{	Ani ne, ale dík, Mercurio.	}{	Ani ne, ale dík, Mercurio.	}{	0	}{	G.Mercurio_Spas == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	661	}{	Tohle by se ti mohlo líbit. To není žádná obyčejná pistolka. Jen pár lidí ji kdy dostalo do pracek. Jen se podívej.	}{	Tohle by se ti mohlo líbit. To není žádná obyčejná pistolka. Jen pár lidí ji kdy dostalo do pracek. Jen se podívej.	}{	#	}{	}{	G.Mercurio_Mgun = 1; G.Mercurio_Friend = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	662	}{	Vypadá smrtonosně. Rozhodně ji beru.	}{	Vypadá smrtonosně. Rozhodně ji beru.	}{	0	}{	G.Mercurio_Swat == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Asi se rozpláču...	}
-{	663	}{	O něčem takovém jsem vždycky snil. Dávej.	}{	O něčem takovém jsem vždycky snil. Dávej.	}{	0	}{	Humanity -5 & G.Mercurio_Swat == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ani kdyby střílela žraloky, už by nemohla být krásnější.	}
+{	663	}{	O něčem takovém jsem vždycky snil. Dávej.	}{	O něčem takovém jsem vždycky snila. Dávej.	}{	0	}{	Humanity -5 & G.Mercurio_Swat == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ani kdyby střílela žraloky, už by nemohla být krásnější.	}
 {	664	}{	Nejdřív mám otázku.	}{	Nejdřív mám otázku.	}{	491	}{	G.Mercurio_Swat == 1	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	665	}{	Bezva, máš ještě něco?	}{	Bezva, máš ještě něco?	}{	651	}{	G.Mercurio_Swat == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vím, že máš nové hromové hole.	}
 {	666	}{	Žádné z nich rozhodně nepotřebuju. Ale díky, Mercurio.	}{	Žádné z nich rozhodně nepotřebuju. Ale díky, Mercurio.	}{	0	}{	G.Mercurio_Swat == 1	}{	}{	}{	}{	}{	}{	}{	}{	S někým, kdo tu není, se nemluví.	}
@@ -377,7 +377,7 @@
 {	793	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	794	}{	Potřebuji hračky na bouchání...	}{	Potřebuji hračky na bouchání...	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	}
 {	795	}{	Už tu nejsem.	}{	Už tu nejsem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	801	}{	Já tu ležím v kaluži krve a ty po mě chceš směr. No dobře - po ulici do garáží, po schodech dolů na pláž a pak napravo. [grunts]Doufám, že to nejsou moje poslední slova.	}{	Já tu ležím v kaluži krve a ty po mě chceš směr. No dobře - po ulici do garáží, po schodech dolů na pláž a pak napravo. [grunts]Doufám, že to nejsou moje poslední slova.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	801	}{	Já tu ležím v kaluži krve a ty po mně chceš směr. No dobře - po ulici do garáží, po schodech dolů na pláž a pak napravo. [grunts]Doufám, že to nejsou moje poslední slova.	}{	Já tu ležím v kaluži krve a ty po mně chceš směr. No dobře - po ulici do garáží, po schodech dolů na pláž a pak napravo. [grunts]Doufám, že to nejsou moje poslední slova.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	802	}{	Jak to dostanu zpět?	}{	Jak to dostanu zpět?	}{	121	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Rychlonohý bůh zřejmě potřebuje výpomoc...	}
 {	803	}{	Takže to mám udělat sám? No bezva.	}{	Takže to mám udělat sama? No bezva.	}{	121	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Aha. Musím jako vzpurná velryba na pláž.	}
 {	804	}{	Je to všechno?	}{	Je to všechno?	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Merkur není tak rychlý. Musím to tedy zařídit já?	}

@@ -14,7 +14,7 @@
 {	34	}{	A chcete tím něco říct, vy nasáklá fosílie?	}{	A chcete tím něco říct, vy nasáklá fosílie?	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ostrouhejte své myšlenky od balastu!	}
 {	41	}{	Jo, chápete, chápete! Chá... chápete? Dělají zločin, ale není organizovaně. Binec. Už to nikdo neumí dělat! Jen střílí, bang, bang, kohokoliv. Poldové na nic. Bordel. Není organizovaný.	}{	Jo, chápete, chápete! Chá... chápete? Dělají zločin, ale není organizovaně. Binec. Už to nikdo neumí dělat! Jen střílí, bang, bang, kohokoliv. Poldové na nic. Bordel. Není organizovaný.	}{	#	}{	}{	G.Lu_Next = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Už? Takže vy jako víte, jak se to má dělat?	}{	Už? Takže vy jako víte, jak se to má dělat?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše minulost je zabarvena v kriminální červeni, starý vlku...	}
-{	43	}{	No a co jako s tím?	}{	No a co jako s tím?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Binec i v mých závitech...	}
+{	43	}{	A ty máš odpověď?	}{	A ty máš odpověď?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Binec i v mých závitech...	}
 {	44	}{	Tak už se krucinál vymáčkněte!	}{	Tak už se krucinál vymáčkněte!	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Neplýtvejte slovy, možná už vám jich mnoho nezbývá.	}
 {	50	}{	Aha... Tak se opatrujte, dědo.	}{	Aha... Tak se opatrujte, dědo.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já už tady nejsem.	}
 {	51	}{	Pšššš. Lu Fang ví. Já Lu Fang. Lu Fang ví.	}{	Pšššš. Lu Fang ví. Já Lu Fang. Lu Fang ví.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -75,7 +75,7 @@
 {	171	}{	Ji Wen Ja dělá falešný divadýlko s předvídáním budoucnosti na tržišti. Už není zabiják. Nuzný podvodník Ji Wen Ja. Klíč má stále u sebe. Pořád sleduje Lu Fanga.	}{	Ji Wen Ja dělá falešný divadýlko s předvídáním budoucnosti na tržišti. Už není zabiják. Nuzný podvodník Ji Wen Ja. Klíč má stále u sebe. Pořád sleduje Lu Fanga.	}{	#	}{	}{	G.Lu_Next = 5	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Máte plán, jak z něj ten klíč dostat?	}{	Máte plán, jak z něj ten klíč dostat?	}{	181	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	174	}{	Jak chcete ty prachy získat?	}{	Jak chcete ty prachy získat?	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak získáte ten měšec peněz?	}
-{	175	}{	Mluvil jsem s Ji Wen Ja. Nevyjadřoval se o tobě pěkně.	}{	Mluvil jsem s Ji Wen Ja. Nevyjadřoval se o tobě pěkně.	}{	231	}{	G.Ji_Lu > 0	}{	}{	}{	}{	}{	}{	}{	}{	Ží Ven Žá vypráví jiný příběh, starý vlku...	}
+{	175	}{	Mluvil jsem s Ji Wen Ja. Nevyjadřoval se o tobě pěkně.	}{	Mluvila jsem s Ji Wen Ja. Nevyjadřoval se o tobě pěkně.	}{	231	}{	G.Ji_Lu > 0	}{	}{	}{	}{	}{	}{	}{	}{	Ží Ven Žá vypráví jiný příběh, starý vlku...	}
 {	180	}{	To máte blbý. Budu muset jít.	}{	To máte blbý. Budu muset jít.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě...	}
 {	181	}{	Možná můžete získat klíč od Ji Wen Ja? Zabíjíte lidi. Lu Fang ví. Lu Fang čte v lidech moc dobře. Lu Fang podívá... Jo, zabíjíte lidi. Zabijete Ji Wen Ja. Co na tom.	}{	Možná můžete získat klíč od Ji Wen Ja? Zabíjíte lidi. Lu Fang ví. Lu Fang čte v lidech moc dobře. Lu Fang podívá... Jo, zabíjíte lidi. Zabijete Ji Wen Ja. Co na tom.	}{	#	}{	}{	G.Lu_Offer = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	183	}{	To by snad šlo...	}{	To by snad šlo...	}{	201	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -152,7 +152,7 @@
 {	326	}{	Máte recht. Za těch 40 procent přinesu jeho klíč.	}{	Máte recht. Za těch 40 procent přinesu jeho klíč.	}{	0	}{	G.Lu_Ji == 1 and G.Ji_Lu != 6	}{	G.Lu_Ji = 2	}{	}{	}{	}{	}{	}{	}{	Seženu váš klíč a ukořistím svých 40 procent vaší rezervy. Sbohem.	}
 {	327	}{	Máte recht. Za těch 60 procent přinesu jeho klíč.	}{	Máte recht. Za těch 60 procent přinesu jeho klíč.	}{	0	}{	G.Lu_Ji == 2 and G.Ji_Lu != 6	}{	G.Lu_Ji = 3	}{	}{	}{	}{	}{	}{	}{	Seženu váš klíč a ukořistím svých 60 procent vaší rezervy. Sbohem.	}
 {	328	}{	Máte recht. Za těch 80 procent přinesu jeho klíč.	}{	Máte recht. Za těch 80 procent přinesu jeho klíč.	}{	0	}{	G.Lu_Ji == 3 and G.Ji_Lu != 6	}{	G.Lu_Ji = 4	}{	}{	}{	}{	}{	}{	}{	Seženu váš klíč a ukořistím svých 80 procent vaší rezervy. Sbohem.	}
-{	329	}{	Teď když mi oba nabízíte stejnou slevu, jeden z vás už není potřeba.	}{	Teď když mi oba nabízíte stejnou slevu, jeden z vás už není potřeba.	}{	391	}{	G.Lu_Ji > 3 and G.Ji_Lu != 6	}{	}{	}{	}{	}{	}{	}{	}{	Nyní když oba poskytujete stejné procento, jeden z vás musí jít.	}
+{	329	}{	Teď, když mi oba nabízíte stejnou slevu, jeden z vás už není potřeba.	}{	Teď, když mi oba nabízíte stejnou slevu, jeden z vás už není potřeba.	}{	391	}{	G.Lu_Ji > 3 and G.Ji_Lu != 6	}{	}{	}{	}{	}{	}{	}{	}{	Nyní, když oba poskytujete stejné procento, jeden z vás musí jít.	}
 {	331	}{	Možná. Lu Fang neví. Jak můžu zase věřit? Tak dlouho chce Lu Fanga zabít. Teď jiný? Ne... Lu Fang nemyslí.	}{	Možná. Lu Fang neví. Jak můžu zase věřit? Tak dlouho chce Lu Fanga zabít. Teď jiný? Ne... Lu Fang nemyslí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	Taky ho chcete zabít, takže jste si kvit.	}{	Taky ho chcete zabít, takže jste si kvit.	}{	341	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vize těch jatek vás zaslepila oba...	}
 {	333	}{	Zabíjení není řešení.	}{	Zabíjení není řešení.	}{	341	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sejděte ze stezky pomsty.	}

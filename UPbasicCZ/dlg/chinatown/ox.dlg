@@ -75,7 +75,7 @@
 {	181	}{	Jste tu vždy vítán...	}{	Jste tu vždy vítána...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Co jste to předtím říkal o očích?	}{	Co jste to předtím říkal o očích?	}{	111	}{	G.Ox_Rude == 1	}{	G.Ox_Rude = 0	}{	}{	}{	}{	}{	}{	}{	Oči! Pokračujte...	}
 {	183	}{	Ta věc s očima... Udělám to.	}{	Ta věc s očima... Udělám to.	}{	121	}{	G.Ox_Refuse == 1	}{	G.Ox_Refuse = 0	}{	}{	}{	}{	}{	}{	}{	Jde o tu věc, co jste říkal o té věci... Provedu ten skutek.	}
-{	184	}{	Jde o tu druhou věc, co jste chtěl...	}{	Jde o tu druhou věc, co jste chtěl...	}{	211	}{	G.Ox_Job == 1	}{	G.Ox_Job = 0	}{	}{	}{	}{	}{	}{	}{	Jde o farmařinu...	}
+{	184	}{	Ohledně té druhé věci, co jste chtěl...	}{	Ohledně té druhé věci, co jste chtěl...	}{	211	}{	G.Ox_Job == 1	}{	G.Ox_Job = 0	}{	}{	}{	}{	}{	}{	}{	Farmářská záležitost...	}
 {	185	}{	Ta věc s talismanem... udělám to.	}{	Ta věc s talismanem... udělám to.	}{	231	}{	G.Ox_Job == 2	}{	G.Ox_Job = 0	}{	}{	}{	}{	}{	}{	}{	Chci pěstovat smůlu. Rodiče by byli pyšní.	}
 {	186	}{	Tady jsou ty oči.	}{	Tady jsou ty oči.	}{	191	}{	pc.HasItem("item_g_Eyes")	}{	pc.RemoveItem("item_g_Eyes")	}{	}{	}{	}{	}{	}{	}{	Mé já zjistilo, že tyto oči nejsou mé. Chcete je?	}
 {	187	}{	Jde o ten talisman...	}{	Jde o ten talisman...	}{	241	}{	G.Ox_Talisman == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jde o farmařinu...	}
