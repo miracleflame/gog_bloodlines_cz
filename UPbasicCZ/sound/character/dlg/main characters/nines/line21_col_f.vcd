@@ -6,7 +6,7 @@ actor "Nines"
     event speak "NPC Line"
     {
       time 0.000000 3.381406
-      param "character/dlg/main characters/nines/line21_col_e.wav"
+      param "character/dlg/main characters/nines/line21_col_f.wav"
       param2 "70dB"
       fixedlength
     }
@@ -15,7 +15,7 @@ actor "Nines"
   {
     event gesture "Nines_Line21_col_E"
     {
-      time 0.000000 7.166667
+      time 0.000000 3.381406	// changed by wesp
       param "Nines_Line21_col_E"
       event_ramp
       {
@@ -34,11 +34,6 @@ actor "Nines"
     {
       time 0.170000 0.280000
       param "0.110"
-    }
-    event loud "Loud"
-    {
-      time 0.750000 0.870000
-      param "0.120"
     }
   }
   bonerename "Bip01" "Bip01"

@@ -6,7 +6,7 @@ actor "Nines"
     event speak "NPC Line"
     {
       time 0.000000 6.418866
-      param "character/dlg/main characters/nines/line861_col_e.wav"
+      param "character/dlg/main characters/nines/line861_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Stan_Gimble"
     event speak "NPC Line"
     {
       time 0.000000 14.438458
-      param "character/dlg/santa monica/stan_gimble/line81_col_e.wav"
+      param "character/dlg/santa monica/stan_gimble/line81_col_f.wav"
       param2 "70dB"
       fixedlength
     }

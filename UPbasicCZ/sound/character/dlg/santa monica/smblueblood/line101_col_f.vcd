@@ -6,13 +6,18 @@ actor "SMblueblood"
     event speak "NPC Line"
     {
       time 0.000000 9.943946
-      param "character/dlg/santa monica/smblueblood/line101_col_e.wav"
+      param "character/dlg/santa monica/smblueblood/line101_col_f.wav"
       param2 "70dB"
       fixedlength
     }
   }
   channel "Gestures"
   {
+    event gesture "Sm_BlueBlood_Line101_col_E"	// added by wesp
+    {
+      time 0.000000 9.943946
+      param "Sm_BlueBlood_Line101_col_E"
+    }
   }
   channel "Expressions"
   {

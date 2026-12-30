@@ -6,7 +6,7 @@ actor "Ricky"
     event speak "NPC Line"
     {
       time 0.000000 5.909342
-      param "character/dlg/chinatown/ricky/line81_col_e.wav"
+      param "character/dlg/chinatown/ricky/line81_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Jack"
     event speak "NPC Line"
     {
       time 0.000000 8.724898
-      param "character/dlg/main characters/jack/line846_col_e.wav"
+      param "character/dlg/main characters/jack/line846_col_f.wav"
       param2 "70dB"
       fixedlength
     }

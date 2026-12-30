@@ -6,7 +6,7 @@ actor "Mitnick"
     event speak "NPC Line"
     {
       time 0.000000 19.072517
-      param "character/dlg/warrens/mitnick/line121_col_e.wav"
+      param "character/dlg/warrens/mitnick/line121_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "MingXiao"
     event speak "NPC Line"
     {
       time 0.000000 6.928662
-      param "character/dlg/main characters/mingxiao/line341_col_e.wav"
+      param "character/dlg/main characters/mingxiao/line341_col_f.wav"
       param2 "70dB"
       fixedlength
     }

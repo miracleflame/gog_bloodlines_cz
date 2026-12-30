@@ -6,7 +6,7 @@ actor "Hannah"
     event speak "NPC Line"
     {
       time 0.000000 14.007438
-      param "character/dlg/downtown la/hannah/line181_col_e.wav"
+      param "character/dlg/downtown la/hannah/line181_col_f.wav"
       param2 "70dB"
       fixedlength
     }

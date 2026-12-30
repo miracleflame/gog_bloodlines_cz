@@ -1,4 +1,4 @@
-// Choreo version 1
+// Choreo version 1, changed by wesp
 actor "Regent"
 {
   channel "Speech"
@@ -6,18 +6,13 @@ actor "Regent"
     event speak "NPC Line"
     {
       time 0.000000 10.136576
-      param "character/dlg/main characters/regent/line621_col_e.wav"
+      param "character/dlg/main characters/regent/line621_col_f.wav"
       param2 "70dB"
       fixedlength
     }
   }
   channel "Gestures"
   {
-    event gesture "Regent_Line631_col_E"
-    {
-      time 0.000000 13.600000
-      param "Regent_Line631_col_E"
-    }
   }
   channel "Expressions"
   {

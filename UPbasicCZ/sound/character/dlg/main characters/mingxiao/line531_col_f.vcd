@@ -1,0 +1,47 @@
+// Choreo version 1
+actor "MingXiao"
+{
+  channel "Speech"
+  {
+    event speak "NPC Line"
+    {
+      time 0.000000 9.473266
+      param "character/dlg/main characters/mingxiao/line531_col_f.wav"
+      param2 "70dB"
+      fixedlength
+    }
+  }
+  channel "Gestures"
+  {
+  }
+  channel "Expressions"
+  {
+  }
+  channel "Speech Triggers"
+  {
+    event silence "Silence"
+    {
+      time 1.840000 2.440000
+      param "0.600"
+    }
+    event silence "Silence"
+    {
+      time 6.290000 7.070000
+      param "0.780"
+    }
+    event loud "Loud"
+    {
+      time 0.180000 0.320000
+      param "0.140"
+    }
+    event loud "Loud"
+    {
+      time 2.710000 2.820000
+      param "0.110"
+    }
+  }
+  bonerename "Bip01" "Bip01"
+}
+
+fps 60
+snap off

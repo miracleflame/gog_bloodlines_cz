@@ -5,8 +5,8 @@ actor "Adam"
   {
     event speak "NPC Line"
     {
-      time 0.000000 12.581474
-      param "character/dlg/giovanni/adam/line91_col_e.wav"
+      time 0.000000 5.881474
+      param "character/dlg/giovanni/adam/line91_col_f.wav"
       param2 "70dB"
       fixedlength
     }
@@ -29,34 +29,19 @@ actor "Adam"
       time 3.510000 3.800000
       param "0.290"
     }
-    event silence "Silence"
-    {
-      time 5.700000 7.150000
-      param "1.450"
-    }
-    event silence "Silence"
-    {
-      time 10.580000 10.889999
-      param "0.310"
-    }
-    event silence "Silence"
-    {
-      time 12.500000 12.620000
-      param "0.120"
-    }
     event loud "Loud"
     {
-      time 7.190000 7.300000
+      time 1.190000 1.300000
       param "0.110"
     }
     event loud "Loud"
     {
-      time 9.860000 9.969999
+      time 3.860000 3.969999
       param "0.110"
     }
     event loud "Loud"
     {
-      time 11.030000 11.139999
+      time 5.030000 5.139999
       param "0.110"
     }
   }

@@ -6,7 +6,7 @@ actor "Johansen"
     event speak "NPC Line"
     {
       time 0.000000 10.472199
-      param "character/dlg/main characters/johansen/line181_col_e.wav"
+      param "character/dlg/main characters/johansen/line181_col_f.wav"
       param2 "70dB"
       fixedlength
     }

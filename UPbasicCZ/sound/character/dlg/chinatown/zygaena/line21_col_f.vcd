@@ -6,7 +6,7 @@ actor "Zygaena"
     event speak "NPC Line"
     {
       time 0.000000 8.312744
-      param "character/dlg/chinatown/zygaena/line21_col_e.wav"
+      param "character/dlg/chinatown/zygaena/line21_col_f.wav"
       param2 "70dB"
       fixedlength
     }

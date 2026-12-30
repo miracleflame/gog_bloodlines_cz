@@ -6,7 +6,7 @@ actor "Andrei"
     event speak "NPC Line"
     {
       time 0.000000 17.287937
-      param "character/dlg/hollywood/andrei/line181_col_e.wav"
+      param "character/dlg/hollywood/andrei/line181_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Brian"
     event speak "NPC Line"
     {
       time 0.000000 5.063401
-      param "character/dlg/santa monica/brian/line21_col_e.wav"
+      param "character/dlg/santa monica/brian/line21_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -1,0 +1,42 @@
+// Choreo version 1
+actor "Igor"
+{
+  channel "Speech"
+  {
+    event speak "NPC Line"
+    {
+      time 0.000000 3.356689
+      param "character/dlg/downtown la/igor/line41_col_f.wav"
+      param2 "70dB"
+      fixedlength
+    }
+  }
+  channel "Gestures"
+  {
+  }
+  channel "Expressions"
+  {
+  }
+  channel "Speech Triggers"
+  {
+    event silence "Silence"
+    {
+      time 0.490000 0.970000
+      param "0.480"
+    }
+    event silence "Silence"
+    {
+      time 1.270000 1.400000
+      param "0.130"
+    }
+    event loud "Loud"
+    {
+      time 1.440000 1.560000
+      param "0.120"
+    }
+  }
+  bonerename "Bip01" "Bip01"
+}
+
+fps 60
+snap off

@@ -6,7 +6,7 @@ actor "Ox"
     event speak "NPC Line"
     {
       time 0.000000 16.382835
-      param "character/dlg/chinatown/ox/line231_col_e.wav"
+      param "character/dlg/chinatown/ox/line231_col_f.wav"
       param2 "70dB"
       fixedlength
     }

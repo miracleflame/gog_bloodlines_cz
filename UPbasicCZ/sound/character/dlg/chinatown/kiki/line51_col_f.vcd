@@ -6,7 +6,7 @@ actor "Kiki"
     event speak "NPC Line"
     {
       time 0.000000 6.686621
-      param "character/dlg/chinatown/kiki/line51_col_e.wav"
+      param "character/dlg/chinatown/kiki/line51_col_f.wav"
       param2 "70dB"
       fixedlength
     }

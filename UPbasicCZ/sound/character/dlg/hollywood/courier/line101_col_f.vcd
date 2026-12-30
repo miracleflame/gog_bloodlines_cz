@@ -1,0 +1,107 @@
+// Choreo version 1
+actor "Courier"
+{
+  channel "Speech"
+  {
+    event speak "NPC Line"
+    {
+      time 0.000000 11.778889
+      param "character/dlg/hollywood/courier/line101_col_f.wav"
+      param2 "70dB"
+      fixedlength
+    }
+  }
+  channel "Gestures"
+  {
+  }
+  channel "Expressions"
+  {
+  }
+  channel "Speech Triggers"
+  {
+    event silence "Silence"
+    {
+      time 0.320000 1.330000
+      param "1.010"
+    }
+    event silence "Silence"
+    {
+      time 3.030000 3.610000
+      param "0.580"
+    }
+    event silence "Silence"
+    {
+      time 5.510000 5.790000
+      param "0.280"
+    }
+    event silence "Silence"
+    {
+      time 6.050000 6.230000
+      param "0.180"
+    }
+    event silence "Silence"
+    {
+      time 7.440000 7.900000
+      param "0.460"
+    }
+    event silence "Silence"
+    {
+      time 8.610000 8.730000
+      param "0.120"
+    }
+    event silence "Silence"
+    {
+      time 8.960000 9.099999
+      param "0.140"
+    }
+    event silence "Silence"
+    {
+      time 10.059999 10.410000
+      param "0.350"
+    }
+    event silence "Silence"
+    {
+      time 11.690000 11.809999
+      param "0.120"
+    }
+    event loud "Loud"
+    {
+      time 4.710000 4.820000
+      param "0.110"
+    }
+    event loud "Loud"
+    {
+      time 5.950000 6.060000
+      param "0.110"
+    }
+    event loud "Loud"
+    {
+      time 6.610000 6.730000
+      param "0.120"
+    }
+    event loud "Loud"
+    {
+      time 6.910000 7.020000
+      param "0.110"
+    }
+    event loud "Loud"
+    {
+      time 10.480000 10.590000
+      param "0.110"
+    }
+    event loud "Loud"
+    {
+      time 10.969999 11.080000
+      param "0.110"
+    }
+    event loud "Loud"
+    {
+      time 11.170000 11.280000
+      param "0.110"
+    }
+  }
+  bonerename "Bip01" "Bip01"
+}
+
+fps 60
+snap off

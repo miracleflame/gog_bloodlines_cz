@@ -6,7 +6,7 @@ actor "Rosa"
     event speak "NPC Line"
     {
       time 0.000000 3.574422
-      param "character/dlg/santa monica/rosa/line1_col_e.wav"
+      param "character/dlg/santa monica/rosa/line1_col_f.wav"
       param2 "70dB"
       fixedlength
     }

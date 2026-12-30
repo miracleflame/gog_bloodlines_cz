@@ -5,8 +5,8 @@ actor "Vandal"
   {
     event speak "NPC Line"
     {
-      time 0.000000 1.874195
-      param "character/dlg/santa monica/vandal/line361_col_e.wav"
+      time 0.000000 17.689774
+      param "character/dlg/santa monica/vandal/line301_col_f.wav"
       param2 "70dB"
       fixedlength
     }
@@ -21,8 +21,8 @@ actor "Vandal"
   {
     event loud "Loud"
     {
-      time 0.100000 0.210000
-      param "0.110"
+      time 0.140000 0.290000
+      param "0.150"
     }
   }
   bonerename "Bip01" "Bip01"

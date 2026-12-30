@@ -6,7 +6,7 @@ actor "Isaac"
     event speak "NPC Line"
     {
       time 0.000000 13.918639
-      param "character/dlg/hollywood/isaac/line831_col_e.wav"
+      param "character/dlg/hollywood/isaac/line831_col_f.wav"
       param2 "70dB"
       fixedlength
     }

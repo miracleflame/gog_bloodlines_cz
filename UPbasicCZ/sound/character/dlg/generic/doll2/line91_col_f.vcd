@@ -6,7 +6,7 @@ actor "Doll2"
     event speak "NPC Line"
     {
       time 0.000000 3.198549
-      param "character/dlg/generic/doll2/line91_col_e.wav"
+      param "character/dlg/generic/doll2/line91_col_f.wav"
       param2 "70dB"
       fixedlength
     }

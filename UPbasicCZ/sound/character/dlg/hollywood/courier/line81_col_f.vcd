@@ -6,7 +6,7 @@ actor "Courier"
     event speak "NPC Line"
     {
       time 0.000000 13.032177
-      param "character/dlg/hollywood/courier/line81_col_e.wav"
+      param "character/dlg/hollywood/courier/line81_col_f.wav"
       param2 "70dB"
       fixedlength
     }

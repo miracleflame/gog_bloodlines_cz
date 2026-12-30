@@ -6,7 +6,7 @@ actor "Ash"
     event speak "NPC Line"
     {
       time 0.000000 2.209524
-      param "character/dlg/hollywood/ash/line591_col_e.wav"
+      param "character/dlg/hollywood/ash/line591_col_f.wav"
       param2 "70dB"
       fixedlength
     }

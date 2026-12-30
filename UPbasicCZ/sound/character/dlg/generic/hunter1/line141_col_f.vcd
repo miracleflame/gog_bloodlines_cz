@@ -1,0 +1,27 @@
+// Choreo version 1
+actor "hunter1"
+{
+  channel "Speech"
+  {
+    event speak "NPC Line"
+    {
+      time 0.224 1.888
+      param "character/dlg/generic/hunter1/line141_col_f.wav"
+      param2 "70dB"
+      fixedlength
+    }
+  }
+  channel "Gestures"
+  {
+  }
+  channel "Expressions"
+  {
+  }
+  channel "Speech Triggers"
+  {
+  }
+  bonerename "Bip01" "Bip01"
+}
+
+fps 60
+snap off

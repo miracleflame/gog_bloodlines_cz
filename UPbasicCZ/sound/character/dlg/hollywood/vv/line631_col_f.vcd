@@ -6,7 +6,7 @@ actor "VV"
     event speak "NPC Line"
     {
       time 0.000000 12.951678
-      param "character/dlg/hollywood/vv/line631_col_e.wav"
+      param "character/dlg/hollywood/vv/line631_col_f.wav"
       param2 "70dB"
       fixedlength
     }

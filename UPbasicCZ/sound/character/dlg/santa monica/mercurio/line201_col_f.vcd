@@ -6,7 +6,7 @@ actor "Mercurio"
     event speak "NPC Line"
     {
       time 0.000000 3.506213
-      param "character/dlg/santa monica/mercurio/line201_col_e.wav"
+      param "character/dlg/santa monica/mercurio/line201_col_f.wav"
       param2 "70dB"
       fixedlength
     }

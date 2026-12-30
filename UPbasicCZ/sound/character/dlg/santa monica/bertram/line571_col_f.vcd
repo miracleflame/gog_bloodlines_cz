@@ -6,7 +6,7 @@ actor "Bertram"
     event speak "NPC Line"
     {
       time 0.000000 4.841043
-      param "character/dlg/santa monica/bertram/line571_col_e.wav"
+      param "character/dlg/santa monica/bertram/line571_col_f.wav"
       param2 "60dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Zhao"
     event speak "NPC Line"
     {
       time 0.000000 1.253878
-      param "character/dlg/chinatown/zhao/line41_col_e.wav"
+      param "character/dlg/chinatown/zhao/line41_col_f.wav"
       param2 "70dB"
       fixedlength
     }

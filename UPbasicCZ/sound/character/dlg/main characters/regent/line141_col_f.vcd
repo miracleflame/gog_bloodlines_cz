@@ -6,7 +6,7 @@ actor "Regent"
     event speak "NPC Line"
     {
       time 0.000000 1.538322
-      param "character/dlg/main characters/regent/line141_col_e.wav"
+      param "character/dlg/main characters/regent/line141_col_f.wav"
       param2 "70dB"
       fixedlength
     }

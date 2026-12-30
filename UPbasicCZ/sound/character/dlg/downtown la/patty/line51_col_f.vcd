@@ -6,7 +6,7 @@ actor "Patty"
     event speak "NPC Line"
     {
       time 0.000000 8.271836
-      param "character/dlg/downtown la/patty/line51_col_e.wav"
+      param "character/dlg/downtown la/patty/line51_col_f.wav"
       param2 "70dB"
       fixedlength
     }

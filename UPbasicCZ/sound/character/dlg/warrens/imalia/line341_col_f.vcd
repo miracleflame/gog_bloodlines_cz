@@ -6,7 +6,7 @@ actor "Imalia"
     event speak "NPC Line"
     {
       time 0.000000 5.103787
-      param "character/dlg/warrens/imalia/line341_col_e.wav"
+      param "character/dlg/warrens/imalia/line341_col_f.wav"
       param2 "70dB"
       fixedlength
     }

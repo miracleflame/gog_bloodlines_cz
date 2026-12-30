@@ -6,7 +6,7 @@ actor "Tseng"
     event speak "NPC Line"
     {
       time 0.000000 2.856054
-      param "character/dlg/chinatown/tseng/line41_col_e.wav"
+      param "character/dlg/chinatown/tseng/line41_col_f.wav"
       param2 "70dB"
       fixedlength
     }

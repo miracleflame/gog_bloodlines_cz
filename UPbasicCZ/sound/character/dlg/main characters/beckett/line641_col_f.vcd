@@ -6,7 +6,7 @@ actor "beckett"
     event speak "NPC Line"
     {
       time 0.000000 9.377959
-      param "character/dlg/main characters/beckett/line641_col_e.wav"
+      param "character/dlg/main characters/beckett/line641_col_f.wav"
       param2 "70dB"
       fixedlength
     }

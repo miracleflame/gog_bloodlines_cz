@@ -6,7 +6,7 @@ actor "Carson"
     event speak "NPC Line"
     {
       time 0.000000 7.476825
-      param "character/dlg/santa monica/carson/line21_col_e.wav"
+      param "character/dlg/santa monica/carson/line21_col_f.wav"
       param2 "70dB"
       fixedlength
     }

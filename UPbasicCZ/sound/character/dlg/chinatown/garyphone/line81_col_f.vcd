@@ -6,7 +6,7 @@ actor "Garyphone"
     event speak "NPC Line"
     {
       time 0.000000 17.057959
-      param "character/dlg/chinatown/garyphone/line81_col_e.wav"
+      param "character/dlg/chinatown/garyphone/line81_col_f.wav"
       param2 "70dB"
       fixedlength
     }

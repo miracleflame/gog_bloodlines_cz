@@ -6,7 +6,7 @@ actor "Mandarin"
     event speak "NPC Line"
     {
       time 0.000000 3.122336
-      param "character/dlg/chinatown/mandarin/line101_col_e.wav"
+      param "character/dlg/chinatown/mandarin/line101_col_f.wav"
       param2 "70dB"
       fixedlength
     }

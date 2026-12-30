@@ -6,7 +6,7 @@ actor "Tommy"
     event speak "NPC Line"
     {
       time 0.000000 9.443265
-      param "character/dlg/hollywood/tommy/line171_col_e.wav"
+      param "character/dlg/hollywood/tommy/line171_col_f.wav"
       param2 "70dB"
       fixedlength
     }

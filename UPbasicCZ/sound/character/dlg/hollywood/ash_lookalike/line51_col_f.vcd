@@ -6,7 +6,7 @@ actor "Ash_lookalike"
     event speak "NPC Line"
     {
       time 0.000000 7.284830
-      param "character/dlg/hollywood/ash_lookalike/line51_col_e.wav"
+      param "character/dlg/hollywood/ash_lookalike/line51_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Adam"
     event speak "NPC Line"
     {
       time 0.000000 14.422064
-      param "character/dlg/giovanni/adam/line151_col_e.wav"
+      param "character/dlg/giovanni/adam/line151_col_f.wav"
       param2 "70dB"
       fixedlength
     }

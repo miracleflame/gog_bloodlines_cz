@@ -6,7 +6,7 @@ actor "Arthur"
     event speak "NPC Line"
     {
       time 0.000000 13.127982
-      param "character/dlg/santa monica/arthur/line471_col_e.wav"
+      param "character/dlg/santa monica/arthur/line471_col_f.wav"
       param2 "70dB"
       fixedlength
     }

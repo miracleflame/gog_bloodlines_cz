@@ -6,7 +6,7 @@ actor "bomberman"
     event speak "NPC Line"
     {
       time 0.000000 4.925533
-      param "character/dlg/downtown la/bomberman/line11_col_e.wav"
+      param "character/dlg/downtown la/bomberman/line11_col_f.wav"
       param2 "70dB"
       fixedlength
     }

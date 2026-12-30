@@ -6,7 +6,7 @@ actor "Caine"
     event speak "NPC Line"
     {
       time 0.000000 21.573900
-      param "character/dlg/main characters/caine/line471_col_e.wav"
+      param "character/dlg/main characters/caine/line471_col_f.wav"
       param2 "70dB"
       fixedlength
     }

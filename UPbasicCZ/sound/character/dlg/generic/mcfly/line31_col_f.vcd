@@ -6,7 +6,7 @@ actor "McFly"
     event speak "NPC Line"
     {
       time 0.000000 6.517347
-      param "character/dlg/generic/mcfly/line31_col_e.wav"
+      param "character/dlg/generic/mcfly/line31_col_f.wav"
       param2 "70dB"
       fixedlength
     }

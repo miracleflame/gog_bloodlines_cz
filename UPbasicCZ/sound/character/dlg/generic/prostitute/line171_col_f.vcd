@@ -6,7 +6,7 @@ actor "Prostitute"
     event speak "NPC Line"
     {
       time 0.000000 6.343900
-      param "character/dlg/generic/prostitute/line171_col_e.wav"
+      param "character/dlg/generic/prostitute/line171_col_f.wav"
       param2 "70dB"
       fixedlength
     }
@@ -21,18 +21,18 @@ actor "Prostitute"
   {
     event silence "Silence"
     {
-      time 6.380000 6.500000
-      param "0.180"
+      time 2.380000 2.500000
+      param "0.120"
     }
     event loud "Loud"
     {
       time 1.200000 1.310000
-      param "0.130"
+      param "0.110"
     }
     event loud "Loud"
     {
       time 1.410000 1.530000
-      param "0.140"
+      param "0.120"
     }
   }
   bonerename "Bip01" "Bip01"

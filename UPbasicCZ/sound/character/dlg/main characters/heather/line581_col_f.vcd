@@ -6,7 +6,7 @@ actor "Heather"
     event speak "NPC Line"
     {
       time 0.000000 10.331066
-      param "character/dlg/main characters/heather/line581_col_e.wav"
+      param "character/dlg/main characters/heather/line581_col_f.wav"
       param2 "70dB"
       fixedlength
     }

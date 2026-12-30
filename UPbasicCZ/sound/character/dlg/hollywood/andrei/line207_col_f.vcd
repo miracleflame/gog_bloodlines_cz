@@ -1,0 +1,31 @@
+actor "AndreiSabbat"
+{
+  channel "Speech"
+  {
+    event speak "NPC Line"
+    {
+      time 0.000000 33.3884807256
+      param "character/dlg/hollywood/Andrei/line207_col_f.wav"
+      param2 "480dB"
+      fixedlength
+    }
+  }
+  
+channel "expression 3"
+{
+    event expression "Express1"
+    {
+        time 7.9 10.4
+        param "lacroix"
+        param2 "Raised Both"
+        event_ramp
+        {
+            0.2538 1.5861
+        }
+    }
+}
+
+}
+
+fps 60
+snap off

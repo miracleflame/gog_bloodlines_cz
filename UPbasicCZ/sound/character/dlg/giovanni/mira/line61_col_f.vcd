@@ -6,7 +6,7 @@ actor "Mira"
     event speak "NPC Line"
     {
       time 0.000000 11.640930
-      param "character/dlg/giovanni/mira/line61_col_e.wav"
+      param "character/dlg/giovanni/mira/line61_col_f.wav"
       param2 "70dB"
       fixedlength
     }

@@ -6,7 +6,7 @@ actor "Gary"
     event speak "NPC Line"
     {
       time 0.000000 4.350839
-      param "character/dlg/main characters/gary/line201_col_e.wav"
+      param "character/dlg/main characters/gary/line201_col_f.wav"
       param2 "70dB"
       fixedlength
     }

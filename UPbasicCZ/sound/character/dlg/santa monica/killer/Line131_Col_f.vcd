@@ -6,7 +6,7 @@ actor "Killer"
     event speak "NPC Line"
     {
       time 0.000000 10.405465
-      param "character/dlg/santa monica/killer/line131_col_e.wav"
+      param "character/dlg/santa monica/killer/line131_col_f.wav"
       param2 "70dB"
       fixedlength
     }

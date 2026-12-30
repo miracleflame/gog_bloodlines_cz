@@ -6,7 +6,7 @@ actor "Knox"
     event speak "NPC Line"
     {
       time 0.000000 7.033220
-      param "character/dlg/santa monica/knox/line501_col_e.wav"
+      param "character/dlg/santa monica/knox/line501_col_f.wav"
       param2 "70dB"
       fixedlength
     }

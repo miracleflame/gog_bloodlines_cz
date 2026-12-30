@@ -6,7 +6,7 @@ actor "Samantha"
     event speak "NPC Line"
     {
       time 0.000000 6.942086
-      param "character/dlg/hollywood/samantha/line31_col_e.wav"
+      param "character/dlg/hollywood/samantha/line31_col_f.wav"
       param2 "70dB"
       fixedlength
     }
