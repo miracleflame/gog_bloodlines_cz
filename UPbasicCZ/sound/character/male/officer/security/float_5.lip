@@ -49,5 +49,5 @@ PHRASE char 27 "Budete muset hned odejít." 0.100 0.400
 OPTIONS
 {
 voice_duck 1
-speaker_name Ochrankár
+speaker_name Ochrankář
 }

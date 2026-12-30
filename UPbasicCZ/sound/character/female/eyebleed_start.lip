@@ -58,5 +58,5 @@ PHRASE char 31 "Áááá, můj bože, nevidím- ááá!" 0.064 3.120
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

@@ -73,5 +73,5 @@ PHRASE char 47 "Cože?... Propána... ach můj bože, ty hlasy..." 0.080 6.219
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

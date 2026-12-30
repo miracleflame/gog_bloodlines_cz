@@ -36,5 +36,5 @@ PHRASE char 16 "Hej, pojď sem!" 0.000 0.976
 OPTIONS
 {
 voice_duck 0
-speaker_name Dirty Cop
+speaker_name Zkorumpovaný policajt
 }

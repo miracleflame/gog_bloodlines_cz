@@ -35,5 +35,5 @@ PHRASE char 16 "Stůjte nebo..." 0.048 1.056
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

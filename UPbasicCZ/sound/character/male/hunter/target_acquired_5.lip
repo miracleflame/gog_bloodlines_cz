@@ -31,5 +31,5 @@ PHRASE char 12 "Ani hnout!" 0.032 0.576
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

@@ -62,5 +62,5 @@ PHRASE char 35 "Ne, já- já vám opravdu nerozumím." 0.064 2.041
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

@@ -38,5 +38,5 @@ PHRASE char 23 "Ách, měla bych... Ne." 0.064 2.416
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

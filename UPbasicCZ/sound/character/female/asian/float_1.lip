@@ -49,5 +49,5 @@ PHRASE char 19 "Ne ne, neznát tě." 0.159 1.712
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

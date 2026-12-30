@@ -38,5 +38,5 @@ PHRASE char 15 "Promiňte? Ne." 0.412 1.569
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

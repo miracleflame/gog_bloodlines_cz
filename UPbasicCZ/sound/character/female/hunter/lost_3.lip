@@ -47,5 +47,5 @@ PHRASE char 16 "Co tady dělám?" 0.032 0.992
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

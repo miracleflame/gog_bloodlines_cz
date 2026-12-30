@@ -40,5 +40,5 @@ PHRASE char 13 "Někoho mám." 0.064 0.960
 OPTIONS
 {
 voice_duck 0
-speaker_name zákaznice
+speaker_name Zákaznice
 }

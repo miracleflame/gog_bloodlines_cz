@@ -41,5 +41,5 @@ PHRASE char 23 "Nesahej na mě, jasný?" 0.031 0.786
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

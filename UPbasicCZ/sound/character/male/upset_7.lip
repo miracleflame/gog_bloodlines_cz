@@ -49,5 +49,5 @@ PHRASE char 18 "Vypadněte odsud!" 0.000 0.800
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

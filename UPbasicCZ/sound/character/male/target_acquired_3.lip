@@ -36,5 +36,5 @@ PHRASE char 12 "Hej, stůj!" 0.048 0.448
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

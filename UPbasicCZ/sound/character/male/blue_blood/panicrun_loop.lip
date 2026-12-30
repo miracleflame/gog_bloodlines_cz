@@ -84,5 +84,5 @@ PHRASE char 37 "Panebože... to je strašné... pomoc." 0.223 7.710
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

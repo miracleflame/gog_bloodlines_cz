@@ -64,5 +64,5 @@ PHRASE char 50 "Pomozte mi, pomozte mi, prosím, pomoc, prosím..." 0.048 2.576
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

@@ -65,5 +65,5 @@ PHRASE char 34 "Promiňte, ale nemohu Vám pomoci." 0.125 2.254
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

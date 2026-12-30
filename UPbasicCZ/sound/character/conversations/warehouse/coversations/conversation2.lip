@@ -637,5 +637,5 @@ PHRASE char 478 "»Tak sázíš nebo co?" "»Sakra, klídek, Holmsi! Hraju." "»
 OPTIONS
 {
 voice_duck 0
-speaker_name Gangstři
+speaker_name Gangsteři
 }

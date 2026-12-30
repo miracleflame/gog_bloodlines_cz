@@ -38,5 +38,5 @@ PHRASE char 33 "Proč jsem to neudělala už dřív?" 0.000 1.504
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

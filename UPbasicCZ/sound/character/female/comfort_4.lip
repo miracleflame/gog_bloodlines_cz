@@ -37,5 +37,5 @@ PHRASE char 18 "Hej, co se děje?" 0.032 0.800
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

@@ -99,5 +99,5 @@ PHRASE char 37 "Vy- tady nemáte co být... Kdo jste?" 0.111 3.664
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

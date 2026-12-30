@@ -25,5 +25,5 @@ PHRASE char 8 "Sakra!" 0.096 0.432
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

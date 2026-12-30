@@ -40,5 +40,5 @@ PHRASE char 20 "Tohle že se děje?!" 0.000 0.816
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

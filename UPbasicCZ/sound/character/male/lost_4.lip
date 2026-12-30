@@ -48,5 +48,5 @@ PHRASE char 27 "Co to! Co... Co se stalo?" 0.128 2.368
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

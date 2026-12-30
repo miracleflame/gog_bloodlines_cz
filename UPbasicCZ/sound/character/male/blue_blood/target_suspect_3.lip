@@ -49,5 +49,5 @@ PHRASE char 29 "Věděl jsem, že něco slyším." 0.094 0.813
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

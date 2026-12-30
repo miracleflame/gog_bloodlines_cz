@@ -523,5 +523,5 @@ PHRASE char 433 "»Hej, vidíš tam něco?" "»Kde?" "»Támhle mezi vagónama! 
 OPTIONS
 {
 voice_duck 0
-speaker_name Gangstři
+speaker_name Gangsteři
 }

@@ -52,5 +52,5 @@ PHRASE char 23 "Hele, jdi si po svým." 0.063 0.949
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

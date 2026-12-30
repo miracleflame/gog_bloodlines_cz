@@ -43,5 +43,5 @@ PHRASE char 25 "Kdo to byl, kdo je tam?" 0.000 0.896
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

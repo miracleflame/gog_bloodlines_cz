@@ -48,5 +48,5 @@ PHRASE char 16 "Nevím, kde je!" 0.124 1.240
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

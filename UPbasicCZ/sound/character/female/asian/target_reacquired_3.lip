@@ -60,5 +60,5 @@ PHRASE char 25 "Tady jsi, já to věděla!" 0.000 0.000
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

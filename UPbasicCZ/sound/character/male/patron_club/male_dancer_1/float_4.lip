@@ -36,5 +36,5 @@ PHRASE char 15 "Pro pánajána." 0.095 2.317
 OPTIONS
 {
 voice_duck 0
-speaker_name zákazník 
+speaker_name Zákazník
 }

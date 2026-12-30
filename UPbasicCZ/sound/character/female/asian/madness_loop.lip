@@ -66,5 +66,5 @@ PHRASE char 42 "Bože, prosím, přestaň, ne, ne, ty hlasy." 0.032 4.381
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

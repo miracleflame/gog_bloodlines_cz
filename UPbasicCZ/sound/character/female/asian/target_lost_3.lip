@@ -30,5 +30,5 @@ PHRASE char 9 "No tak!" 0.238 1.014
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

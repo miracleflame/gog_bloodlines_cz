@@ -23,5 +23,5 @@ PHRASE char 45 "Ach, ne, ne, bože, to ne, ne, bože, dost..." 0.10 6.13
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }

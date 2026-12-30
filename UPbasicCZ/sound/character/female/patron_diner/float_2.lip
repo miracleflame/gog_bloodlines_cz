@@ -31,5 +31,5 @@ PHRASE char 9 "Já jím." 0.063 0.470
 OPTIONS
 {
 voice_duck 0
-speaker_name zákaznice
+speaker_name Zákaznice
 }

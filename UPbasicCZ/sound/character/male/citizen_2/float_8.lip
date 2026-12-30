@@ -37,5 +37,5 @@ PHRASE char 13 "Odprejskni!" 0.048 1.484
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

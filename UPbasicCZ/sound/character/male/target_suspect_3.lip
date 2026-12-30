@@ -34,5 +34,5 @@ PHRASE char 15 "Je tam někdo?" 0.032 0.576
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

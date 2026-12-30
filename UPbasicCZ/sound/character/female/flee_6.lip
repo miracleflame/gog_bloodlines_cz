@@ -38,5 +38,5 @@ PHRASE char 16 "Ááá! Můj bože!" 0.128 2.768
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

@@ -46,5 +46,5 @@ PHRASE char 27 "Bude lepší, když půjdete." 0.000 0.752
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

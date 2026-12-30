@@ -37,5 +37,5 @@ PHRASE char 20 "Zmatek nad zmatek." 0.047 1.472
 OPTIONS
 {
 voice_duck 0
-speaker_name zákazník 
+speaker_name Zákazník
 }

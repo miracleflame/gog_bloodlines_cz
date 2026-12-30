@@ -39,5 +39,5 @@ PHRASE char 7 "Uhni." 0.046 0.396
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

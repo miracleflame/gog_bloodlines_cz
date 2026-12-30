@@ -42,5 +42,5 @@ PHRASE char 13 "Ehm, jistě." 0.047 1.098
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

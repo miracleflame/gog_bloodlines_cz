@@ -38,5 +38,5 @@ PHRASE char 13 "Co se děje?" 0.062 0.746
 OPTIONS
 {
 voice_duck 0
-speaker_name muž
+speaker_name Muž
 }

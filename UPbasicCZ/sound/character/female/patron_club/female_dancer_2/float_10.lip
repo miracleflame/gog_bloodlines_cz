@@ -39,5 +39,5 @@ PHRASE char 13 "Je mi zima." 0.160 0.832
 OPTIONS
 {
 voice_duck 0
-speaker_name zákaznice
+speaker_name Zákaznice
 }

@@ -38,5 +38,5 @@ PHRASE char 14 "Jsi zraněný?" 0.048 0.800
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

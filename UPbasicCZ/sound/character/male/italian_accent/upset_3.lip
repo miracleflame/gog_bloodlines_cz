@@ -123,5 +123,5 @@ PHRASE char 47 "Vy- musíte... odcházet... Tady nemáte co být." 0.527 6.616
 OPTIONS
 {
 voice_duck 0
-speaker_name Male
+speaker_name Muž
 }

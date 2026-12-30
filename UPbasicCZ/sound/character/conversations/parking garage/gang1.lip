@@ -368,5 +368,5 @@ PHRASE char 325 "»Proč to tak trvá?" "»Žádná střelba, žádný starosti.
 OPTIONS
 {
 voice_duck 0
-speaker_name Gangstři
+speaker_name Gangsteři
 }

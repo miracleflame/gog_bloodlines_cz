@@ -31,5 +31,5 @@ PHRASE char 10 "Je pryč!" 0.000 0.448
 OPTIONS
 {
 voice_duck 0
-speaker_name Female
+speaker_name Žena
 }

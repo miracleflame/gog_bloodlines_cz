@@ -26,5 +26,5 @@ PHRASE char 7 "Ahoj." 0.092 0.539
 OPTIONS
 {
 voice_duck 0
-speaker_name zákaznice
+speaker_name Zákaznice
 }

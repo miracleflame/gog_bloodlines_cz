@@ -52,5 +52,5 @@ PHRASE char 19 "Ach, kde může být" 0.221 2.436
 OPTIONS
 {
 voice_duck 0
-speaker_name žena
+speaker_name Žena
 }
