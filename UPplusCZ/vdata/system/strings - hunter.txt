@@ -702,11 +702,11 @@ StringData
 			"Name64"	"Časomíra Mizení běží"
 			"Name65"	"Během boje se nelze vybavovat"
 			"Name66"	"Uprostřed rozhovoru nelze hru ukládat"						// changed by wesp
-			"Name67"	"Cannot save at this time"						// changed by wesp
+			"Name67"	"Nyní nelze hru ukládat"						// changed by wesp
 			"Name68"	"Nelze ukládat hru během používání"
 			"Name69"	"Mrtvý nemůže ukládat hru (jen nemrtvý)"
-			"Name70"	"Nyní nelze hru ukládat"					// changed by wesp
-			"Name71"	"V prostřihové sekvenci nelze hru ukládat."					// changed by wesp
+			"Name70"	"Během filmové scény nelze hru ukládat"					// changed by wesp
+			"Name71"	"Během zápasu zblízka nelze hru ukládat"					// changed by wesp
 			"Name72"	"Toto numen se musí nejprve dobít."			// changed by wesp, hunter
 			"Name73"	"Pokus o sání krve selhal"
 			"Name74"	"Tvé tělo nepřijme krev neurozeného člověka."

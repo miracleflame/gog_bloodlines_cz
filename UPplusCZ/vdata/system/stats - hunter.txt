@@ -210,7 +210,7 @@ StatData
 		{
 			"Name"		"Vzhled"
 			"InternalName"	"Appearance"
-			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je neodmyslitelný pro Svádění."
+			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je základem Svádění."
 			"HelpText2"		""
 
 			"ShownInFeedback"	"1"
@@ -1654,7 +1654,7 @@ StatData
 				"HelpTextL2"	"Aktivace: 2 dávky. Protivníci v tvém blízkém okolí podlehnou přesvědčení, že jsi zmizel(a). Účinek vyprchá asi po 15 sekundách."	// changed by wesp
 				"HelpTextL3"	"Aktivace: 2 dávky. Zasažená oběť asi na 20 sekund nebo déle usne a nebude schopna boje."	// changed by EntenSchreck and wesp
 				"HelpTextL4"	"Aktivace: 3 dávky. Oběť bude asi 30 sekund zoufale útočit na každého, kdo by ti chtěl ublížit, a nakonec zemře na zástavu srdce. Na nadpřirozené bytosti může mít slabší účinek."	// changed by wesp
-				"HelpTextL5"	"Aktivace: 4 dávky. The target and any others nearby all suffer a fatal episode. Na nadpřirozené bytosti mívá slabší účinek."
+				"HelpTextL5"	"Aktivace: 4 dávky. Oběť i všichni v jejím okolí utrpí smrtelný záchvat. Na nadpřirozené bytosti mívá slabší účinek."
 
 				"ShownInFeedback"	"1"
 

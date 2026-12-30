@@ -209,7 +209,7 @@ StatData
 		{
 			"Name"		"Vzhled"
 			"InternalName"	"Appearance"
-			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je neodmyslitelný pro Svádění."
+			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je základem Svádění."
 			"HelpText2"		""
 
 			"ShownInFeedback"	"1"
@@ -1315,7 +1315,7 @@ StatData
 			{
 				"Name"		"Předzvěst"
 				"InternalName"	"Auspex"
-				"HelpText"	"Zvýší mentální schopnosti tvé postavy, takže vidí auru bytostí v okolí as well as see better in darkness. Předzvěst se aktivuje na všech úrovních za jednu dávku krve."	// changed by wesp
+				"HelpText"	"Zvýší mentální schopnosti tvé postavy, takže vidí auru bytostí v okolí a lépe vidí ve tmě. Předzvěst se aktivuje na všech úrovních za jednu dávku krve."	// changed by wesp
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
@@ -1883,7 +1883,7 @@ StatData
 				"HelpTextH5"	"Úroveň 5:"
 				"HelpTextL1"	"Oběti v krátké vzdálenosti od tvé postavy dostanou postih jednoho bodu do Síly, Důvtipu a Vnímavosti, a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."
 				"HelpTextL2"	"Větší poloměr dosahu, oběti s pravděpodobností 10% upadnou do stavu strnulé fascinace, dostanou postih dvou bodů do Síly, Důvtipu a Vnímavosti a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."
-				"HelpTextL3"	"Ještě větší poloměr dosahu, oběti s pravděpodobností 20% upadnou do stavu strnulé fascinace, dostanou postih tří bodů do Síly, Důvtipu a Vnímavosti a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."	// changed by wesp
+				"HelpTextL3"	"Ještě větší poloměr dosahu, oběti s pravděpodobností 15% upadnou do stavu strnulé fascinace, dostanou postih tří bodů do Síly, Důvtipu a Vnímavosti a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."	// changed by wesp
 				"HelpTextL4"	"Ještě větší poloměr dosahu, oběti s pravděpodobností 20% upadnou do stavu strnulé fascinace, dostanou postih čtyř bodů do Síly, Důvtipu a Vnímavosti a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."
 				"HelpTextL5"	"Ještě větší poloměr dosahu, oběti s pravděpodobností 25% upadnou do stavu strnulé fascinace, dostanou postih pěti bodů do Síly, Důvtipu a Vnímavosti a sníží se rychlost jejich útoků. Efekt trvá 16 sekund."
 
@@ -2003,7 +2003,7 @@ StatData
 				"HelpTextL1"	"Získáš termovizi a jeden bod do Důvtipu. Aktivace stojí jednu dávku krve a trvá 25 sekund."
 				"HelpTextL2"	"Tvé ruce se změní ve smrtící pařáty způsobující spalující zranění. Aktivace stojí jednu dávku krve a trvá 25 sekund."
 				"HelpTextL3"	"Získáš další zvířecí schopnosti, dva body do Vytrvalosti. Aktivace stojí jednu dávku krve a trvá 25 sekund."
-				"HelpTextL4"	"Získáš ještě vražednější pařáty a čtyři body do Síly. Aktivace stojí jednu dávku krve a trvá 25 sekund."
+				"HelpTextL4"	"Získáš ještě vražednější pařáty a dva body do Síly. Aktivace stojí jednu dávku krve a trvá 25 sekund."
 				"HelpTextL5"	"Změníš se v bestii, pařáty způsobují více zranění. Aktivace stojí jednu dávku krve a trvá 25 sekund."
 
 				"ShownInFeedback"	"1"

@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"				"Balíček modré krve"
-	"description"			"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."	// changed by wesp
+	"description"			"Krev z těch nejvybranějších lidských exemplářů. Doplní 5 dávek krve."	// changed by wesp
 	"item_worth"			"110"
 
 	"viewmodel"			"models/w_null.mdl"
@@ -34,7 +34,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Balíček modré krve"
-		"ammodescription"	"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."	// changed by wesp
+		"ammodescription"	"Krev z těch nejvybranějších lidských exemplářů. Doplní 5 dávek krve."	// changed by wesp
 		"ammo_worth"		"110"
 
 		"Type"				"BlueBloodRound"

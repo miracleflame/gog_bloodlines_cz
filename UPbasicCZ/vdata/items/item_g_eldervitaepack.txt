@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"				"Krev staršiny"
-	"description"			"Tento balíček obsahuje extrémně silnou krev. Kde a jak se vzala bude asi lepší nezkoumat."	// changed by wesp
+	"description"			"Tento balíček obsahuje extrémně silnou krev. Kde a jak se vzala bude asi lepší nezkoumat. Doplní všechny dávky krve."	// changed by wesp
 
 	"viewmodel"			"models/w_null.mdl"
 	"playermodel"			"models/items/bloodpack/ground/bloodpack.mdl"
@@ -34,7 +34,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Krev staršiny"
-		"ammodescription"	"Tento balíček obsahuje extrémně silnou krev. Kde a jak se vzala bude asi lepší nezkoumat."	// changed by wesp
+		"ammodescription"	"Tento balíček obsahuje extrémně silnou krev. Kde a jak se vzala bude asi lepší nezkoumat. Doplní všechny dávky krve."	// changed by wesp
 		"ammo_worth"		"185"
 
 		"Type"				"VitaeRound"

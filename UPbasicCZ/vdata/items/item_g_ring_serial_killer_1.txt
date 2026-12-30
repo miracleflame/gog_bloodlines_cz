@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"	"Dubajská perla"
-	"description"	"Tento klenot je slavná perla z Dubaje. It's very precious and full of a magical vibrancy that gives you a boost to your Charisma."
+	"description"	"Tento klenot je slavná perla z Dubaje. Je velmi vzácný a plný magické energie, která zvyšuje tvé Charisma."
 
 	// added by wesp
 	"infomodel"	"models/items/pearl_of_dubai/Info/pearl_of_dubai.mdl"
