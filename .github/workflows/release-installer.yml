@@ -1,0 +1,26 @@
+# Vydání: git tag v2.0.0 && git push origin v2.0.0
+# Původní VTMBup120.exe (600 MB) není v repozitáři. Nahrajte ho jednou jako přílohu Release s tagem "patch-12.0".
+name: Release installer
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+jobs:
+  installer:
+    permissions:
+      contents: write
+    uses: miracleflame/installer-template/.github/workflows/build-installer.yml@main
+    with:
+      iss-path: Installer/Bloodlines.iss
+      python-version: '3.12'
+      prebuild: |
+        $ErrorActionPreference = 'Stop'
+        New-Item -ItemType Directory -Force dist | Out-Null
+        curl.exe --fail --location --retry 3 -o dist/VTMBup120.exe "https://github.com/${{ github.repository }}/releases/download/patch-12.0/VTMBup120.exe"
+        if ($LASTEXITCODE) { throw 'VTMBup120.exe chybi v Release patch-12.0' }
+        python tools/unpack_patch.py dist/VTMBup120.exe dist/patch
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        python tools/build.py dist/patch dist/files
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
