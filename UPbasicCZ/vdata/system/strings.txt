@@ -613,12 +613,12 @@ StringData
 			"Name39" "Heslo přijato: <%s>. Vstupuji do pošty."	// changed by wesp
 			"Name40" "Pokus hacknout terminál na úrovni: "	// changed by wesp
 			"Name41" "Aktuální nabídka"
-			"Name42" "Vložte jméno nabídky nebo příkaz: "	// changed by wesp
+			"Name42" "Zadejte jméno nabídky nebo příkaz: "	// changed by wesp
 			"Name43" "Hlavní nabídka" 
 			"Name44" "- nabídka" 
-			"Name45" "%d e-mailových zpráv, vložte %d...%d"
-			"Name46" "%s nebo %s zpráva"
-			"Name47" "%s vyskočí z pošty:   "
+			"Name45" "%d e-mailových zpráv, zadejte %d...%d"
+			"Name46" "Zprávy: %s, %s,"
+			"Name47" "%s ukončí poštu:   "
 		}
 
 		LoadingContinue_Strings // added by atrblizzard

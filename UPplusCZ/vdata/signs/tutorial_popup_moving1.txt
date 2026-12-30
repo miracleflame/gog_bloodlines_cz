@@ -16,7 +16,7 @@ SignData
 Pohybuješ se klávesami W, A, S a D (výchozí). Klávesou chůze (výchozí ALT) kráčíš, klávesami INS a DEL (výchozí) přepínáš mezi chůzí a během a zapínáš samochůzi.
 Klávesou Z (výchozí) přepínáš mezi pohledem z první a třetí osoby. Ve třetí osobě natáčíš kameru klávesami na numerické klávesnici (výchozí).
 V nabídce klávesových zkratek (výchozí K) přiřadíš akce klávesám 1-0 (výchozí).
-< Pokud je ukazatel krve modrý, spusťte hru znovu! >"	// changed by wesp
+< Pokud je ukazatel krve modrý, spusť hru znovu! >"	// changed by wesp
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix
 		"Wide"		"375"
