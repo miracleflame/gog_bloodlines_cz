@@ -10,8 +10,8 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Klíč Syndikátu Fu"
-	"description"	"Klíč od zamčené cely."
+	"printname"	"Klíč Syndikátu Fu"		// changed by wesp
+	"description"	"Klíč od zamčené cely."		// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"

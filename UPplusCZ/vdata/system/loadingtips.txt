@@ -88,7 +88,7 @@ LoadingTips
 			"StoryState"	"-2"
 			"Size"		"Small"
 			"Text"		"Tvůj úkryt:
-		Princ Lacroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."
+		Princ Lacroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."	// changed by wesp
 		}
 
 		// StoryState -1, before SM proper
@@ -107,7 +107,7 @@ LoadingTips
 			"StoryState"	"2"
 			"Size"		"Small"
 			"Text"		"Elyzeum:
-			  Vstupuješ do Elyzea. Elyzeum je doména mocného vampíra. Zde nemůžeš útočit ani používat vampírské disciplíny s výjimkou Hlasu krve na Páčení. Někdy se budeš moci v Elyzeu z někoho napít, ale pokud ho vysátím zabiješ, přijdeš o část své lidskosti."
+			  Vstupuješ do Elyzea. Elyzeum je doména mocného vampíra. Zde nemůžeš útočit ani používat vampírské disciplíny s výjimkou Hlasu krve na Páčení. Někdy se budeš moci v Elyzeu z někoho napít, ale pokud ho vysátím zabiješ, přijdeš o část své lidskosti."	// changed by wesp
 		}
 
 		// StoryState 3, before first Combat
@@ -117,7 +117,8 @@ LoadingTips
 			"StoryState"	"3"
 			"Size"		"Small"
 			"Text"		"Bojová zóna:  Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své schopnosti a disciplíny bez rizika porušení Maškarády. V bojových zónách není téměř nikdo považován za nevinného, nicméně zabíjením nezúčastněných osob můžeš ztratit část své lidskosti."		
-		}
+		}	// changed by wesp
+
 ////////////////
 	// HelpTips for StoryState 0
 ////////////////
@@ -227,7 +228,7 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Každý našinec, který chce zapadnout do společnosti smrtelníků, musí dodržovat její zákony. Zločiny jako je ublížení na zdraví, loupež nebo vražda jsou tvrdě stíhany policejními složkami."
+			"Text"		"Každý našinec, který chce zapadnout do společnosti smrtelníků, musí dodržovat její zákony. Zločiny jako je ublížení na zdraví, loupež nebo vražda jsou tvrdě stíhany policejními složkami."	// changed by wesp
 		}
 
 //		//Game tips
@@ -253,7 +254,7 @@ LoadingTips
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"K ochraně před kulkami přispívá úroveň činností Obrana a Údery. Navíc polovina zranění od kulek se vstřebává automaticky."
+			"Text"		"K ochraně před kulkami přispívá úroveň činností Obrana a Údery. Navíc polovina zranění od kulek se vstřebává automaticky."	// changed by wesp
 		}
 
 		Tip
@@ -262,7 +263,7 @@ LoadingTips
 			"StoryState"	"0"
 			"Size"		"Large"
 			"Text"		"Klávesou Sání krve (implicitně F) se zakousneš do krku své oběti. Pokud s ní právě bojuješ, bude mít šanci se bránit. Jinak se tvůj pokus zdaří vždy.
-Vysoká úroveň činnosti boje Beze zbraně sníží úspěšnost obrany protivníků proti vysátí krve přímo v boji."
+Vysoká úroveň činnosti boje Beze zbraně sníží úspěšnost obrany protivníků proti vysátí krve přímo v boji."	// changed by wesp
 		}
 
 		Tip
@@ -279,7 +280,7 @@ Vysoká úroveň činnosti boje Beze zbraně sníží úspěšnost obrany protiv
 			"StoryState"	"0"
 			"Size"		"Small"
 			"Text"		"V rozhovorech můžeš využívat Svádění, pokud je tvá úroveň v této činnosti dostatečně dobrá. Díky němu můžeš od lidí získat to, co chceš, a dokonce se z nich napít na veřejnosti bez rizika porušení Maškarády.
-Použití Svádění v rozhovorech je zobrazeno fialově."                        
+Použití Svádění v rozhovorech je zobrazeno fialově."
 		}
 
 		Tip
@@ -295,7 +296,7 @@ Použití Svádění v rozhovorech je zobrazeno fialově."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Tvá úroveň boje Na blízko přímo ovlivňuje, kolik zranění způsobíš kontaktními zbraněmi. Rovněž se od ni odvíjí, jak snadno dokáže protivník zablokovat, vykrýt nebo přerušit tvůj útok kontaktní zbraní."
+			"Text"		"Tvá úroveň boje Na blízko přímo ovlivňuje, kolik zranění způsobíš kontaktními zbraněmi. Rovněž se od ni odvíjí, jak snadno dokáže protivník zablokovat, vykrýt nebo přerušit tvůj útok kontaktní zbraní."	// changed by wesp
 		}
 
 		Tip
@@ -303,7 +304,7 @@ Použití Svádění v rozhovorech je zobrazeno fialově."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Tvá úroveň boje Na dálku přímo ovlivňuje, kolik zranění způsobíš střelnými zbraněmi. Také určuje, jak snadno se vampíři a jiné nadpřirozené bytosti budou schopni bránit tvé střelbě."
+			"Text"		"Tvá úroveň boje Na dálku přímo ovlivňuje, kolik zranění způsobíš střelnými zbraněmi. Také určuje, jak snadno se vampíři a jiné nadpřirozené bytosti budou schopni bránit tvé střelbě."	// changed by wesp
 		}
 
 		Tip
@@ -320,7 +321,7 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Kdykoliv na tebe někdo zaútočí, automaticky se aplikuje tvá Obrana. Jako vampír se touto činností můžeš bránit útokům beze zbraně, kontaktní zbraní a kulkám."
+			"Text"		"Kdykoliv na tebe někdo zaútočí, automaticky se aplikuje tvá Obrana. Jako vampír se touto činností můžeš bránit útokům beze zbraně, kontaktní zbraní a kulkám."	// changed by wesp
 		}
 
 		Tip
@@ -353,7 +354,7 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"StoryState"	"0"
 			"Size"		"Small"
 			"Text"		"Jedna z nejpozoruhodnějších vampírských schopností je regenerace fyzických zranění. Soustředením krve dokáže vampír zahojit rány od kulek a obnovit ztracené končetiny. 
-Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."
+Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."	// changed by wesp
 		}
 
 		Tip
@@ -361,7 +362,7 @@ Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení ury
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"V bezpečných oblastech jsou mapy na autobusových zastávkách. Využívej je, pokud začneš bloudit."
+			"Text"		"V bezpečných oblastech jsou mapy na autobusových zastávkách. Využívej je, pokud začneš bloudit."	// changed by wesp
 		}
 
 		Tip
@@ -420,7 +421,7 @@ Než si ale takovou knihu budeš moci přečíst, musíš dosáhnout požadovan�
 			"StoryState"	"0"
 			"Size"		"Large"
 			"Text"		"Za cenu krve vampíři dokáží na krátkou dobu vybičovat své tělo na hranici fyzických možností. Hlas krve představuje přirozenou vampírskou schopnost k vylepšení atributů Kondice.
-Pokud se ti nepodaří vypáčit zámek, aktivuj Hlas krve. Dočasný nárůst Obratnosti rovněž zvýší úroveň Páčení."
+Pokud se ti nepodaří vypáčit zámek, aktivuj Hlas krve. Dočasný nárůst Obratnosti rovněž zvýší úroveň Páčení."	// changed by wesp
 		}
 	/////////////////////////
 /////////////////////////
@@ -483,7 +484,7 @@ Pokud nechceš způsobit potíže při příjezdu do nové oblasti přes mapu, u
 			"CharTemplate"	"Player_Malkavian"
 			"Text"		"Mezi městy a do jiných vzdálených míst cestuj taxíkem.
                         
-Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."
+Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."	// changed by wesp
 		}
 
 		Tip
@@ -505,7 +506,7 @@ Pokud nechceš způsobit potíže při příjezdu do nové oblasti přes mapu, u
 			"CharTemplate"	"Player_Tremere"
 			"Text"		"Mezi městy a do jiných vzdálených míst cestuj taxíkem.
                         
-Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."
+Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."	// changed by wesp
 		}
 
 		Tip
@@ -631,7 +632,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě kanali
 			"Type"		"World"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."	// changed by wesp
 		}
 
 		Tip
@@ -694,7 +695,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě kanali
 			"StoryState"	"10"
 			"Size"		"Large"
 			"Text"		"Činnost boje Beze zbraně určuje, jak snadno můžeš vysát krev oběti přímo v boji. Čím vyšší hodnota, tím menší šance oběti, že se tvému pokusu o vysátí krve ubrání.
-Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."
+Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."	// changed by wesp
 		}
 
 		Tip
@@ -721,7 +722,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -737,7 +738,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."
+			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."	// changed by wesp
 		}
 
 		Tip
@@ -753,7 +754,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."
+			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."	// changed by wesp
 		}
 
 		Tip
@@ -786,7 +787,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Large"
-			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."
+			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."	// changed by wesp
 		}
 
 		Tip
@@ -818,7 +819,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
+			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."	// changed by wesp
 		}
 
 		Tip
@@ -931,7 +932,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."	// changed by wesp
 		}
 
 		Tip
@@ -994,7 +995,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"15"
 			"Size"		"Large"
 			"Text"		"Činnost boje Beze zbraně určuje, jak snadno můžeš vysát krev oběti přímo v boji. Čím vyšší hodnota, tím menší šance oběti, že se tvému pokusu o vysátí krve ubrání.
-Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."
+Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."	// changed by wesp
 		}
 
 		Tip
@@ -1021,7 +1022,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1037,7 +1038,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."
+			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."	// changed by wesp
 		}
 
 		Tip
@@ -1053,7 +1054,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."
+			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."	// changed by wesp
 		}
 
 		Tip
@@ -1086,7 +1087,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"15"
 			"Size"		"Large"
-			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."
+			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."	// changed by wesp
 		}
 
 		Tip
@@ -1119,7 +1120,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"	// changed by wesp
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
+			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."	// changed by wesp
 		}
 
 		Tip
@@ -1214,7 +1215,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."	// changed by wesp
 		}
 
 		Tip
@@ -1277,7 +1278,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"20"
 			"Size"		"Large"
 			"Text"		"Činnost boje Beze zbraně určuje, jak snadno můžeš vysát krev oběti přímo v boji. Čím vyšší hodnota, tím menší šance oběti, že se tvému pokusu o vysátí krve ubrání.
-Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."
+Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."	// changed by wesp
 		}
 
 		Tip
@@ -1304,7 +1305,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1320,7 +1321,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."
+			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."	// changed by wesp
 		}
 
 		Tip
@@ -1336,7 +1337,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."
+			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."	// changed by wesp
 		}
 
 		Tip
@@ -1369,7 +1370,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"20"
 			"Size"		"Large"
-			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."
+			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."	// changed by wesp
 		}
 
 		Tip
@@ -1401,7 +1402,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"	// changed by wesp
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
+			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."	// changed by wesp
 		}
 
 		Tip
@@ -1488,7 +1489,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."	// changed by wesp
 		}
 
 		Tip
@@ -1560,7 +1561,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"25"
 			"Size"		"Large"
 			"Text"		"Činnost boje Beze zbraně určuje, jak snadno můžeš vysát krev oběti přímo v boji. Čím vyšší hodnota, tím menší šance oběti, že se tvému pokusu o vysátí krve ubrání.
-Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."
+Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."	// changed by wesp
 		}
 
 		Tip
@@ -1587,7 +1588,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1603,7 +1604,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."
+			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."	// changed by wesp
 		}
 
 		Tip
@@ -1619,7 +1620,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."
+			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."	// changed by wesp
 		}
 
 		Tip
@@ -1652,7 +1653,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Large"
-			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."
+			"Text"		"Účinnost zbraně udává, jaké zranění můžeš s takovou zbraní způsobit. Tato hodnota se odvíjí od úrovně činnosti boje Na dálku, respektive boje Na blízko. Čím vyšší je tvá bojová schopnost, tím větší poškození zbraň způsobí."	// changed by wesp
 		}
 
 		Tip
@@ -1684,7 +1685,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
+			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."	// changed by wesp
 		}
 
 		Tip
@@ -1779,7 +1780,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů. Patří k nim i masožravý klan Nagaraja."	// changed by wesp
 		}
 
 		Tip
@@ -1851,7 +1852,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"30"
 			"Size"		"Large"
 			"Text"		"Činnost boje Beze zbraně určuje, jak snadno můžeš vysát krev oběti přímo v boji. Čím vyšší hodnota, tím menší šance oběti, že se tvému pokusu o vysátí krve ubrání.
-Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."
+Hodnota pro boj Beze zbraně také určuje, jak budou účinné tvé útoky pěstmi, případně pařáty, a jak snadno je budou moci protivníci vykrýt, odklonit nebo přerušit."	// changed by wesp
 		}
 
 		Tip
@@ -1878,7 +1879,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1894,7 +1895,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."
+			"Text"		"Úroveň Vytrvalosti zlepšuje, jak dobře snášíš Údery. Každý bod v této činnosti snižuje zranění, které ti způsobí kulky z palných zbraní a tupé kontaktní zbraně."	// changed by wesp
 		}
 
 		Tip
@@ -1910,7 +1911,7 @@ Záchvatům běsu se můžeš vyhnout, pokud budeš pravidelně doplňovat svou 
 			"Type"		"Game"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."
+			"Text"		"Pokud bojuješ na blízko, můžeš krýt útoky protivníka (implicitně klávesa Tab) a tím zvýšit svou Obranu. Bonus odpovídá úrovni tvé Obratnosti."	// changed by wesp
 		}
 
 		Tip
@@ -1975,7 +1976,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
+			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."	// changed by wesp
 		}
 
 		Tip
@@ -2140,7 +2141,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"Game"
 			"StoryState"	"35"
 			"Size"		"Small"
-			"Text"		"'Úprava odpovídající činnosti' je rozdíl mezi tvou úrovní v této činnosti (počet bodů) a požadavkem zbraně. Tato úprava se vztahuje ke smrtonosnosti zbraně."
+			"Text"		"'Úprava odpovídající činnosti' je rozdíl mezi tvou úrovní v této činnosti (počet bodů) a požadavkem zbraně. Tato úprava se vztahuje ke smrtonosnosti zbraně."	// changed by wesp
 		}
 
 /////////////////////////
@@ -2297,7 +2298,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"Game"
 			"StoryState"	"40"
 			"Size"		"Small"
-			"Text"		"'Úprava odpovídající činnosti' je rozdíl mezi tvou úrovní v této činnosti (počet bodů) a požadavkem zbraně. Tato úprava se vztahuje ke smrtonosnosti zbraně."
+			"Text"		"'Úprava odpovídající činnosti' je rozdíl mezi tvou úrovní v této činnosti (počet bodů) a požadavkem zbraně. Tato úprava se vztahuje ke smrtonosnosti zbraně."	// changed by wesp
 		}
 
 /////////////////////////
@@ -2319,8 +2320,17 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"45"
 			"Size"		"Small"
+			"Text"		"Klan Lasombra:
+			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snažší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"45"
+			"Size"		"Small"
 			"Text"		"Džyhád:
-			Tajná a sebezničující válka, která zuří již celé generace. Starší vampíři manipulují ty méně vlivné a využívají je jako figurky v hrůzné hře, jejíž pravidla jsou za hranicemi chápání."
+			Tajná a sebezničující válka, která zuří již celé generace. Starší vampíři manipulují ty méně vlivné a využívají je jako figurky v hrůzné hře, jejíž pravidla jsou za hranicemi chápání."	// changed by wesp
 		}
 
 		Tip
@@ -2336,7 +2346,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 		{
 			"Type"		"World"
 			"StoryState"	"45"
-			"Size"		"Small"
+			"Size"		"Large"
 			"Text"		"Kuei-jinové toho mají se svými příbuznými ze západu zřejmě pramálo společného. Kolují zvěsti o jejich démonických schopnostech a z jejich nevyzpytatelného chování a myšlení se nejeden našinec necítí ve své kůži."
 		}
 
@@ -2380,14 +2390,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Size"		"Large"
 			"Text"		"Štvanice:
 			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"45"
-			"Size"		"Large"
-			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako smečka vzteklých vlků."
 		}
 
 /////////////////////////
@@ -2409,8 +2411,17 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"50"
 			"Size"		"Small"
+			"Text"		"Klan Lasombra:
+			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snažší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"50"
+			"Size"		"Small"
 			"Text"		"Džyhád:
-			Tajná a sebezničující válka, která zuří již celé generace. Starší vampíři manipulují ty méně vlivné a využívají je jako figurky v hrůzné hře, jejíž pravidla jsou za hranicemi chápání."
+			Tajná a sebezničující válka, která zuří již celé generace. Starší vampíři manipulují ty méně vlivné a využívají je jako figurky v hrůzné hře, jejíž pravidla jsou za hranicemi chápání."	// changed by wesp
 		}
 
 		Tip
@@ -2426,7 +2437,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 		{
 			"Type"		"World"
 			"StoryState"	"50"
-			"Size"		"Small"
+			"Size"		"Large"
 			"Text"		"Kuei-jinové toho mají se svými příbuznými ze západu zřejmě pramálo společného. Kolují zvěsti o jejich démonických schopnostech a z jejich nevyzpytatelného chování a myšlení se nejeden našinec necítí ve své kůži."
 		}
 
@@ -2472,14 +2483,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
 		}
 
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"50"
-			"Size"		"Large"
-			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako směčka vzteklých vlků."
-		}
-
 /////////////////////////
 	// HelpTips for StoryState 55
 /////////////////////////
@@ -2490,6 +2493,23 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"55"
 			"Size"		"Large"
+			"Text"		"Štvanice:
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"55"
+			"Size"		"Large"
+			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako směčka vzteklých vlků."	// changed by wesp
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"55"
+			"Size"		"Small"
 			"Text"		"Klan Giovanni:
 			Giovanniové jsou stejně tak jedna rodina jako klan. Drtivá většina jejich noviců jsou potomci smrtelných rodin členů klanu. Tito uzavření nekromanti zaníceně sledují dva cíle: shromažďování hmotného bohatství a hledání tajemství smrti."
 		}
@@ -2498,7 +2518,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 		{
 			"Type"		"World"
 			"StoryState"	"55"
-			"Size"		"Large"
+			"Size"		"Small"
 			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni."
 		}
 
@@ -2508,22 +2528,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"55"
 			"Size"		"Small"
 			"Text"		"Podle některých fám bohatství klan Giovanni zkazilo a oni se uchýlili k nekromantice jen z pocitu zvrácené nudy."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"55"
-			"Size"		"Small"
-			"Text"		"Většina Giovanniů pochází z jediné benátské rodiny a většinu svého života strávili ve službách jinému členu rodiny jako ghúlové."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"55"
-			"Size"		"Small"
-			"Text"		"Krvesmilstvo, nekrofilie, prospěchářství, kulty předků a další mravní zločiny, to vše se objevuje v rodině Giovanniů. Již před svým uchvácením má většina Giovannů velmi dobré povědomí o rozmarech vampírské existence."
 		}
 
 /////////////////////////
@@ -2536,8 +2540,8 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"60"
 			"Size"		"Large"
-			"Text"		"Klan Giovanni:
-			Giovanniové jsou stejně tak jedna rodina jako klan. Drtivá většina jejich noviců jsou potomci smrtelných rodin členů klanu. Tito uzavření nekromanti zaníceně sledují dva cíle: shromažďování hmotného bohatství a hledání tajemství smrti."
+			"Text"		"Štvanice:
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
 		}
 
 		Tip
@@ -2545,6 +2549,23 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"60"
 			"Size"		"Large"
+			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako směčka vzteklých vlků." // changed by wesp
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"60"
+			"Size"		"Small"
+			"Text"		"Klan Giovanni:
+			Giovanniové jsou stejně tak jedna rodina jako klan. Drtivá většina jejich noviců jsou potomci smrtelných rodin členů klanu. Tito uzavření nekromanti zaníceně sledují dva cíle: shromažďování hmotného bohatství a hledání tajemství smrti."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"60"	// changed by wesp
+			"Size"		"Small"
 			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni."
 		}
 
@@ -2554,22 +2575,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"60"
 			"Size"		"Small"
 			"Text"		"Podle některých fám bohatství klan Giovanni zkazilo a oni se uchýlili k nekromantice jen z pocitu zvrácené nudy."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"60"	// changed by wesp
-			"Size"		"Small"
-			"Text"		"Většina Giovanniů pochází z jediné benátské rodiny a většinu svého života strávili ve službách jinému členu rodiny jako ghúlové."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"60"
-			"Size"		"Small"
-			"Text"		"Krvesmilstvo, nekrofilie, prospěchářství, kulty předků a další mravní zločiny, to vše se objevuje v rodině Giovanniů. Již před svým uchvácením má většina Giovannů velmi dobré povědomí o rozmarech vampírské existence."
 		}
 
 /////////////////////////
@@ -2582,24 +2587,24 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"65"
 			"Size"		"Large"
+			"Text"		"Většina Giovanniů pochází z jediné benátské rodiny a většinu svého života strávili ve službách jinému členu rodiny jako ghúlové."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"65"
+			"Size"		"Large"
+			"Text"		"Krvesmilstvo, nekrofilie, prospěchářství, kulty předků a další mravní zločiny, to vše se objevuje v rodině Giovanniů. Již před svým uchvácením má většina Giovannů velmi dobré povědomí o rozmarech vampírské existence."
+		}
+
+		Tip
+		{
+			"Type"		"World"
+			"StoryState"	"65"
+			"Size"		"Large"
 			"Text"		"Leopoldova společnost:
 			Inkvizice stále existuje, i když žádná církev o ní nevede záznamy. Moderní inkvizice se nazývá Leopoldova společnost. Mnoho jejích členů jsou badatelé a okultisté, ale někteří jsou fanatičtí lovci vampírů, kteří se po vzoru starých conquistadorů snaží nemilosrdně vymýtit a zničit 'Satanovy zplozence'."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"65"
-			"Size"		"Large"
-			"Text"		"Většina inkvizitorů jsou fanatici, jen povrchně vzdělaní a trénovaní na to, aby představovali skutečné nebezpečí. Stejně tak jsou to nejčastěji obyčejní smrtelníci, kteří nemají žádné nadpřirozené schopnosti připisované svatým. Ale existuje několik málo těch, kteří skrze svou víru a svatou auru dokáží odrazit nebo dokonce zranit některé ze zatracených."
-		}
-
-		Tip
-		{
-			"Type"		"World"
-			"StoryState"	"65"
-			"Size"		"Large"
-			"Text"		"Ve středověku, kdy byla inkvizice na vrcholu moci a věděla o vampírském drancování, se jí málem podařilo vyhladit po staletí existující společnost našinců. O kolik snažší by to bylo nyní, kdy je lidí přes šest miliard a disponují napalmem, zápalnými střelami a jadernými zbraněmi?"
 		}
 
 /////////////////////////
@@ -2633,7 +2638,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"75"
 			"Size"		"Large"
-			"Text"		"Někteří vampíři Sabbatu otevřeně praktikují satanizmus a jiné deviantní pohanské obřady, aby tak vzdorovali korektnosti těch, co stojí proti nim. Zvrácenost a brutalita jsou nástroje Sabbatu a sekta je používá s nemilosrdnou prohnaností."
+			"Text"		"Většina inkvizitorů jsou fanatici, jen povrchně vzdělaní a trénovaní na to, aby představovali skutečné nebezpečí. Stejně tak jsou to nejčastěji obyčejní smrtelníci, kteří nemají žádné nadpřirozené schopnosti připisované svatým. Ale existuje několik málo těch, kteří skrze svou víru a svatou auru dokáží odrazit nebo dokonce zranit některé ze zatracených."
 		}
 
 		Tip
@@ -2641,7 +2646,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"75"
 			"Size"		"Large"
-			"Text"		"Pokrevní smečky Sabbatu si mezi sebou zajišťují loajalitu tím, že každý člen pravidelně pije koktejl krve všech ostatních členů. Toto tajemné pouto činí z těchto smeček nejzákeřnější uskupení vampírů, jaké existuje."
+			"Text"		"Ve středověku, kdy byla inkvizice na vrcholu moci a věděla o vampírském drancování, se jí málem podařilo vyhladit po staletí existující společnost našinců. O kolik snažší by to bylo nyní, kdy je lidí přes šest miliard a disponují napalmem, zápalnými střelami a jadernými zbraněmi?"
 		}
 
 ////////////////
@@ -2652,7 +2657,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"666"
 			"Size"		"Large"
-			"Text"		"Stal(a) se z tebe nechvalně známý/(á) porušitel(ka) Maškarády ohrožující všechny našince a nyní se budeš za své prohřešky zodpovídat."
+			"Text"		"Někteří vampíři Sabbatu otevřeně praktikují satanizmus a jiné deviantní pohanské obřady, aby tak vzdorovali korektnosti těch, co stojí proti nim. Zvrácenost a brutalita jsou nástroje Sabbatu a sekta je používá s nemilosrdnou prohnaností."
 		}
 	}
 }

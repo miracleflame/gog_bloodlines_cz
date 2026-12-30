@@ -1,12 +1,12 @@
 TerminalDefinition
 {
-	"screen saver"		"Přírodopisné muzeum"// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt and subdirector names(2 characters)
+	"screen saver"		"Přírodopisné muzeum"	// Bounces around on the screen when the terminal is not being used. 
+	"brackets"		""			// these surround the command prompt and subdirector names(2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Přírodopisné muzeum"	//(any number of characters, but must fit in the screen
+		"line0"		"Přírodopisné muzeum"	// any number of characters, but must fit in the screen
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -40,7 +40,7 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"alarm"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
+		"name"			"Alarm"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
 		"password"		"wombat"				// password required to run commands in this menu (16 characters)
 		"description"		"Poplašná siréna"	// This is printed each time the user enters this menu (128 characters)
 		"difficulty"		"4"

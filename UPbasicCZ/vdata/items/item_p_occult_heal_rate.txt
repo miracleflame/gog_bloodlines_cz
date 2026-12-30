@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"		" "
 
 	"printname"			"Fetiš z mumie"
-	"description"		"Při pohledu na tento mumifikovaný fetiš cítíš, jak tebou proudí nová vitalita. Zrychluje pasivní hojení ran."
+	"description"		"Při pohledu na tento mumifikovaný fetiš cítíš, jak tebou proudí nová vitalita. Zrychluje pasivní hojení ran."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

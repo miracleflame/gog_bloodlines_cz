@@ -15,7 +15,7 @@ WeaponData
 
 	"impact_snd_group"	"fist"
 
-	"printname"		"Pěstičky"                  
+	"printname"		"Pěstičky"	// changed by wesp
 	"description"	"Žádná zbraň, jen pěstičky."
 	"activation0"	"Attack"
 	"activation1"	""

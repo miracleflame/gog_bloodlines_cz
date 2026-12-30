@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Baseballová pálka"
-	"description"		"Kdysi úder tímto nářadím vyvolával vzpomínky na americkou minulost, nyní vyvolává otřes mozku u těch, co se připletou do cesty nějakému kriminálníkovi." 
+	"description"		"Kdysi úder tímto nářadím vyvolával vzpomínky na americkou minulost, nyní vyvolává otřes mozku u těch, co se připletou do cesty nějakému kriminálníkovi."	// changed by wesp 
 //	"viewmodel"		"models/weapons/baseball_bat/view/v_baseball_bat.mdl"
 //"viewmodel"	""
 "viewmodel"	"models/weapons/w_null.mdl"
@@ -28,6 +28,9 @@ WeaponData
 	"knockback_chance"	"0.4"
 
 	"item_worth"		"15"
+
+	"is_stackable" "1"	 // added by wesp
+	"stack_limit" "10"	 // added by wesp
 
 	// Sounds...
 	SoundData

@@ -7,8 +7,7 @@ TerminalDefinition
 	{
 		// Any number of lines are acceptable
 		"line0"		"Chrám zlatých ctností"  
-		"line1"		"   Zprávy o činnosti"
-		
+		"line1"		"   Zprávy o činnosti"	// changed by wesp
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -24,48 +23,48 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"12.10.04"			// this is what the player must type in to trigger this function. (16 characters)
+			"name"		"10/12/04"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Zpráva 01"		// this is a description of this function  (128 characters)
 			"runtext"	"Zpráva 01
-			Má počáteční pozorování indikují, že Kainité v této oblasti jsou roztříštění a neorganizovaní. Jsou tu významné postavy, ale zdá se, že mezi nimi vře jakýsi spor. Budu nadále sledovat a poslouchat."
+			Má počáteční pozorování indikují, že Kainité v této oblasti jsou roztříštění a neorganizovaní. Jsou tu významné postavy, ale zdá se, že mezi nimi vře jakýsi spor. Budu nadále sledovat a poslouchat."	// changed by wesp
 
 		}
 		
 		Function
 		{
-			"name"		"18.10.04"			// this is what the player must type in to trigger this function. (16 characters)
+			"name"		"10/18/04"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Zpráva 02"		// this is a description of this function  (128 characters)
 			"runtext"	"Zpráva 02
-			Tito Kainité jsou zvláštní a slabá rasa. Svého daru nesmrtelnosti plýtvají na malicherné machinace a tělesné požitky. S ovládnutím tohoto města nebudou větší potíže."
+			Tito Kainité jsou zvláštní a slabá rasa. Svého daru nesmrtelnosti plýtvají na malicherné machinace a tělesné požitky. S ovládnutím tohoto města nebudou větší potíže."	// changed by wesp
 		}
 
 		Function
 		{
-			"name"		"21.10.04"			// this is what the player must type in to trigger this function. (16 characters)
+			"name"		"10/21/04"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Zpráva 03"		// this is a description of this function  (128 characters)
 			"runtext"	"Zpráva 03
-			Podle všeho jeden z místních Kainitů, myslím, že se jim říká Nosferatu, odhalil mou přítomnost v oblasti. Zodpovědnost k mému sledování svěřil jednomu užvaněnému smrtelnému hlupákovi. Začal jsem si s tím rádoby špehem hrát - alespoň malé rozptýlení od běžných povinností."
+			Podle všeho jeden z místních Kainitů, myslím, že se jim říká Nosferatu, odhalil mou přítomnost v oblasti. Zodpovědnost k mému sledování svěřil jednomu užvaněnému smrtelnému hlupákovi. Začal jsem si s tím rádoby špehem hrát - alespoň malé rozptýlení od běžných povinností."	// changed by wesp
 		}
 
 		Function	// changed by wesp
 		{
-			"name"		"23.10.04"			// this is what the player must type in to trigger this function. (16 characters)
+			"name"		"10/23/04"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Zpráva 04"		// this is a description of this function  (128 characters)
 			"runtext"	"Zpráva 04
-			Upoutal jsem pozornost jednoho nováčka, princova agenta, který objevil mrtvolu Virgila Crumba. Není mi známo, kdo to je, ale je mnohem schopnější než většina Kainitů, na které jsem dosud narazil. Připravím se pro případ, že se naše cesty zkříží, protože střet se zdá být nevyhnutelný. Pokud to nepřežiju, nechť je má poslední zpráva jasná: Santa Monika je zralá k podmanění. Pokud přijdeme ve větším počtu, narazíme pouze na slabý odpor."
+			Upoutal jsem pozornost jednoho nováčka, princova agenta, který objevil mrtvolu Virgila Crumba. Není mi známo, kdo to je, ale je mnohem schopnější než většina Kainitů, na které jsem dosud narazil. Připravím se pro případ, že se naše cesty zkříží, protože střet se zdá být nevyhnutelný. Pokud to nepřežiju, nechť je má poslední zpráva jasná: Santa Monika je zralá k podmanění. Pokud přijdeme ve větším počtu, narazíme pouze na slabý odpor."	// changed by wesp
 		}
 
 // wesp		Function
 //		{
-//			"name"		"23.10.04"			// this is what the player must type in to trigger this function. (16 characters)
-//			"description"	"Zpráva 04"		// this is a description of this function  (128 characters)
-//			"runtext"	"Zdá se, že jsem k sobě upoutal pozornost jednoho nováčka, princova agenta. Není mi známo, kdo to je, ale má mnohem více schopností než většina Kainitů, na které jsem dosud narazil. Pro jistotu se připravím pro případ, že se naše cesty zkříží."
+//			"name"		"10/23/04"			// this is what the player must type in to trigger this function. (16 characters)
+//			"description"	"Report 04"		// this is a description of this function  (128 characters)
+//			"runtext"	"It seems that I have drawn the attention of a newcomer, an agent of the prince. I know very little about this individual, but they seem much more resourceful than most Cainites I have observed. I will prepare myself in the event that our paths cross."
 //		}
 // wesp		Function
 //		{
-//			"name"		"24.10.04"			// this is what the player must type in to trigger this function. (16 characters)
+//			"name"		"10/24/04"			// this is what the player must type in to trigger this function. (16 characters)
 //			"description"	"Report 05"		// this is a description of this function  (128 characters)
-//			"runtext"	"Agent, o kterém již byla řeč objevil mrtvolu Virgila Crumba. Střet se zdá být nevyhnutelný. Pokud nevyváznu živ, nechť má poslední zpráva jasně uvádí, že Santa Monika je zralá k podmanění. Pokud přijdeme ve větším počtu, narazíme pouze na slabý odpor."
+//			"runtext"	"The agent of whom I spoke before has discovered the corpse of Virgil Crumb. An altercation seems imminent. If I do not survive, let my last report state that Santa Monica is ripe for the taking. You will find little resistance if we come here in force."
 //		}
 	}
 }

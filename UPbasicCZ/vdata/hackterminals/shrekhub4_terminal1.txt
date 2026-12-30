@@ -7,7 +7,7 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Kamikazi Zen: Středisko obsluhy"  
+		"line0"		"Kamikazi Zen: Středisko obsluhy"
 	}
 	
 	
@@ -15,7 +15,7 @@ TerminalDefinition
 	{
 		"name"			"Energie"	//(128 characters)
 		"password"		"gwailo"
-		"description"		"Přístup k rozvodné síti"	
+		"description"		"Přístup k rozvodné síti"
 
 		Function
 		{
@@ -32,7 +32,7 @@ TerminalDefinition
 		{
 			"name"		"systemxxx"
 			"description"	"VAROVÁNÍ!"
-			"runtext"	"VAROVÁNÍ! ENERGIE VYPNUTA"
+			"runtext"	"VAROVÁNÍ! ENERGIE VYPNUTA"	// changed by wesp
 			"dependency"	"G.Shubfour_Virus == 1"
 
 		}
@@ -41,7 +41,7 @@ TerminalDefinition
 		{
 			"name"		"nadílka"
 			"description"	"odměna"
-			"runtext" "Poblíž jsem ti nechal jednu vychytávku jako odměnu za všechnu pomoc. >m1tn1ck<"
+			"runtext"	"Poblíž jsem ti nechal jednu vychytávku jako odměnu za všechnu pomoc. >m1tn1ck<"
 			"dependency"	"G.Shubfour_Virus == 1 and G.Shubs_Act < 4 and G.PP == 1"
 
 		}
@@ -50,12 +50,12 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Stav"	//(128 characters)
-		"description"		"Momentální stav systému"	
+		"description"		"Momentální stav systému"
 
 		Function
 		{
-			"name"		"stav systému"
-			"description"	"stav1"
+			"name"		"stav systému"	// changed by wesp
+			"description"	"stav1"	// changed by wesp
 			"runtext"	"Vše v normálu"
 			"dependency"	"G.Shubfour_Virus == 0"
 
@@ -63,8 +63,8 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"stav systému"
-			"description"	"stav2"
+			"name"		"stav systému"	// changed by wesp
+			"description"	"stav2"	// changed by wesp
 			"runtext"	"Odhalen virus!! Vypínám systém!!!"
 			"dependency"	"G.Shubfour_Virus == 1"
 		}

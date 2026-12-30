@@ -13,7 +13,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"bomba"
-		"password"		"svatebremeno"
+		"password"		"soc"
 		"description"		"(de)aktivace náloží"
 		
 		Function
@@ -36,7 +36,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"tep-stopa"
-		"password"		"panleopold"
+		"password"		"soc"
 		"description"		"Změna nastavení pro tepelnou stopu"
 		
 		Function

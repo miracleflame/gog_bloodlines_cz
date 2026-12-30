@@ -4,7 +4,7 @@
 > Junk for testing
 > Total Experience Value: This is the value without extra experience points
 >
-Title01  | NONE		 | 51
+Title01  | NONE | 51
 Title02  | Description02 | 7
 Title03  | Description03 | 0
 Title04  | Description04 | 50
@@ -13,24 +13,24 @@ Title05  | Description05 | 501
 >
 > Tutorial
 > Total Experience Value: 2
->
+> 
 Tutor01  | Unikl(a) jsi útoku Sabbatu | 201
 
 >
 > Elizabeth Dane
 > Total Experience Value: 5
 >
-Dane01	 | Máš lodní deník | 101
-Dane02	 | Máš policejní zprávu | 101
-Dane03	 | Místo činu prozkoumáno | 101
-Dane04	 | Vyšetřování Elizabeth Dane dokončeno | 201
-Dane05   | Vyšetřování dokončeno bez zbytečného krveprolití | 201
+Dane01  | Máš lodní deník | 101
+Dane02  | Máš policejní zprávu | 101
+Dane03  | Místo činu prozkoumáno | 101
+Dane04  | Vyšetřování Elizabeth Dane dokončeno | 201
+Dane05  | Vyšetřování dokončeno bez zbytečného krveprolití | 201
 
 >
 > Wherefore Art Thou, Mercurio?
 > Total Experience Value: 1
 >
-Merc01   | Mercurio nalezen | 101
+Merc01  | Mercurio nalezen | 101
 
 >
 > Surf's Up
@@ -45,7 +45,7 @@ Astro05 | Nalezen Mercuriův deník | 101
 >
 > Explosive Beginnings
 > Total Experience Value: 8
->
+> Explosive06 added by wesp
 Explosive01 | Spor byl odvolán | 301
 Explosive02 | Bertram Tung nalezen | 101
 Explosive03 | Skladiště lítá v luftě | 401
@@ -101,7 +101,7 @@ Bail02 | Arthur už ví, kde Muddy je | 101
 >
 > Thinned Blood
 > Total Experience Value: 4
-> Thinned05 changed by wesp from Told E about Lily, Thin Bloods
+> Thinned04 changed by wesp from Told E about Lily, Thin Bloods
 Thinned01 | Máš Lilyny věci | 101
 Thinned02 | Máš Lilyn deník | 101
 Thinned03 | Lily je volná | 101
@@ -147,6 +147,7 @@ Killer03 | Seriový vrah je po smrti | 201
 > Total Experience Value: 5
 >
 > Updated 09-08-04 by TJP Total Experience Value: 6
+>
 Grout01 | Viděl(a) jsi ostatky Alistera Grouta | 101
 Grout02 | Princ už ví, že Grout je mrtev | 301
 Grout03 | Groutova hádanka vyřešena | 101
@@ -164,7 +165,7 @@ Museum04 | Mise v muzeu vyřešena bez zbytečného krveprolití | 201
 >
 > Find Sarcophagus
 > Total Experience Value: 6
->
+> 
 Sarc01 | Gary nalezen | 201
 Sarc02 | Víš, kde je sarkofág ukryt | 201
 Sarc03 | Sarkofág vrácen princi | 201
@@ -174,7 +175,7 @@ Sarc03 | Sarkofág vrácen princi | 201
 > Total Experience Value: 6
 >
 > Society02 | Talked to Professor | 301
->
+> Society01 changed by wesp from Killed Bach
 Society01 | Bach je po smrti | 401
 Society02 | Promluvil(a) sis s profesorem | 201
 Society03 | Profesor zachráněn | 201
@@ -220,7 +221,6 @@ Giovanni03 | Bratři Changové jsou po smrti | 301
 Shangrila01 | Doupě vůdce Sabbatu nalezeno | 301
 Shangrila02 | Andrej je mrtev | 401
 Shangrila03 | Princ byl informován o Andrejově smrti | 201
-Shangrila04 | Uzavřel(a) jsi dohodu s Andrejem | 601
 
 >
 > The Alliance
@@ -240,7 +240,7 @@ Bloodhunt01 | Přežil(a) jsi štvanici | 801
 >
 > Kill Ming Xiao
 > Total Experience Value: 10
->
+> Ming02 changed by wesp from Got the Sarcophagus key
 Ming01 | Jsi v doupěti Ming Xiao | 501
 Ming02 | Máš klíč od sarkofágu | 1001
 
@@ -265,13 +265,13 @@ Dead04 | Dal(a) jsi pásku Izákovi | 101
 Gargoyle01 | Oživlý chrlič je zničen | 301
 Gargoyle02 | Přesvědčil(a) jsi chrliče, aby spojil síly s Izákem | 301
 Gargoyle03 | Izák byl informován o regentovi a chrliči | 201
-Gargoyle04 | Informoval(a) jsi Izáka, že problém s chrličem je vyřešen  | 101
+Gargoyle04 | Informoval(a) jsi Izáka, že problém s chrličem je vyřešen | 101
 Gargoyle05 | Zjistil(a) jsi pravdu o regentovi a chrliči | 201
 
 >
 > Plague Bearer
 > Total Experience Value: 5
->
+> Plague06 added by wesp
 Plague01 | Máš stopu na Jezebel Locke | 101
 Plague02 | Máš Jezebelin klíč | 101
 Plague03 | Jezebel je mrtvá | 101
@@ -301,7 +301,7 @@ Traffik03 | Získal(a) jsi kufřík bez zbytečného krveprolití | 201
 >
 > Confession
 > Total Experience Value:
->
+> Confession01 changed by wesp from Gave Igor Venus' message
 Confession01 | Vyřídil(a) jsi Igorovi Venušin vzkaz | 101
 Confession02 | Venuše už ví, žes její problém vyřešil(a) | 201
 
@@ -359,7 +359,7 @@ Strip03 | Zabila(a) jsi lovkyni bez dalšího zbytečného krveprolití | 201
 > Total Experience Value: 6
 >
 > Writer02 | Found out Hatter's collaborator's name | 201
->
+> Writer06 added by wesp
 Writer01 | Máš Hatterův rukopis | 201
 Writer02 | Už víš, jak se jmenuje Hatterův donašeč | 101
 Writer03 | Julius je mrtev | 101
@@ -415,7 +415,7 @@ Kiki02 | Vrátil(a) ses za Wong Ho | 201
 > Total Experience Value: 5
 >
 > Gangster02 | Survived the Tong ambush | 401
->
+> Gangster03 added by wesp
 Gangster01 | Zhao nalezen | 301
 Gangster02 | Přežil(a) jsi útok Tongů | 201
 Gangster03 | Tobě i Zhaovi se podařilo přežít útok Tongů | 301
@@ -426,7 +426,7 @@ Gangster03 | Tobě i Zhaovi se podařilo přežít útok Tongů | 301
 > 
 > Johnny01 | Killed Johnny | 701
 > Johnny02 | Stealth Killed Johnny | 301
->
+> Johnny02 restored by wesp
 Johnny01 | Johnny je mrtev | 501
 Johnny02 | Johnny je mrtev (a potichu) | 201
 
@@ -468,7 +468,7 @@ Ox04 | Ox má radost, že návštěvník je po smrti | 301
 >
 > Hit Man Impasse
 > Total Experience Value: 4
->
+> Hitman01/02 changed by Wesp from Killed Lu Fang/Killed Ji Wen Ja 
 Hitman01 | Ji Wen Ja dostal Lu Fangův klíč | 401
 Hitman02 | Lu Fang dostal Ji Wen Jaův klíč | 401
 Hitman03 | Přesvědčil(a) jsi Ji Wen Ja a Lu Fanga, aby se zase spřátelili | 601
@@ -477,17 +477,17 @@ Hitman03 | Přesvědčil(a) jsi Ji Wen Ja a Lu Fanga, aby se zase spřátelili |
 > A Tangled Web
 > Total Experience Value: 8
 > Web05 added by Wesp
-Web01    | Santamonický uzel aktivován | 201
-Web02 	 | Uzel v centru aktivován | 201
-Web03 	 | Hollywoodský uzel aktivován | 201
-Web04 	 | Uzel v čínské čtvrti aktivován | 201
-Web05    | Vykradl(a) jsi sejf | 101
+Web01  | Santamonický uzel aktivován | 201
+Web02  | Uzel v centru aktivován | 201
+Web03  | Hollywoodský uzel aktivován | 201
+Web04  | Uzel v čínské čtvrti aktivován | 201
+Web05  | Vykradl(a) jsi sejf | 101
 
 >
 > Muddy Hunt
 > Total Experience Value: 2
 >
-Muddy01	 | Mike Muddy nalezen | 201
+Muddy01  | Mike Muddy nalezen | 201
 
 >
 > Pimpin for Romero
@@ -495,13 +495,13 @@ Muddy01	 | Mike Muddy nalezen | 201
 >
 > Pimp01  | Romero got some lovin' | 301
 >
-Pimp01	 | Romero si trochu užil | 201
+Pimp01  | Romero si trochu užil | 201
 
 >
 > Spiritual Release
 > Total Experience Value: 2
 >
-Spirit01    | Duchové hotelu Ocean House byli osvobozeni | 201
+Spirit01   | Duchové hotelu Ocean House byli osvobozeni | 201
 
 >
 > The Regent's Riddle
@@ -513,66 +513,79 @@ Strauss01  | Maximillian Strauss nalezen | 101
 > Underworld Blues
 > Total Experience Value: 2
 >
-BertramCD01    | Bertramovo CD nalezeno | 101
-BertramCD02    | Bertramovo CD předáno | 101
+BertramCD01  | Bertramovo CD nalezeno | 101
+BertramCD02  | Bertramovo CD předáno | 101
 
 >
 > Beckett's Name
 > Total Experience Value: 1
 >
-Beckett01    | Máš další informace o Beckettovi | 101
+Beckett01  | Máš další informace o Beckettovi | 101
 
 >
 > Beckett's Quest
 > Total Experience Value: 1
 >
-Beckett02    | Máš další informace o Beckettovi | 101
+Beckett02  | Máš další informace o Beckettovi | 101
 
 >
 > Giovanni Mansion
 > Total Experience Value: 3
 >
-Gio01    | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
-Gio02    | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
-Gio03    | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
+Gio01  | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
+Gio02  | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
+Gio03  | Pomohl(a) jsi jednomu z Giovanniů najít špínu na ostatní | 101
 
+>
 > Cover Girl
 > Total Experience Value: 2
 > added by Wesp
 Cover01 | Podařilo se ti sehnat časopis pro Imaliu | 201
 
+>
 > Ash
 > Total Experience Value: 2
 > added by wesp
 Ash01 | Zachránil(a) jsi Ashe | 201
 
+>
 > Heather
 > Total Experience Value: 1
 > added by wesp
 Heather01 | Zachránil(a) jsi děvče | 101
 
+>
 > Poster
 > Total Experience Value: 1
 > added by wesp
 Poster01 | Získal(a) jsi všechny plakáty | 101
 
+>
 > Copper
 > Total Experience Value: 1
 > added by wesp
 Copper01 | Zneužil(a) jsi kaitifa s mdlou krví | 101
 
-> Gift
-> Total Experience Value: 1
-> added by wesp
-Gift01 | Sehnal(a) jsi pro Mitnicka průkazku do knihovny | 101
-
+>
 > Trip
 > Total Experience Value: 1
 > added by wesp
 Trip01 | Sehnal(a) jsi pro Tripa krabici s léky | 101
 
+>
 > Library
 > Total Experience Value: 3
 > added by wesp
 Library01 | Přerušil(a) jsi Sabbatský rituál | 201
 Library02 | Mise v knihovně se obešla bez obětí | 101
+
+>
+> Hunter
+> Total Experience Value: 25
+> 
+Hunter01  | Cleaned the Chinatown temple | 501
+Hunter02  | Cleaned Hallowbrook Hotel | 501
+Hunter03  | Cleaned the Italian mansion | 501
+Hunter04  | Cleaned Santa Monica streets | 501
+Hunter05  | Defended the monestary | 501
+

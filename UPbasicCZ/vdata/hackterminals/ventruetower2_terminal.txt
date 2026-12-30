@@ -1,17 +1,17 @@
 TerminalDefinition
 {
-	"screen saver"		"Sledujeme ve dne v noci"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
-	"email_username"	"ventrue"		// printed at the top of the email window, not used for log in. 
-	"email_password"	"ghulove"		// printed at the top of the email window, not used for log in. 
+	"screen saver"		"Sledujeme ve dne v noci"	// Bounces around on the screen when the terminal is not being used, changed by wesp. 
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp.
+	"email_username"	"ventrue"		// printed at the top of the email window, not used for log in), changed by wesp. 
+	"email_password"	"ghouls"		// printed at the top of the email window, not used for log in. 
 
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		" Mrakodrapové systemy Monte Blanc"
-		"line1"		"  Kanceláře"
-		"line2"		"Glenn Cass, Tower Security Administrator"
+		"line0"		" Mrakodrapové systemy Monte Blanc"	// changed by wesp
+		"line1"		"  Kanceláře"	// changed by wesp
+		"line2"		"Glenn Cass, Tower Security Administrator"	// changed by wesp
 
 	}
 
@@ -25,7 +25,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"svetla"	// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"budizsvetlo"	// password required to run commands in this menu (16 characters)
+		"password"		"hitthelights"	// password required to run commands in this menu (16 characters)
 		"description"		"Osvětlení místností"	// This is printed each time the user enters this menu (128 characters)
 		"difficulty"		"8"
 

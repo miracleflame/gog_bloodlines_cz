@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Santamonická poliklinika"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 
 	"email_password"	"panacea"		// the user must type this to access email from this terminal
@@ -10,8 +10,7 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Dr. Malcolm St.Martin"  
-
+		"line0"		"Dr. Malcolm St. Martin"
 	}
 	
 	SubDir
@@ -25,6 +24,7 @@ TerminalDefinition
 			"name"		"H. Poe"
 			"description"	"Diagnóza"	
 			"runtext"	"Natržené orgány a tržné rány. Vnitřní krvácení.  Kritický stav."
+			"dependency"	"G.Story_State < 10"
 
 		}
 
@@ -41,7 +41,6 @@ TerminalDefinition
 			"name"		"D. Marsh"
 			"description"	"Diagnóza"	
 			"runtext"	"Opakované záchvaty sexlexie."
-
 		}
 
 		Function
@@ -49,13 +48,12 @@ TerminalDefinition
 			"name"		"M. Barber"
 			"description"	"Diagnóza"	
 			"runtext"	"Chronická marboperitida.  Neléčitelná."
-
 		}
 	}
 
 	Email
 	{
-		"subject"	"Dneska?"				
+		"subject"	"Dneska?"
 		"sender"	"PBenice@SMMCmail.vtm"
 		"body"		"Malcolme, máš dneska volno?  Mohl by ses po směně zastavit u mě.  Přece ještě navštěvuješ pacienty i doma, ne, doktore?  Měla bych tu něco, na co by ses měl podívat.  -- Paige"
 		"runscript"	"G.Malcolm_Affair = G.Malcolm_Affair +1"
@@ -63,7 +61,7 @@ TerminalDefinition
 
 	Email
 	{
-		"subject"	"Re: Asi něco tuší"				
+		"subject"	"Re: Asi něco tuší"
 		"sender"	"PBenice@SMMCmail.vtm"
 		"body"		"Vážně musím žádat 2x?  Nemusíme nic dělat, když nebudeš chtít.  Ale vážně potřebuju pomoct s přípravou na test z anatomie. Prosím.  -- Paige"
 		"runscript"	"G.Malcolm_Affair = G.Malcolm_Affair +1"
@@ -71,7 +69,7 @@ TerminalDefinition
 
 	Email
 	{
-		"subject"	"Re: Asi něco tuší"				
+		"subject"	"Re: Asi něco tuší"
 		"sender"	"PBenice@SMMCmail.vtm"
 		"body"		"Tak se uvidíme kolem páté.  Mám radost, že ses konečně rozmyslel.  Kdybys chtěl, abych prokázala trochu vděku, stačí říct.  -- Paige"
 		"runscript"	"G.Malcolm_Affair = G.Malcolm_Affair +1"
@@ -79,7 +77,7 @@ TerminalDefinition
 
 	Email
 	{
-		"subject"	"Až pojedeš domů"				
+		"subject"	"Až pojedeš domů"
 		"sender"	"Trina@SOL.vtm"
 		"body"		"Malcolme, mohl by sis příští týden udělat den volna?  Moje matka ve čtvrtek přijede. Koupila jsem novou matraci a taky závěsy do pokoje pro hosty.  A mohl bys na cestě domů nakoupit pár koblih a džus na snídani?"
 		"runscript"	"G.Malcolm_Wife = 1"

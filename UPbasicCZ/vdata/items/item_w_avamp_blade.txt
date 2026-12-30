@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"		"Bojový nůž"
-	"description"		"Některé nože jsou na krájení jídla. Jiné nože jsou na krájení lidí. Tento patří do té druhé skupiny."
+	"printname"		"Bojový nůž"	// changed by wesp
+	"description"		"Některé nože jsou na krájení jídla. Jiné nože jsou na krájení lidí. Tento patří do té druhé skupiny."	// changed by wesp
 //	"viewmodel"		"models/weapons/knife/view/v_knife.mdl"
 //"viewmodel"	""
 "viewmodel"	"models/weapons/w_null.mdl"
@@ -24,6 +24,9 @@ WeaponData
 
 	"item_worth"		"50"
 	"player_sell"		"10"
+
+	"is_stackable" "1"	 // added by wesp
+	"stack_limit" "10"	 // added by wesp
 
 	// Sounds...
 	SoundData

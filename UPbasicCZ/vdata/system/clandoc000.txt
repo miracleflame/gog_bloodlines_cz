@@ -20,7 +20,7 @@ ClanDataTables
 		{
 			"Clan"			"None"
 			"M_Body"		"models/character/npc/unique/society_of_leopold/average_vampire_hunter/average_vampire_hunter.mdl"	// changed by wesp
-			"Gender"		"Muž, Žena"
+			"Gender"		"Male, Female"
 			"Kindred"		"0"
 			"Supernatural"	"0"
 			"Boss"		"0"
@@ -150,7 +150,7 @@ ClanDataTables
 		{
 			"Clan"			"None"
 ///			"Body"			"Human"
-			"M_Body"		"models/character/npc/average_vampire_hunter/average_vampire_hunter.mdl"
+			"M_Body"		"models/character/npc/unique/society_of_leopold/average_vampire_hunter/average_vampire_hunter.mdl"	// changed by wesp
 			"Gender"		"Male, Female"
 //			"History"		"None, Raised by Snake Handlers, Charmed Life, Ex-Cop"
 //			"ClanEffect"		""
@@ -242,7 +242,7 @@ ClanDataTables
 			"Name"				"Brujah"
 			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Výhody: +1 bod do činnosti Beze zbraně."
+Výhody: +1 bod do činnosti Beze zbraně."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
@@ -835,7 +835,7 @@ Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšo
 		{
 			"TemplateName"			"Player_Tremere"
 			"Name"				"Tremere"
-			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
 Výhody: Divotvorství."
 			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."
@@ -1374,10 +1374,10 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"TemplateName"			"mp-brujah"	// changed by wesp
 			"Name"				"Brujah"
-			"Description"			"Brujah are passionate idealists and rebels, more likely to fight for their rights than write protest songs. In life, most Brujah sought social change, and in undeath, most clan members commonly seek the creation of a vampiric Utopia. As militant radicals, they are renowned for their combat skills, but are also more likely to frenzy due to their hot-bloodedness, so to speak. They receive a +1 to their Unarmed feat but are penalized with a -2 to all frenzy checks, due to their zealous natures."
+			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: Gains +1 to Unarmed."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -2 on all frenzy checks."
+Výhody: +1 bod do činnosti Beze zbraně."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -1492,10 +1492,10 @@ Advantage: Gains +1 to Unarmed."	// changed by wesp
 		{
 			"TemplateName"			"mp-gangrel"	// changed by wesp
 			"Name"				"Gangrel"
-			"Description"			"Gangrel are wild loners that are the most in tune with the Beast Within, allowing them to shapeshift into more beastly forms. Nomadic in nature, Gangrel care little about vampire politics and prefer to dwell and hunt in the outskirts of society. Because of their animalistic nature, they receive a +5 to Strength, Stamina, and Wits during frenzy. However, because of their inherent feral nature, Gangrel receive a -1 on all frenzy checks."
+			"Description"			"Gangrelové jsou divocí samotáři, kteří mají nejbližší vztah k bestii ve svém nitru a díky tomu dokáží měnit svou podobu ve zvířecí.  Jsou od přírody toulaví a vampírská politika je zajímá jen málo. Raději přebývají a loví na periferii společnosti. Díky své animalistické povaze dostávají pět bodů k Síle, Důvtipu a Vytrvalosti, pokud prodělávají záchvat běsu. Na druhou stranu mají postih jednoho bodu při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: +5 to Strength, Wits, and Stamina during frenzy."
-			"ShortPenaltyDescription"	"Penalty: -1 on all frenzy checks."
+Výhody: +5 bodů do Síly, Důvtipu a Vytrvalosti během záchvatu běsu."
+			"ShortPenaltyDescription"	"Nevýhody: -1 bod při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -1612,10 +1612,10 @@ Advantage: +5 to Strength, Wits, and Stamina during frenzy."
 		{
 			"TemplateName"			"mp-malkavian"	// changed by wesp
 			"Name"				"Malkavian"
-			"Description"			"Malkavians are known as Lunatics because of their ability to hear voices of \"insight\" and subject others to their insanity through their Discipline, Dementation. The world appears much different to the Malkavian than it does to the \"sane\" clans, though the extent of a Malkavian's madness depends on the individual. A blessing and a curse, a Malkavian's insanity will help or hinder them, depending on how much they struggle against their nature. Malkavians start with a +2 bonus to Inspection."
+			"Description"			"Malkaviané jsou známí jako ztřeštění pomatenci kvůli svým schopnostem slyšet vnitřní hlasy a vystavovat ostatní svému šílenství skrze disciplínu Dementaci.  Svět Malkavianů a ostatních klanů se zásadně liší, i když úroveň šílenství je pro každého Malkaviana jiná. Může pro ně být kletbou nebo požehnáním, může jim pomáhat nebo jim škodit; to záleží na tom, jak moc se snaží potláčet svou přirozenost. Malkaviané dostávají počáteční bonus dvou bodů do Pátrání."
 			"ShortDescription"		"
-Advantage: Insight, +2 to Inspection."
-			"ShortPenaltyDescription"	"Penalty: Madness."
+Výhody: +2 body do Pátrání."
+			"ShortPenaltyDescription"	"Nevýhody: Šílenství."
 		}
 
 		General
@@ -1731,9 +1731,9 @@ Advantage: Insight, +2 to Inspection."
 		{
 			"TemplateName"			"mp-nosferatu"	// changed by wesp
 			"Name"				"Nosferatu"
-			"Description"			"Hideous, skulking, and powerful. Even in a world of monsters the Nosferatu stand out. The Embrace twists and deforms their physical features, forcing them to seek sanctuary underground. Nosferatu are masters of the shadows. Due to their curse, Nosferatu have a Seduction of 0 and can never raise it higher, and they hide their existence from common humans. Having shared the darkness with vermin for so long, vampires of Clan Nosferatu are able to draw extra nourishment from rats."
+			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
-Advantage: Rats do not flee from Nosferatu, and Nosferatu gain extra blood when feeding on rats."
+Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
 		}
 
@@ -2048,10 +2048,10 @@ Advantage: Rats do not flee from Nosferatu, and Nosferatu gain extra blood when 
 		{
 			"TemplateName"			"unused3"	// changed by wesp
 			"Name"				"Brujah"
-			"Description"			"Brujah are passionate idealists and rebels, more likely to fight for their rights than write protest songs. In life, most Brujah sought social change, and in undeath, most clan members commonly seek the creation of a vampiric Utopia. As militant radicals, they are renowned for their combat skills, but are also more likely to frenzy due to their hot-bloodedness, so to speak. They receive a +1 to their Unarmed feat but are penalized with a -2 to all frenzy checks, due to their zealous natures."
+			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: Gains +1 to Unarmed."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -2 on all frenzy checks."
+Výhody: +1 bod do činnosti Beze zbraně."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -2166,10 +2166,10 @@ Advantage: Gains +1 to Unarmed."	// changed by wesp
 		{
 			"TemplateName"			"unused4"	// changed by wesp
 			"Name"				"Gangrel"
-			"Description"			"Gangrel are wild loners that are the most in tune with the Beast Within, allowing them to shapeshift into more beastly forms. Nomadic in nature, Gangrel care little about vampire politics and prefer to dwell and hunt in the outskirts of society. Because of their animalistic nature, they receive a +5 to Strength, Stamina, and Wits during frenzy. However, because of their inherent feral nature, Gangrel receive a -1 on all frenzy checks."
+			"Description"			"Gangrelové jsou divocí samotáři, kteří mají nejbližší vztah k bestii ve svém nitru a díky tomu dokáží měnit svou podobu ve zvířecí.  Jsou od přírody toulaví a vampírská politika je zajímá jen málo. Raději přebývají a loví na periferii společnosti. Díky své animalistické povaze dostávají pět bodů k Síle, Důvtipu a Vytrvalosti, pokud prodělávají záchvat běsu. Na druhou stranu mají postih jednoho bodu při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: +5 to Strength, Wits, and Stamina during frenzy."
-			"ShortPenaltyDescription"	"Penalty: -1 on all frenzy checks."
+Výhody: +5 bodů do Síly, Důvtipu a Vytrvalosti během záchvatu běsu."
+			"ShortPenaltyDescription"	"Nevýhody: -1 bod při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -2286,10 +2286,10 @@ Advantage: +5 to Strength, Wits, and Stamina during frenzy."
 		{
 			"TemplateName"			"unused5"	// changed by wesp
 			"Name"				"Malkavian"
-			"Description"			"Malkavians are known as Lunatics because of their ability to hear voices of \"insight\" and subject others to their insanity through their Discipline, Dementation. The world appears much different to the Malkavian than it does to the \"sane\" clans, though the extent of a Malkavian's madness depends on the individual. A blessing and a curse, a Malkavian's insanity will help or hinder them, depending on how much they struggle against their nature. Malkavians start with a +2 bonus to Inspection."
+			"Description"			"Malkaviané jsou známí jako ztřeštění pomatenci kvůli svým schopnostem slyšet vnitřní hlasy a vystavovat ostatní svému šílenství skrze disciplínu Dementaci.  Svět Malkavianů a ostatních klanů se zásadně liší, i když úroveň šílenství je pro každého Malkaviana jiná. Může pro ně být kletbou nebo požehnáním, může jim pomáhat nebo jim škodit; to záleží na tom, jak moc se snaží potláčet svou přirozenost. Malkaviané dostávají počáteční bonus dvou bodů do Pátrání."
 			"ShortDescription"		"
-Advantage: Insight, +2 to Inspection."
-			"ShortPenaltyDescription"	"Penalty: Madness."
+Výhody: +2 body do Pátrání."
+			"ShortPenaltyDescription"	"Nevýhody: Šílenství."
 		}
 
 		General
@@ -2405,9 +2405,9 @@ Advantage: Insight, +2 to Inspection."
 		{
 			"TemplateName"			"unused6"	// changed by wesp
 			"Name"				"Nosferatu"
-			"Description"			"Hideous, skulking, and powerful. Even in a world of monsters the Nosferatu stand out. The Embrace twists and deforms their physical features, forcing them to seek sanctuary underground. Nosferatu are masters of the shadows. Due to their curse, Nosferatu have a Seduction of 0 and can never raise it higher, and they hide their existence from common humans. Having shared the darkness with vermin for so long, vampires of Clan Nosferatu are able to draw extra nourishment from rats."
+			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
-Advantage: Rats do not flee from Nosferatu, and Nosferatu gain extra blood when feeding on rats."
+Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
 		}
 
@@ -2524,8 +2524,8 @@ Advantage: Rats do not flee from Nosferatu, and Nosferatu gain extra blood when 
 			"Name"				"Toreador"
 			"Description"			"Toreador picture themselves as artistes and visionaries, and they value the high society mentality that the Camarilla reinforces. Of all clans, the Toreador are the most connected to the mortal world through arts and entertainment. Toreador are beautiful creatures, svelte and seductive, and move almost effortlessly through the society of the living. The Toreador's empathy is both a gift and a burden. All Humanity shifts are doubled, but Toreador start with an Appearance bonus of one."	// changed by wesp
 			"ShortDescription"		"
-Advantage: All Humanity gains are doubled. Cheaper experience cost to raise Humanity."
-			"ShortPenaltyDescription"	"Penalty: All Humanity losses are doubled."
+Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšování lidskosti pomoci bodů zkušenosti."
+			"ShortPenaltyDescription"	"Nevýhody: Každá ztráta lidskosti se násobí dvěma."
 		}
 
 		General
@@ -2641,10 +2641,10 @@ Advantage: All Humanity gains are doubled. Cheaper experience cost to raise Huma
 		{
 			"TemplateName"			"mp-tremere"	// changed by wesp
 			"Name"				"Tremere"
-			"Description"			"Blood sorcerers born from mystic rituals and diablerie, the Tremere are the least trusted of the Camarilla clans. The ritual the Tremere used to transform from living mages into undying monsters stripped them of their magic arts. To compensate, the vampires of Clan Tremere developed Thaumaturgy, the powerful Discipline of blood magic. The clan guards its secrets jealously and are the only Kindred to wield this powerful Discipline. The pursuit of arcane knowledge comes before all else, and the reliance upon it has weakened the bloodline. Tremere can raise no Physical Attribute above four points."	// changed by wesp
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
-Advantage: Thaumaturgy."
-			"ShortPenaltyDescription"	"Penalty: Can raise no Physical Attribute above 4."
+Výhody: Divotvorství."
+			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."
 		}
 
 		General
@@ -2762,8 +2762,8 @@ Advantage: Thaumaturgy."
 			"Name"				"Ventrue"
 			"Description"			"Truly the upper echelons of society, the Ventrue are seen as the honorable and virtuous leaders of the Camarilla. They wholeheartedly support the Masquerade, influencing the mortal and undead worlds to help them maintain the Masquerade as well as garner support for themselves. Clan Ventrue is an exclusive and powerful gathering of immortals, and even the lowliest initiate of Clan Ventrue can expect special treatment in Kindred society. This regal bloodline starts with a Charisma bonus of one, however, gains no nourishment from the lowborn and thin-blooded. Ventrue gain no blood from feeding on animals. Feeding on lowlife humans - prostitutes and the homeless - can cause the Ventrue to vomit."	// changed by wesp
 			"ShortDescription"		"
-Advantage: Easier acceptance into Camarilla society. Can use Dominate in dialog."
-			"ShortPenaltyDescription"	"Penalty: Gain no blood from feeding on animals. Feeding on lowlife may cause vomiting."
+Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozhovoru."
+			"ShortPenaltyDescription"	"Nevýhody: Žádný užitek z pití krve zvířat. Krev podřadných smrtelníků může vyvolat zvracení."
 		}
 
 		General

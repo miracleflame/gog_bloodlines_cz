@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	"riot_gear"
 
 	"printname"		"Neprůstřelná vesta"
-	"description"	"Tato ochranná vesta se nosí pod oblečením a zase o trochu zvyšuje šanci, že se dožiješ příští noci. Odolnost zvyšuje o 4, Obratnost snižuje o 2."
+	"description"	"Tato ochranná vesta se nosí pod oblečením a zase o trochu zvyšuje šanci, že se dožiješ příští noci. Odolnost zvyšuje o 4, Obratnost snižuje o 2."	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"
@@ -37,11 +37,11 @@ WeaponData
 			"640"
 			{
 //				"file"	"hud/Inventory_Images/Armors/Vest_Overlay"
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A4"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A4"
 				"x"		"0"
 				"y"		"0"
-				"width"	"100"
-				"height"	"64"
+				"width"	"120"		// changed by wesp for hunters
+				"height"	"130"		// changed by wesp for hunters
 			}
 		}
 		"weapon_s"
@@ -49,11 +49,11 @@ WeaponData
 			"640"
 			{
 //				"file"	"hud/Inventory_Images/Armors/Vest_Overlay"
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A4"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A4"
 				"x"		"0"
 				"y"		"0"
-				"width"	"100"
-				"height"	"64"
+				"width"	"120"		// changed by wesp for hunters
+				"height"	"130"		// changed by wesp for hunters
 			}
 		}
 	}

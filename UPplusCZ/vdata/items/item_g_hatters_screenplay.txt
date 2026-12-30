@@ -10,7 +10,7 @@ WeaponData
 	"anim_prefix"	" "
 
 	"printname"	"Scénář"
-	"description"	"Scénář Davida Hattera.  Předběžně je nazván 'Lidstvo versus vládci vampírů'."
+	"description"	"Scénář Davida Hattera.  Předběžně je nazván 'Lidstvo versus vládci vampírů'."	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"

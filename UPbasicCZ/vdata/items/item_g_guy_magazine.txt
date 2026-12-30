@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	" "
 
 	"printname"	"Časopis Guy, jarní vydání"
-	"description"	"Kopie jarního vydání časopisu Guy. Na obálce je překrásná, spoře oděná, dívka. Nadpis zní: IMALIA. Nebezpečná, vytrvalá a nahá!'"
+	"description"	"Kopie jarního vydání časopisu Guy. Na obálce je překrásná, spoře oděná, dívka. Nadpis zní: IMALIA. Nebezpečná, vytrvalá a nahá!'"	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"

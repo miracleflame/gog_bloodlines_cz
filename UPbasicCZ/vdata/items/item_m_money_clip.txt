@@ -10,7 +10,7 @@ WeaponData
 	"anim_prefix"	" "
 
 	"printname"	"Spona s penězi"
-	"description"	"Někdo tu nechal sponu s bankovkami..."
+	"description"	"Někdo tu nechal sponu s bankovkami..."	//This was changed because we now display the actual amount.  "A money clip with an indeterminate amount of cash."
 
 	"bucket"		"1"
 	"bucket_position"	"2"

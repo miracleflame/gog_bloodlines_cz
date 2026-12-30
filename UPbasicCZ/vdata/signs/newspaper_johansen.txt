@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"  PROKLETÁ RAKEV?"
+		"Text"				"  PROKLETÁ RAKEV?"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				" PROF. JOHANSEN: 'NESMYSL! ŽÁDNÁ KLEDBA NEEXISTUJE!'"
+		"Text"				" PROF. JOHANSEN: 'NESMYSL! ŽÁDNÁ KLEDBA NEEXISTUJE!'"		// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

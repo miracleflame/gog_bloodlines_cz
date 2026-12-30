@@ -783,7 +783,7 @@ ClanDataTables
 		{
 			"TemplateName"			"ManBat"
 			"ParentTemplateName"	""	// changed by wesp
-			"Name"				"Netopýří obr"
+			"Name"				"Netopýří obr"	// changed by wesp
 			"Description"			""
 		}
 

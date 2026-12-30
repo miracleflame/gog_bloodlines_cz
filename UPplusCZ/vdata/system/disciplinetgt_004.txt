@@ -361,12 +361,12 @@ DisciplineTgt
 
 		"Dmg_Health"		"35%"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -450,12 +450,12 @@ DisciplineTgt
 
 		"Dmg_Health"		"19-35%"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -485,12 +485,12 @@ DisciplineTgt
 //		"AI_Schedule"		"SCHED_TROIKA_D_BLOODSHOT_KNOCKBACK"
 		"Duration"			"2"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -539,12 +539,12 @@ DisciplineTgt
 //		"AI_Schedule"		"SCHED_TROIKA_D_BLOODSHOT_KNOCKBACK"
 		"Duration"			"2"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -585,12 +585,12 @@ DisciplineTgt
 //		"AI_Schedule"		"SCHED_TROIKA_D_BLOODSHOT_KNOCKBACK"
 		"Duration"			"2"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -651,12 +651,12 @@ DisciplineTgt
 
 		"Dmg_Health"		"2-3%"
 
-		Trigger_Casting
-		{
-			"DisciplineFX"	"Use_Spell"
-			"Source"		"Target"
-			"Affects"		"Self"
-		}
+		//Trigger_Casting
+		//{
+		//	"DisciplineFX"	"Use_Spell"
+		//	"Source"		"Target"
+		//	"Affects"		"Self"
+		//}
 
 		Effect_Tgt_Hit
 		{
@@ -693,7 +693,7 @@ DisciplineTgt
 	"Discipline"	"Thaumaturgy"
 	"Level"		"2"
 
-	"TgtHightlightParticle"	"D_Target_Aura_Emitter"
+// wesp	"TgtHightlightParticle"	"D_Target_Aura_Emitter"
 
 	"ViewModel"		"models/weapons/thaumaturgy/view/v_thaumaturgy.mdl"
 	"BloodCost"		"2"
@@ -713,7 +713,7 @@ DisciplineTgt
 		{
 			"Critter"		"1"
 			"No_Self"		"1"
-//			"No_Friends"	"1"	// ???
+			"No_Friends"	"1"	// restored by wesp ???
 		}
 
 
@@ -772,7 +772,59 @@ DisciplineTgt
 
 			Mapping
 			{
-				"HitTable"	"Hit_Invulnerable"
+				"HitTable"	"Hit_Supernatural_NoEffect"
+			}
+		}
+
+		Affects_Table	// added by wesp
+		{
+			Affects_Filters
+			{
+				"CharTemplate"	"Zombie"
+			}
+
+			Default_Mapping
+			{
+				"HitTable"	"Hit_Supernatural_NoEffect"
+			}
+		}
+
+           Affects_Table	// added by wesp
+		{
+			Affects_Filters
+			{
+				"CharTemplate"		"Killer"
+			}
+
+			Default_Mapping
+			{
+				"HitTable"	"Hit_Supernatural_NoEffect"
+			}
+		}
+
+           Affects_Table	// added by wesp
+		{
+			Affects_Filters
+			{
+				"CharTemplate"		"ChangBros"
+			}
+
+			Default_Mapping
+			{
+				"HitTable"	"Hit_Supernatural_NoEffect"
+			}
+		}
+
+           Affects_Table	// added by wesp
+		{
+			Affects_Filters
+			{
+				"CharTemplate"		"ChangBrosClaw"
+			}
+
+			Default_Mapping
+			{
+				"HitTable"	"Hit_Supernatural_NoEffect"
 			}
 		}
 
@@ -1115,7 +1167,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -1149,7 +1201,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -1194,6 +1246,13 @@ DisciplineTgt
 	Hit_Supernatural_NoEffect
 	{
 		"Duration"			"3"	// In order to play particles/etc.
+
+		Trigger_Casting
+		{
+			"DisciplineFX"	"Use_Spell"
+			"Source"		"Target"
+			"Affects"		"Self"
+		}
 
 		Effect_Tgt_Hit
 		{
@@ -1869,7 +1928,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -1956,7 +2015,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2031,12 +2090,17 @@ DisciplineTgt
 	{
 // wesp		"AI_Schedule"		"SCHED_TROIKA_DO_THEFTOFVITAE_ACTIVITY"
 		"Duration"			"3"
-// wesp		"Gesture_Anim"		"ACT_THEFTPAIN_PRE_INTO"
-// wesp		"Gesture_Duration"		"1.0"
+		"Gesture_Anim"		"ACT_BLOOD_MALADY_LOOP"	// changed by wesp
+		"Gesture_Duration"		"1.0"
+
+		TraitEffect
+		{
+			"Effect"		"Discipline (Thaumaturgy-Blood Malady)"	// added by wesp
+		}
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2076,7 +2140,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2138,7 +2202,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2324,7 +2388,7 @@ DisciplineTgt
 
 			Mapping
 			{
-				"HitTable"	"Hit_Invulnerable"
+				"HitTable"	"Hit_Supernatural_NoEffect"
 			}
 		}
 
@@ -2579,7 +2643,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2631,7 +2695,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2727,7 +2791,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2781,11 +2845,12 @@ DisciplineTgt
 
 	Hit_Supernatural_NoEffect
 	{
+           "AI_Schedule"		"SCHED_TROIKA_DO_BLOODBOIL_ACTIVITY"	// added by wesp
 		"Duration"			"3"	// In order to play particles/etc.
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -2886,7 +2951,7 @@ DisciplineTgt
 
 		Trigger_Casting
 		{
-			"DisciplineFX"	"Use_Spell_Alt"
+			"DisciplineFX"	"Use_Spell"
 			"Source"		"Target"
 			"Affects"		"Self"
 		}
@@ -3210,10 +3275,10 @@ DisciplineTgt
 		"Duration"		"2.7"
 		"Gesture_Anim"		"ACT_CAST_LAYER_HOLY_LIGHT"
 		"Gesture_Duration"	"2.0"
-		//TraitEffect
-		//{
-		//	"Effect"	"Discipline (Default - use Spell)"
-		//}
+		TraitEffect
+		{
+			"Effect"	"Discipline (Default - use Spell)"
+		}
 	}
 	Brujah
 	{
@@ -3810,18 +3875,6 @@ DisciplineTgt
 
 	Effect_Src_Hit
 	{
-		Particle_ThirdPerson	// added by EntenSchreck
-		{
-			"Entity"		"disc_particle"
-			"RateMin"		"1.0"
-			"OpacityMin"	"1.0"
-			"SizeMin"		"1.0"
-			"ParticleName"	"d_thaum_bld_cauldron_explode_tgt_emitter"
-			"AttachType"	"BoneSinglePoint"
-			"AttachName"	"Bip01 Spine"
-
-			"Detach"		"1"
-		}
 		Particle_ThirdPerson	// added by EntenSchreck
 		{
 			"Entity"		"disc_particle"

@@ -10,7 +10,7 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Klíč od hotelového pokoje na patře"
+	"printname"	"Klíč od hotelového pokoje na patře"		// changed by wesp
 	"description"	"Klíč od pokoje."
 
 	"bucket"		"1"

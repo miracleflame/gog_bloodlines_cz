@@ -1,20 +1,20 @@
 TerminalDefinition
 {
 	"screen saver"		"Santamonická poliklinika"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"  Konzole santamonické kliniky"  
-		"line1"		"     Zdraví a bezpečnost"
+		"line0"		"  Konzole santamonické kliniky"	// changed by wesp
+		"line1"		"     Zdraví a bezpečnost"	// changed by wesp
 		"line2"		"Centrální středisko služeb"
 	}
 
 	SubDir
 	{
 		"name"			"SL dvere"
-		"password"		"davka"
+		"password"		"dosage"
 		"description"		"Dveře od sledovaných látek"
 		
 		Function
@@ -37,9 +37,9 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"SL skrin"
-		"password"		"paige"
+		"password"		"paige"	// changed by wesp
 		"description"		"Skříň sledovaných látek"
-		"dependency"		"G.Werewolf_Quest ==  0"
+		"dependency"		"G.Werewolf_Quest == 0"
 
 		Function
 		{
@@ -63,7 +63,7 @@ TerminalDefinition
 		"name"			"SL sejf"
 		"password"		"paige"
 		"description"		"Skříň sledovaných látek"
-		"dependency"		"G.Werewolf_Quest ==  1"
+		"dependency"		"G.Werewolf_Quest == 1"
 
 		Function
 		{

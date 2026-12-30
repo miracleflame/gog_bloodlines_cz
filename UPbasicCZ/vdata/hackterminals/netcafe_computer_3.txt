@@ -1,11 +1,11 @@
 TerminalDefinition
 {
 	"screen saver"		"Internetová kavárna Epicentrum"// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt and subdirector names(2 characters)
+	"brackets"		""			// these surround the command prompt and subdirector names(2 characters), changed by wesp
 
 	"email_password"	"Subarashi"		// the user must type this to access email from this terminal
 	"email_username"	"UcutieU"		// printed at the top of the email window, not used for log in. 
-        "difficulty"		"2"
+	"difficulty"		"2"
 
 	LogonScreen	// displayed when the user first logs on
 	{

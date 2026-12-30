@@ -13,7 +13,7 @@ SignData
 	TextBlock
 	{
 		"Text"		"Boj není jediná cesta, jak řešit nepříjemné situace.
-Některé disciplíny a schopnosti lze využívat i při rozhovorech. Pokud se taková možnost vyskytne, uvidíš takové volby napsané jinou barvou a jiným písmem, jak je naznačeno dole."
+Některé disciplíny a schopnosti lze využívat i při rozhovorech. Pokud se taková možnost vyskytne, uvidíš takové volby napsané jinou barvou a jiným písmem, jak je naznačeno dole."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"844"	//332, ws-fix
 		"YPos"		"181"	//53, ws-fix

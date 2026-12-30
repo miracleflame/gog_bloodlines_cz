@@ -187,7 +187,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Beze zbraně"
+			"Name"		"Beze zbraně"	// changed by wesp
 			"InternalName"	"Close_Combat_Brawl"
 			"HelpText"		"Určuje schopnost postavy bránit se a útočit jen holýma rukama a také vysát krev protivníkovi přímo v boji. Boj beze zbraně se odvíjí od atributu Síla a dovednosti Zápas."
 
@@ -202,7 +202,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Na blízko"
+			"Name"		"Na blízko"	// changed by wesp
 			"InternalName"	"Close_Combat_Melee"
 			"HelpText"		"Určuje schopnost postavy bránit se a útočit kontaktními zbraněmi, jako jsou nože nebo železné tyče. Boj na blízko se odvíjí od atributu Síla a dovednosti Kontaktní zbraně."
 
@@ -217,7 +217,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Na dálku"
+			"Name"		"Na dálku"	// changed by wesp
 			"InternalName"	"Ranged_Combat"
 			"HelpText"		"Určuje schopnost postavy přesně a účinně používat střelné zbraně všeho druhu. Boj na dálku se odvíjí od atributu Vnímavost a dovednosti Střelné zbraně."
 
@@ -230,9 +230,9 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Obrana"
+			"Name"		"Combat Defense"	// changed by wesp
 			"InternalName"	"Defensive_Maneuvers"
-			"HelpText"		"Určuje schopnost postavy vyhnout se v boji zranění jakéhokoliv druhu. Obrana se odvíjí od atributu Důvtip a dovednosti Uhýbání."
+			"HelpText"		"Určuje schopnost postavy vyhnout se v boji zranění jakéhokoliv druhu. Obrana se odvíjí od atributu Důvtip a dovednosti Uhýbání."	// changed by wesp
 
 			"MaxValue"		"20"
 			"Base0"		"Dodge"
@@ -244,7 +244,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Bashing"
+			"Name"		"Údery"
 			"InternalName"	"Soak_vs_Bashing"
 			"HelpText"		"How much bashing damage a mortal character can absorb."
 
@@ -259,7 +259,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Lethal"
+			"Name"		"Smrtící"
 			"InternalName"	"Soak_vs_Lethal"
 			"HelpText"		"How much lethal damage a mortal character can absorb."
 
@@ -287,7 +287,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Aggravated"
+			"Name"		"Spalující"
 			"InternalName"	"Soak_vs_Aggravated"
 			"HelpText"		"How much aggravated damage a mortal character can absorb."
 
@@ -303,7 +303,7 @@ FeatData
 		{
 			"Name"		"Údery"	//"Soak vs. Bashing (Kindred)"
 			"InternalName"	"Soak_vs_Bashing_Kindred"
-			"HelpText"	"Určuje schopnost postavy snést a ustát zranění z kulek a po úderech tupými zbraněmi. Tato schopnost se odvíjí od atributu Vytrvalost a přispívá k ní i oblečení, případně neprůstřelné vesty."
+			"HelpText"	"Určuje schopnost postavy snést a ustát zranění z kulek a po úderech tupými zbraněmi. Tato schopnost se odvíjí od atributu Vytrvalost a přispívá k ní i oblečení, případně neprůstřelné vesty."	// changed by wesp
 
 			"MaxValue"		"20"
 			"Base0"		"Armor_Rating"
@@ -318,7 +318,7 @@ FeatData
 		{
 			"Name"		"Smrtící"	//"Soak vs. Lethal (Kindred)"
 			"InternalName"	"Soak_vs_Lethal_Kindred"
-			"HelpText"	"Určuje schopnost postavy snášet zranění od sečných zbraní. I když vampír může útok sečnou zbraní vykrýt (činnost Obrana), je téměř bezmocný, pokud se mu to nepodaří. K této schopnosti přispívá jen oblečení a neprůstřelné vesty."
+			"HelpText"	"Určuje schopnost postavy snášet zranění od sečných zbraní. I když vampír může útok sečnou zbraní vykrýt (činnost Obrana), je téměř bezmocný, pokud se mu to nepodaří. K této schopnosti přispívá jen oblečení a neprůstřelné vesty."	// changed by wesp
 
 			"MaxValue"		"20"
 			"Base0"		"Armor_Rating"
@@ -348,7 +348,7 @@ FeatData
 		{
 			"Name"		"Spalující"	//"Soak vs. Aggravated (Kindred)"
 			"InternalName"	"Soak_vs_Aggravated_Kindred"
-			"HelpText"	"Určuje schopnost postavy snášet tržná zranění od pařátů a zubů a zranění od ohně a elektřiny. Spalující zranění se velmi pomalu hojí. Vampír může vykrýt útok pařáty nebo zuby (činnost Obrana), ale je zcela bezmocný proti ohni a elektřině. Spalujícím zraněním lze zabránit jedině nadpřirozenou cestou."
+			"HelpText"	"Určuje schopnost postavy snášet tržná zranění od pařátů a zubů a zranění od ohně a elektřiny. Spalující zranění se velmi pomalu hojí. Vampír může vykrýt útok pařáty nebo zuby (činnost Obrana), ale je zcela bezmocný proti ohni a elektřině. Spalujícím zraněním lze zabránit jedině nadpřirozenou cestou."	// changed by wesp
 			"MaxValue"		"20"
 			"Base0"		"Soak_Pool"
 //			"Base1"		"Armor_Rating"

@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"		" "
 
 	"printname"			"Daimonori"
-	"description"		"Tento přívěsek je na omak horký, teplo z něj prostupuje celým tvým tělem a naplňuje tě novým sebevědomím. Nevíš jistě, jestli tuto moc plně ovládáš, ale jejímu opojnému vábení zřejmě nedokážeš odolat. Zvyšuje účinnost všech zraňujících disciplín Divotvorství."
+	"description"		"Tento přívěsek je na omak horký, teplo z něj prostupuje celým tvým tělem a naplňuje tě novým sebevědomím. Nevíš jistě, jestli tuto moc plně ovládáš, ale jejímu opojnému vábení zřejmě nedokážeš odolat. Zvyšuje účinnost všech zraňujících disciplín Divotvorství."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

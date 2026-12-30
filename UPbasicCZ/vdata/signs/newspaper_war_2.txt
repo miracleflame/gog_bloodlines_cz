@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"ZÁSTĚRKA RADNICE!"
+		"Text"				"ZÁSTĚRKA RADNICE!"	// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"	// changed by wesp
 		"YPos"				"145"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"ZÁHADNÉ KANÁLY ZAZDĚNY! ŽÁDNÁ TĚLA NENALEZENA!"
+		"Text"				"ZÁHADNÉ KANÁLY ZAZDĚNY! ŽÁDNÁ TĚLA NENALEZENA!"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"	// changed by wesp
 		"YPos"				"200"

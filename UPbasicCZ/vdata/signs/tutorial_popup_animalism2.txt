@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Ve vedlejší místnosti je stráž. Za pomoci Zvířeckosti ho zaměstnej a proklouzni kolem.
 První úroveň Zvířeckosti se jmenuje Krkavci. Naskroluj je kolečkem myši, namiř kurzorem na tu stráž a pravým myšítkem je aktivuj.
-Na stráž se slétne hejno přízračných krkavců. V tu chvíli můžeš projít kolem do další místnosti."
+Na stráž se slétne hejno přízračných krkavců. V tu chvíli můžeš projít kolem do další místnosti."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Ve vedlejší místnosti je stráž. S pomocí Morfizmu ji zabij.
 Druhá úroveň Morfizmu se nazývá Pařáty. Naskroluj je kolečkem myši a pravým myšítkem je aktivuj.
-Ruce se ti ihned změní ve smrtící pařáty způsobující spalující zranění. S jejich pomocí zabij stráž."
+Ruce se ti ihned změní ve smrtící pařáty způsobující spalující zranění. S jejich pomocí zabij stráž."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"		" "
 
 	"printname"			"Galdjum"
-	"description"		"Tento hrubě osekaný kus jantaru tě naplňuje pocitem míru a dokonce nadějí na spásu. S jeho pomocí udržíš účinek pasivních disciplín o čtvrtinu déle."
+	"description"		"Tento hrubě osekaný kus jantaru tě naplňuje pocitem míru a dokonce nadějí na spásu. S jeho pomocí udržíš účinek pasivních disciplín o čtvrtinu déle."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

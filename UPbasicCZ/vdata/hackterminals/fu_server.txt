@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Jsme stále ve střehu!"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 	"email_username"	"gcass"		// printed at the top of the email window, not used for log in. 
 	"email_password"	"crane"		// printed at the top of the email window, not used for log in. 
 
@@ -10,9 +10,7 @@ TerminalDefinition
 	{
 		// Any number of lines are acceptable
 		"line0"		"Syndikat Fu"
-		"line1"		"  Bezpecnost"
-		// "line2"		""
-
+		"line1"		"  Bezpecnost"	// changed by wesp
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -25,9 +23,9 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Dvere"	// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"Svoboda"	// password required to run commands in this menu (16 characters)
+		"password"		"Freedom"	// password required to run commands in this menu (16 characters)
 		"description"		"Vstup do serverovny"	// This is printed each time the user enters this menu (128 characters)
-                "difficulty"		"6"
+		"difficulty"		"6"
 
 		Function
 		{
@@ -36,6 +34,5 @@ TerminalDefinition
 			"runtext"	"Otevřeno."	// this text is printed when the player triggers this function.  (128 characters)
 			"trigger"	"0"				// fires entity output 0 when this command is run
 		}
-
 	}
 }

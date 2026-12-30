@@ -696,7 +696,7 @@ ClanData
 		{
 			"TemplateName"			"VampireSabbatLeader"	//HALLOWBROOK
 			"ParentTemplateName"	"VampireBrujah"			//HALLOWBROOK
-			"Name"				"Zulo forma"	// changed by wesp
+			"Name"				"Warform Tzimisce"
 			"Description"			""
 		}
 

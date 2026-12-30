@@ -13,7 +13,7 @@ SignData
 	TextBlock
 	{
 		"Text"		"Tato ikona ukazuje, kterou zbraň máš zrovna vytaženu.
-U střelných zbraní se zobrazuje počet nábojů, které u sebe máš."
+U střelných zbraní se zobrazuje počet nábojů, které u sebe máš."	// changed be wesp
 		"Font"		"ParagraphText"
 		"XPos"		"324"
 		"YPos"		"182"

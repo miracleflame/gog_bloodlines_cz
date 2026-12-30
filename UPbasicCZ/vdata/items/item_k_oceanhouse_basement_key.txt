@@ -10,7 +10,7 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Klíč od kotelny hotelu Ocean House"
+	"printname"	"Klíč od kotelny hotelu Ocean House"		// changed by wesp
 	"description"	"Klíč se štítkem KOTELNA."
 
 	"bucket"		"1"

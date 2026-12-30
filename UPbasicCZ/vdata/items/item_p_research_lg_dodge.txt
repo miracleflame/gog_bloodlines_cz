@@ -9,8 +9,8 @@ WeaponData
 
 	"anim_prefix"		" "
 
-	"printname"		"Scarlet Torkelsonová: Cirkusová umělkyně"
-	"description"		"Biografie cirkusové akrobatky Scarlet Torkelsonové, které se v její době, ve třicátých letech minulého století, přezdívalo Dírkovaná dáma. Nejznámější byla jako asistentka prosnulého vrhače nožů Manfrettiho, který trpěl epilepsií."
+	"printname"			"Scarlet Torkelsonová: Cirkusová umělkyně"
+	"description"		"Biografie cirkusové akrobatky Scarlet Torkelsonové, které se v její době, ve třicátých letech minulého století, přezdívalo Dírkovaná dáma. Nejznámější byla jako asistentka prosnulého vrhače nožů Manfrettiho, který trpěl epilepsií."	// changed by wesp
 
 	"camera_class"		"noswitch"
 	"is_wieldable"		"0"

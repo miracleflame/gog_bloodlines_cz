@@ -1,13 +1,13 @@
 TerminalDefinition
 {
 	"screen saver"		"Hollywoodská databáze celebrit"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
 		"line0"		"Hollywoodská databáze celebrit"  
-		"line1"		"     Začněte zde"
+		"line1"		"     Začněte zde"	// changed by wesp
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -18,7 +18,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"A-F"
-		"password"		""	
+		"password"		""
 		"description"		"Slavní na dosah ruky!"
 
 		Function
@@ -26,7 +26,7 @@ TerminalDefinition
 			"name"		"Alonzo, Alfredo"
 			"description"	"Alfredo Alonzo"
 			"runtext"	"Alfredo Alonzo
-Svalnatá akční hvězda kriminálního televizního seriálu Drsňák Bartlow. Dnes roznáší hamburgery pojmenované po své postavě v Jeremyho delikatesách v Beverly Hills."
+Svalnatá akční hvězda kriminálního televizního seriálu Drsňák Bartlow. Dnes roznáší hamburgery pojmenované po své postavě v Jeremyho delikatesách v Beverly Hills."	// changed by wesp
 		}
 
 		Function
@@ -34,15 +34,7 @@ Svalnatá akční hvězda kriminálního televizního seriálu Drsňák Bartlow.
 			"name"		"Amore, Sapphy"
 			"description"	"Sapphy Amore"
 			"runtext"	"Sapphy Amore
-Sapphy je bývalá tanečnice z klubu Vesuvius a také jedna z mála dospělých filmových hvězd, které se čas od času objeví i v běžných sdělovacích prostředcích.  Ví se o ní, že příležitostně zavítá do klubu, který ji tak proslavil."
-		}
-
-		Function
-		{
-			"name"		"Bananas, Kapitán"
-			"description"	"Kapitán Bananas"
-			"runtext"	"Kapitán Bananas
-Kapitán Bananas odstartoval svou kariéru jako šimpanz Olivier v roli parťáka Trenta Taylora v televizním seriálu Dva na stopě. Nyní vystupuje v populárním TV dramatu Opičí detektiv. Je spolumajitelem hollywoodského podniku Fling."
+Sapphy je bývalá tanečnice z klubu Vesuvius a také jedna z mála dospělých filmových hvězd, které se čas od času objeví i v běžných sdělovacích prostředcích.  Ví se o ní, že příležitostně zavítá do klubu, který ji tak proslavil."	// changed by wesp
 		}
 
 		Function
@@ -50,22 +42,30 @@ Kapitán Bananas odstartoval svou kariéru jako šimpanz Olivier v roli parťák
 			"name"		"Blingo"
 			"description"	"Blingo"
 			"runtext"	"Blingo
-Rapová superstar a podnikatel, který se proslavil platinovými alby I69 - Blingo! a Symbol z trávy. Blingo vlastní několik robotáren, ve kterých se vyrábí oblečení pro jeho produktovou řadu Supr hadry."
+Rapová superstar a podnikatel, který se proslavil platinovými alby I69 - Blingo! a Symbol z trávy. Blingo vlastní několik robotáren, ve kterých se vyrábí oblečení pro jeho produktovou řadu Supr hadry."	// changed by wesp
+		}
+
+		Function
+		{
+			"name"		"Bananas, Kapitán"
+			"description"	"Kapitán Bananas"
+			"runtext"	"Kapitán Bananas
+Kapitán Bananas odstartoval svou kariéru jako šimpanz Olivier v roli parťáka Trenta Taylora v televizním seriálu Dva na stopě. Nyní vystupuje v populárním TV dramatu Opičí detektiv. Je spolumajitelem hollywoodského podniku Fling."	// changed by wesp
 		}
 	}
 
 	SubDir
 	{
-		"name"			"G-M"
-		"password"		""	
-		"description"		"Slavní na dosah ruky!"
+		"name"			"G-M"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
+		"password"		""				// password required to run commands in this menu (16 characters)
+		"description"		"Slavní na dosah ruky!" 	// This is printed each time the user enters this menu (128 characters)
 
 		Function
 		{
 			"name"		"Golden, Gary"
 			"description"	"Gary Golden"
 			"runtext"	"Gary Golden
-Gary Golden zvaný Úžasný byl hvězdou klasických filmů ze třicátých let, například Hotýlek nebo Zpívání novomanželů.  Později se proslavil jako herec dramatických rolí, například v Nebi nad Nevadou. Krátce po svém posledním filmu v roce 1960 zmizel a byl oficiálně prohlášen za mrtvého v roce 1965."
+Gary Golden zvaný Úžasný byl hvězdou klasických filmů ze třicátých let, například Hotýlek nebo Zpívání novomanželů.  Později se proslavil jako herec dramatických rolí, například v Nebi nad Nevadou. Krátce po svém posledním filmu v roce 1960 zmizel a byl oficiálně prohlášen za mrtvého v roce 1965."	// changed by wesp
 		}
 
 		Function
@@ -73,7 +73,7 @@ Gary Golden zvaný Úžasný byl hvězdou klasických filmů ze třicátých let
 			"name"		"Imalia"
 			"description"	"Imalia"
 			"runtext"	"Imalia
-Modelka Imalia známá svými lascivními hudebními předělávkami a marnivým životním stylem žila v Hollywoodu několik let. Její kariéra ale předčasně a tragicky skončila. Uhořela při dopravní nehodě ve svém autě."
+Modelka Imalia známá svými lascivními hudebními předělávkami a marnivým životním stylem žila v Hollywoodu několik let. Její kariéra ale předčasně a tragicky skončila. Uhořela při dopravní nehodě ve svém autě."	// changed by wesp
 		}
 
 		Function
@@ -81,7 +81,7 @@ Modelka Imalia známá svými lascivními hudebními předělávkami a marnivým
 			"name"		"Jerkass, Johnny"
 			"description"	"Johnny Jerkass"
 			"runtext"	"Johnny Jerkass
-Johnny Jerkass je průvodce známým zábavním pořadem Deptačka, který se ponejvíce natáčí přímo v ulicích Hollywoodu. Mezi jeho nejznámější vtípky patří 'manželka srazila autobus', 'striptér jako striptérka' nebo 'to není tak úplně pivo'."
+Johnny Jerkass je průvodce známým zábavním pořadem Deptačka, který se ponejvíce natáčí přímo v ulicích Hollywoodu. Mezi jeho nejznámější vtípky patří 'manželka srazila autobus', 'striptér jako striptérka' nebo 'to není tak úplně pivo'."	// changed by wesp
 		}
 
 		Function
@@ -89,7 +89,7 @@ Johnny Jerkass je průvodce známým zábavním pořadem Deptačka, který se po
 			"name"		"Kross, Natalia"
 			"description"	"Natalia Kross"
 			"runtext"	"Natalia Kross
-Superhvězda z 50. a 60. let známá svou úrovní a přirozenou krásou. V roce 1968 byla brutálně zavražděna ve svém domě v hollywoodských kopcích. Je pohřbena na Hřbitově věčnosti."
+Superhvězda z 50. a 60. let známá svou úrovní a přirozenou krásou. V roce 1968 byla brutálně zavražděna ve svém domě v hollywoodských kopcích. Je pohřbena na Hřbitově věčnosti."	// changed by wesp
 		}
 
 		Function
@@ -97,7 +97,7 @@ Superhvězda z 50. a 60. let známá svou úrovní a přirozenou krásou. V roce
 			"name"		"Lungfish, Zed"
 			"description"	"Zed Lungfish"
 			"runtext"	"Zed Lungfish
-Lungfish je nechvalně známý svými zhýralými výstupy přímo na jevišti při koncertech.  Patří mu a provozuje zdejší krematorium."
+Lungfish je nechvalně známý svými zhýralými výstupy přímo na jevišti při koncertech.  Patří mu a provozuje zdejší krematorium."	// changed by wesp
 		}
 	}
 
@@ -105,14 +105,14 @@ Lungfish je nechvalně známý svými zhýralými výstupy přímo na jevišti p
 	{
 		"name"			"N-R"
 		"password"		""
-		"description"		"Slavní na dosah ruky!"
+		"description"		"Slavní na dosah ruky!" 
 
 		Function
 		{
 			"name"		"Nivbed"
 			"description"	"Nivbed"
 			"runtext"	"Nivbed
-Pokud budete chtít tohoto umělce zahlédnout, zkuste západní Hollywood, ale buďte opatrní. Snadno se rozčílí málem až k nepříčetnosti."
+Pokud budete chtít tohoto umělce zahlédnout, zkuste západní Hollywood, ale buďte opatrní. Snadno se rozčílí málem až k nepříčetnosti."	// changed by wesp
 		}
 
 		Function
@@ -120,7 +120,7 @@ Pokud budete chtít tohoto umělce zahlédnout, zkuste západní Hollywood, ale 
 			"name"		"Openheimer, Jan"	// changed by wesp
 			"description"	"Jan Openheimer"
 			"runtext"	"Jan Openheimer
-Producent filmů jako jsou Den Guye Fawkese, Jeden výbuch za druhým nebo Bostonský přístav. Vlasy si nechává stříhat v salónu Cool Háro a byl viděn, jak nakupuje hudbu v místním obchodě Potrhlé balady."
+Producent filmů jako jsou Den Guye Fawkese, Jeden výbuch za druhým nebo Bostonský přístav. Vlasy si nechává stříhat v salónu Cool Háro a byl viděn, jak nakupuje hudbu v místním obchodě Potrhlé balady."	// changed by wesp
 		}
 
 		Function
@@ -128,7 +128,7 @@ Producent filmů jako jsou Den Guye Fawkese, Jeden výbuch za druhým nebo Bosto
 			"name"		"Revolta, Jim"
 			"description"	"Jim Revolta"
 			"runtext"	"Jim Revolta
-Jeho záznam byl odstraněn z databáze na žádost solicitologické církve."
+Jeho záznam byl odstraněn z databáze na žádost solicitologické církve."	// changed by wesp
 		}
 
 		Function
@@ -136,7 +136,7 @@ Jeho záznam byl odstraněn z databáze na žádost solicitologické církve."
 			"name"		"Rivers, Ash"
 			"description"	"Ash Rivers"
 			"runtext"	"Ash Rivers
-Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu ohlasů a také finanční úspěch svých tří dalších filmů. Potom k všeobecnému překvapení odešel do ústraní. Většinu času tráví řízením svého klubu Hadí nora, který je přímo zde, v srdci Hollywoodu."
+Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu ohlasů a také finanční úspěch svých tří dalších filmů. Potom k všeobecnému překvapení odešel do ústraní. Většinu času tráví řízením svého klubu Hadí nora, který je přímo zde, v srdci Hollywoodu."	// changed by wesp
 		"dependency"	"G.Ashlookalike_Dead == 0 or G.PP == 0"		// added by wesp
 		}
 
@@ -145,7 +145,7 @@ Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu o
 			"name"		"Rivers, Ash"
 			"description"	"Ash Rivers"
 			"runtext"	"Ash Rivers
-Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu ohlasů a také finanční úspěch svých tří dalších filmů. Potom k všeobecnému překvapení odešel do ústraní. Většinu času trávil řízením svého klubu Hadí nora, dokud přímo v něm nebyl ubodán neznámým šílencem."
+Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu ohlasů a také finanční úspěch svých tří dalších filmů. Potom k všeobecnému překvapení odešel do ústraní. Většinu času trávil řízením svého klubu Hadí nora, dokud přímo v něm nebyl ubodán neznámým šílencem."	// changed by wesp
 		"dependency"	"G.Ashlookalike_Dead == 1 and G.PP == 1"		// added by wesp
 		}
 
@@ -155,14 +155,14 @@ Po svém oslňujícím výkonu ve filmu Záporná nula si Rivers získal řadu o
 	{
 		"name"			"S-Z"
 		"password"		""
-		"description"		"Slavní na dosah ruky!"
+		"description"		"Slavní na dosah ruky!" 
 
 		Function
 		{
 			"name"		"Sammy, Frankie"
 			"description"	"Frankie Sammy"
 			"runtext"	"Frankie Sammy
-Bavičská hvězda televizní show ze sedmdesátých let 'Co je novýho?'. Sammy byl nalezen umlácen k smrti v místním motelu Lucky Star dva roky poté, co byl jeho pořad zrušen."
+Bavičská hvězda televizní show ze sedmdesátých let 'Co je novýho?'. Sammy byl nalezen umlácen k smrti v místním motelu Lucky Star dva roky poté, co byl jeho pořad zrušen."	// changed by wesp
 		}
 
 		Function
@@ -170,7 +170,7 @@ Bavičská hvězda televizní show ze sedmdesátých let 'Co je novýho?'. Sammy
 			"name"		"Sessions, Tawni"
 			"description"	"Tawni Sessions"
 			"runtext"	"Tawni Sessions
-Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji lze vidět při obcházení výloh v Beverly Hills."
+Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji lze vidět při obcházení výloh v Beverly Hills."	// changed by wesp
 		"dependency"	"G.Imalia_Quest < 4"	// added by wesp	
 		}
 
@@ -179,7 +179,7 @@ Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často 
 			"name"		"Sessions, Tawni"
 			"description"	"Tawni Sessions"
 			"runtext"	"Tawni Sessions
-Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji bylo možné vidět při obcházení výloh v Beverly Hills, dokud nespáchala sebevraždu."
+Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji bylo možné vidět při obcházení výloh v Beverly Hills, dokud nespáchala sebevraždu."	// changed by wesp
 		"dependency"	"G.Imalia_Quest == 4"	// added by wesp
 		}
 
@@ -188,7 +188,7 @@ Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často 
 			"name"		"Sessions, Tawni"
 			"description"	"Tawni Sessions"
 			"runtext"	"Tawni Sessions
-Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji bylo možné vidět při obcházení výloh v Beverly Hills, dokud nebyla zavražděna."
+Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často ji bylo možné vidět při obcházení výloh v Beverly Hills, dokud nebyla zavražděna."	// changed by wesp
 		"dependency"	"G.Imalia_Quest == 5"	// added by wesp
 		}
 
@@ -197,7 +197,7 @@ Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často 
 			"name"		"Zrzava Labut"
 			"description"	"Zrzavá Labuť"
 			"runtext"	"Zrzavá Labuť
-Pod tímto přízviskem každý zná herečku Ginger Swanovou, která proslula svou krásou a přitažlivostí. Koncem čtyřicátých a začátkem padesátých let prožila hvězdnou kariéru. Mezi její filmy patří Pozlacení kolibříci nebo Když ne znamená ano. Po její smrti v roce 1954 byly její ostatky uloženy do mauzolea na Hřbitově věčnosti."
+Pod tímto přízviskem každý zná herečku Ginger Swanovou, která proslula svou krásou a přitažlivostí. Koncem čtyřicátých a začátkem padesátých let prožila hvězdnou kariéru. Mezi její filmy patří Pozlacení kolibříci nebo Když ne znamená ano. Po její smrti v roce 1954 byly její ostatky uloženy do mauzolea na Hřbitově věčnosti."	// changed by wesp
 			"runscript"	"OnGingerSwanEntry()"
 		}
 
@@ -206,7 +206,7 @@ Pod tímto přízviskem každý zná herečku Ginger Swanovou, která proslula s
 			"name"		"Tang, Margaret"
 			"description"	"Margaret Tang"
 			"runtext"	"Margaret Tang
-Nejžádanější režisérka dabingu ve městě. Je známá tím, že dokáže ze svých herců vytáhnout všechno (včetně slz). Momentálně pracuje na několika nejvýznamnějších projektech v Hollywoodu, mezi něž patří Animovaná dobrodružství kuřete Ukecaný zobák a Frankenstein: Chlebožíznivost."
+Nejžádanější režisérka dabingu ve městě. Je známá tím, že dokáže ze svých herců vytáhnout všechno (včetně slz). Momentálně pracuje na několika nejvýznamnějších projektech v Hollywoodu, mezi něž patří Animovaná dobrodružství kuřete Ukecaný zobák a Frankenstein: Chlebožíznivost."	// changed by wesp
 		}
 	}
 }

@@ -28,7 +28,7 @@ SignData
 	{
 		"Text"		"Pokud se přiblížíš k předmětu, který se dá vzít a hodit, uvidíš tuto ikonu.
 Předmět sebereš klávesou 'Použít' (implicitně E). Levým myšítkem jej hodíš.
-Hozené předměty dělají hluk a mohou odlákat pozornost protivníka."
+Hozené předměty dělají hluk a mohou odlákat pozornost protivníka."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"460"	//332, ws-fix

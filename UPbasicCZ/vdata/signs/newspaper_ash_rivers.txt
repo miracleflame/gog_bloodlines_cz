@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"    DEVĚT ŽIVOTŮ?"
+		"Text"				"    DEVĚT ŽIVOTŮ?"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"HVĚZDA ASH RIVERS VYVÁZNUL ZE SMRTELNÉ NEHODY!"
+		"Text"				"HVĚZDA ASH RIVERS VYVÁZNUL ZE SMRTELNÉ NEHODY!"		// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

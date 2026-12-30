@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Ve vedlejší místnosti je vampír Sabbatu. S pomocí Prudkostí ho zabij.
 Naskroluj Prudkost kolečkem myši a pravým myšítkem ji aktivuj.
-Prudkost je velmi účinná v kombinaci se zbraní -- třeba s montážní pákou."
+Prudkost je velmi účinná v kombinaci se zbraní -- třeba s montážní pákou."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

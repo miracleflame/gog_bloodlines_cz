@@ -244,7 +244,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Bashing"
+			"Name"		"Údery"
 			"InternalName"	"Soak_vs_Bashing"
 			"HelpText"		"How much bashing damage a mortal character can absorb."
 
@@ -259,7 +259,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Lethal"
+			"Name"		"Smrtící"
 			"InternalName"	"Soak_vs_Lethal"
 			"HelpText"		"How much lethal damage a mortal character can absorb."
 
@@ -287,7 +287,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Aggravated"
+			"Name"		"Spalující"
 			"InternalName"	"Soak_vs_Aggravated"
 			"HelpText"		"How much aggravated damage a mortal character can absorb."
 

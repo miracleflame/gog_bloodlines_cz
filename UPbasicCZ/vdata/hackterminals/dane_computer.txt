@@ -130,21 +130,21 @@ Dveře    Odemčeny"	// changed by wesp
 
 		Function
 		{
-			"name"		"14.10.04"
+			"name"		"10.14.04"
 			"description"	"Kapitánův deník: 14. října 2004"
 			"runtext"	"Včera byla voda divoká. Provoz lodi je bez problémů, ale posádka je neklidná. Jeden z Turků jim napovídal duchařské historky. Poslal jsem za ním poručíka Stygiana, aby mu domluvil."
 		}
 
 		Function
 		{
-			"name"		"15.10.04"
+			"name"		"10.15.04"
 			"description"	"Kapitánův deník: 15. října 2004"
 			"runtext"	"Není o čem psát. Všechno v normálu."
 		}
 
 		Function
 		{
-			"name"		"17.10.04"
+			"name"		"10.17.04"
 			"description"	"Kapitánův deník: 17. října 2004"
 			"runtext"	"Dva námořníci se pohřešují - bojím se, že možná v noci spadli přes palubu.  Nemáme žádné stopy. Poručík Stygian se pokusil kontaktovat jejich rodiny, ale zdá se, že se něco stalo s rádiem.
 Možná je na palubě sabotér. Vypadá to, že někdo otevřel kontejner, ve kterém je sarkofág."
@@ -152,7 +152,7 @@ Možná je na palubě sabotér. Vypadá to, že někdo otevřel kontejner, ve kt
 
 		Function
 		{
-			"name"		"19.10.04"
+			"name"		"10.19.04"
 			"description"	"Kapitánův deník: 19. října 2004"
 			"runtext"	"Na horní i dolní palubě jsme našli krev a podle všeho jsou nezvěstní další tři členové posádky. Muži začínají panikařit. Turka jsem našel ve své kajutě, schouleného do klubka, jak mumlal cosi nesrozumitelného. Poručík Stygian a náš radiotechnik jsou mezi pohřešovanými.
 Jeden námořník s sebou má krátkovlnou vysílačku, ale všechny pokusy zavolat pomoc vyšly naprázdno."
@@ -160,7 +160,7 @@ Jeden námořník s sebou má krátkovlnou vysílačku, ale všechny pokusy zavo
 
 		Function
 		{
-			"name"		"20.10.04"
+			"name"		"10.20.04"
 			"description"	"Kapitánův deník: 20. října 2004"
 			"runtext"	"Nechávám tento záznam komukoliv, kdo ho najde. TAHLE LOĎ JE PROKLETÁ. Ať se radši potopí do nějakého oceánského příkopu, než herhbnkhjljsdlkajkl"
 		}
@@ -169,7 +169,7 @@ Jeden námořník s sebou má krátkovlnou vysílačku, ale všechny pokusy zavo
 	Subdir
 	{
 		"name"			"Ovládání"
-		"password"		"maják"
+		"password"		"lighthouse"
 		"difficulty"		"4"	// changed by wesp from 7
 		"description"		"Palubní funkce"
 

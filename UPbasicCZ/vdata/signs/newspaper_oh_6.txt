@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"SANTA MONIKA OSLAVUJE OTEVŘENÍ HOTELU OCEAN HOUSE"
+		"Text"				"SANTA MONIKA OSLAVUJE OTEVŘENÍ HOTELU OCEAN HOUSE"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

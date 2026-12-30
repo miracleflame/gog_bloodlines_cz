@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"		" "
 
 	"printname"			"Krvavá hvězda"
-	"description"		"Našinci mají vrozenou schopnost vybičovat svá nemrtvá těla k extrémní výkonnosti, ale jen na krátkou chvíli a za cenu velkého množství krve. Tento tajemný talisman byl vytvořen, aby tuto schopnost posílil. Hlas krve trvá jednou tak dlouho."
+	"description"		"Našinci mají vrozenou schopnost vybičovat svá nemrtvá těla k extrémní výkonnosti, ale jen na krátkou chvíli a za cenu velkého množství krve. Tento tajemný talisman byl vytvořen, aby tuto schopnost posílil. Hlas krve trvá jednou tak dlouho."	// changed by wesp
 	"weight"			"3"
 	"item_flags"		"1"
 	"item_type"			"powerup"

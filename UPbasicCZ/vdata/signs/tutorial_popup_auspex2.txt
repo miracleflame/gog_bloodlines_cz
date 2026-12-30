@@ -15,7 +15,7 @@ SignData
 	{
 		"Text"		"Za přístrojovou skříní je stráž. Za pomoci Předzvěsti si přes ni prohlédni jeho auru. 
 Naskroluj Předzvěst kolečkem myši a pravým myšítkem ji aktivuj. Pamatuj, že Předzvěst je pasivní disciplína. Proto sleduj časomíru aktivace v pravém dolním rohu obrazovky.
-Jakmile stráž uvidíš, vytáhni montážní páku, a běž ho zabít."
+Jakmile stráž uvidíš, vytáhni montážní páku, a běž ho zabít."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

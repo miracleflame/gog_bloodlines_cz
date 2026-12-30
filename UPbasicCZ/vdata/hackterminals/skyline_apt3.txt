@@ -1,15 +1,15 @@
 TerminalDefinition
 {
 	"screen saver"		"Však já ti zachráním obrazovku, KŘUPANE!"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""		// these surround the command prompt (2 characters)
+	"brackets"		""		// these surround the command prompt (2 characters), changed by wesp
 	"email_username"	"gwelch"		// printed at the top of the email window, not used for log in. 
-	"email_password"	"zasoby"	// printed at the top of the email window, not used for log in. 
+	"email_password"	"riches"	// printed at the top of the email window, not used for log in. 
 
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"    Zabezpečení Skyeline"
+		"line0"		"    Zabezpečení Skyeline"	// changed by wesp
 		"line1"		"Rozhraní pro nadstandardní služby"
 
 	}
@@ -26,16 +26,17 @@ TerminalDefinition
 	{
 		"name"			"Sejf"
 		"description"		"Sejf"
-		"password"		"drahokamy"
-		"difficulty"		"6"	
+		"password"		"jewels"
+		"difficulty"		"6"
 
 		Function
 		{
 			"name"		"Odemknout"
-			"description"	""	
+			"description"	""
 			"runtext"	"Sejf odemčen."
 			"trigger"	"3"
 			"dependency"	"G.Patch_Plus == 1"
+			"runscript"	"G.Safe_Unlocked = 1"
 		}
 		Function
 		{
@@ -48,7 +49,7 @@ TerminalDefinition
 		Function
 		{
 			"name"		"Zamknout"
-			"description"	""	
+			"description"	""
 			"runtext"	"Sejf zamčen."
 			"trigger"	"5"
 		}

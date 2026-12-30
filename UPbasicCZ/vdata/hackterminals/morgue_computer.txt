@@ -1,8 +1,8 @@
 TerminalDefinition
 {
 	"screen saver"		"Pokud tohle čtete,
-				   nejste mrtví."		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+				   nejste mrtví."		// Bounces around on the screen when the terminal is not being used, changed by wesp
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
@@ -26,16 +26,24 @@ TerminalDefinition
 			"name"		"Abobo, G"
 			"description"	"Box 1A -- 18.10.04"
 			"runtext"	"Box 1A -- 18.10.04
-Zranění naznačují, že oběť byla ubita k smrti baseballovou pálkou."
+Zranění naznačují, že oběť byla ubita k smrti baseballovou pálkou."	//changed by wesp
 		}
 
 		Function
 		{
-			"name"		"Crumb, Virgil"
-			"description"	"Box 3A -- 19.10.04"
+			"name"		"Crumb, Virgil"	// changed by wesp
+			"description"	"Box 3A -- 19.10.04"	// changed by wesp
 			"runtext"	"Box 3A -- 19.10.04
-Subjekt podlehl srdeční příhodě.  Osobní věci v úložišti B."
-			"dependency"	"G.Knox_Quest == 5"	//changed by wesp
+Subjekt podlehl srdeční příhodě.  Osobní věci v úložišti B."		// changed by wesp
+			"dependency"	"G.VirgilCrumbKnowledge == 1"		//changed by wesp
+		}
+
+		Function
+		{
+			"name"		"Falz, D"
+			"description"	"Box 5B -- 18.10.04"
+			"runtext"	"Box 5B -- 18.10.04
+Oběť byla surově ubita k smrti.  Podle jeho stavu jsem ho chtěl zamknout rovnou do chladírny."	//changed by wesp
 		}
 
 		Function
@@ -44,34 +52,36 @@ Subjekt podlehl srdeční příhodě.  Osobní věci v úložišti B."
 			"description"	"Box 2B -- 17.10.04"
 			"runtext"	"Box 2B -- 17.10.04
 Příčina smrti zůstává neobjasněna.  
-Poznámka: v těle bylo jen zhruba půl litru krve.  Podezření na násilný zločin."
-		}
-
-		Function
-		{
-			"name"		"Falz, D"
-			"description"	"Box 5B -- 18.10.04"
-			"runtext"	"Box 5B -- 18.10.04
-Oběť byla surově ubita k smrti.  Podle jeho stavu jsem ho chtěl zamknout rovnou do chladírny."
-Poznámka: v těle oběti bylo jen necelého půl litru krve. Podezření na násilný trestný čin."	//changed by wesp
+Poznámka: v těle bylo jen zhruba půl litru krve.  Podezření na násilný zločin."	//changed by wesp
 		}
 
 		Function
 		{
 			"name"		"Perry, D"
-			"description"	"Box 4A -- 17.10.04"
-			"runtext"	"Box 4A -- 17.10.04
-Subjekt se podle všeho udusil šunkou nebo sýrem."
+			"description"	"Locker 4A -- 10/17/04"
+			"runtext"	"Locker 4A -- 10/17/04
+Subject apparently choked to death on ham and/or cheese."	//changed by wesp
 		}
 
 		Function	// added by wesp
 		{
-			"name"		"Poe, Heather"
-			"description"	"Box 3B -- 24.10.04"
-			"runtext"	"Box 3B -- 24.10.04
-Subjekt zemřel na vnitřní krvácení. Rozkošná zrzka, opravdová smůla."
-			"dependency"	"G.Heather_Drank == 0 and G.Story_State > 9"
-			"runscript"	"heatherSetQuest()"
+			"name"		"Poe, H"
+			"description"	"Locker 3B -- 10/24/04"
+			"runtext"	"Locker 3B -- 10/24/04
+Cause of death internal bleedings.
+Sweet red-haired girl, it's a real shame that she couldn't be saved."
+			"dependency"	"G.Heather_Drank == 0 and G.Story_State > 9 and G.PP == 1"
+			"runscript"	"heatherQuest3()"
+		}
+
+		Function	// added by wesp
+		{
+			"name"		"Wales, D"
+			"description"	"Locker 1B -- 10/24/04"
+			"runtext"	"Locker 1B -- 10/24/04
+Subject died from a heart attack.
+Note: Old lady, looking as if she was literally scared to death."
+			"dependency"	"G.Doris_Scare == 4 and G.PP == 1"
 		}
 	}
 }

@@ -1,13 +1,13 @@
 TerminalDefinition
 {
 	"screen saver"		"Tawni Sessions: BOHYNĚ"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""					// these surround the command prompt (2 characters)
+	"brackets"		""					// these surround the command prompt (2 characters), changed by wesp
 
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"TAWNIIN KOMP"  
+		"line0"		"TAWNIIN KOMP"	// changed by wesp
 		"line1"		"životní styl"
 
 	}
@@ -15,8 +15,8 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kamera"	//(128 characters)
-		"password"		"kleopatra"
-		"description"		"Síťové kamery"	
+		"password"		"cleopatra"
+		"description"		"Síťové kamery"
 
 		Function	// added by wesp
 		{
@@ -60,7 +60,7 @@ TerminalDefinition
 			"runtext"	"Mám tři kamery.
 Dobrá práce! Nemůžu se dočkat, až uvidím tu malou hnusnou Tawni v akci! Sledujeme tě odsud. Potichu se ztrať a vrať se.
 
---Imalia"
+--Imalia"	// changed by wesp
 		}
 	}
 }

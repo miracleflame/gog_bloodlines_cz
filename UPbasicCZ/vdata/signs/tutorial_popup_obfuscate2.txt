@@ -12,8 +12,8 @@ SignData
 
 	TextBlock
 	{
-		"Text"			"Ve vedlejší místnosti je stráž. S pomocí Mizení kolem ní proklouzni.
-Naskroluj Mizení kolečkem myši a pravým myšítkem ho aktivuj. Ačkoliv je Mizení pasivní disciplína, je v jednom ohledu unikátní. Pokud se nehýbeš, časomíra se zastaví a efekt trvá, jak dlouho potřebuješ."
+		"Text"		"Ve vedlejší místnosti je stráž. S pomocí Mizení kolem ní proklouzni.
+Naskroluj Mizení kolečkem myši a pravým myšítkem ho aktivuj. Ačkoliv je Mizení pasivní disciplína, je v jednom ohledu unikátní. Pokud se nehýbeš, časomíra se zastaví a efekt trvá, jak dlouho potřebuješ."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

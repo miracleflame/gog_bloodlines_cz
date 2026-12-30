@@ -1,12 +1,12 @@
 TerminalDefinition
 {
 	"screen saver"		"K O T E L  H Ř Í C H U"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		" Kotel hříchu"
+		"line0"		" Kotel hříchu"	// changed by wesp
 		"line1"		"Vytíráme týdně!"
 
 	}
@@ -77,8 +77,8 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"peepshow"
-		"password"		"hrisnik"	// added by wesp
+		"name"			"Peepshow"	// changed by wesp
+		"password"		"sinner"	// added by wesp
 		"description"		"Ovládání rolet"
 		"dependency"		"G.Velvet_Quest != 1"
 
@@ -88,7 +88,7 @@ TerminalDefinition
 			"description"	"AKTUÁLNÍ ÚDAJE"
 			"runtext"	"Software: Nainstalován
 					 Hardware: Nefunguje
-					 Pozn.: Opravář na cestě. - FB"
+					 Pozn.: Opravář na cestě. - FB"	// changed by wesp
 		}
 
 		Function
@@ -106,7 +106,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Peepshow"
-		"password"		"hrisnik"
+		"password"		"sinner"
 		"description"		"Ovládání rolet"
 		"dependency"		"G.Velvet_Quest == 1"
 
@@ -117,7 +117,18 @@ TerminalDefinition
 			"runtext"	"Okno 1: PORUCHA.
 					Okno 2: V PROVOZU
 					Okno 3: V PROVOZU
-					Pozn.: Náhr. díly pro okno 1 na cestě. - FB"
+					Pozn.: Náhr. díly pro okno 1 na cestě. - FB"		// changed by wesp
+			"dependency"	"G.Sinbin_Hackwindow == 0"	// added by wesp
+		}
+		
+		Function	// added by wesp
+		{
+			"name"		"Stav"
+			"description"	"AKTUÁLNÍ ÚDAJE"
+			"runtext"	"Okno 1 nedostupné
+					Okno 2 ZAMČENO
+					Okno 3 ZAMČENO"
+	 		"dependency"	"G.Sinbin_Hackwindow == 1"
 		}
 
 		Function
@@ -144,8 +155,8 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"Zurnal"
-		"password"		"hrisnik"
+		"name"			"Zurnal"	// changed by wesp
+		"password"		"sinner"
 		"description"		"Včerejší obrat"
 		"dependency"		"G.Velvet_Quest < 2"	// changed by wesp
 
@@ -173,7 +184,7 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"Traci"
+			"name"		"Traci"	// changed by wesp
 			"runtext"	"Obrat - Traci
 					-PS  $240
 					-CR  $350
@@ -189,8 +200,8 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"Zurnal"
-		"password"		"hrisnik"
+		"name"			"Zurnal"	// changed by wesp
+		"password"		"sinner"
 		"description"		"Včerejší obrat"
 		"dependency"		"G.Velvet_Quest > 1"	// changed by wesp
 
@@ -218,7 +229,7 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"Kerri"
+			"name"		"Traci"
 			"runtext"	"Obrat - Kerri
 					-PS  $240
 					-CR  $350
@@ -234,7 +245,7 @@ TerminalDefinition
 	{
 		"name"			"soukromé"
 		"description"		"Flynnovy osobní věci: ZMIZ!"
-		"password"		"prasivypes"
+		"password"		"dirtydog"
 		"difficulty"		"4"
 
 		Function
@@ -243,14 +254,14 @@ TerminalDefinition
 			"description"	"Kontakt na PM"
 			"runtext"	"Mám zvednout telefon u sámošky a říct 'co provází nocí děsivé démony.'
 Bože, to je na posrání. To jenom, abych to nikdy nezkoušel. Leda by z toho koukaly prachy.
-A nebo děvky, ale to je snad jasný."
+A nebo děvky, ale to je snad jasný."	// changed by wesp
 			"runscript"	"gotSecretMessage()"
 			"dependency"	"FindPlayer().GetQuestState(\"Tape\") > 0"
 		}
 
 		Function
 		{
-			"name"		"Farmář John"
+			"name"		"Farmář John"	// changed by wesp
 			"description"	"Kontakt na farmáře Johna"
 			"runtext"	"John konečně přestal hrát a začal natáčet. Jak se dalo čekat, zůstal u farmařiny. Číslo na něj je prej 1(888)555-0101.
 

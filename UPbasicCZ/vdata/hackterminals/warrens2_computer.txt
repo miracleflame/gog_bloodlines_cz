@@ -1,20 +1,20 @@
 TerminalDefinition
 {
 	"screen saver"		"CEG Elektroinstalace"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"CEG Elektroinstalace"
-		"line1"		"  Ovládání"
+		"line0"		"CEG Elektroinstalace"	// changed by wesp
+		"line1"		"  Ovládání"	// changed by wesp
 	}
 		SubDir
 		{
 			"name"			"PUMPA 118A"
 			"description"		"Ovládání pumpy"
 			"difficulty"		"2"
-			"password"		"septik"
+			"password"		"septic"
 
 			Function
 			{
@@ -72,7 +72,7 @@ TerminalDefinition
 			{
 				"name"		"Stav"
 				"runtext"	"Nádrže 1 a 2 plné."
-				"trigger"	"2"	
+// removed by wesp				"trigger"	"2"	
 				"dependency"	"G.WarrensPump == 1 and G.PumpTransition == 0"
 			}
 
@@ -89,6 +89,7 @@ TerminalDefinition
 		Subdir
 		{
 			"name"			"Elektro"
+			"description"	"Electrical Control"	// added by wesp
 			"password"		"tank"
 			"difficulty"		"7"
 			

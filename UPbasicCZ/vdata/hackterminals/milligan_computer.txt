@@ -1,15 +1,15 @@
 TerminalDefinition
 {
 	"screen saver"		"BAF!"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""		// these surround the command prompt (2 characters)
+	"brackets"		""		// these surround the command prompt (2 characters), changed by wesp
 	"email_username"	"egon"		// printed at the top of the email window, not used for log in. 
-	"email_password"	"ektoplasma"	// printed at the top of the email window, not used for log in. 
+	"email_password"	"ectoplasm"	// printed at the top of the email window, not used for log in. 
 
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"  Strašidelné L.A."
+		"line0"		"  Strašidelné L.A."	// changed by wesp
 		"line1"		"Simon Milligan"
 
 	}
@@ -32,7 +32,6 @@ TerminalDefinition
 			"description"	"Hrůza v nemocnici"	
 			"runtext"	"Díl 17: Hrůza v nemocnici.
 Polorozpadlá nemocnice v centru, je to tam hodně strašidelný.  Nebude potřeba moc práce, jde tam z toho strach už tak.  Vymysleli jsme ducha jedné sestřičky, co si myslí, že se musí dál starat o pacienty."
-
 		}
 
 		Function
@@ -41,13 +40,12 @@ Polorozpadlá nemocnice v centru, je to tam hodně strašidelný.  Nebude potře
 			"description"	"Věčný neklid"	
 			"runtext"	"Díl 18: Věčný neklid.
 V Hollywoodu je hřbitov a je v něm plno herců a hereček, jejichž nejen kariéra je mrtvá.  Ani tady se asi nebudeme muset moc snažit."
-
 		}
 	}
 
 	Email
 	{
-		"subject"	"Miluju strasidelny LA"				
+		"subject"	"Miluju strasidelny LA"
 		"sender"	"Fanda McGee"
 		//poor spelling intentional to fit the character of the letter
 		"body"		"Strasidelny LA je nejlepci serial!  Urcite se pudu podivat na vsecky mista co vysilate!!1  Hej! mely by jste podivat do holetu, kse sem bydlel v palm springs, prisaham, ze tam strasilo. duch porad poustel kohoutky!  Treba mel OKP na umyvani ruk LOL!!!"
@@ -55,7 +53,7 @@ V Hollywoodu je hřbitov a je v něm plno herců a hereček, jejichž nejen kari
 
 	Email
 	{
-		"subject"	"Pane boze, nestojite za nic!!!"				
+		"subject"	"Pane boze, nestojite za nic!!!"
 		"sender"	"Nastvanej divak s nazorem"
 		"body"		"Strcte si to do prdele! I kdyby byly takový kraviny jako duchové, což nejsou, nepadá kurva v uvahu, ze by v Griffithove parku bydlel nejakej zasranej vlkodlak.  Koho se k sakru snazite oblbovat?  Dyk tady kurva nemame ani ty obycejny vlky, se kteryma by se tam moh schovavat.  Doufam, ze vas sezere nejaka masozrava zruda, vy debilni idioti!"
 	}

@@ -15,7 +15,7 @@ TerminalDefinition
 	
 	Email
 	{
-		"subject"	"Re: SAKRA!"				
+		"subject"	"Re: SAKRA!"
 		"sender"	"shinto-X"
 		"body"		"Seš fakt tak mimo? Kolikrát ti to mám posílat? 4567. A radši si pořádně nafixluj many, jediný, čím mě můžeš sejmout, je tak leda Obliterace. 
 
@@ -24,7 +24,7 @@ TerminalDefinition
 
 	Email
 	{
-		"subject"	"Re: Re: Re: SAKRA!"				
+		"subject"	"Re: Re: Re: SAKRA!"
 		"sender"	"shinto-X"
 		"body"		"Já i NuM-Nutz ti pěkně natrhnem kaďák. Tak to vyřiď svýmu Orzhovu a strč si ho někam. 
 

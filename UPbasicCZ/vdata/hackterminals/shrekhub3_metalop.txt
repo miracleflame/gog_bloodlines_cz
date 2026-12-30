@@ -1,30 +1,29 @@
 TerminalDefinition
 {
 	"screen saver"		"METAL HEAD!! JOOO!!!"	
-	"brackets"		""			
+	"brackets"		""	// changed by wesp			
 	
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		" Provoz Metal Head,"
+		"line0"		" Provoz Metal Head,"	// changed by wesp
 		"line1"		"     zdravíme ty,"
-		"line2"		"    co chodí pařit!"
-
+		"line2"		"    co chodí pařit!"	// changed by wesp
 	}
 
 	SubDir
 	{
-		"name"			"Bezpecnost"	
-		"password"		"dutahlava"	
-		"description"		"dostupná spojení"	
-                "difficulty"		"6"
+		"name"			"Bezpecnost"
+		"password"		"Bang Your Head"
+		"description"		"dostupná spojení"
+		"difficulty"		"6"
 
 		Function
 		{
-			"name"		"schrecknet"			
-			"description"	"zásuvka 1"	
-			"dependency"	"G.Shubs_Botch == 0"		
+			"name"		"schrecknet"
+			"description"	"zásuvka 1"
+			"dependency"	"G.Shubs_Botch == 0 and G.Shubs_Act == 2"	// changed by wesp
 			"runtext"	"uzel schrecknet aktivován:
 
 Děláš na mě dojem. Teď se potichu ztrať. Další e-mail pošlu brzo.
@@ -36,37 +35,38 @@ Děláš na mě dojem. Teď se potichu ztrať. Další e-mail pošlu brzo.
 
 		Function
 		{
-			"name"		"schrecknet"			
-			"description"	"zásuvka 1"	
-			"dependency"	"G.Shubs_Botch == 1"		
+			"name"		"schrecknet"
+			"description"	"zásuvka 1"
+			"dependency"	"G.Shubs_Botch == 1"
 			"runtext"	"uzel schrecknet odpojen:
 
 A JE TO V ŘITI. PODAŘILO SE TI TO PARÁDNĚ POSRAT. S TEBOU JSEM SKONČIL.
 
->m1tn1ck<"	
+>m1tn1ck<"
 		}
 	}
 
 	SubDir
 	{
-		"name"			"Sejf"	
-		"password"		"superpichac"	
-		"description"		"Co chcete dělat?"	
-                "difficulty"		"8"
+		"name"			"Sejf"
+		"password"		"Turbo Lover"
+		"description"		"Co chcete dělat?"
+		"difficulty"		"8"
 
 		Function
 		{
-			"name"		"Odemknout"			
-			"description"	"otevřít sejf"		
-			"runtext"	"odemčeno"	
-			"trigger"	"0"				
+			"name"		"Odemknout"
+			"description"	"otevřít sejf"
+			"runtext"	"odemčeno"
+			"trigger"	"0"
 		}
+
 		Function
 		{
-			"name"		"Zamknout"			
-			"description"	"zavřít sejf"		
-			"runtext"	"zamčeno"	
-			"trigger"	"1"				
+			"name"		"Zamknout"
+			"description"	"zavřít sejf"
+			"runtext"	"zamčeno"
+			"trigger"	"1"
 		}
 	}
 }

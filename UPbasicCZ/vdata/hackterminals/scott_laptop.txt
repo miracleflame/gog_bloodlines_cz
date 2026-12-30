@@ -1,12 +1,12 @@
 TerminalDefinition	// added by wesp
 {
-	"screen saver"		"Svobodu Vorlonským lodím!"		// Bounces around on the screen when the terminal is not being used, changed by wesp. 
+	"screen saver"		"Svobodu Vorlonským lodím!"		// Bounces around on the screen when the terminal is not being used
 	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Tajná knihovna LA"  
+		"line0"		"Tajná knihovna LA"
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -17,7 +17,7 @@ TerminalDefinition	// added by wesp
 	SubDir
 	{
 		"name"			"Poznámky"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"gangrel"				// password required to run commands in this menu (16 characters)
+		"password"		"Ankara"				// password required to run commands in this menu (16 characters)
 		"description"		"Působení Lasombry" 	// This is printed each time the user enters this menu (128 characters)
 
 		Function

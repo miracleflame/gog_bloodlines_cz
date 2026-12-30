@@ -15,7 +15,7 @@ SignData
 		"Text"		"Úroveň tvého Boje beze zbraně je kombinací Síly a Zápasu. Přímo ovlivňuje tvou úspěšnost v boji.
 Pokud se pohybuješ určitými směry, můžeš provádět různé druhy útoků. Vyzkoušej si různé kombinace pohybů a útoků.
 Útoky proti sobě můžeš rovněž blokovat stisknutím a držením klávesy (Tab).
-Pěsti (nebo aktivní zbraň) schováš klávesou (H)."
+Pěsti (nebo aktivní zbraň) schováš klávesou (H)."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"308"	//180, ws-fix

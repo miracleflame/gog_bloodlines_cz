@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Ve vedlejší místnosti je stráž. S pomocí Divotvorství ji zabij.
 První úroveň Divotvorství je Krvavá střela. Naskroluj ji kolečkem myši, zamiř kurzorem na stráž a pravým myšítkem ji aktivuj.
-Projektil z krve zasáhne stráž. Pokud se příliš nevzdálíš a stráž útok přežije, střela se vrátí i s její ukradenou krví."
+Projektil z krve zasáhne stráž. Pokud se příliš nevzdálíš a stráž útok přežije, střela se vrátí i s její ukradenou krví."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

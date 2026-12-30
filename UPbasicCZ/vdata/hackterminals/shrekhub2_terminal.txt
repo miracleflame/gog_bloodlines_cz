@@ -1,12 +1,12 @@
 TerminalDefinition
 {
 	"screen saver"		"Divadlo Nocturne"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""						// these surround the command prompt (2 characters)
+	"brackets"		""						// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"  Divadlo Nocturne"  
+		"line0"		"  Divadlo Nocturne"	// changed by wesp
 		"line1"		"Chceme znát drama"
 
 	}
@@ -19,16 +19,16 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"netcam"
-			"description"	"aktivace kamery"	
+			"name"		"net cam"	// changed by wesp
+			"description"	"aktivace kamery"
 			"runtext"	"kamera nenalezena"
 			"dependency"	"G.Shubtwo_Camera == 0"
 		}
 
 		Function
 		{
-			"name"		"netcam"
-			"description"	"aktivace kamery"	
+			"name"		"net cam"
+			"description"	"aktivace kamery"
 			"runtext"	"kamera nalezena a aktivována"
 			"dependency"	"G.Shubtwo_Camera == 1"
 			"runscript"	"G.Shubtwo_Camera = 2"
@@ -38,7 +38,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Zabezpeceni"	//(128 characters)
-		"password"		"hnata"
+		"password"		"Break a Leg"
 		"description"		"Dostupná spojení"
 		"dependency"		"G.Shubs_Email == 2"
 
@@ -76,7 +76,7 @@ jseš hotovej agent 007. Kontroluj si poštu, ozvu se.
 
 KURWA. A JE TO POSRANÝ. S TEBOU JSEM SKONČIL, AMATÉRE.
 
->m1tn1ck<"	
+>m1tn1ck<"
 		}
 	}
 }

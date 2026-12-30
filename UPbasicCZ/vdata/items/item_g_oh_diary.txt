@@ -9,7 +9,7 @@ WeaponData
 	
 	"anim_prefix"	" "
 
-	"printname" "Deník"
+	"printname"	"Deník"
 	"description"	"Toto jsou ohořelé zbytky starého deníku:
 		
 			30.5. 1958 - Právě jsme dorazili do hotelu Ocean House. Máme tu v Santa Monice zaplacený týdenní pobyt a Ed zarezervoval apartmán u příležitosti slavnostního otevření hotelu. Je to nádherné místo, skoro magické. Děti byly celé odpoledne v bazénu.
@@ -35,7 +35,7 @@ WeaponData
 	"is_wieldable"		"0"
 	"weight"		"1"
 	"item_flags"		"1"
-	"item_type"		"powerup"
+	"item_type"		"generic"	// changed by wesp
 	"item_worth"		"-1"
 	"is_visible_in_hud"		"1"
 

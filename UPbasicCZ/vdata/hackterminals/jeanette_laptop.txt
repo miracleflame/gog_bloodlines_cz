@@ -1,16 +1,16 @@
 TerminalDefinition
 {
 	"screen saver"		"Koťátka a kachňátka pro mé srdéčko"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
-	"email_password"	"pranicko"		// the user must type this to access email from this terminal
+	"email_password"	"wishes"		// the user must type this to access email from this terminal
 	"email_username"	"Jeannie"
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"   Azyl"
-		"line1"		"Ahoj zlato"
+		"line0"		"   Azyl"	// changed by wesp
+		"line1"		"Ahoj zlato"	// changed by wesp
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -21,7 +21,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kontakty"
-		"password"		"zavolej"
+		"password"		"callme"
 		"description"		"Malá černá kniha"
 
 		Function
@@ -45,7 +45,7 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 			"name"		"Arthur"
 			"description"	"Arthur"
 			"runtext"	"Arthur
-(310) 555-9829 - *"
+(310) 555-9829 - *"	// changed by wesp
 		}
 
 		Function
@@ -85,7 +85,7 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 	Email
 	{
 		"subject"	"Svoboda"
-		"sender"	"Jack"	
+		"sender"	"Jack"
 		"body"		"Dáma u moře je příliš pěkná na to, aby byla svázaná Kamarillou."
 		"dependency"	"G.Therese_Dead == 1"
 	}
@@ -93,15 +93,15 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 	Email
 	{
 		"subject"	"Jdu se schovat"
-		"sender"	"Bertram"	
+		"sender"	"Bertram"
 		"body"		"A nevylezu, dokud se tvá sestra neuklidní.  Dej jí vědět, že pro ni nejsem hrozba, a až to uzná, ať se mi ozve."
-		"dependency"	"G.Therese_Quest == 1"
+		"dependency"	"G.Therese_Quest == 1 or (G.Therese_Quest >= 1 and G.PP == 1)"	// changed by wesp
 	}
 
 	Email
 	{
 		"subject"	"V pátek"
-		"sender"	"Mikey"	
+		"sender"	"Mikey"
 		"body"		"Čau, co děláš v pátek v noci?  Říkal jsem si, že bych se zastavil v klubu a třeba bysme si mohli... zatancovat?"
 	}
 
@@ -115,7 +115,7 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 	Email
 	{
 		"subject"	"re: Santa Monika je MOJE město!!"
-		"sender"	"Tereza Voermanová"	
+		"sender"	"Tereza Voermanová"
 		"body"		"Já že jsem nechutná? Já nejsem ta, co nechá toho Nosferatu, aby na mě sahal!  Copak nevidíš, že nás chce poštvat proti sobě a ovládnout město?"
 		"dependency"	"G.Therese_Quest >= 2"	// changed by wesp
 	}
@@ -123,7 +123,7 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 	Email
 	{
 		"subject"	"re: Santa Monika je MOJE město!!"
-		"sender"	"Tereza Voermanová"	
+		"sender"	"Tereza Voermanová"
 		"body"		"Jak jsi mohla?  A teď i moje galerie? Myslím, že ti ukážu něco moc pěkného, Žaneto... slunce!"
 		"dependency"	"G.Jeanette_Quest > 0 or G.Jeanette_Refuse > 0"	// changed by wesp
 	}

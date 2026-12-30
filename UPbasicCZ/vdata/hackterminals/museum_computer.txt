@@ -1,7 +1,7 @@
 TerminalDefinition
 {
-	"screen saver"		"Přírodopisné muzeum"// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt and subdirector names(2 characters)
+	"screen saver"		"Přírodopisné muzeum"	// Bounces around on the screen when the terminal is not being used. 
+	"brackets"		""			// these surround the command prompt and subdirector names(2 characters), changed by wesp
 
 	"email_password"	"archeopteryx"		// the user must type this to access email from this terminal
 	"email_username"	"Administrator"		// printed at the top of the email window, not used for log in. 
@@ -9,7 +9,7 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Přírodopisné muzeum"	//(any number of characters, but must fit in the screen
+		"line0"		"Přírodopisné muzeum"	// any number of characters, but must fit in the screen
 	}
 
 	// you can have up to 5 subdirs per terminal

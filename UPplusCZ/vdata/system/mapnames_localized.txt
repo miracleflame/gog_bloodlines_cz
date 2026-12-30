@@ -1,0 +1,138 @@
+// MapNames Localized, changed by wesp
+
+// These are the (possibly localized, although some probably won't be) map names that will be displayed in the Load/Save UI's
+
+// The Left column is the real map name (SHOULD NOT BE CHANGED!), the right column is the displayed name.
+
+
+MapNames
+{
+//"zoo_discipline"	"Zoo (Discipline)"
+
+
+	"autosave"				"Automatická pozice"
+	"quick"					"Rychlá pozice"
+
+	"ch_cloud_1"			"Čínská čtvrť (Bílý mráček)"
+	"ch_dragon_1"			"Čínská čtvrť (Rudý drak)"
+	"ch_fishmarket_1"		"Čínská čtvrť (Rybí trh)"					// changed by wesp
+	"ch_fulab_1"			"Čínská čtvrť (Fu Lab)"					// changed by wesp
+	"ch_glaze_1"			"Čínská čtvrť (Glazura)"
+	"ch_hub_1"				"Čínská čtvrť (hlavní uzel)"
+	"ch_lotus_1"			"Čínská čtvrť (Lotosový květ)"
+	"ch_ramen_1"			"Čínská čtvrť (nudlový krám)"							// changed by wesp
+	"ch_sewer_1"			"Čínská čtvrť (kanál)"							// unused
+	"ch_shrekhub"			"Čínská čtvrť (Schrecknet)"					// changed by wesp
+	"ch_temple_1"			"Čínská čtvrť (Chrám, exteriér)"				// changed by wesp
+	"ch_temple_2"			"Čínská čtvrť (Chrám, interiér)"				// changed by wesp
+	"ch_temple_3"			"Čínská čtvrť (Chrám, suteren)"				// changed by wesp
+	"ch_temple_4"			"Čínská čtvrť (Chrám, svatyne)"				// changed by wesp
+	"ch_tsengs_1"			"Čínská čtvrť (U Tsenga)"						// changed by wesp
+	"ch_zhaos_1"			"Čínská čtvrť (U Zhaa)"				// changed by wesp
+	"e3_chinese_1"			"E3 (asijská)"								// unused
+	"e3_combat"				"E3 (boj)"								// unused
+	"e3_confession_1"		"E3 (Zpovědnice)"							// unused
+	"e3_hub_1"				"E3 (hlavní uzel)"									// unused
+	"hw_609_1"				"Hollywood (609)"					// changed by wesp
+	"hw_ash_sewer_1"		"Hollywood (Ashová stoka)"
+	"hw_asphole_1"			"Hollywood (Hadí nora)"
+	"hw_cemetery_1"			"Hollywood (hřbitov)"			// changed by wesp
+	"hw_chateau_1"			"Hollywood (hotel Chateau)"					// added by wesp
+	"hw_chinese_1"			"Hollywood (divadlo)"
+	"hw_hub_1"				"Hollywood (hlavní uzel)"
+	"hw_jewelry_1"			"Hollywood (klenotnictví)"				// changed by wesp
+	"hw_luckystar_1"		"Hollywood (Luckee Star)"
+	"hw_metalhead_1"		"Hollywood (Metalhead)"			// changed by wesp
+	"hw_netcafe_1"			"Hollywood (kavárna)"						// changed by wesp
+	"hw_redspot_1"			"Hollywood (sámoška)"						// changed by wesp
+	"hw_sewer_1"			"Hollywood (kanál)"							// unused
+	"hw_sinbin_1"			"Hollywood (Kotel hříchů)"
+	"hw_tawni_1"			"Hollywood (Tawni)"				// changed by wesp
+	"hw_vesuvius_1"			"Hollywood (Vesuvius)"
+	"hw_warrens_1"			"Hollywood (bludiště 1)"					// changed by wesp
+	"hw_warrens_2"			"Hollywood (bludiště 2)"				// changed by wesp
+	"hw_warrens_2b"			"Hollywood (bludiště, zkratka)"				// added by wesp
+	"hw_warrens_3"			"Hollywood (bludiště 3)"					// changed by wesp
+	"hw_warrens_4"			"Hollywood (bludiště 4)"					// changed by wesp
+	"hw_warrens_5"			"Hollywood (doupě Nosferatu)"				// changed by wesp
+	"la_abandoned_building_1"	"LA (opuštěný barák)"			// changed by wesp
+	"la_bradbury_1"			"LA (Hallowbrook, atrium)"		// added by wesp
+	"la_bradbury_2"			"LA (Hallowbrook, interiér)"		// changed by wesp
+	"la_bradbury_3"			"LA (Hallowbrook, vestibul)"		// changed by wesp
+	"la_chantry_1"			"LA (tremerská lóže)"				// changed by wesp
+	"la_confession_1"		"LA (Zpovědnice)"						// changed by wesp
+	"la_crackhouse_1"		"LA (koksový doupě)"						// changed by wesp
+	"la_dane_1"				"Elizabeth Dane"					// changed by wesp
+	"la_empire_1"			"LA (hotel Empire, vestibul)"				// changed by wesp
+	"la_empire_2"			"LA (hotel Empire, 6. podlaží)"		// changed by wesp
+	"la_empire_3"			"LA (hotel Empire, 5. podlaží)"		// changed by wesp
+	"la_expipe_1"			"LA (Poslední runda)"						// changed by wesp
+	"la_hospital_1"			"LA (nemocnice)"						// changed by wesp
+	"la_hub_1"				"LA (hlavní uzel)"							// changed by wesp
+	"la_library_1"			"LA (veřejná knihovna)"					// added by wesp
+	"la_malkavian_1"		"Groutova vila (exteriér)"				// changed by wesp
+	"la_malkavian_2"		"Groutova vila (interiér 1)"				// changed by wesp
+	"la_malkavian_3"		"Groutova vila (interiér 2)"				// changed by wesp
+	"la_malkavian_3b"		"Groutova vila (bludiště)"					// added by wesp
+	"la_malkavian_4"		"Groutova vila (interiér 3)"				// changed by wesp
+	"la_malkavian_5"		"Groutova vila (exteriér)"				// changed by wesp
+	"la_museum_1"			"LA (Muzeum)"							// changed by wesp
+	"la_parkinggarage_1"		"LA (podzemní garáž)"				// changed by wesp
+	"la_plaguebearer_sewer_1"	"LA (morová stoka)"		// changed by wesp
+	"la_sewer_1"			"LA (kanál)"							// unused
+	"la_skyline_1"			"LA (věžák Skyeline)"			// changed by wesp
+	"la_ventruetower_1"		"LA (věž Venture, vestibul)"			// changed by wesp
+	"la_ventrueTower_1b"	"LA (věž Venture, vestibul)"			// changed by wesp
+	"la_ventruetower_2"		"LA (věž Venture, interiér)"			// changed by wesp
+	"la_ventruetower_3"		"LA (věž Venture, střecha)"				// changed by wesp
+	"sm_apartment_1"		"SM (U Mercuria)"		// changed by wesp
+	"sm_asylum_1"			"SM (Azyl)"					// changed by wesp
+	"sm_bailbonds_1"		"SM (Jistiny)"
+	"sm_basement_1"			"SM (sklep)"		// changed by wesp
+	"sm_beachhouse_1"		"SM (dům na pláži)"
+	"sm_coffee_1"			"SM (kafe od Moora)"			// added by wesp
+	"sm_diner_1"			"SM (jídelna)"				// changed by wesp
+	"sm_embrace_1"			"SM(intro)"					// unused
+	"sm_gallery_1"			"SM (galerie)"				// changed by wesp
+	"sm_gallery_1_particle_test"	"SM (galerie)"		// unused
+	"sm_hub_1"				"SM (hlavní uzel 1)"						// changed by wesp
+	"sm_hub_2"				"SM (hlavní uzel 2)"						// changed by wesp
+	"sm_junkyard_1"			"SM (vrakoviště)"			// changed by wesp
+	"sm_medical_1"			"SM (poliklinika)"				// changed by wesp
+	"sm_oceanhouse_1"		"SM (Ocean House, exteriér)"		// changed by wesp
+	"sm_oceanhouse_2"		"SM (Ocean House, interiér)"		// changed by wesp
+	"sm_pawnshop_1"			"SM (zastavárna)"			// changed by wesp
+	"sm_pawnshop_2"			"Santa Monica (u Tripa)"			// added by wesp
+	"sm_pier_1"				"SM (promenáda)"
+	"sm_sewer_1"			"SM (kanál)"						// unused
+	"sm_shreknet_1"			"SM (Schrecknet)"		// changed by wesp
+	"sm_smoke_1"			"SM (obchod s kuřivem)"					// added by wesp
+	"sm_tattoo"				"SM (tetovací salón)"		// changed by wesp
+	"sm_vamparena"			"SM (Sexy bedny)"
+	"sm_warehouse_1"		"SM (sklad)"
+	"sp_boat"				"Speciální (loď)"							// unused
+	"sp_camwarehouse"		"Speciální (natáčecí studio)"						// unused
+	"sp_epilogue"			"Speciální (Epilog)"
+	"sp_genesisdevice_1"	"Speciální (Genesis)"
+	"sp_giovanni_1"			"Speciální (Giovanni, exteriér)"		// changed by wesp
+	"sp_giovanni_2a"		"Speciální (Giovanni, interiér)"		// changed by wesp
+	"sp_giovanni_2b"		"Speciální (Giovanni, interiér)"		// changed by wesp
+	"sp_giovanni_3"			"Speciální (Giovanni, suterén)"		// changed by wesp
+	"sp_giovanni_4"			"Speciální (Giovanni, katakomby)"			// changed by wesp
+	"sp_giovanni_5"			"Speciální (Giovanni, krypta)"			// changed by wesp
+	"sp_lonewolf_1"			"Speciální (osamělý vlk)"						// unused
+	"sp_masquerade_1"		"Speciální (maškaráda)"
+	"sp_ninesintro"			"Speciální (Nines)"
+	"sp_observatory_1"		"Speciální (Griffithův park, parkoviště)"		// changed by wesp
+	"sp_observatory_2"		"Speciální (Griffithův park, hvězdárna)"		// changed by wesp
+	"sp_smut"				"Speciální (prasárny)"							// unused
+	"sp_soc_1"				"Leopoldova společnost (exteriér)"		// changed by wesp
+	"sp_soc_2"				"Leopoldova společnost (interiér)"		// changed by wesp
+	"sp_soc_3"				"Leopoldova společnost (podzemí)"		// changed by wesp
+	"sp_soc_4"				"Leopoldova společnost (jeskyně)"			// changed by wesp
+	"sp_taxiride"			"Speciální (taxík)"
+	"sp_theatre"			"Speciální (divadlo)"				// changed by wesp
+	"sp_tutorial_1"			"Speciální (Tutoriál)"						// changed by wesp
+	"sp_endsequences_a"		"Speciální (záverečná sekvence)"
+	"sp_endsequences_b"		"Speciální (záverečná sekvence)"
+}

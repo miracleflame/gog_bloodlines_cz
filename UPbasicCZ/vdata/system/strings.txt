@@ -19,9 +19,9 @@ StringData
 		Level
 		{
 			"Name0"	"Below Low"
-			"Name1"	"Low"
-		 	"Name2"	"Medium"
-		 	"Name3"	"High"
+			"Name1"	"Nízká"
+		 	"Name2"	"Střední"
+		 	"Name3"	"Vysoká"
 		}
 
 		HealthLevel
@@ -62,7 +62,7 @@ StringData
 
 		AbilityLevel
 		{
-			"Name0"	"Unknown"
+			"Name0"	"Neznámé"
 			"Name1"	"Novice"
 			"Name2"	"Practiced"
 			"Name3"	"Competent"
@@ -188,10 +188,10 @@ StringData
 			"Name1"		"Popis"
 			"Name2"		"Vzhled"
 			"Name3"		"Příslušnost"
-			"Name4"		"!Archetype"
+			"Name4"		"Archetype"
 			"Name5"		"Zrušit"
 			"Name6"		"Hotovo"
-			"Name7"		"!Play"
+			"Name7"		"Play"
 			"Name8"		"  Máš k dispozici %d bodů zkušenosti."
 			"Name9"		"  Kills = %d XP"
 			"Name10"		"  Dmg Inflicted = %3.2f XP"
@@ -203,9 +203,9 @@ StringData
 			"Name16"		"Začít znovu"
 			"Name17"		"Zbývající body"
 			"Name18"		"Musíš rozdělit všechny body."
-			"Name19"		"!UP/DN Arrow Keys Scroll"
-			"Name20"		"Zapnout AutoLevel"	// Turn on 'Auto-Levelling'
-			"Name21"		"Vypnout AutoLevel"	// Turn off 'Auto-Levelling'
+			"Name19"		"UP/DN Arrow Keys Scroll"
+			"Name20"		"Zapnout AutoLevel"	// Turn on 'Auto-Levelling', changed by wesp
+			"Name21"		"Vypnout AutoLevel"	// Turn off 'Auto-Levelling', changed by wesp
 			"Name22"		"Rozděl body"	// Auto Spend Points
 			"Name23"		"Vypne automatické rozdělování bodů zkušenosti."	// Auto-Level Points
 			"Name24"		"Zapne automatické rozdělování bodů zkušenosti."	// Auto-Level Points
@@ -231,7 +231,7 @@ StringData
 
 		UIMapList
 		{
-			"Name0"		"santamonica"
+			"Name0"		"Santa Monika"
 		}
 
 		UITabStrs
@@ -282,23 +282,23 @@ StringData
 			"Name3"		"Koupit"
 			"Name4"		"Prodat"
 			"Name5"		"Moc drahé"
-			"Name6"		"Neprodejné"											// Can't Sell
-			"Name7"		"Použít"                // Equip
-			"Name8"		"Nepoužitelné" 						        // Can't equip
+			"Name6"		"Neprodejné"
+			"Name7"		"Použít"		// changed by wesp
+			"Name8"		"Nepoužitelné"		// changed by wesp
 			"Name9"		"Přečíst"
-			"Name10"	"Mimo úroveň"
-			"Name11"	"Použít"                // Use
-			"Name12"	"Nepoužitelné"											// Can't use
+			"Name10"		"Mimo úroveň"
+			"Name11"	"Použít"
+			"Name12"	"Nepoužitelné"
 		}
 
 		UIBarterStrs
 		{
-			"Name0"	"Žádný předmět"												// None
-			"Name1"	"Žádný předmět"												// None
+			"Name0"	"Žádný předmět"
+			"Name1"	"Žádný předmět"
 			"Name2"	"Zahodit"
-			"Name3"	"Nelze zahodit"												// Can't drop	
-			"Name4"	"Není místo!"							// Ammo full
-			"Name5"	"Není místo!"							// Inv full
+			"Name3"	"Nelze zahodit"
+			"Name4"	"Není místo!"
+			"Name5"	"Není místo!"
 			"Name6"	"Konec"
 			"Name7"	"MAX"
 			"Name8"	"U sebe"
@@ -307,14 +307,14 @@ StringData
 
 		UIKnowledgeStrs	// basic
 		{
-			"Name0"		"Mžouráš na ty klikaté značky na stránkách, ale nějak ti nedochází, co znamenají.  I přesto máš nejasný dojem, že je tam napsané 'negramotný tupče'."
-			"Name1"		"Ve Světě temnoty není dost světla, aby se tahle kniha dala číst. Přinejmenším ne pro tebe, omezenče!"
-			"Name2"		"Jako produktu českého veřejného školství je tato kniha za hranicemi tvého chápání."
-			"Name3"		"Jako by tam bylo napsáno něco jako 'Kopírování zakázáno!', ale určitě to čteš špatně."
-			"Name4"		"Páni, teď by se ti fakt hodilo vědět, co je to ten antidisestablishmentarizmus."
-			"Name5"		"Nemáš ponětí, co by se z téhle knihy dalo vyčíst." //"Tvoje schopnosti číst jsou bohužel někde na úrovni batolete."
-			"Name6"		"Nemáš ponětí, co by se z téhle knihy dalo vyčíst." //"Vampíři sice nemusí nosit brýle, ale měli by aspoň jednou zvládnout slabikář."
-			"Name7"		"Nemáš tolik pít z puberťáků, běž vycucnout knihovníka a třeba ti dojde, o čem to je."
+			"Name0"		"Mžouráš na ty klikaté značky na stránkách, ale nějak ti nedochází, co znamenají.  I přesto máš nejasný dojem, že je tam napsané 'negramotný tupče'." //"You squint at the wiggly markings on the page but can't quite make out what they say.  Despite this, something in the back of your mind is thinking they say 'illiterate dumbass'."
+			"Name1"		"Ve Světě temnoty není dost světla, aby se tahle kniha dala číst. Přinejmenším ne pro tebe, omezenče!" //"In the World of Darkness, there isn't enough illumination to read this book, at least for you, duncemeister!"
+			"Name2"		"Jako produktu českého veřejného školství je tato kniha za hranicemi tvého chápání." //"As you are a product of the American public education system, this tome is beyond your comprehension."
+			"Name3"		"Jako by tam bylo napsáno něco jako 'Kopírování zakázáno!', ale určitě to čteš špatně." //"It seems to be saying something about 'Don't Copy That Floppy!', but you can't possibly be reading it right."
+			"Name4"		"Páni, teď by se ti fakt hodilo vědět, co je to ten antidisestablishmentarizmus." //"Wow, you really wish you knew what 'Antidisestablishmentarianism' meant."
+			"Name5"		"Nemáš ponětí, co by se z téhle knihy dalo vyčíst." //"In the game of life, your reading skills are ET for the 2600."
+			"Name6"		"Nemáš ponětí, co by se z téhle knihy dalo vyčíst." //"Vampire might not need glasses, but they DO need 'Hooked on Phonics.'"
+			"Name7"		"Nemáš tolik pít z puberťáků, běž vycucnout knihovníka a třeba ti dojde, o čem to je." //"You've been feeding on too many teenagers, go suck on a librarian and maybe you'll be able to figure this out."
 		}
 
 		UIOccultStrs
@@ -388,7 +388,7 @@ StringData
 			"Name3"		"Vlohy jsou vrozené dovednosti, které se zlepšují životními zkušenostmi."
 			"Name4"		"Schopnosti jsou dovednosti, které se lze naučit trénikem nebo je vyčíst z knih."
 			"Name5"		"Znalosti představují aplikované myšlení a často závisí na atributech rozumu."
-			"Name6"		"Mocné vampírské dovednosti. Každý klan má svou unikátní kolekci praktikovaných disciplín."
+			"Name6"		"Mocné vampírské dovednosti. Každý klan má svou unikátní kolekci praktikovaných disciplín."	// changed by wesp
 		}
 
 		StatCategoryLine2
@@ -410,7 +410,7 @@ StringData
 			"Name1"		"Šarm je pěkná věc, ale je k ničemu, když dojde na nože."
 			"Name2"		"Zuřivý zápal klanu Brujah je zakořeněn v historii akademického idealizmu."
 			"Name3"		"Brujahové jednají instinktivně a spoléhají na své vlohy."
-			"Name4"		"Brujahové spojují schopnosti s vlohami, což ústí v ničivé důsledky."	
+			"Name4"		"Brujahové spojují schopnosti s vlohami, což ústí v ničivé důsledky."
 			"Name5"		"Nikdo nečeká, že toho Brujah bude moc vědět. Ti moudří mezi mini využívají tohoto stereotypu ke svému prospěchu."
 		}
 
@@ -548,7 +548,7 @@ StringData
  		{
 
 			"Name0" "Momentální hotovost:"	// this entry is shown at the top of the barter window
-			"Name1" "Tvá hotovost:"	// the rest are when you examine your wallet. 
+			"Name1" "Tvá hotovost:"	// the rest are when you examine your wallet, changed by wesp. 
  			"Name2"	"Tvá peněženka zeje prázdnotou. Jseš tak švorc, že je to málem na žebrotu."
  			"Name3"	"S takhle vyvětranou peněženkou se daleko nedostaneš."
  			"Name4" "S takovýma prachama můžeš v pohodě vyrazit do města."
@@ -569,30 +569,30 @@ StringData
 			"Name9" "Páčím"
 		}
 
- 		Hacking_Strings
- 		{
+		Hacking_Strings
+		{
 			"Name0" "Stiskem CTRL-C aktivuješ hackování"
 			"Name1" "Přepnuto do nabídky"
- 			"Name2"	"Dostupné nabídky"
- 			"Name3"	"Dostupné příkazy"
- 			"Name4" "žádné příkazy"
- 			"Name5" "Neznámý příkaz"
-			"Name6"	"Dostupné příkazy získáte zadáním 'vypis'"
+			"Name2" "Dostupné nabídky"
+			"Name3" "Dostupné příkazy"
+			"Name4" "žádné příkazy"
+			"Name5" "Neznámý příkaz"
+			"Name6" "Dostupné příkazy získáte zadáním 'vypis'"
 			"Name7" "Nápovědu získáte zadáním '?'"
-  			"Name8" "Dostupné nabídky a příkazy získáte zadáním 'vypis'."
+			"Name8" "Dostupné nabídky a příkazy získáte zadáním 'vypis'."
 			"Name9" "Jména nabídek jsou v závorkách. Zadáním jména se přepnete do příslušné nabídky."
-  			"Name10" "Příkazy jsou vypsány pod jmény nabídek. Příkaz spustíte zadáním jeho jména."
+			"Name10" "Příkazy jsou vypsány pod jmény nabídek. Příkaz spustíte zadáním jeho jména."
 			"Name11" "Různé nabídky obsahují různé příkazy."
-  			"Name12" "Heslo: "
-  			"Name13" "Pro vstup do podadresáře je nutno zadat heslo pro"
-  			"Name14" "Kontrola hesla"
-  			"Name15" "NESPRÁVNÉ HESLO"
-  			"Name16" "Heslo přijato"
-  			"Name17" "domov"
+			"Name12" "Heslo: "	// changed by wesp
+			"Name13" "Pro vstup do podadresáře je nutno zadat heslo pro"	// changed by wesp
+			"Name14" "Kontrola hesla"
+			"Name15" "NESPRÁVNÉ HESLO"
+			"Name16" "Heslo přijato"
+			"Name17" "domov"
 			"Name18" "[Pokračujte klávesou 'ENTER']"
-  			"Name19" "Heslo přijato: <%s>. Vstupuji do nabídky "
+			"Name19" "Heslo přijato: <%s>. Vstupuji do nabídky "	// changed by wesp
 			"Name20" "Nápověda"
-			"Name21" "Klávesou 'ENTER' se vrátíte"
+			"Name21" "Klávesou 'ENTER' se vrátíte"	// changed by wesp
 			"Name22" "Od:"
 			"Name23" "Předmět:"
 			"Name24" "[d]alší"
@@ -601,19 +601,19 @@ StringData
 			"Name27" "[n]abídka"
 			"Name28" "[k]onec"
 			"Name29" "Zprávy pro: "
-			"Name30" "e-mail"
-			"Name31" "Máte %d e-mailových zpráv, %d nepřečtených"
+			"Name30" "email"
+			"Name31" "Máte %d e-mailových zpráv, %d nepřečtených"	// changed by wesp
 			"Name32" "Pro skončení práce zadejte 'konec' nebo stiskněte 'ESC'"
 			"Name33" "konec"
-			"Name34" "?"        // help
+			"Name34" "?"
 			"Name35" "vypis"
-			"Name36" "e-mail"
+			"Name36" "email"
 			"Name37" "Obtížnost: "
-			"Name38" "Úroveň Hackování nedosahuje hodnoty obtížnosti terminálu: "
-  			"Name39" "Heslo přijato: <%s>. Vstupuji do pošty."
-			"Name40" "Pokus hacknout terminál na úrovni: "
+			"Name38" "Úroveň Hackování nedosahuje hodnoty obtížnosti terminálu: "	// changed by wesp
+			"Name39" "Heslo přijato: <%s>. Vstupuji do pošty."	// changed by wesp
+			"Name40" "Pokus hacknout terminál na úrovni: "	// changed by wesp
 			"Name41" "Aktuální nabídka"
-			"Name42" "Vložte jméno nabídky nebo příkaz: "
+			"Name42" "Vložte jméno nabídky nebo příkaz: "	// changed by wesp
 			"Name43" "Hlavní nabídka" 
 			"Name44" "- nabídka" 
 			"Name45" "%d e-mailových zpráv, vložte %d...%d"
@@ -621,6 +621,13 @@ StringData
 			"Name47" "%s vyskočí z pošty:   "
 		}
 
+		LoadingContinue_Strings // added by atrblizzard
+		{
+			"Name0" "[Pokračujte klávesou 'ENTER']"
+			"Name1" "Press Space to continue..."
+			"Name2" "Click the left mouse button to continue..."
+		}
+		
 		// Some are Used in Hud Feedback Window Messages
  		Infobar_Strings
  		{
@@ -639,7 +646,7 @@ StringData
 			"Name12" "Ztráta lidskosti"
 			"Name13" "Náprava lidskosti"
 			"Name14" "Nová disciplína k dispozici"
-			"Name15" "Potřebuji paklíč"
+			"Name15" "Potřebuji paklíč"	// changed by wesp
 			"Name16" "Neurozená krev"
 			"Name17" "Nakažená krev"
 			"Name18" "Žízeň uhašena"
@@ -648,33 +655,33 @@ StringData
 			"Name21" "Schovej kontaktní zbraň"
 			"Name22" "Nedostatečná schopnost"
 			"Name23" "Získané zkušenosti"
-			"Name24" "Úroveň Páčení je nižší než obtížnost zámku: "
+			"Name24" "Úroveň Páčení je nižší než obtížnost zámku: "	// changed by wesp
 			"Name25" "Zisk atributu"
-			"Name26" "Zapnut mód: " 		// Weapon_Mode_Selected
+			"Name26" "Zapnut mód: "		// Weapon_Mode_Selected
 			"Name27" "Zisk efektu: "		// Effect Gained
 			"Name28" "Ztráta efektu: "		// Effect Lost
-			"Name29" "Nová věc v inventáři: "	// Item Gained
+			"Name29" "Nová věc v inventáři: "		// Item Gained
 			// Obfuscate:
 			"Name30"	"Podřep"
- 			"Name31"	"Pohyb"
- 			"Name32"	"Stání"
- 			"Name33"	"Chůze"
- 			"Name34"	"Běhání"
- 			"Name35"	"Skákání"
- 			"Name36"	"Manipulace s okolím"
- 			"Name37"	"Útočení"
- 			"Name38"	"Útočení"	// Not a stealth attack
- 			"Name39"	"Někdo tě vidí"
+			"Name31"	"Pohyb"
+			"Name32"	"Stání"
+			"Name33"	"Chůze"
+			"Name34"	"Běhání"
+			"Name35"	"Skákání"
+			"Name36"	"Manipulace s okolím"
+			"Name37"	"Útočení"
+			"Name38"	"Útočení"	// Not a stealth attack
+			"Name39"	"Někdo tě vidí"
 			"Name40"	"Sání"
- 			"Name41"	"Náraz do předmětu"
+			"Name41"	"Náraz do předmětu"
 			// Misc
-			"Name42"	"Způsobené zranění: "   	// How much damage the player inflicted on a target
+			"Name42"	"Způsobené zranění: "	// How much damage the player inflicted on a target
 			"Name43"	"Vstřebané zranění: "		// How much damage the player soaked from a hit
 			"Name44"	"Platný cíl nenalezen"			// For Targeted Disciplines
 			"Name45"	"Platný cíl nenalezen v okruhu"	// For Targeted Disciplines
 			"Name46"	"Platný cíl nenalezen v dosahu"	// For Targeted Disciplines
 			// Physics Hand Messages			/
-			"Name47"	"Moc těžké na zvednutí."
+			"Name47"	"Moc těžké na zvednutí."	// changed by wesp
 			"Name48"	"To, na čem stojíš, nemůžeš zvednout."
 			// Area type messages
 			"Name49"	"Fízlové tě stále hledají."
@@ -684,38 +691,38 @@ StringData
 
 			"Name53"	"Krev krys tě nenasytí."
 			"Name54"	"Hra uložena"
-			"Name55"	"Nyní nelze hru ukládat"
- 			"Name56"	"Nedostatek krve"
- 			"Name57"	"123"		// Discipline Activated -- String is unused, but placeholder is needed
- 			"Name58"	"123"		// Discipline Deactivated -- String is unused, but placeholder is needed
+			"Name55"	"Nyní nelze hru ukládat"	// changed by wesp
+			"Name56"	"Nedostatek krve"
+			"Name57"	"123"		// Discipline Activated -- String is unused, but placeholder is needed
+			"Name58"	"123"		// Discipline Deactivated -- String is unused, but placeholder is needed
 
- 			"Name59"	"Policejní pronásledování"
- 			"Name60"	"Konec pronásledování"
- 			"Name61"	"Zbraně nejsou povoleny"
- 			"Name62"	"Disciplíny nejsou povoleny"
- 			"Name63"	"Skrýš: časomíra Mizení pozastavena"
- 			"Name64"	"Časomíra Mizení běží"
+			"Name59"	"Policejní pronásledování"
+			"Name60"	"Konec pronásledování"
+			"Name61"	"Zbraně nejsou povoleny"
+			"Name62"	"Disciplíny nejsou povoleny"
+			"Name63"	"Skrýš: časomíra Mizení pozastavena"
+			"Name64"	"Časomíra Mizení běží"
 
 			"Name65"	"Během boje se nelze vybavovat"
-			"Name66"	"Uprostřed rozhovoru nelze hru ukládat"
-			"Name67"	"!V zahákování nelze hru ukládat"
+			"Name66"	"Uprostřed rozhovoru nelze hru ukládat"	// changed by wesp
+			"Name67"	"Cannot save at this time"	// changed by wesp
 			"Name68"	"Nelze ukládat hru během používání"
 			"Name69"	"Mrtvý nemůže ukládat hru (jen nemrtvý)"
-			"Name70"	"Nyní nelze hru ukládat"
-			"Name71"	"V prostřihové sekvenci nelze hru ukládat."
+			"Name70"	"Nyní nelze hru ukládat"	// changed by wesp
+			"Name71"	"V prostřihové sekvenci nelze hru ukládat."	// changed by wesp
 			"Name72"	"Tato disciplína se musí nejprve dobít."
 			"Name73"	"Pokus o sání krve selhal"
 			"Name74"	"Tvé tělo nepřijme krev neurozeného člověka."
-			"Name75"	"Vypáčení se zdařilo - obtížnost: "
+			"Name75"	"Vypáčení se zdařilo - obtížnost: "	// changed by wesp
 			"Name76"	"Nemůžeš bojovat, když lezeš po žebříku."
 			"Name77"	"Po dobu policejního pronásledování nelze projít"
 
- 			"Name78"  "Tuto zbraň již máš."
+			"Name78"	"Tuto zbraň již máš."
 			"Name79"	"Ukládá se..."
 			"Name80"	"Cíl mimo dosah"			// For Targeted Disciplines
 			"Name81"	"Cíl je za překážkou"			// For Targeted Disciplines
 
- 			"Name82" 	"Inventář je plný -- věc zůstala na zemi!"
+			"Name82"	"Inventář je plný -- věc zůstala na zemi!"
 		}
 
 		// Used in Hud Feedback Window Messages
@@ -731,7 +738,7 @@ StringData
 		UIHudFeedbackStrs
 		{
 			// These are Used in Hud Feedback Window Messages!!!
-			"Name0"	"Mode selected: "	// As in, 'single-shot mode selected', etc.  -- NOT USED ANYMORE
+			"Name0"	"Zapnut mód: "	// As in, 'single-shot mode selected', etc.  -- NOT USED ANYMORE
 			"Name1"	"Zisk efektu: %s"	// Trait effects that have been gained ( +1 Strength, etc. )
 			"Name2"	"Ztráta efektu: %s"		// Trait effects that have been lost ( +1 Strength, etc. )
 			"Name3"	"Nová věc v inventáři: %s"		// Item that was picked up

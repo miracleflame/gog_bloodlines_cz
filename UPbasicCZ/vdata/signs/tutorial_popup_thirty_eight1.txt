@@ -26,9 +26,10 @@ SignData
 
 	TextBlock
 	{
+		"Alignment"			"center"
 		"Text"		"Nyní máš revolver ráže 38mm.
 Klávesou (F2) zobrazíš střelné zbraně, které máš u sebe. Střílet můžeš levým myšítkem.
-Některé zbraně (tento revolver ne) mají druhý režim pro používání, například automatickou střelbu. Klávesou (Tab) můžeš tento režim zapnout nebo vypnout."
+Některé zbraně (tento revolver ne) mají druhý režim pro používání, například automatickou střelbu. Klávesou (Tab) můžeš tento režim zapnout nebo vypnout."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"460"	//332, ws-fix

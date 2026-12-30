@@ -14,6 +14,7 @@ WeaponData
 
 	"printname"	"Meč Tal'mahe'Ra"
 	"description"	"Tento meč byl ukován uvnitř dnes již zmizelé sekty Tal'mahe'Ra, což byli našinci, kteří se údajně odvážili vstoupit do říše mrtvých. Meč je až nepřirozeně lehký a způsobuje spalující zranění."
+
 	"activation0"	"Attack"
 	"activation1"	""
 
@@ -68,7 +69,7 @@ WeaponData
 
 		"SkillRequirement"	"8"		// min. skill requirement used in dmg calculations
 		"BaseLethality"		"12"		// base lethality used in dmg calculations
-		"Dmg"			"3 Aggravated Close_Combat_Melee DMG_SUPERCLAWBITE"	// changed by wesp
+		"Dmg"			"3 Aggravated Close_Combat_Melee DMG_SLASH"
 
 		// Sounds..., changed by wesp
 		SoundData
@@ -115,7 +116,7 @@ WeaponData
 
 		"SkillRequirement"	"8"		// min. skill requirement used in dmg calculations
 		"BaseLethality"		"12"		// base lethality used in dmg calculations
-		"Dmg"			"3 Aggravated Close_Combat_Melee DMG_SUPERCLAWBITE"	// changed by wesp
+		"Dmg"			"3 Aggravated Close_Combat_Melee DMG_SLASH"
 
 		// Sounds..., changed by wesp
 		SoundData

@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Klávesou (I) otevřeš inventář.
 Šipkami do stran přepínáš mezi jednotlivými kategoriemi inventáře.
-Klíče patří mezi vybavení a máš je na klíčence. Většina klíčů je po použití k ničemu a automaticky se vyhazuje."
+Klíče patří mezi vybavení a máš je na klíčence. Většina klíčů je po použití k ničemu a automaticky se vyhazuje."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

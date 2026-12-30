@@ -50,8 +50,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Munice .44 Magnum"
-		"ammodescription"	"Zásobník s několika náboji ráže .44 Magnum."
+		"ammoprintname"		"Munice .44 Magnum"	// changed by wesp
+		"ammodescription"	"Zásobník s několika náboji ráže .44 Magnum."	// changed by wesp
 		"ammo_worth"		"15"
 		"ammoinfomodel"		"models/weapons/ammo/thirtyeight/i_thirtyeight_ammo.mdl" // basic
 

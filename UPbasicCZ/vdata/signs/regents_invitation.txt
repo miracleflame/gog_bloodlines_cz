@@ -11,8 +11,8 @@ SignData
 		"Tiled"		"0"
 //		"XPos"		"312"
 //		"YPos"		"128"
-		"Wide"		"400"
-		"Tall"		"512"
+		"Wide"		"432"
+		"Tall"		"552"
 	}
 
 
@@ -26,12 +26,11 @@ Přijď tam, kde tajemné slunce září.
 M.Strauss, regent klanu Tremere"
 		"Font"		"Vamp_Handwriting1"
 		"XPos"		"33"
-		"YPos"		"33"
-		"Wide"		"344"
-		"Tall"		"451"
+		"YPos"		"36"
+		"Wide"		"374"
+		"Tall"		"490"
 		"TextRGBA"		"[0,0,0,150]"
 		"BackgroundRGBA"	"[0,0,0,0]"
 	}
 
 }
-

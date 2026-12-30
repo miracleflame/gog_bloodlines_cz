@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Chirurgické kleště nejsou na hraní!"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 	"email_username"	"dboyle"		// printed at the top of the email window, not used for log in. 
 	"email_password"	"lakers"		// printed at the top of the email window, not used for log in. 
 
@@ -32,7 +32,7 @@ TerminalDefinition
 			"name"		"Flabottomus, P"
 			"description"	"Zaměstnanecký záznam"	
 			"runtext"	"Flabottomus, P
-			Phil Flabottomus je loajální člověk a pracant, ale zdá, že trpí jakousi poruchou zažívacího traktu, jejíž výsledkem je bohužel zvýšená plynatost.  Ten zápach nelze nazvat jinak než příšerný.  Vypadá to, že s ním budeme muset něco udělat."
+			Phil Flabottomus je loajální člověk a pracant, ale zdá, že trpí jakousi poruchou zažívacího traktu, jejíž výsledkem je bohužel zvýšená plynatost.  Ten zápach nelze nazvat jinak než příšerný.  Vypadá to, že s ním budeme muset něco udělat."	// changed by wesp
 		}
 
 		Function
@@ -40,15 +40,15 @@ TerminalDefinition
 			"name"		"Bill, E"
 			"description"	"Zaměstnanecký záznam"	
 			"runtext"	"Bill, E
-			Dr. Bill pracuje na klinice jako internista a hádavec od roku 1999."
+			Dr. Bill pracuje na klinice jako internista a hádavec od roku 1999."	// changed by wesp
 		}
 		
 		Function
 		{
-			"name"		"St.Martin, M"
+			"name"		"St. Martin, M"
 			"description"	"Zaměstnanecký záznam"	
 			"runtext"	"St.Martin, M
-			Malcolm St.Martin je náš vedoucí doktor na noční směny."
+			Malcolm St.Martin je náš vedoucí doktor na noční směny."	// changed by wesp
 		}
 
 		Function
@@ -56,7 +56,7 @@ TerminalDefinition
 			"name"		"Roberts, D"
 			"description"	"Zaměstnanecký záznam"	
 			"runtext"	"Roberts, D
-			Ještě nikdy nepřišel o pacienta. Nikdo není machr jako Dr. Roberts."
+			Ještě nikdy nepřišel o pacienta. Nikdo není machr jako Dr. Roberts."	// changed by wesp
 		}
 
 		Function
@@ -64,60 +64,57 @@ TerminalDefinition
 			"name"		"Thornton, K"
 			"description"	"Zaměstnanecký záznam"	
 			"runtext"	"Thornton, K
-			Je proti němu vedeno několik disciplinárních řízení za zbytečné gynekologické výkony.  Hrozí propuštění."
+			Je proti němu vedeno několik disciplinárních řízení za zbytečné gynekologické výkony.  Hrozí propuštění."	// changed by wesp
 		}
 	}
 
 	Email
 	{
-		"subject"	"Laskavost"				
+		"subject"	"Laskavost"
 		"sender"	"Fred Dingo"
 		"body"		"Čau, Danny.  Udělej pro mě něco.  Zajdi prosím nahoru do Sledovaných látek a dones nějaké morfium.  Já teď fakt nemám čas. Dík.  FPes"
 		"dependency"	"G.Werewolf_Quest == 0 or G.PP == 1"	// changed by wesp
 	}
-		
 	Email
 	{
 		"subject"	"Re: tva mama"
-		"sender"	"Fred Dingo"		
+		"sender"	"Fred Dingo"
 		"body"		"Ne, to nechci pro sebe, blbečku :)  Nevěděl jsem, že jim nahoře došel.  Možná něco najdeš u Malcolma.  Mimochodem, tvá máma nosí vojenské kanady. FPes"
 		"dependency"	"G.Werewolf_Quest == 0 or G.PP == 1"	// changed by wesp
 	}
 	Email
 	{
 		"subject"	"Re: amnézie"
-		"sender"	"Fred Dingo"		
+		"sender"	"Fred Dingo"
 		"body"		"Kua, ty jseš ale hnusnej! Ale musím myslet na to, že mám zaklepat. Nechtěl bych ho chytit při 'vyšetření pánve'.  A hele, řekni svý mámě, ať mi přestane volat.  FPes"
 		"dependency"	"G.Werewolf_Quest == 0 or G.PP == 1"	// changed by wesp
 	}
-
 	Email
 	{
-		"subject"	"Divný vzorek krve"				
+		"subject"	"Divný vzorek krve"
 		"sender"	"Fred Dingo"
 		"body"		"Čau, Danny.  Kdosi z novin nám poslal zajímavý krevní vzorek.  Nějakej magor jim nakecal, že je to vlkodlačí krev.  No věřil bys tomu?  Každopádně to nechcou zadarmo, takže mohl bys to zkouknout příští směnu? Dík. FPes"
-		"dependency"	"G.Werewolf_Quest ==  1"
+		"dependency"	"G.Werewolf_Quest == 1 or (G.Werewolf_Quest > 0 and G.PP == 1)"	// changed by wesp
 	}
-		
 	Email
 	{
 		"subject"	"Re: test krve"
 		"sender"	"Fred Dingo"		
 		"body"		"Jak mám sakra vědět, na co to máš testovat?  Něco vymysli :).  O nic nejde, jen zkontroluj, jestli je v tom něco divnýho. FPes"
-		"dependency"	"G.Werewolf_Quest ==  1"
+		"dependency"	"G.Werewolf_Quest == 1 or (G.Werewolf_Quest > 0 and G.PP == 1)"	// changed by wesp
 	}
 	Email
 	{
 		"subject"	"Re: a kde to je?"
 		"sender"	"Fred Dingo"		
 		"body"		"No vidíš to, promiň.  Ten vzorek je pod zámkem ve Sledovaných látkách.  A hele, nepudem v pátek někam zapařit? FPes"
-		"dependency"	"G.Werewolf_Quest ==  1"
+		"dependency"	"G.Werewolf_Quest == 1 or (G.Werewolf_Quest > 0 and G.PP == 1)"	// changed by wesp
 	}
 	Email
 	{
 		"subject"	"Re: jseš na tenkým ledu"
-		"sender"	"Fred Dingo"		
+		"sender"	"Fred Dingo"
 		"body"		"Bože, spadnuls z Marsu?  Před pár hodinama jsem poslal Phila, aby to heslo změnil.  To nový je stejný jako Malcolmovo malé chlípné tajemství.  Jejda, já to fakt napsal? Radši tenhle mejl hned po přečtení smaž! Potkáme se teda v sobotu ráno v parku.  FPes"
-		"dependency"	"G.Werewolf_Quest ==  1"
+		"dependency"	"G.Werewolf_Quest == 1 or (G.Werewolf_Quest > 0 and G.PP == 1)"	// changed by wesp
 	}
 }

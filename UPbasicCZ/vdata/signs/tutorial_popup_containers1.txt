@@ -28,7 +28,7 @@ SignData
 	{
 		"Text"		"Když se přiblížíš k použitelnému kontejneru, objeví se tato ikona.
 Stiskni klávesu 'Použít' (implicitně E) k otevření. Pokud je zamčený, můžeš se jej pokusit vypáčit.
-Po otevření se tvůj inventář zobrazí vlevo a obsah kontejneru vpravo."
+Po otevření se tvůj inventář zobrazí vlevo a obsah kontejneru vpravo."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"460"	//332, ws-fix

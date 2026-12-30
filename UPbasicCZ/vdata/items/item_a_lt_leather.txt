@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	"lt_leather"
 
 	"printname"		"Lehká kůže"
-	"description"	"Toto kožené oblečení funguje jako lehké brnění. Odolnost zvyšuje o 2 body, ale částěčně omezuje pohyb, což snižuje úroveň Obratnosti o 1 bod. Mezi tento typ oblečení patří kožené bundy a sukně, rukavice a boty."
+	"description"	"Toto kožené oblečení funguje jako lehké brnění. Odolnost zvyšuje o 2 body, ale částěčně omezuje pohyb, což snižuje úroveň Obratnosti o 1 bod. Mezi tento typ oblečení patří kožené bundy a sukně, rukavice a boty."	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"
@@ -36,7 +36,7 @@ WeaponData
 		{
 			"640"
 			{
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A2"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A2"
 				"x"		"0"
 				"y"		"0"
 				"width"	"100"
@@ -47,7 +47,7 @@ WeaponData
 		{
 			"640"
 			{
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A2"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A2"
 				"x"		"0"
 				"y"		"0"
 				"width"	"100"

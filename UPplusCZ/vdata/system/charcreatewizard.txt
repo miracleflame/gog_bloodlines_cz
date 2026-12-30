@@ -65,7 +65,7 @@ CharCreateWizard
 //				"SetGenderMale"	If set to '1', will set the player's gender to male (if not already)
 //				"SetGenderFemale"	If set to '1', will set the player's gender to female (if not already) 
 //				"CharTemplate"	Will change the player's character template/clan to the specified one.
-//				"IsCheckBox"	Makes this a checkbox button.  The Action will only trigger if checked when the PopUp goes away.
+//				"IsCheckBox"	Makes this a checkbox button. The Action will only trigger if checked when the PopUp goes away.
 //				"EndCharGenWiz"	If set to '1', will close the Character Generation Wizard.
 //
 //				Region	The location & size of this button
@@ -1172,7 +1172,7 @@ CharCreateWizard
 			}
 		}
 
-		Popup // restored by wesp
+		Popup	// restored by wesp
 		{
 			// Social vs Stealth vs Intellect #6
 			"Text"		"Právě začínáš hrát jednu báječnou novou videohru, jenže je v ní plno chyb. Co uděláš?"
@@ -1741,7 +1741,7 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"	"1. Karate."
+				"Text"	"1. Karate?"
 				"Trait"	"Unarmed"
 				"Next"	"Clan_Chooser"
 			}
@@ -3034,7 +3034,6 @@ CharCreateWizard
 			// Attributes and Abilities -- Detail
 			"Text"		"Příslušníci militaristického klanu Brujah jsou nezdolní bojovníci, takže tvou nejsilnější stránkou je kondice, ve které můžeš rozdělit 2 body. Dále můžeš přidělit 1 bod do rozumu, ale žádný bod do vystupování, se kterým je na tom klan Brujah nejhůř. Pokud jde o dovednosti, jako Brujah s výhodou využiješ svých agresivních vloh, do kterých můžeš vložit 3 body. Tvé schopnosti jsou průměrné (2 body) a tvé znalosti slabé (1 bod)."
 
-
 			"InternalName"	"Help_Popup4"
 			"CharTemplate"	"Player_Brujah"
 		}
@@ -3098,8 +3097,8 @@ CharCreateWizard
 		__UNUSED__Popup
 		{
 			// Attributes and Abilities -- Detail
-// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!!  Only for TESTING!!!
-			"Text"		"---Being <Clan>, your strongest Attribute is <AttributeGroup1> therefore you have <AttributeGroup1_Points> you can spend in the category of <AttributeGroup1>.  In <AttributeGroup2> you have <AttributeGroup2_Points> available and in your weakest attribute you have only <AttributeGroup3_Points> to spend.  As for Abilities, being <Clan> gives you an advantage in your <AbilityGroup1> therefore you have <AbilityGroup1_Points> to spend in <AbilityGroup1>.  You only have average abilities in <AbilityGroup2> therefore you have <AbilityGroup2_Points> to allocate to your <AbilityGroup2>.  <Clan>s are not known for the <BLAH BLAH BLAH BLAH> thus <AbilityGroup3> is their weakest Ability.  You will only receive <AbilityGroup3_Points> for <AbilityGroup3>."
+// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!! Only for TESTING!!!
+			"Text"		"---Being <Clan>, your strongest Attribute is <AttributeGroup1> therefore you have <AttributeGroup1_Points> you can spend in the category of <AttributeGroup1>. In <AttributeGroup2> you have <AttributeGroup2_Points> available and in your weakest attribute you have only <AttributeGroup3_Points> to spend. As for Abilities, being <Clan> gives you an advantage in your <AbilityGroup1> therefore you have <AbilityGroup1_Points> to spend in <AbilityGroup1>. You only have average abilities in <AbilityGroup2> therefore you have <AbilityGroup2_Points> to allocate to your <AbilityGroup2>. <Clan>s are not known for the <BLAH BLAH BLAH BLAH> thus <AbilityGroup3> is their weakest Ability. You will only receive <AbilityGroup3_Points> for <AbilityGroup3>."
 
 			"InternalName"	"Help_Popup4b"
 //			"CharTemplate"	"<XXXX>"
@@ -3236,6 +3235,7 @@ CharCreateWizard
 //				"Text"			"Test"
 //				"PerformResetStats"	"1"
 //				"Next"			""
+// removed by wesp
 //				Region
 //				{
 //					"X"		"200"	// ? & Centered
@@ -3249,8 +3249,8 @@ CharCreateWizard
 		__UNUSED__Popup
 		{
 			// Disciplines
-// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!!  Only for TESTING!!!
-			"Text"		"These are your vampiric powers.  Being a <Clan> you have the powers of <Discipline1>, <Discipline2> and <Discipline3>.  <Discipline1> is <Discipline1_Description>.  <Discipline3> is <Discipline2_Description>.  <Discipline3> is <Discipline3_Description>."
+// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!! Only for TESTING!!!
+			"Text"		"These are your vampiric powers. Being a <Clan> you have the powers of <Discipline1>, <Discipline2> and <Discipline3>. <Discipline1> is <Discipline1_Description>. <Discipline3> is <Discipline2_Description>. <Discipline3> is <Discipline3_Description>."
 
 			"InternalName"	"Help_Popup5b"
 //			"CharTemplate"	"<XXXX>"
@@ -3340,7 +3340,7 @@ CharCreateWizard
 
 			TextRegion
 			{
-				"X"		"183"
+				"X"		"195"		// changed by wesp
 				"Y"		"161"
 				"Width"	"648"
 				"Height"	"282"
@@ -3364,7 +3364,7 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"		"2. Přepnout se rovnou do vytvářecího archu a nastavit klan své postavy a atributy i dovednosti ručně."
+				"Text"		"2. Přepnout se rovnou do vytvářecího archu a nastavit klan své postavy a atributy i dovednosti ručně."	// changed by wesp
 				"Next"		""
 				"MultiLineText"	"1"
 				"ShowSeparator"	"1"
@@ -3377,6 +3377,82 @@ CharCreateWizard
 					"Height"	"70"
 				}
 			}
+
+			Action	// added by wesp
+			{
+				"Text"		"3. <<< SPOILERS >>> Replay several Bloodlines levels as a human hunter from the Society of Leopold? <<< SPOILERS >>>"
+				"Next"		"Hunter_Selection"
+				"MultiLineText"	"1"
+				"ShowSeparator"	"1"
+
+				Region
+				{
+					"X"		"30"
+					"Y"		"660"
+					"Width"	"965"
+					"Height"	"70"
+				}
+			}
+		}
+
+		Popup		// added by wesp
+		{
+			"Text"		"You must select one of the hunter classes now. The Mercenary starts with a torch, Colt Police Positive Special, IMI Desert Eagle, IMI Uzi and Pyro Crossbow. The Condotierre starts with a knife, GLOCK 19, Franchi SPAS-15, Ingram MAC-10 and Remington M700. The Inquisitor starts with a Shin Gunto, Ithaca M37, Colt Anaconda, Steyr AUG and Remington M700P. All classes wear armor and have keyring, wallet, lockpick and fists. Once you have chosen a class you will be taken to the character sheet where you can name the hunter and see the default stats. You will get 250 XP to distribute once the game begins.
+So which hunter class should your new character belong to?"
+
+			"InternalName"	"Hunter_Selection"
+
+			Action
+			{
+				"Text"		"1. Mercenary (female)"
+				"CharTemplate"	"mp-mercenary"
+				"Next"		""
+				"MultiLineText"	"1"
+				"ShowSeparator"	"1"
+
+				Region
+				{
+					"X"		"420"
+					"Y"		"500"
+					"Width"	"965"
+					"Height"	"70"
+				}
+			}
+
+			Action
+			{
+				"Text"		"2. Condotierre (male)"
+				"CharTemplate"	"mp-condotierre"
+				"Next"		""
+				"MultiLineText"	"1"
+				"ShowSeparator"	"1"
+
+				Region
+				{
+					"X"		"420"
+					"Y"		"550"
+					"Width"	"965"
+					"Height"	"70"
+				}
+			}
+
+			Action
+			{
+				"Text"		"3. Inquisitor (male)"
+				"CharTemplate"	"mp-inquisitor"
+				"Next"		""
+				"MultiLineText"	"1"
+				"ShowSeparator"	"1"
+
+				Region
+				{
+					"X"		"420"
+					"Y"		"600"
+					"Width"	"965"
+					"Height"	"70"
+				}
+			}
+
 		}
 
 		Popup

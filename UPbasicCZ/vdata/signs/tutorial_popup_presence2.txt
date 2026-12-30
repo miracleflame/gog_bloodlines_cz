@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Ve vedlejší místnosti je vampír Sabbatu. S pomocí Prezence ho vyděs a pak ho zabij.
 Naskroluj Prezenci kolečkem myši a pravým myšítkem ji aktivuj. V tvé blízkosti dostane vampír postih ke svým bojovým schopnostem.
-Prezence je nejúčinnější se zbraní v ruce. Po aktivaci vytáhni montážní páku a zaútoč."
+Prezence je nejúčinnější se zbraní v ruce. Po aktivaci vytáhni montážní páku a zaútoč."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

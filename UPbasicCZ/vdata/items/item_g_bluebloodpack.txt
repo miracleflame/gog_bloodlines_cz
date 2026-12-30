@@ -3,10 +3,10 @@
 WeaponData
 {
 	"printname"				"Balíček modré krve"
-	"description"			"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."
+	"description"			"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."	// changed by wesp
 	"item_worth"			"110"
 
-	"viewmodel"				""		// changed by wesp
+	"viewmodel"			"models/w_null.mdl"
 	"playermodel"			"models/items/bloodpack/ground/bloodpack.mdl"
 	"infomodel"			"models/items/bloodpack/info/info_bloodpack.mdl"
 	"wieldmodel_f"			"models/w_null.mdl"
@@ -34,13 +34,13 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Balíček modré krve"
-		"ammodescription"	"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."
+		"ammodescription"	"Krev z těch nejvybranějších lidských exemplářů.  Konzumace doplní zásobu životní síly."	// changed by wesp
 		"ammo_worth"		"110"
 
 		"Type"				"BlueBloodRound"
 		"Size"				"1"
 		"Default_Size"		"1"
-		"ReloadTime"		"5"
+		"ReloadTime"		"1"	// changed by wesp
 		
 		SoundData
 		{

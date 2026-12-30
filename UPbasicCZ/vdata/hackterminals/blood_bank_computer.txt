@@ -1,13 +1,12 @@
 TerminalDefinition
 {
 	"screen saver"		"Santamonická krevní banka"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
 		"line0"		"Santamonická krevní banka"  
-
 	}
 
 	SubDir
@@ -15,14 +14,14 @@ TerminalDefinition
 		"name"			"lednice"
 		"password"		"ambrosia"
 		"description"		"Ovládání mrazících boxů"
-		
+
 		Function
 		{
 			"name"		"Teplota"
 			"description"	"Aktuální stav"
 			"runtext"	"Box 1: -10 st. Celsia    Box 2: -12 st. Celsia   Box 3:  -2 st. Celsia"
-		}	
-		
+		}
+
 		Function
 		{
 			"name"		"Heslo"
@@ -30,14 +29,14 @@ TerminalDefinition
 			"dependency"	"G.E_Quest < 2"
 			"runtext"	"Data nedostupná. Kontaktujte správce."
 		}
-		
 
 		Function
 		{
 			"name"		"Kod"
 			"description"	"Kód"
-			"dependency"	"G.E_Quest == 2"
+			"dependency"	"G.E_Quest == 2 or (G.E_Quest > 1 and G.PP == 1)"		// changed by wesp
 			"runtext"	"1969"
+			"runscript"	"freezerCode()"
 		}
 	}
 }

@@ -12,9 +12,10 @@ SignData
 
 	TextBlock
 	{
+		// RM: This popup is no longer used.
 		"Text"		"V další místnosti jsou dvě stráže. S pomocí Dominance je neutralizuj projdi kolem nich.
 Druhá úroveň Dominance se jmenuje Šleha. Naskroluj Šlehu kolečkem myši, zamiř kurzorem na jednu stráž a pravým tlačítkem ji aktivuj.
-Šleha je disciplína s plošným účinkem. Tím, že obě stráže stojí blízko u sebe, oba podlehnou účinku iluze. V tu chvíli kolem nich můžeš projít."
+Šleha je disciplína s plošným účinkem. Tím, že obě stráže stojí blízko u sebe, oba podlehnou účinku iluze. V tu chvíli kolem nich můžeš projít."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

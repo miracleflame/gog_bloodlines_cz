@@ -24,7 +24,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Vložte kartu"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"probuzen"				// password required to run commands in this menu (16 characters)
+		"password"		"awaken"				// password required to run commands in this menu (16 characters)
 		"description"		"Tajemství tkví v umění!"	// This is printed each time the user enters this menu (128 characters)
 		"dependency"	"G.Card_Inserted == 1"
 

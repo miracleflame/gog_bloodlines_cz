@@ -1,0 +1,68 @@
+"+forward"			"Pohyb vpřed"
+"+back"			"Move Backward"
+"+moveleft"		"Úkrok vlevo"				// changed by wesp
+"+moveright"		"Úkrok vpravo"				// changed by wesp
+"+strafe"			"Přepínač úkroků"
+"+speed"             	"Kráčet"
+"autospeed"		"Přepínač chůze a běhu"			// added by wesp
+"automove"			"Přepínač samo-pohybu"			// added by wesp
+"+jump"			"Skok"
+"+duck"			"Dřep"					// changed by wesp
+"+moveup"			"Plavat vzhůru"
+"+movedown"		"Plavat dolů"
+"+left"			"Otočit vlevo"
+"+right"			"Otočit vpravo"
+"+lookup"			"Podívat nahoru"					// added by wesp
+"+lookdown"		"Podívat dolů"				// added by wesp
+" "				" "						// added by wesp
+"+attack"			"Primární útok"
+"+wpn_secondaryatk"	"Přepnout útočný režim"			// changed by wesp
+"+reload"			"Nabít zbraň"
+"+ironsights"		"Iron Sights"				// added by wesp
+"holster"			"Schovat zbraň"
+"lastinv"			"Předchozí zbraň"				// changed by wesp
+"dropitem"			"Zahodit věc"				// changed by wesp
+"slot2"			"Kontaktní zbraně"
+"slot3" 			"Střelné zbraně"
+"slot4"			"Vrhací zbraně"			// added by wesp
+"slot5"			"Brnění"			// changed by wesp
+"slot6"			"Inventář"
+"slot1"			"Available Numina"			// added by wesp
+"vm_discipline"		"Použít vampírskou schopnost"			// changed by wesp, hunter
+"vdiscipline_endall"	"Ukončit aktivní schopnosti"			// changed by wesp, hunter
+"toggleuiside"		"Přepínač disciplín a zbraní"		// added by wesp, hunter
+"invprev"			"Výběr předchozí schopnosti/zbraně"		// changed by wesp, hunter
+"invnext"			"Výběr následující schopnosti/zbraně"			// changed by wesp, hunter
+"+use"			"Použít"
+"vm_feed"			"Pray"					// changed by wesp, hunter
+" "				" "						// added by wesp
+"+questlog"		"Záznam úkolů"
+"+chareditor"		"Vlastnosti postavy"
+"dlghist"			"Zobrazit záznam dialogů"
+"dlgscrlup"		"Skrolovat záznam dialogů nahoru"			// changed by wesp
+"dlgscrldn"		"Skrolovat záznam dialogů dolů"			// changed by wesp
+"save quick"		"Rychlé uložení"
+"load quick"		"Rychlé nahrání"
+"pause"			"Pause"					// added by wesp
+"skip"			"Skip Cutscene"				// added by wesp
+"snapshot"			"Screenshot"				// changed by wesp
+"+mlook"			"Rozhlížení myší"
+"togglecamera"		"Přepnout kameru z/do třetího pohledu"				// changed by wesp
+"+camin"			"Přiblížení kamery"			// added by wesp
+"+camout"			"Oddálení kamery"			// added by wesp
+"cam_rotateleft" 	"Camera: Rotate Left"			// added by wesp
+"cam_rotateright" 	"Camera: Rotate Right"		// added by wesp
+"cam_restore" 		"Camera: Restore"			// added by wesp
+" "				" "						// added by wesp
+"showhotkeys"		"Menu kl. zkratek"				// added by wesp
+"vhotkey #1"		"Hotkey 1"					// added by wesp
+"vhotkey #2"		"Hotkey 2"					// added by wesp
+"vhotkey #3"		"Hotkey 3"					// added by wesp
+"vhotkey #4"		"Hotkey 4"					// added by wesp
+"vhotkey #5"		"Hotkey 5"					// added by wesp
+"vhotkey #6"		"Hotkey 6"					// added by wesp
+"vhotkey #7"		"Hotkey 7"					// added by wesp
+"vhotkey #8"		"Hotkey 8"					// added by wesp
+"vhotkey #9"		"Hotkey 9"					// added by wesp
+"vhotkey #10"		"Hotkey 10"				// added by wesp
+" "				" "						// added by wesp

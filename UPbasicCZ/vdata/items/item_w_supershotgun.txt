@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Jaegerspas XV"
-	"description"		"Automatická brokovnice Jaegerspas vypadá a střílí spíše jako útočná puška než jako tradiční brokovnice. Umí střílet po dávkách s ničivou kadencí. Jaegerspas má jak poloautomatický, tak opakovací palebný režim."
+	"description"		"Automatická brokovnice Jaegerspas vypadá a střílí spíše jako útočná puška než jako tradiční brokovnice. Umí střílet po dávkách s ničivou kadencí. Jaegerspas má jak poloautomatický, tak opakovací palebný režim."	// changed by wesp
 	"viewmodel"		"models/weapons/supershotgun/view/v_supershotgun.mdl"
 	"playermodel"		"models/weapons/supershotgun/ground/g_supershotgun.mdl"
 	"wieldmodel_f"		"models/weapons/supershotgun/wield/w_f_supershotgun.mdl"
@@ -330,7 +330,7 @@ WeaponData
 
 		SoundData
 		{
-			"to-mode1"
+			"to_mode1"
 			{
 				"sound1"	"Weapons/Ranged/To_Mode1.wav"
 			}

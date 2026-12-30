@@ -70,7 +70,7 @@ LoadingTips
 			"Size"		"Small"
 			"Text"		"Vampíři se neskrývají jen před smrtelníky, ale i sami před sebou, ve snaze nevidět, jaké zrůdy se z nich ve skutečnosti staly."
 		}
-	
+
 		// StoryState -3, before the tutorial
 		Tip
 		{
@@ -88,7 +88,7 @@ LoadingTips
 			"StoryState"	"-2"
 			"Size"		"Small"
 			"Text"		"Tvůj úkryt:
-		Princ Lacroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."
+		Princ Lacroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."	// changed by wesp
 		}
 
 		// StoryState -1, before SM proper
@@ -106,7 +106,7 @@ LoadingTips
 			"Type"		"Game"
 			"StoryState"	"2"
 			"Size"		"Small"
-			"Text"		"Elyzeum:  Vstupuješ do Elyzea. Elyzeum je doména mocného vampíra. Zde nemůžeš útočit ani používat vampírské disciplíny. Někdy se budeš moci v Elyzeu z někoho napít, ale pokud ho vysátím zabiješ, přijdeš o část své lidskosti."
+			"Text"		"Elyzeum:  Vstupuješ do Elyzea. Elyzeum je doména mocného vampíra. Zde nemůžeš útočit ani používat vampírské disciplíny. Někdy se budeš moci v Elyzeu z někoho napít, ale pokud ho vysátím zabiješ, přijdeš o část své lidskosti."	// changed by wesp
 		}
 
 		// StoryState 3, before first Combat
@@ -116,7 +116,8 @@ LoadingTips
 			"StoryState"	"3"
 			"Size"		"Small"
 			"Text"		"Bojová zóna:  Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své schopnosti a disciplíny bez rizika porušení Maškarády. V bojových zónách není téměř nikdo považován za nevinného, nicméně zabíjením nezúčastněných osob můžeš ztratit část své lidskosti."		
-		}
+		}	// basic
+
 ////////////////
 	// HelpTips for StoryState 0
 ////////////////
@@ -125,7 +126,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Vampíři musí být opatrní a stále mít na paměti dodržování Maškarády. Pokud by lidská společnost jako celek upřela svou pozornost k velké Rodině, dokázala by ji rychle rozprášit. Pověry jsou nejsilnější zbraní vampírů. Tím, že podporují lidskou neochotu uvěřit nadpřirozenému, vnucují lidem samolibou důvěru v rozum, a sami bagatelizují existenci vampírů jako výplod fantazie pomatenců, dokáží vampíři manipulovat celou společností smrtelných ovcí a chránit je i sebe před těmi málo lidmi, kteří vědí, že vampíři se skutečně potulují nocí."
 		}
 
@@ -134,7 +134,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Kamarilla je největší existující vampírská frakce, jejíž hlavním cílem je udržet v platnosti Maškarádu a tím zajistit bezpečnost velké Rodiny i v moderní době. Kamarilla je současně otevřené společenství, za své členy považuje všechny vampíry (ať už do ní chtějí patřit nebo ne), a každý vampír, bez ohledu na původ a klan, se může ke Kamarille hlásit."
 		}
 
@@ -143,7 +142,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Sabbat má svoje kořeny prý až ve stejnojmenné středověké sektě smrti. Nyní je to vampírská frakce, která je obávaná snad všemi našinci, kteří do ní nepatří. Sabbat je nestvůrný a násilnický spolek, který již dávno zavrhnul zbytky lidského uvažování a morálky. Místo toho se jeho členové vyžívají ve své vampírské existenci. Sabbatu se také říka Černá ruka a jeho hlavními cíly je svrhnout všechny tradice, zlikvidovat Kamarillu a podrobit si lidstvo jako rasu."
 		}
 
@@ -152,7 +150,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-
 			"Text"		"Princ:
 			Jednoduše řečeno, princ je natolik mocný vampír, že dokáže vládnout nad celým městem, kodifikovat pro něj zákony a udržet v něm mír a pořádek. Takovou pozici obvykle zastává starší vampír, protože kdo jiný než starší vampír má potřebné charizma a moc, aby byl schopen převzít a udržet vládu nad velkým městem?"
 		}
@@ -162,7 +159,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-
 			"Text"		"Klan:
 			Část společnosti našinců, která sdílí stejné tělesné a povahové rysy, které zdědili z krve při uchvácení. Existuje 13 známých klanů, z nichž všechny byly údajně založeny členy Třetí generace."
 		}
@@ -172,7 +168,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-
 			"Text"		"Lidskost:
 			Lidskost je soubor morálních zásad, které umožňují našincům udržet si svou citlivost z předchozího života, navzdory své přeměně v parazitická monstra. V zásadě je to jediná věc, která vampíra chrání před tím, aby se zvrhnul v bezduché krvelačné zvíře zotročené svou žízní."
 		}
@@ -182,7 +177,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-
 			"Text"		"Krev je pro vampíra zcela zásadní. Nejen že na ní závisí jeho existence, ale současně se v ní skrývá nadpřirozená moc. Lidské jídlo, vzduch nebo touha, to všechno je pro vampíra bezvýznamné. Jeho jedinou vášní je krev a bez ní začne rychle chřadnout a upadne do mrtvolné nečinnosti."
 		}
 
@@ -191,7 +185,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"O vampírech už celá staletí kolují zvěsti, že jsou to hladové noční stvůry, temné postavy, co se vynoří z temnoty, aby unášely nemluvňata z kolébek a prolévaly krev nevinných. Ovšem vampíři jsou také bytosti nadpozemské krásy, nesmírné vášně a dravé smyslnosti. Jejich nejdůležitějším společným rysem nicméně zůstává jejich zatracení. Důležitější než původ, klan, sekta nebo cíl zůstává fakt, že všichni vampíři jsou nemrtví dravci. Loajalita a povinnosti jsou proti neuhasitelné žízni vždy druhořadé."
 		}
 
@@ -200,7 +193,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Vampíři nejčastěji přebývají ve městech, i když podle některých je to spíš věc volby nežli přirozenosti. Města vampírům nabízejí všechno, co si mohou přát; takřka nevyčerpatelné zásoby krve, dostatek kontaktu, který uspokojí i ty nejdružnější, současně také dost ústraní i pro ty největší samotáře a konečně útočiště před vlkodlaky, kteří se drží spíše v divočině mimo města."
 		}
 
@@ -209,7 +201,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Vampíři, kteří potřebují schopné sluhy, si často vytvářejí ghúly. Ti vzniknou, když vampír nechá člověka nebo zvíře napít se jeho krve, aniž by nejdřív vysál tu jeho. Ghúlové sice nejsou tak mocní jako vampíři sami, ale přijatá krev vampíra jim leckdy dodá nadpřirozenou sílu, vytrvalost a houževnatost."
 		}
 
@@ -218,7 +209,6 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Klan Malkavian:
 			Dokonce i jiní vampíři se Malkavianů bojí. Prokletá krev jejich klanu jim zkalila mysl, takže ve výsledku je úplně každý Malkavian na světě nevyléčitelně choromyslný. Ještě horší je, že jejich šílenství může nabýt v zásadě jakékoliv podoby; od nezvládnutelných vražedných choutek až po stavy blízké katatonii."
 		}
@@ -228,14 +218,13 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-
 			"Text"		"Klan Nosferatu:
 			Zatímco vampíři jiných klanů stále vypadají jako lidé a mohou se pohybovat ve společnosti, Nosferatu jsou díky prokleté krvi ohyzdní a znetvoření. Jako takoví se ocitli na periférii společnosti Kainitů, kteří je považují za nechutné a jednají s nimi, jen když musí."
 		}
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
 			"Text"		"Body zkušenosti získáváš za plnění úkolů a to i v jejich průběhu za vyřešení jednotlivých cílů. Body navíc lze získat za nalezení skryté cesty k cíli nebo za vyřešení úkolu nekonvenčním způsobem."
@@ -292,7 +281,7 @@ Vysoká úroveň činnosti boje Beze zbraně sníží úspěšnost obrany protiv
 			"Size"		"Small"
 			"Text"		"V rozhovorech můžeš využívat Svádění, pokud je tvá úroveň v této činnosti dostatečně dobrá. Díky němu můžeš od lidí získat to, co chceš, a dokonce se z nich napít na veřejnosti bez rizika porušení Maškarády.
                         
-Použití Svádění v rozhovorech je zobrazeno fialově."                        
+Použití Svádění v rozhovorech je zobrazeno fialově."
 		}
 
 		Tip
@@ -366,7 +355,7 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."
+			"Text"		"Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."	// basic
 		}
 
 		Tip
@@ -374,7 +363,7 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"V bezpečných oblastech jsou mapy na autobusových zastávkách. Využívej je, pokud začneš bloudit."
+			"Text"		"V bezpečných oblastech jsou mapy na autobusových zastávkách. Využívej je, pokud začneš bloudit."	// changed by wesp
 		}
 
 		Tip
@@ -436,7 +425,7 @@ Než si ale takovou knihu budeš moci přečíst, musíš dosáhnout požadovan�
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Large"
-			"Text"		"Pokud se ti nepodaří vypáčit zámek, aktivuj Hlas krve. Dočasný nárůst Obratnosti rovněž zvýší úroveň Páčení."
+			"Text"		"Pokud se ti nepodaří vypáčit zámek, aktivuj Hlas krve. Dočasný nárůst Obratnosti rovněž zvýší úroveň Páčení."	// changed by wesp
 		}
 	/////////////////////////
 /////////////////////////
@@ -489,7 +478,7 @@ Pokud nechceš způsobit potíže při příjezdu do nové oblasti přes mapu, u
 			"CharTemplate"	"Player_Gangrel"
 			"Text"		"Mezi městy a do jiných vzdálených míst cestuj taxíkem.
                         
-Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."
+Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."	// changed by wesp
 		}
 
 		Tip
@@ -524,7 +513,7 @@ Pokud nechceš způsobit potíže při příjezdu do nové oblasti přes mapu, u
 			"CharTemplate"	"Player_Tremere"
 			"Text"		"Mezi městy a do jiných vzdálených míst cestuj taxíkem.
                         
-Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."
+Jakmile se nějaká nová oblast zpřístupní, objeví se na mapě taxíku."	// changed by wesp
 		}
 
 		Tip
@@ -614,7 +603,6 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě."
 			"Text"		"Nedá se říci, že by princ nad městem přímo vládnul. Jeho role je spíše dozorce nebo nejvyšší úředník než panovník. Rozhoduje spory mezi našinci, představuje nejvyšší autoritu vzhledem k tradicím a historii svého města a také udržuje mír. Jeho hlavní starostí je Maškaráda a její zachování a dodržování."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -639,7 +627,6 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě."
 			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -654,7 +641,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě."
 			"Type"		"World"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."	// changed by wesp
 		}
 
 		Tip
@@ -709,7 +696,6 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě."
 			Již od nepaměti představují Ventruové vůdčí sílu vampírů, která prosazuje prastaré tradice a utváří osud většiny našinců. V dávnověku byli členové klanu vybíráni mezi šlechtou, obchodními magnáty a dalšími bohatými a vlivnými lidmi. V dnešní době klan získává nováčky z bohatých rodin s dlouhým rodokmenem, mezi ambiciózními prospěcháři a politiky. Bez ohledu na původ, vampíři Ventrue udržují stabilitu a řád v Kamarille."
 		}
 
-
 		//Game Tips
 
 		Tip
@@ -747,7 +733,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -818,7 +804,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"10"
 			"Size"		"Large"
 			"Text"		"Vampíři jsou mimořádně odolní vůči palným zbraním. Při boji s nimi a s dalšími nadpřirozenými využívej raději sečné zbraně a své vampírské disciplíny."
@@ -826,7 +812,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"10"
 			"Size"		"Small"
 			"Text"		"Čas od času se vracej do archu své postavy (implicitně klávesa C) a vylepšuj ji rozdělováním bodů zkušenosti, které máš z vyřešených úkolů."
@@ -834,7 +820,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"10"
 			"Size"		"Small"
 			"Text"		"Balíčky s krví pomohou doplnit zásobu krve a urychlí hojení ran. I když se hůře shánějí a nejsou tak vydatné jako čerstvá krev, mohou tě zachránit, když jiná potrava není k dispozici."
@@ -847,6 +833,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Size"		"Small"
 			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
 		}
+
 		Tip
 		{
 			"Type"		"Game"	// added by wesp
@@ -919,7 +906,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Nedá se říci, že by princ nad městem přímo vládnul. Jeho role je spíše dozorce nebo nejvyšší úředník než panovník. Rozhoduje spory mezi našinci, představuje nejvyšší autoritu vzhledem k tradicím a historii svého města a také udržuje mír. Jeho hlavní starostí je Maškaráda a její zachování a dodržování."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -944,7 +930,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -959,7 +944,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."	// changed by wesp
 		}
 
 		Tip
@@ -1014,7 +999,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			Již od nepaměti představují Ventruové vůdčí sílu vampírů, která prosazuje prastaré tradice a utváří osud většiny našinců. V dávnověku byli členové klanu vybíráni mezi šlechtou, obchodními magnáty a dalšími bohatými a vlivnými lidmi. V dnešní době klan získává nováčky z bohatých rodin s dlouhým rodokmenem, mezi ambiciózními prospěcháři a politiky. Bez ohledu na původ, vampíři Ventrue udržují stabilitu a řád v Kamarille."
 		}
 
-
 		//Game Tips
 
 		Tip
@@ -1052,7 +1036,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1123,7 +1107,8 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
+
 			"StoryState"	"15"
 			"Size"		"Large"
 			"Text"		"Vampíři jsou mimořádně odolní vůči palným zbraním. Při boji s nimi a s dalšími nadpřirozenými využívej raději sečné zbraně a své vampírské disciplíny."
@@ -1131,7 +1116,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"15"
 			"Size"		"Small"
 			"Text"		"Čas od času se vracej do archu své postavy (implicitně klávesa C) a vylepšuj ji rozdělováním bodů zkušenosti, které máš z vyřešených úkolů."
@@ -1139,7 +1124,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"15"
 			"Size"		"Small"
 			"Text"		"Balíčky s krví pomohou doplnit zásobu krve a urychlí hojení ran. I když se hůře shánějí a nejsou tak vydatné jako čerstvá krev, mohou tě zachránit, když jiná potrava není k dispozici."
@@ -1147,7 +1132,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"15"
 			"Size"		"Small"
 			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
@@ -1207,7 +1192,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Nedá se říci, že by princ nad městem přímo vládnul. Jeho role je spíše dozorce nebo nejvyšší úředník než panovník. Rozhoduje spory mezi našinci, představuje nejvyšší autoritu vzhledem k tradicím a historii svého města a také udržuje mír. Jeho hlavní starostí je Maškaráda a její zachování a dodržování."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1232,7 +1216,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1247,7 +1230,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."	// changed by wesp
 		}
 
 		Tip
@@ -1302,7 +1285,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			Již od nepaměti představují Ventruové vůdčí sílu vampírů, která prosazuje prastaré tradice a utváří osud většiny našinců. V dávnověku byli členové klanu vybíráni mezi šlechtou, obchodními magnáty a dalšími bohatými a vlivnými lidmi. V dnešní době klan získává nováčky z bohatých rodin s dlouhým rodokmenem, mezi ambiciózními prospěcháři a politiky. Bez ohledu na původ, vampíři Ventrue udržují stabilitu a řád v Kamarille."
 		}
 
-
 		//Game Tips
 
 		Tip
@@ -1340,7 +1322,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1411,7 +1393,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"20"
 			"Size"		"Large"
 			"Text"		"Vampíři jsou mimořádně odolní vůči palným zbraním. Při boji s nimi a s dalšími nadpřirozenými využívej raději sečné zbraně a své vampírské disciplíny."
@@ -1419,7 +1401,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"20"
 			"Size"		"Small"
 			"Text"		"Čas od času se vracej do archu své postavy (implicitně klávesa C) a vylepšuj ji rozdělováním bodů zkušenosti, které máš z vyřešených úkolů."
@@ -1427,16 +1409,15 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"20"
 			"Size"		"Small"
 			"Text"		"Balíčky s krví pomohou doplnit zásobu krve a urychlí hojení ran. I když se hůře shánějí a nejsou tak vydatné jako čerstvá krev, mohou tě zachránit, když jiná potrava není k dispozici."
 		}
 
-
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"20"
 			"Size"		"Small"
 			"Text"		"Sečné zbraně jsou stejně smrtící proti lidem i vampírům. K lepšímu snášení sečných ran přispívají schopnost Obrana a úroveň Odolnosti vůči Smrtícímu zranění."
@@ -1488,7 +1469,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Nedá se říci, že by princ nad městem přímo vládnul. Jeho role je spíše dozorce nebo nejvyšší úředník než panovník. Rozhoduje spory mezi našinci, představuje nejvyšší autoritu vzhledem k tradicím a historii svého města a také udržuje mír. Jeho hlavní starostí je Maškaráda a její zachování a dodržování."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1513,7 +1493,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1528,7 +1507,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."	// changed by wesp
 		}
 
 		Tip
@@ -1629,7 +1608,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1700,7 +1679,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"25"
 			"Size"		"Large"
 			"Text"		"Vampíři jsou mimořádně odolní vůči palným zbraním. Při boji s nimi a s dalšími nadpřirozenými využívej raději sečné zbraně a své vampírské disciplíny."
@@ -1708,7 +1687,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"25"
 			"Size"		"Small"
 			"Text"		"Čas od času se vracej do archu své postavy (implicitně klávesa C) a vylepšuj ji rozdělováním bodů zkušenosti, které máš z vyřešených úkolů."
@@ -1716,7 +1695,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"25"
 			"Size"		"Small"
 			"Text"		"Balíčky s krví pomohou doplnit zásobu krve a urychlí hojení ran. I když se hůře shánějí a nejsou tak vydatné jako čerstvá krev, mohou tě zachránit, když jiná potrava není k dispozici."
@@ -1784,7 +1763,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Nedá se říci, že by princ nad městem přímo vládnul. Jeho role je spíše dozorce nebo nejvyšší úředník než panovník. Rozhoduje spory mezi našinci, představuje nejvyšší autoritu vzhledem k tradicím a historii svého města a také udržuje mír. Jeho hlavní starostí je Maškaráda a její zachování a dodržování."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1809,7 +1787,6 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
-
 		Tip
 		{
 			"Type"		"World"
@@ -1824,7 +1801,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."
+			"Text"		"Ve vampírském světě kolují fámy o podřadných klanech a liniích, které v průběhu věků vznikly odštěpením od svých původních rodokmenů..."	// changed by wesp
 		}
 
 		Tip
@@ -1925,7 +1902,7 @@ Nebezpečí běsu se přímo vztahuje k úrovni tvé Lidskosti. Vampír, který 
 			"Type"		"Game"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."
+			"Text"		"Pokud časomíra disciplíny běží, opětná aktivace stejné disciplíny přidá k aktuální časomíře další čas."	// changed by wesp
 		}
 
 		Tip
@@ -1996,7 +1973,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"30"
 			"Size"		"Large"
 			"Text"		"Vampíři jsou mimořádně odolní vůči palným zbraním. Při boji s nimi a s dalšími nadpřirozenými využívej raději sečné zbraně a své vampírské disciplíny."
@@ -2004,7 +1981,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"30"
 			"Size"		"Small"
 			"Text"		"Čas od času se vracej do archu své postavy (implicitně klávesa C) a vylepšuj ji rozdělováním bodů zkušenosti, které máš z vyřešených úkolů."
@@ -2012,7 +1989,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 
 		Tip
 		{
-			"Type"		"Game"
+			"Type"		"Game"	// changed by wesp
 			"StoryState"	"30"
 			"Size"		"Small"
 			"Text"		"Balíčky s krví pomohou doplnit zásobu krve a urychlí hojení ran. I když se hůře shánějí a nejsou tak vydatné jako čerstvá krev, mohou tě zachránit, když jiná potrava není k dispozici."
@@ -2181,7 +2158,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Size"		"Large"
 			"Text"		"U palných zbraní můžeš přepínat mezi různými režimy (implicitně klávesa TAB). Některé pušky s hledím mají k dispozici několik úrovní přiblížení, které lze zpřístupnit stejnou klávesou.
 
-Ne všechny palné zbraně mají více režimů střelby."
+Ne všechny palné zbraně mají více režimů střelby."	// basic
 		}
 
 		Tip
@@ -2196,7 +2173,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 	// HelpTips for StoryState 40
 /////////////////////////
 	//World Tips
-
 
 		Tip
 		{
@@ -2340,7 +2316,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Size"		"Large"
 			"Text"		"U palných zbraní můžeš přepínat mezi různými režimy (implicitně klávesa TAB). Některé pušky s hledím mají k dispozici několik úrovní přiblížení, které lze zpřístupnit stejnou klávesou.
 
-Ne všechny palné zbraně mají více režimů střelby."
+Ne všechny palné zbraně mají více režimů střelby."	// basic
 		}
 
 		Tip
@@ -2371,7 +2347,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"45"
 			"Size"		"Small"
 			"Text"		"Kuei-jinové:
-			Potomci Kaina se rozšířili po celé Zemi, ale na Dálném východě byli zastaveni tajemnými Kuei-jiny, vampíry pocházejícími z Orientu."
+			Potomci Kaina se rozšířili po celé Zemi, ale na Dálném východě byli zastaveni tajemnými Kuei-jiny, vampíry pocházejícími z Orientu."	// changed by wesp
 		}
 
 		Tip
@@ -2406,7 +2382,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Size"		"Large"
 			"Text"		"Vampíři se všeobecně bojí vlkodlaků jako brutálních a schopných zabijáků. Nejeden vampír byl svědkem toho, jak jediný rozzuřený vlkodlak roztrhal na kusy celou koterii našinců. Vlkodlaci jsou samotářští, xenofobní a našince k smrti nenávidí. Přesný důvod této averze není znám, ale faktem je, že vampír chycený vlkodlakem prakticky nemá šanci na přežití."
 		}
-
 
 		Tip
 		{
@@ -2433,12 +2408,10 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako smečka vzteklých vlků."
 		}
 
-		//Game Tips
 /////////////////////////
 	// HelpTips for StoryState 50
 /////////////////////////
 	//World Tips
-
 
 		Tip
 		{
@@ -2455,7 +2428,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"50"
 			"Size"		"Small"
 			"Text"		"Kuei-jinové:
-			Potomci Kaina se rozšířili po celé Zemi, ale na Dálném východě byli zastaveni tajemnými Kuei-jiny, vampíry pocházejícími z Orientu."
+			Potomci Kaina se rozšířili po celé Zemi, ale na Dálném východě byli zastaveni tajemnými Kuei-jiny, vampíry pocházejícími z Orientu."	// changed by wesp
 		}
 
 		Tip
@@ -2490,7 +2463,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Size"		"Large"
 			"Text"		"Vampíři se všeobecně bojí vlkodlaků jako brutálních a schopných zabijáků. Nejeden vampír byl svědkem toho, jak jediný rozzuřený vlkodlak roztrhal na kusy celou koterii našinců. Vlkodlaci jsou samotářští, xenofobní a našince k smrti nenávidí. Přesný důvod této averze není znám, ale faktem je, že vampír chycený vlkodlakem prakticky nemá šanci na přežití."
 		}
-
 
 		Tip
 		{
@@ -2536,7 +2508,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"55"
 			"Size"		"Large"
-			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni."
+			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni."	// changed by wesp
 		}
 
 		Tip
@@ -2562,7 +2534,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Size"		"Small"
 			"Text"		"Krvesmilstvo, nekrofilie, prospěchářství, kulty předků a další mravní zločiny, to vše se objevuje v rodině Giovanniů. Již před svým uchvácením má většina Giovannů velmi dobré povědomí o rozmarech vampírské existence."
 		}
-
 
 /////////////////////////
 	// HelpTips for StoryState 60
@@ -2583,7 +2554,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"60"
 			"Size"		"Large"
-			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni."
+			"Text"		"Giovanniové jsou uctiví, vznešení a vychovaní. Jejich bohatství je neuvěřitelné a jejich kořeny sahají až před období renesance do rodin vlivných velkoobchodníků. Žádný jiný klan nedává tolik najevo pokoru a slušnost jako klan Giovanni. A žádný jiný klan nedokáže skrývat svá temná tajemství stejně dobře jako oni." // changed by wesp
 		}
 
 		Tip
@@ -2597,7 +2568,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 		Tip
 		{
 			"Type"		"World"
-			"StoryState"	"60"
+			"StoryState"	"60"	// changed by wesp
 			"Size"		"Small"
 			"Text"		"Většina Giovanniů pochází z jediné benátské rodiny a většinu svého života strávili ve službách jinému členu rodiny jako ghúlové."
 		}
@@ -2614,7 +2585,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 	// HelpTips for StoryState 65
 /////////////////////////
 	//World Tips
-
 
 		Tip
 		{
@@ -2683,8 +2653,6 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Text"		"Pokrevní smečky Sabbatu si mezi sebou zajišťují loajalitu tím, že každý člen pravidelně pije koktejl krve všech ostatních členů. Toto tajemné pouto činí z těchto smeček nejzákeřnější uskupení vampírů, jaké existuje."
 		}
 
-
-
 ////////////////
 	// Special Tip for when you've lost all 5 masquerade points
 ////////////////
@@ -2693,9 +2661,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"666"
 			"Size"		"Large"
-
 			"Text"		"Stal(a) se z tebe nechvalně známý/(á) porušitel(ka) Maškarády ohrožující všechny našince a nyní se budeš za své prohřešky zodpovídat."
 		}
-
 	}
 }

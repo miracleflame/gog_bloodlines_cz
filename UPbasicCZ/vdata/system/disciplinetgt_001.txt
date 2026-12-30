@@ -402,7 +402,6 @@ DisciplineTgt
 		"AI_Schedule"		"SCHED_TROIKA_D_HYSTERIA"
 		"Duration"		"9-12"
 		"Expression"		"Smile"
-		"AddToComfort"		"1"	// added by wesp
 		TraitEffect
 		{
 			"Effect"	"Discipline (Dementation-Hysteria)"
@@ -472,7 +471,6 @@ DisciplineTgt
 	Hit_Supernatural
 	{
 		"InheritFrom"		"Hit_Human"
-		"AddToComfort"		"0"	// added by wesp
 	}
 
 //	Hit_Supernatural_NoEffect
@@ -517,6 +515,7 @@ DisciplineTgt
 	Hit_Supernatural_NoEffect
 	{
 		"AI_Schedule"		"SCHED_TROIKA_DISORIENTED"	// added by Populism
+		"Duration"			"3"	// In order to play particles/etc. added by wesp
 
 		Effect_Tgt_Hit
 		{
@@ -1019,6 +1018,7 @@ DisciplineTgt
 	Hit_Supernatural_NoEffect
 	{
 		"AI_Schedule"		"SCHED_TROIKA_DISORIENTED"	// added by Populism	
+		"Duration"			"3"	// In order to play particles/etc. added by wesp
 
 		Effect_Tgt_Hit
 		{
@@ -1586,7 +1586,8 @@ DisciplineTgt
 	Hit_Supernatural_NoEffect
 	{
 		"AI_Schedule"		"SCHED_TROIKA_DISORIENTED"	// added by Populism
-	
+		"Duration"			"3"	// In order to play particles/etc. added by wesp	
+
 		Effect_Tgt_Hit
 		{
 			Particle_ThirdPerson
@@ -2165,7 +2166,6 @@ DisciplineTgt
 	Hit_Supernatural_NoEffect
 	{
 		"AI_Schedule"		"SCHED_TROIKA_DISORIENTED"	// added by Populism	
-
 		"Duration"			"3"	// In order to play particles/etc.
 
 		Effect_Tgt_Hit
@@ -3566,6 +3566,7 @@ DisciplineTgt
 	Hit_Boss_NoEffect_Primary
 	{
 		"AI_Schedule"		"SCHED_TROIKA_DISORIENTED"	// added by Populism
+		"Duration"			"3"	// In order to play particles/etc. added by wesp
 
 		Effect_Tgt_Hit
 		{

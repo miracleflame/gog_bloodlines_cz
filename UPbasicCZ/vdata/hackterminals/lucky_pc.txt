@@ -7,7 +7,7 @@ TerminalDefinition
 	{
 		// Any number of lines are acceptable
 		"line0"		"Rozvoz Černá růže"
-		"line1"		"     od roku 1998"
+		"line1"		"     od roku 1998"	// changed by wesp
 
 	}
 
@@ -21,7 +21,7 @@ TerminalDefinition
 	{
 		"name"			"Easter Eggs"
 		"description"		"Tančící vlkodlaci"
-		"password"			"lykani"
+		"password"			"lycans"
 
 		Function
 		{
@@ -32,16 +32,4 @@ A na konci konců bude průchod v rukou tvých..."
 
 	}
 
-	SubDir	// changed by wesp
-	{
-		"name"			"Tiskárna"
-		"description"		"Ovládání tiskárny"	
-
-		Function
-		{
-			"name"		"faktury"
-			"description"	"vytisknout seznam nedávných transakcí"	
-			"runtext"		"Posílám seznam faktur do tiskárny, čekejte prosím..."
-		}
-	}
 }

@@ -14,7 +14,7 @@ TerminalDefinition
 	
 	Email
 	{
-		"subject"	"SAKRA!"				
+		"subject"	"SAKRA!"
 		"sender"	"SCUD@Kamikazi.vtm"
 		"body"		"Zdar! Uz sem zase ztratil ten blbej kód od serverovny. Můžeš mi ho poslat? A mimochodem, dneska tě v Magicu roznesu na kopytech.  
 
@@ -23,7 +23,7 @@ TerminalDefinition
 
 	Email
 	{
-		"subject"	"Re: Re: SAKRA!"				
+		"subject"	"Re: Re: SAKRA!"
 		"sender"	"CUD@Kamikazi.vtm"
 		"body"		"To sou pěkný kecy. Jako bych Obliterate vůbec hrál. Pobav se o tom s NuM-Nutzem. Ten můj Orzhov-power rozdejchává eště teď.  
 

@@ -34,6 +34,9 @@ WeaponData
 	
 
 
+	"	// changed by wesp
+
+
 	"bucket"		"1"
 	"bucket_position"	"2"
 

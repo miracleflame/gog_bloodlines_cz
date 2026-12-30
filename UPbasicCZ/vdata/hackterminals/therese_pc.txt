@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Azyl"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	"email_password"	"1baroness3"		// the user must type this to access email from this terminal
 	"email_username"	"TVoerman"
@@ -9,7 +9,7 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"        Azyl"
+		"line0"		"        Azyl"	// changed by wesp
 		"line1"		"Dobrý večer, slečno Voermanová"
 	}
 
@@ -21,7 +21,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kontakty"			// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"obchod"			// password required to run commands in this menu (16 characters)
+		"password"		"business"			// password required to run commands in this menu (16 characters)
 		"description"		"Obchodní partneři"	 	// This is printed each time the user enters this menu (128 characters)
 
 		Function
@@ -29,7 +29,7 @@ TerminalDefinition
 			"name"		"LaCroix"	// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Sebastian LaCroix"		// this is a description of this function  (128 characters)
 			"runtext"	"Sebastian LaCroix
-(213) 555-4508, Ext 702, Princ Kamarilly v L.A."
+(213) 555-4508, Ext 702, Princ Kamarilly v L.A."	// changed by wesp
 		}
 
 		Function
@@ -37,7 +37,7 @@ TerminalDefinition
 			"name"		"Tung"	// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Bertram Tung"		// this is a description of this function  (128 characters)
 			"runtext"	"Bertram Tung
-btung@schreck.vtm, místní Nosferatu."
+btung@schreck.vtm, místní Nosferatu."	// changed by wesp
 		}
 
 		Function
@@ -45,7 +45,7 @@ btung@schreck.vtm, místní Nosferatu."
 			"name"		"Johnson"	// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Julian Johnson"	// this is a description of this function  (128 characters)
 			"runtext"	"Julian Johnson
-(310) 555-3657,jj@cconstruction.vtm, konstrukční inženýr"
+(310) 555-3657,jj@cconstruction.vtm, konstrukční inženýr"	// changed by wesp
 		}
 
 		Function
@@ -53,7 +53,7 @@ btung@schreck.vtm, místní Nosferatu."
 			"name"		"Miller"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Jeff 'Placka' Miller"		// this is a description of this function  (128 characters)
 			"runtext"	"Jeff 'Placka' Miller
-(213) 555-2617, theflow@undergroundsound.vtm, DJ"
+(213) 555-2617, theflow@undergroundsound.vtm, DJ"	// changed by wesp
 		}
 
 		Function
@@ -61,7 +61,7 @@ btung@schreck.vtm, místní Nosferatu."
 			"name"		"Vandal"	// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Vandal"		// this is a description of this function  (128 characters)
 			"runtext"	"Vandal
-(310) 555-7280, správce krevní banky"
+(310) 555-7280, správce krevní banky"	// changed by wesp
 		}
 
 		Function
@@ -69,7 +69,7 @@ btung@schreck.vtm, místní Nosferatu."
 			"name"		"LaBeau"		// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Pierre LaBeau"		// this is a description of this function  (128 characters)
 			"runtext"	"Pierre LaBeau
-(818) 555-9072 - umělecký koordinátor"
+(818) 555-9072 - umělecký koordinátor"	// changed by wesp
 		}		
 	}
 
@@ -77,7 +77,7 @@ btung@schreck.vtm, místní Nosferatu."
 	{
 		"subject"	"Božský nektar"
 		"sender"	"Vandal Cleaver"	
-		"body"		"Slečno Voermanová, váš pokorný sluha pro vás připravil další dávku těch nejkvalitnějších krevních vzorků.  Chci je též omluvit, že jsem vám posledně nenalil.  Odpusťte, na rozdíl od vás jsem nedokonalý."
+		"body"		"Slečno Voermanová, váš pokorný sluha pro vás připravil další dávku těch nejkvalitnějších krevních vzorků.  Chci je též omluvit, že jsem vám posledně nenalil.  Odpusťte, na rozdíl od vás jsem nedokonalý."	// changed by wesp
 
 	}
 
@@ -85,7 +85,7 @@ btung@schreck.vtm, místní Nosferatu."
 	{
 		"subject"	"Ukončení prací"
 		"sender"	"Julian Johnson"	
-		"body"		"Poslyšte, slečno Voermanová.  Vážně mě to mrzí, ale mí lidé už tam pracovat nebudou.  Říkají, že tam straší."
+		"body"		"Poslyšte, slečno Voermanová.  Vážně mě to mrzí, ale mí lidé už tam pracovat nebudou.  Říkají, že tam straší."	// changed by wesp
 
 	}
 
@@ -100,7 +100,7 @@ btung@schreck.vtm, místní Nosferatu."
 	Email
 	{
 		"subject"	"re: Santa Monika je MOJE město!!"
-		"sender"	"Žaneta"	
+		"sender"	"Žaneta"
 		"body"		"Ne, to ta tvá protivná nátura nás štve proti sobě.  Měla bys vystydnout. Co kdyby sis šla zaplavat do moře a podívala se tam po tom přívěsku?"
 		"dependency"	"G.Therese_Quest > 2 and G.Jeanette_Scorn == 0"	// changed by wesp
 	}

@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"		"IMI Uzi"
-	"description"		"Uzi byla vyvinuta jako spolehlivá a kompaktní zbraň, dost robustní na to, aby něco vydržela, a dost přesná, aby se dala používat i ve spěchu. Díky ergonomickému návrhu je Uzi jedna z prvních zbraní, která používá zahnutou komoru a prostor pro zásobník přímo v pažbě, takže lze snadno a rychle vyměňovat munici. Slabý zpětný ráz a stoupavost umožňují střelbu z jedné ruky."
+	"printname"		"IMI Uzi"	// changed by wesp
+	"description"		"Uzi byla vyvinuta jako spolehlivá a kompaktní zbraň, dost robustní na to, aby něco vydržela, a dost přesná, aby se dala používat i ve spěchu. Díky ergonomickému návrhu je Uzi jedna z prvních zbraní, která používá zahnutou komoru a prostor pro zásobník přímo v pažbě, takže lze snadno a rychle vyměňovat munici. Slabý zpětný ráz a stoupavost umožňují střelbu z jedné ruky."	// changed by wesp
 	"viewmodel"		"models/weapons/submachine_uzi/view/v_submachine_uzi.mdl"
 	"playermodel"		"models/weapons/submachine_uzi/ground/g_uzi.mdl"
 	"wieldmodel_f"		"models/weapons/submachine_uzi/wield/w_f_submachine_uzi.mdl"
@@ -15,13 +15,32 @@ WeaponData
 	"origin_y"		"-5"
 	"origin_z"		"68"
 
+	// ---- iron sights ----	
+	"IronSight_X" "-10.55" // default 0 right (+) / left (-)
+	"IronSight_Y" "-5" // default 0 forward (+) / back (-)
+	"IronSight_Z" "-3.5" // default 0 down (+) / up (-)
+	"IronSight_Pitch" "-2" // default 0 Nose up (+) / Nose down (-)
+	"IronSight_Yaw" "-5" // default 0 degrees
+	"IronSight_Roll" "0" // default 0 degrees
+	"IronSight_Crosshair" "0" // default 1 1 = the crosshair stays visible while the iron sights are up, 0 = it is hidden
+	"IronSight_FOV" "50" // default 0 absolute field of view in degrees while sighted (0 = leave the FOV alone)
+	"IronSight_Time" "0.25" // default 0.15 seconds to blend into / out of the sights (0 = instant)
+
+	// ---- animation and motion while the sights are up ----
+	"IronSight_IdleAnim"	"1"		// default 1    1 = idle animation keeps playing, 0 = idle is frozen while sighted
+	"IronSight_FidgetAnim"	"0"		// default 0    0 = fidget is suppressed (idle pose is held), 1 = fidget plays
+	"IronSight_Sway"	"0"		// default 0    the code-driven idle sway (weapon drifting around): 0 = removed while sighted, 1 = unchanged, 0.5 = half of it. Range 0 - 1
+	"IronSight_TurnLag"	"0.3"		// default 0.3  how much of the turn lag (weapon trailing the mouse) is KEPT while  sighted: 0 = none, 0.3 = 30%, 1 = unchanged. Range 0 - 1
+ 	 "IronSight_SpreadMult"	"0.7"		// default 0.7  while the iron sights are up. Range 0 - 10 - 1.0 = no bonus      0.7 = 30% tighter spread      0.5 = 50% tighter      1.2 = 20% worse
+
 	"anim_prefix"		"uzi"
+	"impact_snd_group"	"bullet"
 
 // Fixed for the 07/02/2004 Switch by JLR for Leonard
 //	"activation0"		"Single"
 //	"activation1"		"Full Auto"
-	"activation0"		"Automat"
-	"activation1"		"Single"
+	"activation0"		"Auto"	// changed by wesp
+	"activation1"		"Dávka"
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"
 	"bucket"		"1"
@@ -32,7 +51,6 @@ WeaponData
 	"item_type"		"weapon_firearm"
 	"sound_group"	"Uzi"
 	"uses_accuracycursors"	"1"
-	"impact_snd_group"	"bullet"
 
 	"item_worth"		"320"
 	"player_sell"		"65"	// added by wesp
@@ -48,8 +66,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Munice ráže 9mm"
-		"ammodescription"	"Zásobník do automatu Uzi."
+		"ammoprintname"		"Munice ráže 9mm"	// changed by wesp
+		"ammodescription"	"Zásobník do automatu Uzi."	// changed by wesp
 		"ammo_worth"		"11"	// "15" changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/uzi/i_uzi_ammo.mdl"
 

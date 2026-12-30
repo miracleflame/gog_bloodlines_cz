@@ -70,7 +70,7 @@ QuestTable
 			"Type"		"incomplete"
 		}
 
-                CompletionState
+		CompletionState
 		{
 			"ID"		"6" // Tin Can Bill 91,151, changed by wesp
 			"Description"	"Bill Plechovka tě navedl na stoku se vstupem nedaleko od místa, kde naposledy vydechl. Možná se tudy k roznašeči moru."
@@ -568,7 +568,7 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"3" // got Voce del Morte book from Giovanni, don't have fetish
+			"ID"		"3" // got Voce del Morte book from Giovanni, don't have fetish, changed by wesp
 			"Description"	"Podařilo se ti najít knihu 'Voce del Morte' ve vile Giovanniů, o kterou má zájem Pisha. Ještě potřebuješ získat ten fetiš z muzea."
 			"Type"		"incomplete"
 			"AwardXP"	"Occult01"
@@ -663,7 +663,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Tutorial"	
-		"DisplayName"		"Džyhád pro začátečníky"	
+		"DisplayName"	"Džyhád pro začátečníky"
 
 		CompletionState
 		{
@@ -768,7 +768,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Dane"
-		"DisplayName"		"Dostaveníčko s Elizabeth"
+		"DisplayName"	"Dostaveníčko s Elizabeth"
 
 		CompletionState
 		{
@@ -818,19 +818,19 @@ QuestTable
 	Quest
 	{
 		"Title"		"Grout"
-		"DisplayName"		"Volá se doktor Grout"
+		"DisplayName"	"Volá se doktor Grout"
 
 		CompletionState
 		{
 			"ID"		"1" // Prince 1 651, changed by wesp
-			"Description"		"Princ si přeje, abys kontaktoval(a) malkavianského primogena Alistaira Grouta. Měl by být k nalezení ve své vile na okraji města, kam se můžeš dostat taxíkem."
+			"Description"	"Princ si přeje, abys kontaktoval(a) malkavianského primogena Alistaira Grouta. Měl by být k nalezení ve své vile na okraji města, kam se můžeš dostat taxíkem."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2" // Saw Grout ashes
-			"Description"		"Narazil(a) jsi na spálené ostatky Alistaira Grouta. Asi bys měl(a) o jeho smrti informovat prince."
+			"Description"	"Narazil(a) jsi na spálené ostatky Alistaira Grouta. Asi bys měl(a) o jeho smrti informovat prince."
 			"Type"		"incomplete"
 			"AwardXP"	"Grout01"
 		}
@@ -838,7 +838,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"3" // Prince 1 701
-			"Description"		"Narazil(a) jsi na spálené ostatky Alistaira Grouta informoval(a) prince o jeho smrti."
+			"Description"	"Narazil(a) jsi na spálené ostatky Alistaira Grouta informoval(a) prince o jeho smrti."
 			"Type"		"success"
 			"AwardXP"	"Grout02"
 		}
@@ -846,14 +846,14 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"4"	// Talked to Ming-as-Nines
-			"Description"		"Před Groutovou vilou jsi potkal(a) Ninese. Vypadal, že je dost mimo."
+			"Description"	"Před Groutovou vilou jsi potkal(a) Ninese. Vypadal, že je dost mimo."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"5"	// Entered Mansion
-			"Description"		"Ihned po vstupu do Groutovy vily z ní máš velice špatný pocit."
+			"Description"	"Ihned po vstupu do Groutovy vily z ní máš velice špatný pocit."
 			"Type"		"incomplete"
 		}
 	}
@@ -861,7 +861,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Museum"
-		"DisplayName"		"Ochránce starověkého umění"
+		"DisplayName"	"Ochránce starověkého umění"
 
 		CompletionState
 		{
@@ -897,7 +897,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Sarcophagus"
-		"DisplayName"		"Epos o Ankarském sarkofágu"
+		"DisplayName"	"Epos o Ankarském sarkofágu"
 
 		CompletionState
 		{
@@ -914,7 +914,7 @@ QuestTable
 			"AwardXP"	"Sarc01"
 		}
 
-		CompletionState
+		CompletionState	// changed by wesp
 		{
 			"ID"		"3" // Gary 431
 			"Description"	"Gary tě informoval, že sarkofág je ve vile Giovanniů. Dokonce ti nakreslil mapu. Je tak milý."
@@ -930,18 +930,12 @@ QuestTable
 			"AwardXP"	"Sarc03"
 		}
 
-		CompletionState
-		{
-			"ID"		"5" // added by wesp
-			"Description"	"Zabila(a) jsi Bruna Giovanniho. Stále ale musíš najít a dopravit Ankarský sarkofág k princi."
-			"Type"		"incomplete"
-		}
 	}
 
 	Quest
 	{
 		"Title"		"Johansen"
-		"DisplayName"		"Společnost na ochranu profesorů"		// 
+		"DisplayName"	"Společnost na ochranu profesorů"
 
 		CompletionState
 		{
@@ -976,7 +970,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Shangrila"
-		"DisplayName"		"Peklo v hotelu Hallowbrook"
+		"DisplayName"	"Peklo v hotelu Hallowbrook"
 
 		CompletionState
 		{
@@ -987,7 +981,7 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" 
+			"ID"		"2"
 			"Description"	"Podařilo se ti nalézt doupě vůdce Sabbatu."
 			"Type"		"incomplete"
 			"AwardXP"	"Shangrila01"
@@ -1014,14 +1008,13 @@ QuestTable
 			"ID"		"5"	// added by wesp
 			"Description"	"Uzavřel jsi dohodu s vůdcem Sabbatu Andrejem. Když o tom zalžeš princi, bude šťastný jako blecha."
 			"Type"		"incomplete"
-			"AwardXP"	"Shangrila04"
 		}
 	}
 
 	Quest
 	{
 		"Title"		"Alliance"
-		"DisplayName"		"Nepřítel mého nepřítele"	
+		"DisplayName"	"Nepřítel mého nepřítele"
 
 		CompletionState
 		{

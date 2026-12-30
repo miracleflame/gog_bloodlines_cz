@@ -1,15 +1,14 @@
 TerminalDefinition
 {
 	"screen saver"		"Santamonická poliklinika"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
 		"line0"		"Konzole santamonické kliniky"  
-		"line1"		"   Zdraví a bezpečnost"
-		"line2"		"  Bezpečnostní zařízení"
-
+		"line1"		"   Zdraví a bezpečnost"	// changed by wesp
+		"line2"		"  Bezpečnostní zařízení"	// changed by wesp
 	}
 
 	// you can have up to 5 subdirs per terminal
@@ -20,7 +19,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kamery"
-		"password"		"optometrie"
+		"password"		"optometry"
 		"description"		"Ovládání kamery"
 
 		Function
@@ -28,7 +27,6 @@ TerminalDefinition
 			"name"		"Kamera 1"
 			"description"	"Kamera sledovaných látek"
 			"runtext"	"Kamera sledovaných látek vypnuta.  Z bezpečnostních důvodů byly ostatní kamery automaticky zapnuty."
-									
 			"trigger"	"1"
 		}
 
@@ -37,14 +35,7 @@ TerminalDefinition
 			"name"		"Kamera 2"
 			"description"	"Kamera skladu léků"
 			"runtext"	"Kamera skladu léků vypnuta.  Z bezpečnostních důvodů byly ostatní kamery automaticky zapnuty."
-									
 			"trigger"	"0"
 		}
-
-		
-
-
 	}
-
-
 }

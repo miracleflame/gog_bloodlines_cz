@@ -2,37 +2,37 @@ QuestTable
 {
 //	Quest
 //	{
-//		"Title"		This is a simple text title, and what will be used to refer to it in dialog. 
+//		"Title"		This is a simple text title, and what will be used to refer to it in dialog.
 //
 //		"DisplayName"	This is what will be displayed as the heading for this journal entry
 //				LOCALIZE THIS FIELD
 //
 //		CompletionState
 //		{
-//			"ID"		Each completion state must have a UNIQUE, NUMERIC ID. By default, a player is considered to be at 
+//			"ID"		Each completion state must have a UNIQUE, NUMERIC ID. By default, a player is considered to be at
 //					completion state 0, when the quest is unassigned. The quest will not be displayed in the journal
-//					unless the player has a valid ID for the quest. 
+//					unless the player has a valid ID for the quest.
 //
 //			"Description"	This is what will be displayed as the journal entry for this quest
 //					LOCALIZE THIS FIELD
 //
 //			"Type"		This controls the font, colors, etc, for the quest. MUST be "success, failure, incomplete"
 //
-//			"AwardXP"	This is how many experience points to award to a character when they reach this quest 
+//			"AwardXP"	This is how many experience points to award to a character when they reach this quest
 //					completion level. defaults to 0.
 //
-//			"AwardMoney"	This is how much money to award to a character when they reach this quest completion 
+//			"AwardMoney"	This is how much money to award to a character when they reach this quest completion
 //					level. defaults to 0.
 //
-//			"Event"		This is script data, such as a flag assignment or a function call, that will be passed to 
-//					the script interpreter. by default, there is no event script. 
+//			"Event"		This is script data, such as a flag assignment or a function call, that will be passed to
+//					the script interpreter. by default, there is no event script.
 //		}
 //	}
 
 	Quest
 	{
-		"Title"		"Kiki"	// 
-		"DisplayName"	"Unesena"		// 
+		"Title"		"Kiki"
+		"DisplayName"	"Unesena"
 
 		CompletionState
 		{
@@ -43,10 +43,10 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // Kiki 51, 61	
+			"ID"		"2" // Kiki 51, 61
 			"Description"	"Podařilo se ti zachránit Kiki, i když si svým chováním říká o zabití. Teď jdi za Wong Ho a vyber si u něj protislužbu."
 			"Type"		"incomplete"
-                        "AwardXP"	"Kiki01"
+			"AwardXP"	"Kiki01"
 		}
 
 		CompletionState
@@ -54,17 +54,14 @@ QuestTable
 			"ID"		"3" // Wong Ho	171
 			"Description"	"Podařilo se ti zachránit a dostat za to protislužbu od Wong Ho."
 			"Type"		"success"
-                        "AwardXP"	"Kiki02"
+			"AwardXP"	"Kiki02"
 		}
-
-
 	}
 
-        Quest
+	Quest
 	{
-		"Title"		"Gangster"	// 
-		"DisplayName"	"Bývalý Gangster"		// 
-
+		"Title"		"Gangster"
+		"DisplayName"	"Bývalý Gangster"
 
 		CompletionState
 		{
@@ -75,18 +72,18 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // 	Zhao 21
+			"ID"		"2" // Zhao 21, changed by wesp
 			"Description"	"Mluvil(a) jsi se Zhaem a ten tě poslal za Johnnym, který má kancelář v prvním patře klubu Glazura. Kód ke dveřím je 725."
 			"Type"		"incomplete"
-                        "AwardXP"	"Gangster01"
+			"AwardXP"	"Gangster01"
 		}
 
 		CompletionState
 		{
-			"ID"		"3" // 	
+			"ID"		"3" // changed by wesp
 			"Description"	"Podařilo se ti vyváznout ze Zhaova skladu. Zhao to ale bohužel nepřežil. Je na čase navštívit Johnnyho v Glazuře."
 			"Type"		"success"
-                        "AwardXP"	"Gangster02"
+			"AwardXP"	"Gangster02"
 		}
 
 		CompletionState
@@ -94,45 +91,41 @@ QuestTable
 			"ID"		"4" // added by wesp
 			"Description"	"Podařilo se ti vyváznout ze Zhaova skladu. Dokonce i Zhao přežil. Je na čase navštívit Johnnyho v Glazuře."
 			"Type"		"success"
-		}	
-		
-        }
+		}
+	}
 
-        Quest
+	Quest
 	{
-		"Title"		"Johnny"	// 
-		"DisplayName"	"Dračí ocas"		// 
-
+		"Title"		"Johnny"
+		"DisplayName"	"Dračí ocas"
 
 		CompletionState
 		{
-			"ID"		"1" // Zhao 21
+			"ID"		"1" // Zhao 21, changed by wesp
 			"Description"	"Potřebuješ se dostat za Johnnym do kanceláře v prvním patře v klubu Glazura. Kód ke dveřím je 725."
 			"Type"		"incomplete"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"2" // 	Mandarin 41
+			"ID"		"2" // Mandarin 41
 			"Description"	"Zabij Johnnyho a Číňan si s tebou promluví o Barabusovi."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
-			"ID"		"3" // 	
+			"ID"		"3"
 			"Description"	"Zabil(a) jsi Johnnyho."
 			"Type"		"success"
-                        "AwardXP"	"Johnny01"
+			"AwardXP"	"Johnny01"
 		}
+	}
 
-        }
-
-        Quest
+	Quest
 	{
-		"Title"		"Mandarin"	// 
-		"DisplayName"	"Račte vstoupit"		// 
-
+		"Title"		"Mandarin"
+		"DisplayName"	"Račte vstoupit"
 
 		CompletionState
 		{
@@ -143,37 +136,33 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // 	survived experiments
+			"ID"		"2" // survived experiments
 			"Description"	"Podařilo se ti přežít Číňanovy experimenty. Teď je na čase si to s ním vyřídit."
 			"Type"		"incomplete"
-                        "AwardXP"	"Mandarin01"
+			"AwardXP"	"Mandarin01"
 		}
-
 
 		CompletionState
 		{
-			"ID"		"3" // 	killed Mandarin
+			"ID"		"3" // killed Mandarin
 			"Description"	"Zabil(a) jsi Číňana. Musíš najít Barabuse a osvobodit ho."
 			"Type"		"incomplete"
-                        "AwardXP"	"Mandarin02"
+			"AwardXP"	"Mandarin02"
 		}
-
 
 		CompletionState
 		{
 			"ID"		"4" //  Barabus	11
 			"Description"	"Podařilo se ti zachránit Barabuse."
 			"Type"		"success"
-                        "AwardXP"	"Mandarin03"
+			"AwardXP"	"Mandarin03"
 		}
-        
-        }
+	}
 
-        Quest
+	Quest
 	{
-		"Title"		"Yukie"	// 
-		"DisplayName"	"Na rybách"		// 
-
+		"Title"		"Yukie"
+		"DisplayName"	"Na rybách"
 
 		CompletionState
 		{
@@ -184,42 +173,38 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // 	Ming Xao 481
+			"ID"		"2" // Ming-Xiao 481
 			"Description"	"Ming Xiao ti řekla, že ten hengeyokai se jmenuje Zygaena a že čas od času vystupuje v Rudém drakovi."
 			"Type"		"incomplete"
-                        "AwardXP"	"Yukie01"
+			"AwardXP"	"Yukie01"
 		}
-
 
 		CompletionState
 		{
-			"ID"		"3" // 	Zygaena 151, 171, 191, 211, 231
+			"ID"		"3" // Zygaena 151, 171, 191, 211, 231
 			"Description"	"Podařilo se ti domluvit si schůzku se hengeyokaiem Zygaenou v místní rybí tržnici. Ale nejdřív to musíš říct Yukie."
 			"Type"		"incomplete"
-                        "AwardXP"	"Yukie02"
+			"AwardXP"	"Yukie02"
 		}
-
 
 		CompletionState
 		{
 			"ID"		"4" //  Yukie 341
 			"Description"	"Máš se setkat s hengeyokaiem Zygaenou v rybí tržnici. Také tam bude čekat Yukie."
 			"Type"		"incomplete"
-
 		}
-        
 
-                CompletionState
+		CompletionState
 		{
 			"ID"		"5" //  Hengeyokai death
 			"Description"	"Zabil(a) jsi démona hengeyokaie."
 			"Type"		"success"
-                        "AwardXP"	"Yukie03"
+			"AwardXP"	"Yukie03"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"6" //  Yukie death
+			"ID"		"6" //  Yukie death, changed by wesp
 			"Description"	"Yukie je mrtvá, takže už nemá smysl zabíjet jejího démona."
 			"Type"		"failure"
 		}
@@ -239,15 +224,12 @@ QuestTable
 			"Type"		"incomplete"
 		}
 
+	}
 
-        
-        }
-
-        Quest
+	Quest
 	{
-		"Title"		"Eyes"	// 
-		"DisplayName"	"Peklo bez očí"		// 
-
+		"Title"		"Eyes"
+		"DisplayName"	"Peklo bez očí"
 
 		CompletionState
 		{
@@ -258,36 +240,32 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // 	Got eyes
+			"ID"		"2" // Got eyes
 			"Description"	"Podařilo se ti najít Linovy oči. Teď je běž odevzdat panu Oxovi..."
 			"Type"		"incomplete"
-                        "AwardXP"	"Eyes01"
+			"AwardXP"	"Eyes01"
 		}
-
 
 		CompletionState
 		{
-			"ID"		"3" // 	ox 191
+			"ID"		"3" // ox 191
 			"Description"	"Odevzdal(a) jsi panu Oxovi Linovy oči."
 			"Type"		"success"
-                        "AwardXP"	"Eyes02"
+			"AwardXP"	"Eyes02"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"4" // 	kill ox
+			"ID"		"4" // kill ox, changed by wesp
 			"Description"	"Díky tobě pan Ox zmizel, takže jakékoliv dohody s ním jsou tímto anulovány."
 			"Type"		"failure"
 		}
+	}
 
-        
-        }
-
-        Quest
+	Quest
 	{
-		"Title"		"Ox"	// 
-		"DisplayName"	"Pěstitel smůly"		// 
-
+		"Title"		"Ox"
+		"DisplayName"	"Pěstitel smůly"
 
 		CompletionState
 		{
@@ -298,18 +276,18 @@ QuestTable
 
 		CompletionState
 		{
-			"ID"		"2" // 	place talisman
+			"ID"		"2" // place talisman, changed by wesp
 			"Description"	"Podařilo se ti umístit talisman neštěstí. Jdi to vyřídit panu Oxovi."
 			"Type"		"incomplete"
-                        "AwardXP"	"Ox01"
+			"AwardXP"	"Ox01"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"3" // 	Shu 31, 41, Shu killed
+			"ID"		"3" // Shu 31, 41, Shu killed
 			"Description"	"Vyřídil(a) sis to s Shuem, protože tě chytil, jak schováváš do skříňky talisman od pana Oxe. Vrať se za ním."
 			"Type"		"incomplete"
-                        "AwardXP"	"Ox02"
+			"AwardXP"	"Ox02"
 		}
 
 		CompletionState
@@ -328,10 +306,9 @@ QuestTable
 			"AwardXP"	"Ox04"
 		}
 
-
-    CompletionState
+		CompletionState
 		{
-			"ID"		"6" // 	kill ox
+			"ID"		"6" // kill ox, changed by wesp
 			"Description"	"Díky tobě pan Ox zmizel, takže jakékoliv dohody s ním jsou tímto anulovány."
 			"Type"		"failure"
 		}
@@ -342,79 +319,76 @@ QuestTable
 			"Description"	"Vyndal(a) jsi talisman neštěstí opět ven ze skříňky."
 			"Type"		"incomplete"
 		}
-        }
 
-        Quest
+	}
+
+	Quest
 	{
-		"Title"		"Hitman"	// 
-		"DisplayName"	"Zabijácké šachy"		// 
-
+		"Title"		"Hitman"
+		"DisplayName"	"Zabijácké šachy"
 
 		CompletionState
 		{
-			"ID"		"1" //  Ji 151, 211, 221, 231, 241 
-			"Description"	"Ji Wen Ja chce nechat zabít svého starého parťáka, Lu Fanga."  
+			"ID"		"1" //  Ji 151, 211, 221, 231, 241, changed by Wesp
+			"Description"	"Ji Wen Ja chce nechat zabít svého starého parťáka, Lu Fanga."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
-			"ID"		"2" // 	Lu 181, 201, 211, 241, 251, 261, 271
+			"ID"		"2" // Lu 181, 201, 211, 241, 251, 261, 271, changed by Wesp
 			"Description"	"Lu Fang chce nechat zabít svého starého parťáka, Ji Wen Ja."
 			"Type"		"incomplete"
-
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"3" // 	Killed Lu Fang
+			"ID"		"3" // Killed Lu Fang, changed by Wesp
 			"Description"	"Zabil(a) jsi Lu Fanga pro Ji Wen Ja."
-			"Type"		"incomplete"                        
+			"Type"		"incomplete"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"4" // 	Killed Ji Wen Ja
+			"ID"		"4" // Killed Ji Wen Ja, changed by Wesp
 			"Description"	"Zabil(a) jsi Ji Wen Ja pro Lu Fanga."
 			"Type"		"incomplete"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"		"5" // 	Ji 281
+			"ID"		"5" // Ji 281, changed by Wesp
 			"Description"	"Dal(a) jsi Ji Wen Jaovi Lu Fangův klíč. Zastav se časem pro svůj podíl."
 			"Type"		"incomplete"
-												"AwardXP"	"Hitman01"
+			"AwardXP"	"Hitman01"
 		}
-
-                CompletionState
-		{
-			"ID"		"6" // 	Lu 431
-			"Description"	"Dal(a) jsi Lu Fangovi Ji Wen Jaův klíč. Zastav se časem pro svůj podíl."
-			"Type"		"incomplete"
-												"AwardXP"	"Hitman02"
-		}
-
-                CompletionState
-		{
-			"ID"		"7" // 	lu 451, ji 411
-			"Description"	"Dostal(a) jsi peníze za odstranění jednoho z dvojice zabijáků."
-			"Type"		"success"
-
-		}
-
-                CompletionState
-		{
-			"ID"		"8" // 	Ji 361, 391, Lu 351, 381
-			"Description"	"Podařilo se ti přesvědčit Ji Wen Ja a Lu Fanga, aby se přestali nenávidět a znovu se spřátelili. No necítíš tu lásku?"
-			"Type"		"success"
-                        "AwardXP"	"Hitman03"
-		}
-
 
 		CompletionState
 		{
-			"ID"		"9" // 	both killed
+			"ID"		"6" // Lu 431, changed by Wesp
+			"Description"	"Dal(a) jsi Lu Fangovi Ji Wen Jaův klíč. Zastav se časem pro svůj podíl."
+			"Type"		"incomplete"
+			"AwardXP"	"Hitman02"
+		}
+
+		CompletionState
+		{
+			"ID"		"7" // Lu 451, ji 411
+			"Description"	"Dostal(a) jsi peníze za odstranění jednoho z dvojice zabijáků."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"8" // Ji 361, 391, Lu 351, 381
+			"Description"	"Podařilo se ti přesvědčit Ji Wen Ja a Lu Fanga, aby se přestali nenávidět a znovu se spřátelili. No necítíš tu lásku?"
+			"Type"		"success"
+			"AwardXP"	"Hitman03"
+		}
+
+		CompletionState
+		{
+			"ID"		"9" // both killed
 			"Description"	"Pozabíjel(a) jsi oba bývalé zabijáky. Z toho žádný prachy nekápnou."
 			"Type"		"failure"
 		}
@@ -425,13 +399,12 @@ QuestTable
 			"Description"	"Podařilo se ti přesvědčit jednoho bývalého zabijáka ke smíru. Běž to říct tomu druhému."
 			"Type"		"incomplete"
 		}
-		
-        }
+	}
 
-        Quest
+	Quest
 	{
-		"Title"			"Giovanni"	// 
-		"DisplayName"		"Večeře po italsku"		// 
+		"Title"			"Giovanni"
+		"DisplayName"		"Večeře po italsku"
 
 		CompletionState
 		{
@@ -440,28 +413,35 @@ QuestTable
 			"Type"			"incomplete"
 		}
 
-                CompletionState
+		CompletionState
 		{
-			"ID"			"2" // infiltrated Giovanni mansion
+			"ID"			"2" // infiltrated Giovanni Mansion
 			"Description"	"Podařilo se ti dostat se do vily Giovanniů. Teď už jen najít ten sarkofág."
 			"Type"			"incomplete"
-                        "AwardXP"		"Giovanni01"
+			"AwardXP"		"Giovanni01"
 		}
 
-                CompletionState
+		CompletionState
 		{
 			"ID"			"3" // found sarcophagus room
 			"Description"	"Podařilo se ti najít kryptu se sarkofágem."
 			"Type"			"incomplete"
-                        "AwardXP"		"Giovanni02"
+			"AwardXP"		"Giovanni02"
 		}
 
-                CompletionState
+		CompletionState
 		{
 			"ID"			"4" // killed changs
 			"Description"	"Podařilo se ti u Giovanniů najít sarkofág a také jsi odstranil(a) poslední dvě překážky, které bránily jeho předání princi."
 			"Type"			"success"
-                        "AwardXP"		"Giovanni03"
+			"AwardXP"		"Giovanni03"
+		}
+		
+		CompletionState
+		{
+			"ID"			"5" // added by wesp
+			"Description"	"You have killed Bruno Giovanni. You still need to deliver the Ankaran Sarcophagus to the prince."
+			"Type"			"incomplete"
 		}
 	}
 
@@ -489,6 +469,89 @@ QuestTable
 			"ID"		"3"
 			"Description"	"Nepomohl(a) jsi nikomu z Giovanniů vyhrát soutěž."
 			"Type"		"failure"
+		}
+	}
+	
+	Quest	// added by wesp
+	{
+		"Title"		"Prince"
+		"DisplayName"	"Royal Flush"
+
+		CompletionState
+		{
+			"ID"		"1"
+			"Description"	"You need to deliver the key to the prince."
+			"Type"		"incomplete"
+		}
+
+		CompletionState
+		{
+			"ID"		"2"
+			"Description"	"Deliver the key to the prince, and deal with him."
+			"Type"		"incomplete"
+		}
+
+		CompletionState
+		{
+			"ID"		"3"
+			"Description"	"Finish the prince for Ming-Xiao."
+			"Type"		"incomplete"
+		}
+
+		CompletionState
+		{
+			"ID"		"4"
+			"Description"	"Ming-Xiao will deal with LaCroix and the sarcophagus."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"5"
+			"Description"	"The Sabbat will deal with LaCroix and the sarcophagus."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"6"
+			"Description"	"LaCroix and you will open the sarcophagus together."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"7"
+			"Description"	"You gave the key to LaCroix. Let him open his precious sarcophagus if he must, you will stay with the Anarchs."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"8"
+			"Description"	"The Regent will deal with LaCroix and the sarcophagus."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"9"
+			"Description"	"You gave the key to LaCroix. Let him open his precious sarcophagus if he must, you will find your own unlife."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"10"
+			"Description"	"You kept the key to open the sarcophagus yourself."
+			"Type"		"success"
+		}
+
+		CompletionState
+		{
+			"ID"		"11"
+			"Description"	"Congratulations, you found the easter egg ending."
+			"Type"		"success"
 		}
 	}
 }

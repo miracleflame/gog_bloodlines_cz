@@ -10,11 +10,11 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"DAVY JONES SHOCKER"
+		"Text"				"DAVY JONES SHOCKER!"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"		// changed by wesp
 		"YPos"				"145"
-		"Wide"				"550"		// changed by wesp
+		"Wide"				"600"
 		"Tall"				"60"
 		"TextRGBA"			"[80,70,70,255]"
 		"BackgroundRGBA"		"[8,8,8,1]"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"   POLICIE UZAVŘELA TAJEMNOU LOĎ!"
+		"Text"				"   POLICIE UZAVŘELA TAJEMNOU LOĎ!"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

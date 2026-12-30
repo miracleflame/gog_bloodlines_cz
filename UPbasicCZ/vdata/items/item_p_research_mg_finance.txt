@@ -10,8 +10,8 @@ WeaponData
 	"wieldmodel_m"		"models/w_null.mdl"
 	"anim_prefix"		" "
 
-	"printname"			"Finanční manuál"
-	"description"		"Abeceda úspěchu: sborník rad od Mitche a Murrayho v oblasti kalifornského trhu s nemovitostmi. Tato kniha zvýší dovednost Finance."
+	"printname"			"Finanční manuál"	// changed by wesp
+	"description"		"Abeceda úspěchu: sborník rad od Mitche a Murrayho v oblasti kalifornského trhu s nemovitostmi. Tato kniha zvýší dovednost Finance."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

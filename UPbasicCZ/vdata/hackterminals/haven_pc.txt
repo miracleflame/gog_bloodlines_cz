@@ -1,16 +1,16 @@
 TerminalDefinition
 {
-	"screen saver"		"Nazdar bazar, čus bambus!"	// Bounces around on the screen when the terminal is not being used. 
+	"screen saver"		"Nazdar bazar, čus bambus!"	// Bounces around on the screen when the terminal is not being used, changed by wesp. 
 	"brackets"		"[]"			// these surround the command prompt (2 characters)
-	"email_username"	"mamlas"		// printed at the top of the email window, not used for log in. 
-	"email_password"	"slunicko"		// printed at the top of the email window, not used for log in. 
+	"email_username"	"mamlas"		// printed at the top of the email window, not used for log in.
+	"email_password"	"sunrise"		// printed at the top of the email window, not used for log in.
 
 
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
 		"line0"		"LaCroix Foundation"
-		"line1"		" Bezpečný Intranet"
+		"line1"		" Bezpečný Intranet"	// changed by wesp
 	}
 
 	Email
@@ -47,8 +47,8 @@ TerminalDefinition
 	{
 		"subject"	"Laskavost"
 		"sender"	"LaCroix"
-		"body"		"Dověděl jsem se, že se jednomu místnímu plátku dostala do rukou ampulka vlkodlačí krve a že ji poslali na testování do kliniky v Santa Monice. S viníkem již bylo náležitě naloženo (ujišťuji tě, že s nejvyšší tvrdostí), nicméně zjevně nemůžeme nikoho nechat, aby tu krev testoval. Získej prosím ten vzorek z kliniky a nech ho ve své poštovní schránce. Kompenzace ti bude doručena posléze. -SL"
-		"dependency"	"G.Mercurio_Quest == 2"
+		"body"		"Dověděl jsem se, že se jednomu místnímu plátku dostala do rukou ampulka vlkodlačí krve a že ji poslali na testování do kliniky v Santa Monice. S viníkem již bylo náležitě naloženo (ujišťuji tě, že s nejvyšší tvrdostí), nicméně zjevně nemůžeme nikoho nechat, aby tu krev testoval. Získej prosím ten vzorek z kliniky a nech ho ve své poštovní schránce. Kompenzace ti bude doručena posléze. -SL"	// changed by wesp
+		"dependency"	"G.Mercurio_Quest >= 2"	// changed by wesp
 		"runscript"	"werewolfBloodQuestAssigned()"
 	}
 
@@ -66,15 +66,7 @@ TerminalDefinition
 		"subject"	"Zahájení"
 		"sender"	"přítel"
 		"body"		"Hra začíná tahem pěšáka."
-		"dependency"	"G.Story_State < 2 and G.Patch_Plus == 0"	// changed by wesp
-	}
-
-	Email
-	{
-		"subject"	"Zahájení"
-		"sender"	"přítel"
-		"body"		"Hra začíná tahem pěšáka."
-		"dependency"	"G.Story_State < 5 and G.Patch_Plus == 1"	// changed by wesp
+		"dependency"	"G.Story_State < 2 or G.Patch_Plus == 1"	// changed by wesp
 	}
 
 	Email
@@ -82,15 +74,7 @@ TerminalDefinition
 		"subject"	"První tah"
 		"sender"	"přítel"
 		"body"		"Bílý král se snaží krýt svého pěšáka."
-		"dependency"	"G.Story_State == 5 and G.Patch_Plus == 0"	// changed by wesp
-	}
-
-	Email
-	{
-		"subject"	"První tah"
-		"sender"	"přítel"
-		"body"		"Bílý král se snaží krýt svého pěšáka."
-		"dependency"	"G.Story_State >= 5 and G.Story_State < 20 and G.Patch_Plus == 1"	// changed by wesp
+		"dependency"	"G.Story_State == 5 or (G.Story_State >= 5 and G.PP == 1)"	// changed by wesp
 	}
 
 	Email
@@ -115,7 +99,7 @@ TerminalDefinition
 		"subject"	"Oběť"
 		"sender"	"přítel"
 		"body"		"Střelec je obětován pro krále."
-		"dependency"	"G.Story_State >= 20 and G.Story_State < 30"
+		"dependency"	"G.Story_State >= 20 and (G.Story_State < 30 or G.PP == 1)"	// changed by wesp
 	}
 
 	Email
@@ -123,7 +107,7 @@ TerminalDefinition
 		"subject"	"Gambit"
 		"sender"	"přítel"
 		"body"		"Byl zahrán gambit. Král je teď odkrytý."
-		"dependency"	"G.Story_State >= 30 and G.Story_State < 40"
+		"dependency"	"G.Story_State >= 30 and (G.Story_State < 40 or G.PP == 1)"	// changed by wesp
 	}
 
 	Email
@@ -135,13 +119,14 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 Čekám na tebe, kachňátko,
 Žaneta"
 		"dependency"	"G.Story_State >= 30 and G.Therese_Dead == 1"
+		"runscript"	"G.Jeanette_Mail = 1"		// added by wesp
 	}
 
 	Email
 	{
 		"subject"	"Záležitost v Hollywoodu"
 		"sender"	"LaCroix"
-		"body"		"Mám jistý finanční zájem o restauraci v Hollywoodu jménem Cavoletti. Udělal jsem majitelům více než štědrou nabídku, ale zdá se, že se ji zdráhají přijmout. Z mých informací vyplývá, že známý restaurační recenzent Tommy Flayton bude v brzké době psát článek o této restauraci. Pokus se ho tam zastihnout a zajisti, aby jeho recenze vyzněla nepříznivě. -SL"
+		"body"		"Mám jistý finanční zájem o restauraci v Hollywoodu jménem Cavoletti. Udělal jsem majitelům více než štědrou nabídku, ale zdá se, že se ji zdráhají přijmout. Z mých informací vyplývá, že známý restaurační recenzent Tommy Flayton bude v brzké době psát článek o této restauraci. Pokus se ho tam zastihnout a zajisti, aby jeho recenze vyzněla nepříznivě. -SL"	// changed by wesp
 		"dependency"	"G.Story_State > 30"
 		"runscript"	"tomSetQuest()"
 	}
@@ -179,7 +164,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 		"subject"	"Cena"
 		"sender"	"přítel"
 		"body"		"Cena za útok se často platí se zpožděním."
-		"dependency"	"G.Story_State >= 40 and G.Story_State < 50"
+		"dependency"	"G.Story_State >= 40 and (G.Story_State < 50 or G.PP == 1)"	// changed by wesp
 	}
 
 	Email
@@ -240,7 +225,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 	{
 		"subject"	"Poslední uzel"
 		"sender"	"m1tn1ck@ImpeachBush.vtm"
-		"body"		"Fajn. Tenhle bude velkej. Podnik Kuei-jinů v čínské čtvrti - 'Kamikazi Zen'. Já vím, že je to japonsky. To neřeš. Mají tam namakanej bezpečnostní systém. Pošlu info. Až tam budeš, najdi serverovnu a nahoď uzel. A JEŠTĚ NĚCO. Mají tam trezor, kde skladujou software a tak. Musíš se do něj dostat a něco ukrást. Sveď je na špatnou stopu. Tahle akce může být dost krvavá, tak si dej bacha."
+		"body"		"Fajn. Tenhle bude velkej. Podnik Kuei-jinů v čínské čtvrti - 'Kamikazi Zen'. Já vím, že je to japonsky. To neřeš. Mají tam namakanej bezpečnostní systém. Pošlu info. Až tam budeš, najdi serverovnu a nahoď uzel. A JEŠTĚ NĚCO. Mají tam trezor, kde skladujou software a tak. Musíš se do něj dostat a něco ukrást. Sveď je na špatnou stopu. Tahle akce může být dost krvavá, tak si dej bacha."	// changed by wesp
 		"dependency"	"G.Shubs_Act == 3"
 		"runscript"	"G.Shubs_Email = 4; mitSetQuestEight(); putStuffInMailBox()"
 	}
@@ -260,7 +245,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 		"sender"	"beckett@legend.vtm"
 		"body"	"Zdravím tě, mládě. LaCroix tě chválil pro výjimečné schopnosti, proto doufám, že mi budeš moci asistovat. Můj kolega Gangrel jménem Scott, který pro mě dělal ve veřejné knihovně výzkum ohledně toho nechvalně známého sarkofágu, si tam všimnul někoho z Lasombry! Jelikož jsem momentálně zaneprázdněn, sejdi se s ním prosím místo mě v santamonickém obchodě s kuřivem a zjisti podrobnosti. Přitomnost Sabbatu je ostatně vždy problém a nechceme přece, aby se naše vzácné znalosti dostaly do nesprávných rukou, není-liž pravda?
 		--Beckett"
-		"dependency"	"G.Library_Ready == 1 and G.Patch_Plus == 1"
+		"dependency"	"G.Library_Ready >= 1 and G.Patch_Plus == 1"
 		"runscript"	"librarySetQuest()"
 	}
 
@@ -310,7 +295,7 @@ VV"
 	{
 		"subject"	"Princ tě chce povýšit!"
 		"sender"	"gary@schrecknet.vtm"
-		"body"		"Čau šéfe, dneska jsem dělal tak trochu jarní úklid a narazil na něco, co by tě mohlo pobavit. Žil tady kluk, co se nezdravě zamiloval do všema obdivované střelené sexbomby, Žanety Voermanové. Nějak se mi zastesklo, takže mi najdi kopii Hotýlku, se mnou v hlavní roli, a já ti za ni dám plakát té choromyslné bohyně. Pásku dej do schránky a já ti ho doručím přímo do tvýho úkrytu."
+		"body"		"Čau šéfe, dneska jsem dělal tak trochu jarní úklid a narazil na něco, co by tě mohlo pobavit. Žil tady kluk, co se nezdravě zamiloval do všema obdivované střelené sexbomby, Žanety Voermanové. Nějak se mi zastesklo, takže mi najdi kopii Hotýlku, se mnou v hlavní roli, a já ti za ni dám plakát té choromyslné bohyně. Pásku dej do schránky a já ti ho doručím přímo do tvýho úkrytu."	// changed by wesp
 		"dependency"	"G.CD > 0 and G.Gary_Voerman == 0 and G.PP == 0"	// changed by wesp
 	}
 
@@ -361,7 +346,7 @@ VV"
 	{
 		"subject"	"Raketomet na prodej"
 		"sender"	"gary@schrecknet.vtm"
-		"body"		"Šéfe, mám tu další plakát, na který tu jen padá prach, jestli máš zájem. Vypadá to, že jedna Anarchka před uchvácením udělala nějaký 'umělecký' fotky. Bude celý tvůj za pouhé jedno datové CD. Mělo by být v Metalhead Industries. Máš info od Mitnicka, že jo? Dej to do schránky, jako minule."
+		"body"		"Šéfe, mám tu další plakát, na který tu jen padá prach, jestli máš zájem. Vypadá to, že jedna Anarchka před uchvácením udělala nějaký 'umělecký' fotky. Bude celý tvůj za pouhé jedno datové CD. Mělo by být v Metalhead Industries. Máš info od Mitnicka, že jo? Dej to do schránky, jako minule."	// changed by wesp
 		"dependency"	"G.Gary_Photochop == 1 and G.Gary_Damsel == 0 and G.PP == 0"	// changed by wesp
 	}
 
@@ -369,7 +354,7 @@ VV"
 	{
 		"subject"	"Raketomet na prodej"
 		"sender"	"gary@schrecknet.vtm"
-		"body"		"Šéfe, mám tu další plakát, na který tu jen padá prach, jestli máš zájem. Vypadá to, že jedna Anarchka před uchvácením udělala nějaký 'umělecký' fotky. Bude celý tvůj výměnou za jednu nicotnou rekvizitu v podobě dřevěné tahací hračky. Měla by být v Metalhead Industries. Máš info od Mitnicka, že jo? Dej to do schránky, jako minule."
+		"body"		"Šéfe, mám tu další plakát, na který tu jen padá prach, jestli máš zájem. Vypadá to, že jedna Anarchka před uchvácením udělala nějaký 'umělecký' fotky. Bude celý tvůj výměnou za jednu nicotnou rekvizitu v podobě dřevěné tahací hračky. Měla by být v Metalhead Industries. Máš info od Mitnicka, že jo? Dej to do schránky, jako minule."	// changed by wesp
 		"dependency"	"G.Gary_Photochop == 1 and G.Gary_Damsel == 0 and G.PP == 1"	// changed by wesp
 		"runscript"	"garySetQuestFour()"	// added by wesp
 	}
@@ -415,7 +400,7 @@ VV"
 		"subject"	"Královna"
 		"sender"	"přítel"
 		"body"		"Pozor na černou královnu."
-		"dependency"	"G.Story_State >= 50 and G.Story_State < 65"
+		"dependency"	"G.Story_State >= 50 and (G.Story_State < 65 or G.PP == 1)"
 	}
 
 	Email	// added by wesp
@@ -443,7 +428,7 @@ VV"
 		"subject"	"Kampaň"
 		"sender"	"přítel"
 		"body"		"Úspěch kampaně se poměřuje odhodláním tvého protivníka."
-		"dependency"	"G.Story_State >= 65 and G.Story_State < 70"
+		"dependency"	"G.Story_State >= 65 and (G.Story_State < 70 or G.PP == 1)"
 	}
 
 	Email
@@ -451,7 +436,7 @@ VV"
 		"subject"	"Bílý střelec"
 		"sender"	"přítel"
 		"body"		"Bílý střelec byl vyřazen ze hry."
-		"dependency"	"G.Story_State >= 70 and G.Story_State < 80"
+		"dependency"	"G.Story_State >= 70 and (G.Story_State < 80 or G.PP == 1)"
 	}
 
 	Email
@@ -479,7 +464,7 @@ Romero"
 		"subject"	"Závěr"
 		"sender"	"přítel"
 		"body"		"Rozestavení figurek je klíčem k dohrání hry."
-		"dependency"	"G.Story_State >= 80 and G.Story_State < 90"
+		"dependency"	"G.Story_State >= 80 and (G.Story_State < 90 or G.PP == 1)"
 	}
 
 	Email
@@ -487,7 +472,7 @@ Romero"
 		"subject"	"Mistr"
 		"sender"	"přítel"
 		"body"		"Skutečný mistr odehraje celou hru ještě před prvním tahem."
-		"dependency"	"G.Story_State >= 90 and G.Story_State < 100"
+		"dependency"	"G.Story_State >= 90 and (G.Story_State < 100 or G.PP == 1)"
 	}
 
 	Email

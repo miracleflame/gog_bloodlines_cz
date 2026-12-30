@@ -4,7 +4,7 @@ TerminalDefinition
 	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 
-	"email_password"	"otrok"		// the user must type this to access email from this terminal
+	"email_password"	"slave"		// the user must type this to access email from this terminal
 	"email_username"	"venuše"
 
 	LogonScreen	// displayed when the user first logs on
@@ -15,36 +15,36 @@ TerminalDefinition
 
 // 	SubDir
 //	{
-//		"name"			"Důležité"	//(128 characters)
-//		"password"		"vladce"
+//		"name"			"Important"	//(128 characters)
+//		"password"		"master"
 //		"description"		"Sabbat2"
 //
 //		Function
 //		{
 //			"name"		"Sabbat2"
-//			"description"	"Slabina chrličů"
-//			"runtext"	"Chrliči jsou téměř dokonale odolní vůči střelným zbraním. Tupý nástroj by nejspíš fungoval líp."
+//			"description"	"Gargoyle Weakness"
+//			"runtext"	"The Gargoyle seems to be nearly impervious to firearms. Perhaps a blunt instrument would be more effective."
 //		}
 //	disabled by wesp
 //		Function
 //		{
 //			"name"		"Sabbat1"
-//			"description"	"Chrlič Sabbatů"
-//			"runtext"	"Sabbati obsadili staré asijské divadlo a nechali tam chrliče jako stráž."
+//			"description"	"Sabbat Gargoyle"
+//			"runtext"	"The Sabbat have taken over the old Asian Theater, and placed a Gargoyle to guard it."
 //		}
 //	}
 //	Email
 //	{
-//		"subject"	"Re: Sabbat je zde."
+//		"subject"	"Re: The Sabbat are here."
 //		"sender"	"IAabrams@SMMCmail.vtm"
-//		"body"		"Potvrzeno. Jsou v tunelu metra mimo kanalizaci."
+//		"body"		"It is confirmed. They are located in the subway tunnel off the sewers."
 //	}
 //	disabled by wesp
 //	Email
 //	{
-//		"subject"	"Sabbat je zde."
+//		"subject"	"The Sabbat are here."
 //		"sender"	"IAabrams@SMMCmail.vtm"
-//		"body"		"Povídá se, že Sabbat infiltruje Los Angeles. Dám vědět, až budu mít víc informací."
+//		"body"		"Rumor has it that the Sabbat are infiltrating Los Angeles. I'll get you more information when I can."
 //	}
 
 	Email

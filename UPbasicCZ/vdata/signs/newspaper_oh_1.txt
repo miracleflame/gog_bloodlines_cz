@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"NAD PŘÍČINOU OHNĚ SI ÚŘADY STÁLE LÁMOU HLAVU"
+		"Text"				"NAD PŘÍČINOU OHNĚ SI ÚŘADY STÁLE LÁMOU HLAVU"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

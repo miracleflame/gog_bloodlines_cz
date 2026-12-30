@@ -12,9 +12,9 @@ TerminalDefinition	// added by wesp
 	SubDir
 	{
 		"name"			"Zkratka"
-		"password"		"sezam"
+		"password"		"lilith"
 		"description"		"Zkratka kanalizací"
-		"difficulty"		"5"
+		"difficulty"		"7"
 
 		Function
 		{
@@ -23,7 +23,7 @@ TerminalDefinition	// added by wesp
 			"runtext"	"Zadní východ odemčen."		// this text is printed when the player triggers this function.  (128 characters)
 			"trigger"	"0"				// fires entity output 0 when this command is run
 			"dependency"	"G.Shortcut_Unlocked == 0"
-			"runscript"	"unhideShortcut()"
+			"runscript"	"G.Shortcut_Unlocked = 1"
 		}
 
 		Function
@@ -33,7 +33,7 @@ TerminalDefinition	// added by wesp
 			"runtext"	"Zadní východ uzamčen."
 			"trigger"	"1"
 			"dependency"	"G.Shortcut_Unlocked == 1"
-			"runscript"	"hideShortcut()"			
+			"runscript"	"G.Shortcut_Unlocked = 0"			
 		}
 	}
 }

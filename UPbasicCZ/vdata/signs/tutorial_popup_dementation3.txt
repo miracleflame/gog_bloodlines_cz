@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"V další místnosti jsou dvě stráže. S pomocí Dementace je oba oslab a pak je zabij.
 Druhá úroveň Dementace se jmenuje Halucinace. Naskroluj Halucinaci kolečkem myši, zamiř kurzorem na jednu stráž a pravým myšítkem ji aktivuj.
-Halucinace je disciplína s plošným účinkem. Tím, že obě stráže stojí blízko u sebe, oba utrpí postihy do svých bojových schopností. Vytáhni na ně montážní páku a zlikviduj je."
+Halucinace je disciplína s plošným účinkem. Tím, že obě stráže stojí blízko u sebe, oba utrpí postihy do svých bojových schopností. Vytáhni na ně montážní páku a zlikviduj je."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

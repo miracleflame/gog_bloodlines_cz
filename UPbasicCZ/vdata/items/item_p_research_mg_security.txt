@@ -10,8 +10,8 @@ WeaponData
 	"wieldmodel_m"		"models/w_null.mdl"
 	"anim_prefix"		" "
 
-	"printname"			"Sobchakův průvodce ochranou zdraví a majetku"
-	"description"		"Příručka o různých zámcích a bezpečnostních dveřích. Zvýší Bezpečnost o 1 bod."
+	"printname"			"Sobchakův průvodce ochranou zdraví a majetku"	// changed by wesp
+	"description"		"Příručka o různých zámcích a bezpečnostních dveřích. Zvýší Bezpečnost o 1 bod."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

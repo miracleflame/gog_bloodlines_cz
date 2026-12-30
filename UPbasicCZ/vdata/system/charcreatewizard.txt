@@ -65,7 +65,7 @@ CharCreateWizard
 //				"SetGenderMale"	If set to '1', will set the player's gender to male (if not already)
 //				"SetGenderFemale"	If set to '1', will set the player's gender to female (if not already) 
 //				"CharTemplate"	Will change the player's character template/clan to the specified one.
-//				"IsCheckBox"	Makes this a checkbox button.  The Action will only trigger if checked when the PopUp goes away.
+//				"IsCheckBox"	Makes this a checkbox button. The Action will only trigger if checked when the PopUp goes away.
 //				"EndCharGenWiz"	If set to '1', will close the Character Generation Wizard.
 //
 //				Region	The location & size of this button
@@ -1363,21 +1363,21 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"	"1. Take no weapons that might spook your contact, trusting in your supernatural strength to handle any problems."
+				"Text"	"1. Take no weapons that might spook your contact, trusting in your supernatural strength to handle any problems?"
 				"Trait"	"Unarmed"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
 
 			Action
 			{
-				"Text"	"2. Hide a blackjack in your coat to give you a little edge."
+				"Text"	"2. Hide a blackjack in your coat to give you a little edge?"
 				"Trait"	"Armed"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
 
 			Action
 			{
-				"Text"	"3. Jam a Smith & Wesson into your waistband, just to be sure."
+				"Text"	"3. Jam a Smith & Wesson into your waistband, just to be sure?"
 				"Trait"	"Ranged"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
@@ -1398,21 +1398,21 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"	"1. A book entitled 'Kickboxing in Ten Easy Lessons'"
+				"Text"	"1. A book entitled \"Kickboxing in Ten Easy Lessons\"?"
 				"Trait"	"Unarmed"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
 
 			Action
 			{
-				"Text"	"2. A well-worn baseball bat."
+				"Text"	"2. A well-worn baseball bat?"
 				"Trait"	"Armed"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
 
 			Action
 			{
-				"Text"	"3. A cheap Saturday night special."
+				"Text"	"3. A cheap Saturday night special?"
 				"Trait"	"Ranged"
 				"Next"	"Trait_Combat_vs_Non-Combat"
 			}
@@ -1741,7 +1741,7 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"	"1. Karate."
+				"Text"	"1. Karate?"
 				"Trait"	"Unarmed"
 				"Next"	"Clan_Chooser"
 			}
@@ -3034,7 +3034,6 @@ CharCreateWizard
 			// Attributes and Abilities -- Detail
 			"Text"		"Příslušníci militaristického klanu Brujah jsou nezdolní bojovníci, takže tvou nejsilnější stránkou je kondice, ve které můžeš rozdělit 2 body. Dále můžeš přidělit 1 bod do rozumu, ale žádný bod do vystupování, se kterým je na tom klan Brujah nejhůř. Pokud jde o dovednosti, jako Brujah s výhodou využiješ svých agresivních vloh, do kterých můžeš vložit 3 body. Tvé schopnosti jsou průměrné (2 body) a tvé znalosti slabé (1 bod)."
 
-
 			"InternalName"	"Help_Popup4"
 			"CharTemplate"	"Player_Brujah"
 		}
@@ -3098,8 +3097,8 @@ CharCreateWizard
 		__UNUSED__Popup
 		{
 			// Attributes and Abilities -- Detail
-// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!!  Only for TESTING!!!
-			"Text"		"---Being <Clan>, your strongest Attribute is <AttributeGroup1> therefore you have <AttributeGroup1_Points> you can spend in the category of <AttributeGroup1>.  In <AttributeGroup2> you have <AttributeGroup2_Points> available and in your weakest attribute you have only <AttributeGroup3_Points> to spend.  As for Abilities, being <Clan> gives you an advantage in your <AbilityGroup1> therefore you have <AbilityGroup1_Points> to spend in <AbilityGroup1>.  You only have average abilities in <AbilityGroup2> therefore you have <AbilityGroup2_Points> to allocate to your <AbilityGroup2>.  <Clan>s are not known for the <BLAH BLAH BLAH BLAH> thus <AbilityGroup3> is their weakest Ability.  You will only receive <AbilityGroup3_Points> for <AbilityGroup3>."
+// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!! Only for TESTING!!!
+			"Text"		"---Being <Clan>, your strongest Attribute is <AttributeGroup1> therefore you have <AttributeGroup1_Points> you can spend in the category of <AttributeGroup1>. In <AttributeGroup2> you have <AttributeGroup2_Points> available and in your weakest attribute you have only <AttributeGroup3_Points> to spend. As for Abilities, being <Clan> gives you an advantage in your <AbilityGroup1> therefore you have <AbilityGroup1_Points> to spend in <AbilityGroup1>. You only have average abilities in <AbilityGroup2> therefore you have <AbilityGroup2_Points> to allocate to your <AbilityGroup2>. <Clan>s are not known for the <BLAH BLAH BLAH BLAH> thus <AbilityGroup3> is their weakest Ability. You will only receive <AbilityGroup3_Points> for <AbilityGroup3>."
 
 			"InternalName"	"Help_Popup4b"
 //			"CharTemplate"	"<XXXX>"
@@ -3236,6 +3235,7 @@ CharCreateWizard
 //				"Text"			"Test"
 //				"PerformResetStats"	"1"
 //				"Next"			""
+// removed by wesp
 //				Region
 //				{
 //					"X"		"200"	// ? & Centered
@@ -3249,8 +3249,8 @@ CharCreateWizard
 		__UNUSED__Popup
 		{
 			// Disciplines
-// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!!  Only for TESTING!!!
-			"Text"		"These are your vampiric powers.  Being a <Clan> you have the powers of <Discipline1>, <Discipline2> and <Discipline3>.  <Discipline1> is <Discipline1_Description>.  <Discipline3> is <Discipline2_Description>.  <Discipline3> is <Discipline3_Description>."
+// UNUSED UNUSED UNUSED -- ***DO NOT LOCALIZE THIS***!!! Only for TESTING!!!
+			"Text"		"These are your vampiric powers. Being a <Clan> you have the powers of <Discipline1>, <Discipline2> and <Discipline3>. <Discipline1> is <Discipline1_Description>. <Discipline3> is <Discipline2_Description>. <Discipline3> is <Discipline3_Description>."
 
 			"InternalName"	"Help_Popup5b"
 //			"CharTemplate"	"<XXXX>"

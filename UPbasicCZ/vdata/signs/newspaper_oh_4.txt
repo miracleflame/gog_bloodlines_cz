@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"POLICIE TVRDÍ, ŽE DRUHÉ DÍTĚ BYLO ROZSEKÁNO NA KUSY"
+		"Text"				"POLICIE TVRDÍ, ŽE DRUHÉ DÍTĚ BYLO ROZSEKÁNO NA KUSY"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

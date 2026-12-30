@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Činnosti jsou kombinace tvých dovedností a atributů. Čím více bodů máš v každé činnosti, tím lepší budeš při jejím provádění.
 Pátrání je činnost. Je to kombinace Vnímavosti a Všímavosti. Díky ní si můžeš všimnout skrytých věcí, jako je třeba paklíč, co leží před tebou.
-Činnosti jsou vypsány na pravé straně archu tvé postavy."
+Činnosti jsou vypsány na pravé straně archu tvé postavy."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

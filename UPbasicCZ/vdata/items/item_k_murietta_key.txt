@@ -10,7 +10,7 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Náhradní klíč od zastavárenské ubytovny"
+	"printname"	"Náhradní klíč od zastavárenské ubytovny"	// changed by wesp
 	"description"	"Něčí náhradní klíč."
 
 	"bucket"		"1"

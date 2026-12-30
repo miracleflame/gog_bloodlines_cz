@@ -23,8 +23,6 @@ WeaponData
 			15.7. 57 - Starosta mne vyslechl ve vší vážnosti a velice moudře rozhodl zazdít nejnižší části stok, ve kterých jsem pozoroval ty děsivé přeludy a úkazy.  Veřejnosti bude dáno na vědomost, že Whitman, Price a Haddad se v těchto stokách ztratili, poněvadž byly staré a nespolehlivé. Tím se také odůvodní rozhodnutí je uzavřít ve snaze zabránit dalším nevysvětlitelným úmrtím. Nechť se tak stane. Modlím se, aby jejich duše nalezly klid v posmrtném životě. Pokud jde o mne, rezignoval jsem na své místo v našem oddělení.  Nepřeji si nadále pátrat po temných místech Země. Zanechávám tuto knihu zde, zazděnou mimo dosah kohokoliv. Snad i vzpomínka na tyto události vymizí spolu s ní.
                         
                                     S úctou, Douglas Streets, předák úseku pro inženýrské sítě"
-
-			
 			
 			
 	"bucket"		"1"

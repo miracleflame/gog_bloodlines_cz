@@ -58,7 +58,7 @@ SignData
 		"Text"		"Ukazatel zóny nalevo ukazuje, že jsi v bojové zóně.
 Bojová zóna: Můžeš cokoliv.
 Bezpečná oblast: Nutno dodržovat Maškarádu.
-Elyzeum: Vampírské neutrální území. Nelze používat zbraně ani disciplíny."
+Elyzeum: Vampírské neutrální území. Nelze používat zbraně ani disciplíny."	// changed by wesp
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"460"	//332, ws-fix

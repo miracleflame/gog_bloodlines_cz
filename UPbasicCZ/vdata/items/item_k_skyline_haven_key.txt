@@ -10,7 +10,7 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Věžák Skyeline, apartmá 4"
+	"printname"	"Věžák Skyeline, apartmá 4"	// changed by wesp
 	"description"	"Klíč k tvému úkrytu v centru."
 
 	"bucket"		"1"

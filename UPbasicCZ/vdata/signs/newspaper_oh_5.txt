@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"V HOTELU OCEAN HOUSE MOHL ZABÍJET OTEC NEBO MATKA"
+		"Text"				"V HOTELU OCEAN HOUSE MOHL ZABÍJET OTEC NEBO MATKA"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

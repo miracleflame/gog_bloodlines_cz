@@ -29,6 +29,9 @@ WeaponData
 			22.4. 72 - Zmíněné sekce budou uzavřeny zítra, městští zedníci zazdili přístupové cesty. Tato kancelář spadá do sekce 482, takže bude rovněž uzavřena.  Úřední knihy si nikdo nevyžádal, takže všechny záznamy a materiály o této věci zůstanou tady, napospas duchům. Trochu přeháním, ale tento poslední záznam už je de facto neoficiální, tak se asi klidně můžu vyjadřovat podle toho. Záznam uzavřen.
 			
 			
+	"
+			
+			
 	"bucket"		"1"
 	"bucket_position"	"2"
 

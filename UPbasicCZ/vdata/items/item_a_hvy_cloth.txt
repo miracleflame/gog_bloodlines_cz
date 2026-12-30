@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	"hvy_cloth"
 
 	"printname"		"Těžké oblečení"
-	"description"	"Toto těžké oblečení funguje jako brnění. Zvyšuje Odolnost o 1 bod a nenese s sebou žádné postihy."
+	"description"	"Toto těžké oblečení funguje jako brnění. Zvyšuje Odolnost o 1 bod a nenese s sebou žádné postihy."	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"
@@ -36,7 +36,7 @@ WeaponData
 		{
 			"640"
 			{
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A1"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A1"
 				"x"		"0"
 				"y"		"0"
 				"width"	"100"
@@ -47,7 +47,7 @@ WeaponData
 		{
 			"640"
 			{
-				"file"	"hud/Inventory_Images/Armors/BrujahM/Brujah_M_A1"	// changed by wesp
+				"file"	"hud/Inventory_Images/Armors/BrujahF/Brujah_F_A1"
 				"x"		"0"
 				"y"		"0"
 				"width"	"100"

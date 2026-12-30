@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"				"Krevní balíček"
-	"description"			"Nemocniční balíček krve běžně používaný na transfúze.  Doplňuje zásobu životní síly."
+	"printname"			"Krevní balíček"
+	"description"			"Nemocniční balíček krve běžně používaný na transfúze.  Doplňuje zásobu životní síly."	// changed by wesp
 	"item_worth"			"55"
 
 	
@@ -32,7 +32,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Krevní balíček"
-		"ammodescription"	"Nemocniční balíček krve běžně používaný na transfúze.  Doplňuje zásobu životní síly."
+		"ammodescription"	"Nemocniční balíček krve běžně používaný na transfúze.  Doplňuje zásobu životní síly."	// changed by wesp
 		"ammo_worth"		"55"
 
 		"Type"				"BloodRound"

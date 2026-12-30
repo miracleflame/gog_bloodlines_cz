@@ -9,7 +9,7 @@ WeaponData
 	
 	"anim_prefix"	" "
 
-	"printname"	"Psací deska"
+	"printname"	"Psací deska"	// dates changed by wesp
 	"description"	"Toto vypadá jako psací deska zaměstnance losangeleského úseku pro inženýrské sítě z jara 2004
 
 			Po, 24. - Dnes začalo předběžné vyšetřování podivných pozorování hlášených v kanalizaci LA.  Vešel jsem do kvadrantu 13 a budu pokračovat do kvadrantů 14 a 15 ještě dnešní odpoledne.  Kvadrant 13 vypadá v pořádku.
@@ -31,6 +31,9 @@ WeaponData
 			Pá, 28/17:30 - Nepochybně jsem se ztratil.  Asi jsem zabloudil hlouběji do starých kanálů. Něco mě určitě pronásleduje, vím to. Dispečink je mimo. Baterie ve svítilně pomalu docházejí.
 			
 			BOŽE POMOC VIDĚL JSEM TU VĚC JE TO ZRŮDA SAMÉ ZUBY A KREV NEMŮŽU VEN NEMÁM SVĚTLO BOŽE (Text končí, stránka je od krve.)
+			
+			
+	"
 			
 			
 	"bucket"		"1"

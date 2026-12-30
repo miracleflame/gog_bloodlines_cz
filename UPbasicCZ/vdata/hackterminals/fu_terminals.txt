@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Výzkum a vývoj"	// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 	"email_username"	"gcass"		// printed at the top of the email window, not used for log in. 
 	"email_password"	"Recall"		// printed at the top of the email window, not used for log in. 
 
@@ -9,8 +9,8 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"     Syndikát Fu"
-		"line1"		"    Hlavní server"
+		"line0"		"     Syndikát Fu"	// changed by wesp
+		"line1"		"    Hlavní server"	// changed by wesp
 		"line2"		"Výzkum a vývoj"
 
 	}
@@ -25,15 +25,15 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"vzorky&data"	// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"pitva"	// password required to run commands in this menu (16 characters)
+		"password"			"autopsy"	// password required to run commands in this menu (16 characters)
 		"description"		"Data o subjektech"	// This is printed each time the user enters this menu (128 characters)
-    "difficulty"		"6"
+		"difficulty"		"6"
 
 		Function
 		{
 			"name"		"Vymazat"			// this is what the player must type in to trigger this function. (16 characters)
 			"description"	"Smazat všechny soubory"		// this is a description of this function  (128 characters)
-			"runtext"	"Soubory smazány"	// this text is printed when the player triggers this function.  (128 characters)
+			"runtext"		"Soubory smazány"	// this text is printed when the player triggers this function.  (128 characters)
 			"trigger"	"0"				// fires entity output 0 when this command is run
 			"dependency"	"G.Barrabus_Exit == 0"	//added by wesp
 			"runscript"	"G.Files_Deleted = 1"
@@ -43,14 +43,14 @@ TerminalDefinition
 	SubDir	// added by wesp
 	{
 		"name"			"Kód od dveří"	// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"jeřáb"	// password required to run commands in this menu (16 characters)
+		"password"			"crane"	// password required to run commands in this menu (16 characters)
 		"description"		"Bezpečnostní kód"	// This is printed each time the user enters this menu (128 characters)
 		"difficulty"		"3"
 
 		Function
 		{
 			"name"		"Kód"
-			"runtext"	"Kód je 7337, troubo. Nezapomeň ho zas!"
+			"runtext"		"Kód je 7337, troubo. Nezapomeň ho zas!"
 		}
 	}
 

@@ -1,7 +1,7 @@
 TerminalDefinition
 {
 	"screen saver"		"Car50n j3 8uh"		// Bounces around on the screen when the terminal is not being used. 
-	"brackets"		""			// these surround the command prompt (2 characters)
+	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
 	{
@@ -27,14 +27,12 @@ TerminalDefinition
 			"description"	"McGee je tady"
 			"runtext"	"Schovává se v tetovacím salonu v Santa Monice"
 			"runscript"	"carsonComputerHacked()"
-									
 		}
 		Function
 		{
 			"name"		"Klic"
 			"description"	"Nezapomenout"
 			"runtext"	"Nezapomenout vzít klíč od salonu. Leží na televizi"
-									
 		}
 		
 	}

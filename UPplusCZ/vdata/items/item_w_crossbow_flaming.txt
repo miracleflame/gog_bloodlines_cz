@@ -16,6 +16,24 @@ WeaponData
 	"origin_y"		"10"
 	"origin_z"		"74"
 
+	// ---- iron sights ----
+	"IronSight_X"		"-7.4"		// default 0    right (+) / left (-)
+	"IronSight_Y"		"-7"		// default 0    forward (+) / back (-)
+	"IronSight_Z"		"-6.5"		// default 0    DOWN (+) / UP (-)
+	"IronSight_Pitch"	"-2"		// default 0    degrees, tilts hands + weapon together
+	"IronSight_Yaw"		"2"		// default 0    degrees
+	"IronSight_Roll"	"0"		// default 0    degrees
+	"IronSight_Crosshair" "0" // default 1 1 = the crosshair stays visible while the iron sights are up, 0 = it is hidden
+	"IronSight_FOV"		"50"		// default 0    absolute field of view in degrees while sighted (0 = leave the FOV alone)
+	"IronSight_Time"	"0.25"		// default 0.15 seconds to blend into / out of the sights (0 = instant)
+
+	// ---- animation and motion while the sights are up ----
+	"IronSight_IdleAnim"	"1"		// default 1    1 = idle animation keeps playing, 0 = idle is frozen while sighted
+	"IronSight_FidgetAnim"	"0"		// default 0    0 = fidget is suppressed (idle pose is held), 1 = fidget plays
+	"IronSight_Sway"	"0"		// default 0    the code-driven idle sway (weapon drifting around): 0 = removed while sighted, 1 = unchanged, 0.5 = half of it. Range 0 - 1
+	"IronSight_TurnLag"	"0.3"		// default 0.3  how much of the turn lag (weapon trailing the mouse) is KEPT while  sighted: 0 = none, 0.3 = 30%, 1 = unchanged. Range 0 - 1
+ 	 "IronSight_SpreadMult"	"0.7"		// default 0.7  while the iron sights are up. Range 0 - 10 - 1.0 = no bonus      0.7 = 30% tighter spread      0.5 = 50% tighter      1.2 = 20% worse
+
 	"anim_prefix"		"m37"
 	"impact_snd_group"	"bullet"
 
@@ -29,16 +47,17 @@ WeaponData
 	"weight"		"3"
 	"item_flags"		"0"
 	"item_type"		"weapon_firearm"
-	"reload_single"		"1"	// add in 1 shell at a time
-	"impact_force"		"1000"	// an impulse measured in kg*in/s, changed by wesp
+	"reload_single"		"1"		// add in 1 shell at a time
+	"impact_force"		"3000"	// an impulse measured in kg*in/s, changed by wesp
 	"sound_group"	"Shotgun"
 	"uses_accuracycursors"	"1"
 
-	"projectile_velocity"	"10000"				// changed by wesp
-	"projectile_particles"	"crossbow_flame_emitter"	// changed by wesp
+	"projectile_velocity"		"10000"				// changed by wesp
+	"projectile_particles"	"FlameThrowerFire_Emitter"	// changed by wesp
 	"fires_projectile"	"1"
 	"projectile_sticks"	"0"
 	"can_stakedmg"		"1"
+	"projectile_impact_sound" 	"environmental/fire/fire_hit.wav"	// added by wesp
 
 	"muzzleflash_particle" 		"W_ithaca_m_37_Emitter"		// changed by wesp
 	"muzzlesmoke_particle" 		"Blank_emitter"
@@ -59,8 +78,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Fosforové patrony do Dračího dechu"
-		"ammodescription"	"Krabička ručně vyrobené munice s fosforem do upravené brokovnice."
+		"ammoprintname"		"Fosforové patrony do Dračího dechu"		// changed by wesp
+		"ammodescription"	"Krabička ručně vyrobené munice s fosforem do upravené brokovnice."	// changed by wesp
 		"ammo_worth"		"4"	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/shotgun/shotgon_shells.mdl"	// changed by wesp
 
@@ -68,7 +87,7 @@ WeaponData
 		"Default_Size"		"2"	// changed by wesp
 		"Dropped_Ammo"		"2"
 		"Type"			"FlameThrowerRound"	// changed by wesp
-		"ReloadTime"		"3.0"	// changed by wesp
+		"ReloadTime"		"1.0"	// changed by wesp
 		
 		SoundData
 		{
@@ -91,14 +110,14 @@ WeaponData
 		"Type"			"Attack"
 		"Ammo_Type"		"FlameThrowerRound"	// changed by wesp
 		"Ammo_Cost"		"1"
-		"Ammo_Fired"		"16"
+		"Ammo_Fired"		"18"		// changed by wesp
 
 		"SkillRequirement"	"6"		// min. skill requirement used in dmg calculations		
 		"BaseLethality"		"20"		// base lethality used in dmg calculations
-		"Dmg"			"4 Aggravated Ranged_Combat DMG_BURN"	// changed by wesp
+		"Dmg"			"4 Aggravated Ranged_Combat DMG_BUCKSHOT"	// changed by wesp
 
 		"Botch_Table"		"Shotguns"
-		"Attack_Rate"		"1.0"
+		"Attack_Rate"		"0.5"		// changed by wesp
 		"NPC_Attack_Rate_Min"		"2.0"		// The range of times for NPCs using this weapon to pause between
 		"NPC_Attack_Rate_Max"		"3.0"		//   attacks when at a distance of NPC_Attack_Rate_Base_Range inches. 
 		"NPC_Attack_Rate_Base_Range"	"120"	//   Attack times scale down to Attack_Rate at a range of 0, and up

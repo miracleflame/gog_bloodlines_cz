@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				" TAWNINA AKCE!"
+		"Text"				" TAWNINA AKCE!"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"SUPERMODELKA PŘISTIŽENA PŘI SKUPINOVÉM SEXU!"
+		"Text"				"SUPERMODELKA PŘISTIŽENA PŘI SKUPINOVÉM SEXU!"	// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"

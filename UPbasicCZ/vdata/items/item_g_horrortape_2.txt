@@ -10,9 +10,8 @@ WeaponData
 	"wieldmodel_m"	"models/w_null.mdl"
 	"anim_prefix"	" "
 
-	"printname"	"Hororová videokazeta 2"
-	"description"	"Omlácená videokazeta. Vypadá levně a nevýrazně. Doufáš, že na ní jsou jen trikové loutky."
-
+	"printname"	"Hororová videokazeta 2"	// changed by wesp
+	"description"	"Omlácená videokazeta. Vypadá levně a nevýrazně. Doufáš, že na ní jsou jen trikové loutky."	// changed by wesp
 
 	"bucket"		"1"
 	"bucket_position"	"2"

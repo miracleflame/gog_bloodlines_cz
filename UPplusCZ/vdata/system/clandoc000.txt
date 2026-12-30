@@ -20,7 +20,7 @@ ClanDataTables
 		{
 			"Clan"			"None"
 			"M_Body"		"models/character/npc/unique/society_of_leopold/average_vampire_hunter/average_vampire_hunter.mdl"	// changed by wesp
-			"Gender"		"Muž, Žena"
+			"Gender"		"Male, Female"
 			"Kindred"		"0"
 			"Supernatural"	"0"
 			"Boss"		"0"
@@ -239,10 +239,10 @@ ClanDataTables
 		Text
 		{
 			"TemplateName"			"Player_Brujah"
-			"Name"				"Brujah"
+			"Name"				"Brujah "			// changed by wesp
 			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Výhody: +1 bod do činnosti Beze zbraně. Schopnost využívat Prezenci v rozhovoru."
+Výhody: +1 bod do činnosti Beze zbraně. Schopnost využívat Prezenci v rozhovoru."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
@@ -262,9 +262,9 @@ Výhody: +1 bod do činnosti Beze zbraně. Schopnost využívat Prezenci v rozho
 			"F_Body4"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"M_Hands"		"models/hands/male/brujah/v_brujah_male_hands.mdl"	// restored by wesp
-//			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"
+			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"	// restored by wesp
 //	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Black-Hearted, Avid RPG Fan, Academic, Ex-cop, Perv, Deaf"
 			"ClanEffect"		"Clan (Brujah)"
@@ -359,10 +359,10 @@ Výhody: +1 bod do činnosti Beze zbraně. Schopnost využívat Prezenci v rozho
 		Text
 		{
 			"TemplateName"			"Player_Gangrel"
-			"Name"				"Gangrel"
+			"Name"				"Gangrel "			// changed by wesp
 			"Description"			"Gangrelové jsou divocí samotáři, kteří mají nejbližší vztah k bestii ve svém nitru a díky tomu dokáží měnit svou podobu ve zvířecí.  Jsou od přírody toulaví a vampírská politika je zajímá jen málo. Raději přebývají a loví na periferii společnosti. Díky své animalistické povaze dostávají pět bodů k Síle, Důvtipu a Vytrvalosti, pokud prodělávají záchvat běsu. Na druhou stranu mají postih jednoho bodu při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Výhody: +5 bodů do Síly, Důvtipu a Vytrvalosti během záchvatu běsu."
+Výhody: +5 bodů do Síly, Důvtipu a Vytrvalosti během záchvatu běsu."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: -1 bod při každé kontrole na záchvat běsu."
 		}
 
@@ -479,7 +479,7 @@ Výhody: +5 bodů do Síly, Důvtipu a Vytrvalosti během záchvatu běsu."
 		Text
 		{
 			"TemplateName"			"Player_Malkavian"
-			"Name"				"Malkavian"
+			"Name"				"Malkavian "			// changed by wesp
 			"Description"			"Malkaviané jsou známí jako ztřeštění pomatenci kvůli svým schopnostem slyšet vnitřní hlasy a vystavovat ostatní svému šílenství skrze disciplínu Dementaci.  Svět Malkavianů a ostatních klanů se zásadně liší, i když úroveň šílenství je pro každého Malkaviana jiná. Může pro ně být kletbou nebo požehnáním, může jim pomáhat nebo jim škodit; to záleží na tom, jak moc se snaží potláčet svou přirozenost. Malkaviané dostávají počáteční bonus dvou bodů do Pátrání."
 			"ShortDescription"		"
 Výhody: +2 body do Pátrání."
@@ -501,10 +501,10 @@ Výhody: +2 body do Pátrání."
 			"F_Body3"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"	// restored by wesp
+			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"	// restored by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Subtly Insane, Well Educated, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head"
 			"ClanEffect"		"Clan (Malkavian)"
@@ -598,10 +598,10 @@ Výhody: +2 body do Pátrání."
 		Text
 		{
 			"TemplateName"			"Player_Nosferatu"
-			"Name"				"Nosferatu"
+			"Name"				"Nosferatu "			// changed by wesp
 			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
-Výhody: Krysy před Nosferatu neprchají a dávají více krve."
+Výhody: Krysy před Nosferatu neprchají a dávají více krve."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: 0 bodů u Svádění je maximum. Nestvůrná podoba může způsobit porušení Maškarády."
 		}
 
@@ -715,11 +715,11 @@ Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 		Text
 		{
 			"TemplateName"			"Player_Toreador"
-			"Name"				"Toreador"
-			"Description"			"Toreadoři se považují za umělce a vizionáře a velice si cení mentality vyšší společnosti, kterou ostatně Kamarilla podporuje. Klan Toreador je ze všech klanů nejspjatější se společností lidí a to skrze umění a zábavu.  Jeho členové jsou elegantní, krásní a svůdní a vycházet s lidmi jim nečiní žádné problémy. Jejich empatie je ovšem dar i břímě současně. Všechny posuny v lidskosti se násobí dvěma."
+			"Name"				"Toreador "			// changed by wesp
+			"Description"			"Toreadoři se považují za umělce a vizionáře a velice si cení mentality vyšší společnosti, kterou ostatně Kamarilla podporuje. Klan Toreador je ze všech klanů nejspjatější se společností lidí a to skrze umění a zábavu.  Jeho členové jsou elegantní, krásní a svůdní a vycházet s lidmi jim nečiní žádné problémy. Jejich empatie je ovšem dar i břímě současně. Všechny posuny v lidskosti se násobí dvěma."	// changed by wesp
 			"ShortDescription"		"
-Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšování lidskosti pomoci bodů zkušenosti. Plná schopnost využívat Prezenci v rozhovoru.."
-			"ShortPenaltyDescription"	"Nevýhody: Každá ztráta lidskosti se násobí dvěma."
+Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšování lidskosti pomoci bodů zkušenosti. Plná schopnost využívat Prezenci v rozhovoru.."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: Každá ztráta lidskosti se násobí dvěma."	// changed by wesp
 		}
 
 		General
@@ -737,9 +737,9 @@ Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšo
 			"F_Body3"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/toreador/v_toreador_male_hands.mdl"
+			"M_Hands"		"models/hands/male/toreador/v_toreador_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/toreador/v_toreador_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 //	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Starving Artist, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head, Deaf"
@@ -834,10 +834,10 @@ Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšo
 		Text
 		{
 			"TemplateName"			"Player_Tremere"
-			"Name"				"Tremere"
-			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."
+			"Name"				"Tremere "			// changed by wesp
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
-Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru.."
+Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru.."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."
 		}
 
@@ -856,9 +856,9 @@ Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru.."
 			"F_Body3"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/tremere/v_tremere_male_hands.mdl"
+			"M_Hands"		"models/hands/male/tremere/v_tremere_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/tremere/v_tremere_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 //	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Affinity for Magic, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head, Deaf"
@@ -953,11 +953,11 @@ Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru.."
 		Text
 		{
 			"TemplateName"			"Player_Ventrue"
-			"Name"				"Ventrue"
+			"Name"				"Ventrue "			// changed by wesp
 			"Description"			"Ventrue patří k vyšší vrstvě vampírské společnosti, kde jsou vnímáni jako ctihodní vůdci Kamarilly. Tvrdě prosazují Maškarádu jako prostředek k zachování rovnováhy mezi vampíry a smrtelníky, a k udržení svých pozic. Klan Ventrue je mocné společenství nesmrtelných a i nejmladšímu novici v jejich řadách se při jednání s ostatními dostává výsadního postavení. Ovšem jeho členové nesnášejí krev z neurozených lidí nebo zvířat. Pití krve podřadných lidí, jako jsou prostitutky nebo bezdomovci, může vyvolat zvracení."
 			"ShortDescription"		"
-Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozhovoru."
-			"ShortPenaltyDescription"	"Nevýhody: Žádný užitek z pití krve zvířat. Krev podřadných smrtelníků může vyvolat zvracení."
+Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozhovoru."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: Žádný užitek z pití krve zvířat. Krev podřadných smrtelníků může vyvolat zvracení."	// changed by wesp
 		}
 
 		General
@@ -975,9 +975,9 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 			"F_Body3"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/ventrue/v_ventrue_male_hands.mdl"
+			"M_Hands"		"models/hands/male/ventrue/v_ventrue_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/ventrue/v_ventrue_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 //	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Black-Hearted, Avid RPG Fan, Generalissimo, Ex-cop, Perv, Pot Head, Deaf"
@@ -1087,12 +1087,12 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"Clan"			"Condotierre"	// changed by wesp
 			"M_Body"		"models/character/npc/unique/Society_of_Leopold/Average_vampire_hunter/Average_vampire_hunter.mdl"
-			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"	// changed by wesp
-//			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"	// changed by wesp
-//			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"	// restored by wesp
+//			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male"
-//			"ClanEffect"		""
+			"ClanEffect"		"Clan (Hunter)"	// changed by wesp
 			"Kindred"		"0"
 			"ClanIcon"		"cm_clan_symbol_Condontierre"
 			"Multiplayer"		"1"
@@ -1118,7 +1118,10 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 			"FaithPoints"		"15"
 			"Starting_Equipment"	"Condotierre"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
+
+			"CharGen_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
+			"Default_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
 		}
 
 		Abilities	// changed by wesp
@@ -1186,12 +1189,12 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"Clan"			"Inquisitor"	// changed by wesp
 			"M_Body"		"models/character/npc/unique/Society_of_Leopold/elite_hunter/elite_hunter.mdl"
-			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"	// changed by wesp
+			"M_Hands"		"models/hands/male/hunter/v_hunter_male_elite_hands.mdl"	// restored by wesp
 //			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"
-//			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"	// changed by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male"
-//			"ClanEffect"		""
+			"ClanEffect"		"Clan (Hunter)"	// changed by wesp
 			"Kindred"		"0"
 			"ClanIcon"		"cm_clan_symbol_GladiusDei"
 			"Multiplayer"		"1"
@@ -1217,7 +1220,10 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 			"FaithPoints"		"15"
 			"Starting_Equipment"	"Inquisitor"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
+
+			"CharGen_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
+			"Default_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
 		}
 
 		Abilities	// changed by wesp
@@ -1246,7 +1252,7 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"Shield_of_Faith"	"1"	// changed by wesp
 			"Divine_Vision"		"1"
-			"Holy_Light"		"1"
+			"Holy_Light"		"1"	// changed by wesp
 			"Blood_Healing"		"1"	// changed by wesp
 		}
 
@@ -1286,11 +1292,11 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 			"Clan"			"Mercenary"	// changed by wesp
 			"F_Body"		"models/character/npc/unique/Society_of_Leopold/Female_Hunter/Vampire_Hunter_Chick.mdl"	// changed by wesp
 //			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"
-			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"	// changed by wesp
+			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"	// restored by wesp
 			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"	// changed by wesp
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Female"
-//			"ClanEffect"		""
+			"ClanEffect"		"Clan (Hunter)"	// changed by wesp
 			"Kindred"		"0"
 			"ClanIcon"		"cm_clan_symbol_mercenary"
 			"Multiplayer"		"1"
@@ -1317,7 +1323,10 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 			"FaithPoints"		"15"
 			"Starting_Equipment"	"Mercenary"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
+
+			"CharGen_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
+			"Default_AutoLevel_Template"	"Blank_Template_CharGen"	// added by wesp
 		}
 
 		Abilities	// changed by wesp
@@ -1374,10 +1383,10 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"TemplateName"			"mp-brujah"	// changed by wesp
 			"Name"				"Brujah"
-			"Description"			"Brujah are passionate idealists and rebels, more likely to fight for their rights than write protest songs. In life, most Brujah sought social change, and in undeath, most clan members commonly seek the creation of a vampiric Utopia. As militant radicals, they are renowned for their combat skills, but are also more likely to frenzy due to their hot-bloodedness, so to speak. They receive a +1 to their Unarmed feat but are penalized with a -2 to all frenzy checks, due to their zealous natures."
+			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: +1 to Unarmed. Level 1 dialogue Presence."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -2 on all frenzy checks."
+Advantage: +1 to Unarmed. Can use Presence in dialog."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -1396,9 +1405,9 @@ Advantage: +1 to Unarmed. Level 1 dialogue Presence."	// changed by wesp
 			"F_Body4"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"M_Hands"		"models/hands/male/brujah/v_brujah_male_hands.mdl"	// restored by wesp
-//			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"
+			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"	// restored by wesp
 //	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Black-Hearted, Avid RPG Fan, Academic, Ex-cop, Perv, Deaf"
 			"ClanEffect"		"Clan (Brujah)"
@@ -1430,7 +1439,7 @@ Advantage: +1 to Unarmed. Level 1 dialogue Presence."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Brujah"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Brujah_CharGen"
 			"Default_AutoLevel_Template"	"Brujah_Default"
@@ -1492,10 +1501,10 @@ Advantage: +1 to Unarmed. Level 1 dialogue Presence."	// changed by wesp
 		{
 			"TemplateName"			"mp-gangrel"	// changed by wesp
 			"Name"				"Gangrel"
-			"Description"			"Gangrel are wild loners that are the most in tune with the Beast Within, allowing them to shapeshift into more beastly forms. Nomadic in nature, Gangrel care little about vampire politics and prefer to dwell and hunt in the outskirts of society. Because of their animalistic nature, they receive a +5 to Strength, Stamina, and Wits during frenzy. However, because of their inherent feral nature, Gangrel receive a -1 on all frenzy checks."
+			"Description"			"Gangrelové jsou divocí samotáři, kteří mají nejbližší vztah k bestii ve svém nitru a díky tomu dokáží měnit svou podobu ve zvířecí.  Jsou od přírody toulaví a vampírská politika je zajímá jen málo. Raději přebývají a loví na periferii společnosti. Díky své animalistické povaze dostávají pět bodů k Síle, Důvtipu a Vytrvalosti, pokud prodělávají záchvat běsu. Na druhou stranu mají postih jednoho bodu při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
 Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -1 on all frenzy checks."
+			"ShortPenaltyDescription"	"Nevýhody: -1 bod při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -1548,7 +1557,7 @@ Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Gangrel"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Gangrel_CharGen"
 			"Default_AutoLevel_Template"	"Gangrel_Default"
@@ -1612,10 +1621,10 @@ Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
 		{
 			"TemplateName"			"mp-malkavian"	// changed by wesp
 			"Name"				"Malkavian"
-			"Description"			"Malkavians are known as Lunatics because of their ability to hear voices of \"insight\" and subject others to their insanity through their Discipline, Dementation. The world appears much different to the Malkavian than it does to the \"sane\" clans, though the extent of a Malkavian's madness depends on the individual. A blessing and a curse, a Malkavian's insanity will help or hinder them, depending on how much they struggle against their nature. Malkavians start with a +2 bonus to Inspection."
+			"Description"			"Malkaviané jsou známí jako ztřeštění pomatenci kvůli svým schopnostem slyšet vnitřní hlasy a vystavovat ostatní svému šílenství skrze disciplínu Dementaci.  Svět Malkavianů a ostatních klanů se zásadně liší, i když úroveň šílenství je pro každého Malkaviana jiná. Může pro ně být kletbou nebo požehnáním, může jim pomáhat nebo jim škodit; to záleží na tom, jak moc se snaží potláčet svou přirozenost. Malkaviané dostávají počáteční bonus dvou bodů do Pátrání."
 			"ShortDescription"		"
-Advantage: Insight, +2 to Inspection."
-			"ShortPenaltyDescription"	"Penalty: Madness."
+Výhody: +2 body do Pátrání."
+			"ShortPenaltyDescription"	"Nevýhody: Šílenství."
 		}
 
 		General
@@ -1633,10 +1642,10 @@ Advantage: Insight, +2 to Inspection."
 			"F_Body3"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"	// restored by wesp
+			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"	// restored by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Subtly Insane, Well Educated, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head"
 			"ClanEffect"		"Clan (Malkavian)"
@@ -1667,7 +1676,7 @@ Advantage: Insight, +2 to Inspection."
 			"Generation"		"10"
 			"Starting_Equipment"	"Malkavian"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Malkavian_CharGen"
 			"Default_AutoLevel_Template"	"Malkavian_Default"
@@ -1731,7 +1740,7 @@ Advantage: Insight, +2 to Inspection."
 		{
 			"TemplateName"			"mp-nosferatu"	// changed by wesp
 			"Name"				"Nosferatu"
-			"Description"			"Hideous, skulking, and powerful. Even in a world of monsters the Nosferatu stand out. The Embrace twists and deforms their physical features, forcing them to seek sanctuary underground. Nosferatu are masters of the shadows. Due to their curse, Nosferatu have a Seduction of 0 and can never raise it higher, and they hide their existence from common humans. Having shared the darkness with vermin for so long, vampires of Clan Nosferatu are able to draw extra nourishment from rats."
+			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
 Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
@@ -1784,7 +1793,7 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Nosferatu"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Nosferatu_CharGen"
 			"Default_AutoLevel_Template"	"Nosferatu_Default"
@@ -1860,9 +1869,9 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"Clan"			"Mercenary"	// changed by wesp
 			"F_Body"		"models/character/npc/unique/Society_of_Leopold/Female_Hunter/Vampire_Hunter_Chick.mdl"	// changed by wesp
 //			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"
+			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"	// restored by wesp
 			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Female"
 //			"ClanEffect"		""
 			"Kindred"		"0"
@@ -1891,7 +1900,7 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"FaithPoints"		"15"
 			"Starting_Equipment"	"Mercenary"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 		}
 
 		Abilities	// changed by wesp
@@ -1959,10 +1968,10 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 		{
 			"Clan"			"Mercenary"	// changed by wesp
 			"F_Body"		"models/character/npc/unique/Society_of_Leopold/Female_Hunter/Vampire_Hunter_Chick.mdl"	// changed by wesp
-//			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"
+			"M_Hands"		"models/hands/male/hunter/v_hunter_male_hands.mdl"	// restored by wesp
 //			"F_Hands"		"models/hands/female/hunter/v_hunter_fem_hands.mdl"
 			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Female"
 //			"ClanEffect"		""
 			"Kindred"		"0"
@@ -1991,7 +2000,7 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"FaithPoints"		"15"
 			"Starting_Equipment"	"Mercenary"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 		}
 
 		Abilities	// changed by wesp
@@ -2048,10 +2057,10 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 		{
 			"TemplateName"			"unused3"	// changed by wesp
 			"Name"				"Brujah"
-			"Description"			"Brujah are passionate idealists and rebels, more likely to fight for their rights than write protest songs. In life, most Brujah sought social change, and in undeath, most clan members commonly seek the creation of a vampiric Utopia. As militant radicals, they are renowned for their combat skills, but are also more likely to frenzy due to their hot-bloodedness, so to speak. They receive a +1 to their Unarmed feat but are penalized with a -2 to all frenzy checks, due to their zealous natures."
+			"Description"			"Brujahové jsou vznětliví idealisti a rebelové, kteří za svá práva vždy rovnou bojují, než aby psali protest songy.  Už v životě většina Brujahů usilovala o sociální změny, což se promítlo i do jejich neživota, kdy chtějí dosáhnout vzniku jakési vampírské Utopie.  Jako militantní radikálové jsou známí svými bojovými schopnostmi, ale díky své horkokrevnosti jsou také náchylnější k záchvatům běsu. Začínají s jedním bodem v činnosti Beze braně, ale jsou penalizováni dvěma body při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
-Advantage: +1 to Unarmed. Level 1 Presence in dialogue."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -2 on all frenzy checks."
+Advantage: +1 to Unarmed. Can use Presence in dialog."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: -2 body při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -2069,10 +2078,10 @@ Advantage: +1 to Unarmed. Level 1 Presence in dialogue."	// changed by wesp
 			"F_Body3"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/brujah/armor3/brujah_female_armor_3.mdl"
-//			"M_Hands"		"models/hands/male/brujah/v_brujah_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+			"M_Hands"		"models/hands/male/brujah/v_brujah_male_hands.mdl"	// restored by wesp
+			"F_Hands"		"models/hands/female/brujah/v_brujah_fem_hands.mdl"	// restored by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Black-Hearted, Avid RPG Fan, Academic, Ex-cop, Perv, Deaf"
 			"ClanEffect"		"Clan (Brujah)"
@@ -2104,7 +2113,7 @@ Advantage: +1 to Unarmed. Level 1 Presence in dialogue."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Brujah"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Brujah_CharGen"
 			"Default_AutoLevel_Template"	"Brujah_Default"
@@ -2166,10 +2175,10 @@ Advantage: +1 to Unarmed. Level 1 Presence in dialogue."	// changed by wesp
 		{
 			"TemplateName"			"unused4"	// changed by wesp
 			"Name"				"Gangrel"
-			"Description"			"Gangrel are wild loners that are the most in tune with the Beast Within, allowing them to shapeshift into more beastly forms. Nomadic in nature, Gangrel care little about vampire politics and prefer to dwell and hunt in the outskirts of society. Because of their animalistic nature, they receive a +5 to Strength, Stamina, and Wits during frenzy. However, because of their inherent feral nature, Gangrel receive a -1 on all frenzy checks."
+			"Description"			"Gangrelové jsou divocí samotáři, kteří mají nejbližší vztah k bestii ve svém nitru a díky tomu dokáží měnit svou podobu ve zvířecí.  Jsou od přírody toulaví a vampírská politika je zajímá jen málo. Raději přebývají a loví na periferii společnosti. Díky své animalistické povaze dostávají pět bodů k Síle, Důvtipu a Vytrvalosti, pokud prodělávají záchvat běsu. Na druhou stranu mají postih jednoho bodu při každé kontrole na záchvat běsu."
 			"ShortDescription"		"
 Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: -1 on all frenzy checks."
+			"ShortPenaltyDescription"	"Nevýhody: -1 bod při každé kontrole na záchvat běsu."
 		}
 
 		General
@@ -2187,10 +2196,10 @@ Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
 			"F_Body3"		"models/character/pc/female/gangrel/armor3/Gangrel_female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/gangrel/armor3/Gangrel_female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/gangrel/armor3/Gangrel_female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/gangrel/v_gangrel_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/gangrel/v_gangrel_fem_hands.mdl"
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+			"M_Hands"		"models/hands/male/gangrel/v_gangrel_male_hands.mdl"	// restored by wesp
+			"F_Hands"		"models/hands/female/gangrel/v_gangrel_fem_hands.mdl"	// restored by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Close to the Beast, Black-Hearted, Avid RPG Fan, Eco-Terrorist Hacker, Ex-cop, Perv, Deaf"
 			"ClanEffect"		"Clan (Gangrel)"
@@ -2222,7 +2231,7 @@ Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Gangrel"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Gangrel_CharGen"
 			"Default_AutoLevel_Template"	"Gangrel_Default"
@@ -2286,10 +2295,10 @@ Advantage: +5 to Strength, Wits, and Stamina in frenzy."	// changed by wesp
 		{
 			"TemplateName"			"unused5"	// changed by wesp
 			"Name"				"Malkavian"
-			"Description"			"Malkavians are known as Lunatics because of their ability to hear voices of \"insight\" and subject others to their insanity through their Discipline, Dementation. The world appears much different to the Malkavian than it does to the \"sane\" clans, though the extent of a Malkavian's madness depends on the individual. A blessing and a curse, a Malkavian's insanity will help or hinder them, depending on how much they struggle against their nature. Malkavians start with a +2 bonus to Inspection."
+			"Description"			"Malkaviané jsou známí jako ztřeštění pomatenci kvůli svým schopnostem slyšet vnitřní hlasy a vystavovat ostatní svému šílenství skrze disciplínu Dementaci.  Svět Malkavianů a ostatních klanů se zásadně liší, i když úroveň šílenství je pro každého Malkaviana jiná. Může pro ně být kletbou nebo požehnáním, může jim pomáhat nebo jim škodit; to záleží na tom, jak moc se snaží potláčet svou přirozenost. Malkaviané dostávají počáteční bonus dvou bodů do Pátrání."
 			"ShortDescription"		"
-Advantage: Insight, +2 to Inspection."
-			"ShortPenaltyDescription"	"Penalty: Madness."
+Výhody: +2 body do Pátrání."
+			"ShortPenaltyDescription"	"Nevýhody: Šílenství."
 		}
 
 		General
@@ -2307,10 +2316,10 @@ Advantage: Insight, +2 to Inspection."
 			"F_Body3"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/malkavian/armor3/Malk_girl_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+			"M_Hands"		"models/hands/male/malkavian/v_malkavian_male_hands.mdl"	// restored by wesp
+			"F_Hands"		"models/hands/female/malkavian/v_malkavian_fem_hands.mdl"	// restored by wesp
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, All-Star Athlete, Subtly Insane, Well Educated, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head"
 			"ClanEffect"		"Clan (Malkavian)"
@@ -2341,7 +2350,7 @@ Advantage: Insight, +2 to Inspection."
 			"Generation"		"10"
 			"Starting_Equipment"	"Malkavian"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Malkavian_CharGen"
 			"Default_AutoLevel_Template"	"Malkavian_Default"
@@ -2405,7 +2414,7 @@ Advantage: Insight, +2 to Inspection."
 		{
 			"TemplateName"			"unused6"	// changed by wesp
 			"Name"				"Nosferatu"
-			"Description"			"Hideous, skulking, and powerful. Even in a world of monsters the Nosferatu stand out. The Embrace twists and deforms their physical features, forcing them to seek sanctuary underground. Nosferatu are masters of the shadows. Due to their curse, Nosferatu have a Seduction of 0 and can never raise it higher, and they hide their existence from common humans. Having shared the darkness with vermin for so long, vampires of Clan Nosferatu are able to draw extra nourishment from rats."
+			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
 Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
@@ -2458,7 +2467,7 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Nosferatu"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Nosferatu_CharGen"
 			"Default_AutoLevel_Template"	"Nosferatu_Default"
@@ -2524,8 +2533,8 @@ Advantage: Extra blood from rats. Rats do not flee."	// changed by wesp
 			"Name"				"Toreador"
 			"Description"			"Toreador picture themselves as artistes and visionaries, and they value the high society mentality that the Camarilla reinforces. Of all clans, the Toreador are the most connected to the mortal world through arts and entertainment. Toreador are beautiful creatures, svelte and seductive, and move almost effortlessly through the society of the living. The Toreador's empathy is both a gift and a burden. All Humanity shifts are doubled, but Toreador start with an Appearance bonus of one."	// changed by wesp
 			"ShortDescription"		"
-Advantage: Humanity gains doubled. Cheaper Humanity raise. Full dialogue Presence."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: All Humanity losses are doubled."
+Advantage: Humanity gains doubled and cheaper. Can use Presence in dialog."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: Každá ztráta lidskosti se násobí dvěma."
 		}
 
 		General
@@ -2543,9 +2552,9 @@ Advantage: Humanity gains doubled. Cheaper Humanity raise. Full dialogue Presenc
 			"F_Body3"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/toreador/armor3/toreador_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/toreador/v_toreador_male_hands.mdl"
+			"M_Hands"		"models/hands/male/toreador/v_toreador_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/toreador/v_toreador_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 //	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Starving Artist, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head, Deaf"
@@ -2577,7 +2586,7 @@ Advantage: Humanity gains doubled. Cheaper Humanity raise. Full dialogue Presenc
 			"Generation"		"10"
 			"Starting_Equipment"	"Toreador"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Toreador_CharGen"
 			"Default_AutoLevel_Template"	"Toreador_Default"
@@ -2641,10 +2650,10 @@ Advantage: Humanity gains doubled. Cheaper Humanity raise. Full dialogue Presenc
 		{
 			"TemplateName"			"mp-tremere"	// changed by wesp
 			"Name"				"Tremere"
-			"Description"			"Blood sorcerers born from mystic rituals and diablerie, the Tremere are the least trusted of the Camarilla clans. The ritual the Tremere used to transform from living mages into undying monsters stripped them of their magic arts. To compensate, the vampires of Clan Tremere developed Thaumaturgy, the powerful Discipline of blood magic. The clan guards its secrets jealously and are the only Kindred to wield this powerful Discipline. The pursuit of arcane knowledge comes before all else, and the reliance upon it has weakened the bloodline. Tremere can raise no Physical Attribute above four points."	// changed by wesp
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
-Advantage: Thaumaturgy. Level 1 dialogue Dominate."	// changed by wesp
-			"ShortPenaltyDescription"	"Penalty: Can raise no Physical Attribute above 4."
+Advantage: Thaumaturgy. Can use Dominate in dialog."	// changed by wesp
+			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."
 		}
 
 		General
@@ -2662,10 +2671,10 @@ Advantage: Thaumaturgy. Level 1 dialogue Dominate."	// changed by wesp
 			"F_Body3"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/tremere/armor3/tremere_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/tremere/v_tremere_male_hands.mdl"
+			"M_Hands"		"models/hands/male/tremere/v_tremere_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/tremere/v_tremere_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
-//			"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Affinity for Magic, Black-Hearted, Avid RPG Fan, Ex-cop, Perv, Pot Head, Deaf"
 			"ClanEffect"		"Clan (Tremere)"
@@ -2696,7 +2705,7 @@ Advantage: Thaumaturgy. Level 1 dialogue Dominate."	// changed by wesp
 			"Generation"		"10"
 			"Starting_Equipment"	"Tremere"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Tremere_CharGen"
 			"Default_AutoLevel_Template"	"Tremere_Default"
@@ -2762,7 +2771,7 @@ Advantage: Thaumaturgy. Level 1 dialogue Dominate."	// changed by wesp
 			"Name"				"Ventrue"
 			"Description"			"Truly the upper echelons of society, the Ventrue are seen as the honorable and virtuous leaders of the Camarilla. They wholeheartedly support the Masquerade, influencing the mortal and undead worlds to help them maintain the Masquerade as well as garner support for themselves. Clan Ventrue is an exclusive and powerful gathering of immortals, and even the lowliest initiate of Clan Ventrue can expect special treatment in Kindred society. This regal bloodline starts with a Charisma bonus of one, however, gains no nourishment from the lowborn and thin-blooded. Ventrue gain no blood from feeding on animals. Feeding on lowlife humans - prostitutes and the homeless - can cause the Ventrue to vomit."	// changed by wesp
 			"ShortDescription"		"
-Advantage: Full dialogue Dominate. Level 1 dialogue Presence."	// changed by wesp
+Advantage: Can use Dominate in dialog. Can use Presence in dialog."	// changed by wesp
 			"ShortPenaltyDescription"	"Penalty: No blood from rats. Feeding on lowlife may cause vomiting."
 		}
 
@@ -2781,9 +2790,9 @@ Advantage: Full dialogue Dominate. Level 1 dialogue Presence."	// changed by wes
 			"F_Body3"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
 			"F_Body4"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
 			"F_Body5"		"models/character/pc/female/ventrue/armor3/ventrue_Female_Armor_3.mdl"
-//			"M_Hands"		"models/hands/male/ventrue/v_ventrue_male_hands.mdl"
+			"M_Hands"		"models/hands/male/ventrue/v_ventrue_male_hands.mdl"	// restored by wesp
 			"F_Hands"		"models/hands/female/ventrue/v_ventrue_fem_hands.mdl"	// restored by wesp
-			"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
+//	wesp		"M_Hands"		"models/hands/male/shared/v_shared_male_hands.mdl"
 //	wesp		"F_Hands"		"models/hands/female/shared/v_shared_female_hands.mdl"
 			"Gender"		"Male, Female"
 //			"History"		"None, Megalomaniac, Well Educated, Black-Hearted, Avid RPG Fan, Generalissimo, Ex-cop, Perv, Pot Head, Deaf"
@@ -2815,7 +2824,7 @@ Advantage: Full dialogue Dominate. Level 1 dialogue Presence."	// changed by wes
 			"Generation"		"10"
 			"Starting_Equipment"	"Ventrue"	// changed by wesp
 			"Excluded_Equipment"	"Default"
-			"Experience"		"100"	// changed by wesp
+			"Experience"		"0"
 
 			"CharGen_AutoLevel_Template"	"Ventrue_CharGen"
 			"Default_AutoLevel_Template"	"Ventrue_Default"

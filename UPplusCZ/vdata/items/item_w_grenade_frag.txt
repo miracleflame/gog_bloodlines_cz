@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"		"Tříštivý granát"
-	"description"		"Legraci a zisk uvolníte spolu s pojistkou."
+	"printname"			"Tříštivý granát"
+	"description"			"Legraci a zisk uvolníte spolu s pojistkou."	// changed by wesp
 	"item_worth"			"200"
 
 	"viewmodel"		"models/weapons/grenade/pineapple/view/v_pineapple.mdl"
@@ -52,8 +52,8 @@ WeaponData
 	Magazine
 	{
 		//printname description and ammo_worth should be the same as in WeaponData
-		"ammoprintname"			"Fragmentation Grenade"
-		"ammodescription"		"Pull pin for fun and profit."
+		"ammoprintname"			"Tříštivý granát"
+		"ammodescription"		"Legraci a zisk uvolníte spolu s pojistkou."
 		"ammo_worth"			"200"
 		"ammoinfomodel"			"models/weapons/grenade/pineapple/info/i_pineapple.mdl"	// added by Lenuska
 

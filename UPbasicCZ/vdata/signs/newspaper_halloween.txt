@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"  BLÍŽÍ SE DUŠIČKY!"
+		"Text"				"  BLÍŽÍ SE DUŠIČKY!"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"

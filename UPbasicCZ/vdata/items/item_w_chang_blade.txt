@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Shin Gunto"	// changed by wesp
-	"description"	"Toto je sériově vyráběná replika tradičního japonského meče. Není tak účinná jako skutečná katana, ale je podobně nebezpečná."
+	"description"	"Toto je sériově vyráběná replika tradičního japonského meče. Není tak účinná jako skutečná katana, ale je podobně nebezpečná."	// changed by wesp
 
 	"viewmodel"	"models/weapons/w_null.mdl"
 	"playermodel"	"models/weapons/ShinGunto/world/g_ShinGunto.mdl"	// changed by wesp
@@ -69,9 +69,9 @@ WeaponData
 		"Range"		"0"
 		"CriminalLevel"	"3"
 
-		"SkillRequirement"	"5"		// min. skill requirement used in dmg calculations
-		"BaseLethality"		"11"		// base lethality used in dmg calculations
-		"Dmg"			"2 Lethal Close_Combat_Melee DMG_SLASH"		
+		"SkillRequirement"	"10"		// min. skill requirement used in dmg calculations
+		"BaseLethality"		"16"		// base lethality used in dmg calculations
+		"Dmg"			"1 Lethal Close_Combat_Melee DMG_SLASH"		
 
 		// Sounds..., changed by wesp
 		SoundData

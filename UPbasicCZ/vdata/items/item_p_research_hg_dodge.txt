@@ -10,8 +10,8 @@ WeaponData
 	"wieldmodel_m"		"models/w_null.mdl"
 	"anim_prefix"		" "
 
-	"printname"		"Zlobivá opice, banán nebude"
-	"description"		"Příručka od Les Assasins De Roullents, což je quebecká teroristická organizace. Naleznete v ní tajemství uhýbání před kulkami, vlaky a dalšími předměty. Navyšuje talent Uhýbání."
+	"printname"		"Zlobivá opice, banán nebude"	// changed by wesp
+	"description"		"Příručka od Les Assasins De Roullents, což je quebecká teroristická organizace. Naleznete v ní tajemství uhýbání před kulkami, vlaky a dalšími předměty. Navyšuje talent Uhýbání."	// changed by wesp
 
 	"weight"			"3"
 	"item_flags"		"1"

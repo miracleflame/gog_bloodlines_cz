@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"     ZTRACENI!"
+		"Text"				"     ZTRACENI!"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"
@@ -23,7 +23,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				" POSÁDKA 'ELIZABETH DANE' ZMIZELA! JE SARKOFÁG PROKLETÝ?"
+		"Text"				" POSÁDKA 'ELIZABETH DANE' ZMIZELA! JE SARKOFÁG PROKLETÝ?"		// changed by wesp
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"200"
