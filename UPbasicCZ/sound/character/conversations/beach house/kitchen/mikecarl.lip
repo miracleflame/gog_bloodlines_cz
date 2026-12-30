@@ -1,0 +1,26 @@
+VERSION 1.2
+PLAINTEXT
+{
+»Asi jsem si rozbil prsten, jak jsem mlátil toho Mercuria.« »Prsten? Ty nosíš prsteny?« »Prsteny nosí spousta lidí!« »Jo, spousta holek.« »Nejen holky.« »Čéče, prsteny nosej jenom dva druhy chlapů a nepamatuju se, že bys vyhrál Superbowl.« »Trhni si, jen říkám, že ten týpek z pláže toho vydržel!« »To jo. Asi jsem ještě neviděl, aby někoho takhle zřídili a von se nerozpadl. Hele, mně se to nelíbí. Je mi jedno, že někdo šel, měli jsme toho parchanta z mafiánskýho filmu oddělat, dokud to šlo.« »Proč? Máme jeho prachy.« »Mám z toho blbej pocit.« »Hele, viděls mě dneska? Byl jsem jak - vutááá, dal jsem mu karate kop jako mistr Mijagi.« »Jo? A co budeš dělat, až se ten Mercurio nebo někdo vrátí pro ty prachy? Měls ho zabít.« »Klídek. Takhle vyděšenýho jsem tě ještě neviděl.« »Dávej si bacha! Nejsem vyděšenej, jsem rozumnej. Nevíme, s kým ten parchant dělá, třeba s mafií, já nevím.« »S mafií? Víš, že jsme v jižní Kalifornii, že jo?« »Hele, jen říkám, že bych spal o hodně líp, kdybysme ho spláchli. Tak už rozdej ty zatracený karty, jo?«
+}
+WORDS
+{
+WORD blah 0.100 56.000
+{
+}
+}
+EMPHASIS
+{
+}
+CLOSECAPTION
+{
+english
+{
+PHRASE char 1046 "»Asi jsem si rozbil prsten, jak jsem mlátil toho Mercuria.« »Prsten? Ty nosíš prsteny?« »Prsteny nosí spousta lidí!« »Jo, spousta holek.« »Nejen holky.« »Čéče, prsteny nosej jenom dva druhy chlapů a nepamatuju se, že bys vyhrál Superbowl.« »Trhni si, jen říkám, že ten týpek z pláže toho vydržel!« »To jo. Asi jsem ještě neviděl, aby někoho takhle zřídili a von se nerozpadl. Hele, mně se to nelíbí. Je mi jedno, že někdo šel, měli jsme toho parchanta z mafiánskýho filmu oddělat, dokud to šlo.« »Proč? Máme jeho prachy.« »Mám z toho blbej pocit.« »Hele, viděls mě dneska? Byl jsem jak - vutááá, dal jsem mu karate kop jako mistr Mijagi.« »Jo? A co budeš dělat, až se ten Mercurio nebo někdo vrátí pro ty prachy? Měls ho zabít.« »Klídek. Takhle vyděšenýho jsem tě ještě neviděl.« »Dávej si bacha! Nejsem vyděšenej, jsem rozumnej. Nevíme, s kým ten parchant dělá, třeba s mafií, já nevím.« »S mafií? Víš, že jsme v jižní Kalifornii, že jo?« »Hele, jen říkám, že bych spal o hodně líp, kdybysme ho spláchli. Tak už rozdej ty zatracený karty, jo?«" 0.100 56.000
+}
+}
+OPTIONS
+{
+voice_duck 0
+speaker_name Thugs
+}
