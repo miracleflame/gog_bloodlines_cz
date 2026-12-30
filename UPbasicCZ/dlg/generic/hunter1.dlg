@@ -1,5 +1,5 @@
-{	1	}{	Welcome brother, to the heathen lands of the new world. The Holy See sent you here to rebuild this base for the war against the demonic forces still pestering the city of Los Angeles.	}{	Welcome sister, to the heathen lands of the new world. The Holy See sent you here to rebuild this base for the war against the demonic forces still pestering the city of Los Angeles.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Rebuild? What in the Lord's name happened?	}{	Rebuild? What in the Lord's name happened?	}{	11	}{	}{	G.Hunter1_Talked = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	Vítej, bratře, v pohanských krajích Nového světa. Svatý stolec tě sem poslal, abys obnovil tuto základnu pro válku proti démonickým silám, které stále sužují město Los Angeles.	}{	Vítej, sestro, v pohanských krajích Nového světa. Svatý stolec tě sem poslal, abys obnovila tuto základnu pro válku proti démonickým silám, které stále sužují město Los Angeles.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	Obnovil? Co se tu proboha stalo?	}{	Obnovila? Co se tu proboha stalo?	}{	11	}{	}{	G.Hunter1_Talked = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	3	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -8,8 +8,8 @@
 {	8	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	9	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	10	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	11	}{	Just a short time ago, a powerful servant of Satan attacked this monestary and the whole underground section collapsed as a result. Now we are populating it again to keep an eye on this cesspit of the damned.	}{	Just a short time ago, a powerful servant of Satan attacked this monestary and the whole underground section collapsed as a result. Now we are populating it again to keep an eye on this cesspit of the damned.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	I see. So what can I do for the Glory of our Lord?	}{	I see. So what can I do for the Glory of our Lord?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	11	}{	Nedávno na tento klášter zaútočil mocný služebník Satanův a celá podzemní část se následkem toho zřítila. Nyní ji znovu osidlujeme, abychom měli tuto žumpu zatracených pod dohledem.	}{	Nedávno na tento klášter zaútočil mocný služebník Satanův a celá podzemní část se následkem toho zřítila. Nyní ji znovu osidlujeme, abychom měli tuto žumpu zatracených pod dohledem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	12	}{	Rozumím. Co tedy mohu učinit pro slávu našeho Pána?	}{	Rozumím. Co tedy mohu učinit pro slávu našeho Pána?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	15	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -18,17 +18,17 @@
 {	18	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	19	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	20	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	21	}{	A lot. The ghost people are back at the temple in Chinatown and so are the evil forces in the Hallowbrook Hotel. We also heard of an Italian mansion housing zombies and that bloody vampires are running amok in the streets of Santa Monica.	}{	A lot. The ghost people are back at the temple in Chinatown and so are the evil forces in the Hallowbrook Hotel. We also heard of an Italian mansion housing zombies and that bloody vampires are running amok in the streets of Santa Monica.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Cleaning the Chinatown temple should be easy.	}{	Cleaning the Chinatown temple should be easy.	}{	31	}{	}{	pc.SetQuest("Hunter Temple",1); G.Hunter_Temple = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	23	}{	The Hallowbrook Hotel is my first destination.	}{	The Hallowbrook Hotel is my first destination.	}{	31	}{	}{	pc.SetQuest("Hunter Hallowbrook",1); G.Hunter_Hallowbrook = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	24	}{	I always wanted to visit an Italian mansion.	}{	I always wanted to visit an Italian mansion.	}{	31	}{	}{	pc.SetQuest("Hunter Giovanni",1); G.Hunter_Giovanni = 1; G.GioBotchedInside = 1; G.GioBotchedOutside = 1; G.Bruno_Killed = 1; G.Dodge_Book = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	25	}{	Bringing order to Santa Monica is most important.	}{	Bringing order to Santa Monica is most important.	}{	31	}{	}{	pc.SetQuest("Hunter Bloodhunt",1); G.Hunter_Bloodhunt = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Mnoho. V chrámu v čínské čtvrti jsou zpět lidé duchů a v hotelu Hallowbrook se znovu usadily síly zla. Také jsme slyšeli o italské vile plné zombií a o tom, že v ulicích Santa Moniky řádí krvaví upíři.	}{	Mnoho. V chrámu v čínské čtvrti jsou zpět lidé duchů a v hotelu Hallowbrook se znovu usadily síly zla. Také jsme slyšeli o italské vile plné zombií a o tom, že v ulicích Santa Moniky řádí krvaví upíři.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	22	}{	Vyčistit chrám v čínské čtvrti by mělo být snadné.	}{	Vyčistit chrám v čínské čtvrti by mělo být snadné.	}{	31	}{	}{	pc.SetQuest("Hunter Temple",1); G.Hunter_Temple = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	23	}{	Mým prvním cílem bude hotel Hallowbrook.	}{	Mým prvním cílem bude hotel Hallowbrook.	}{	31	}{	}{	pc.SetQuest("Hunter Hallowbrook",1); G.Hunter_Hallowbrook = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	24	}{	Vždycky jsem si chtěl prohlédnout italskou vilu.	}{	Vždycky jsem si chtěla prohlédnout italskou vilu.	}{	31	}{	}{	pc.SetQuest("Hunter Giovanni",1); G.Hunter_Giovanni = 1; G.GioBotchedInside = 1; G.GioBotchedOutside = 1; G.Bruno_Killed = 1; G.Dodge_Book = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	25	}{	Nejdůležitější je nastolit pořádek v Santa Monice.	}{	Nejdůležitější je nastolit pořádek v Santa Monice.	}{	31	}{	}{	pc.SetQuest("Hunter Bloodhunt",1); G.Hunter_Bloodhunt = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	26	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	27	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	28	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	29	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	30	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	31	}{	Then go forth with His blessings.	}{	Then go forth with His blessings.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	31	}{	Pak jdi s Jeho požehnáním.	}{	Pak jdi s Jeho požehnáním.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Amen.	}{	Amen.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	33	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	34	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -38,18 +38,18 @@
 {	38	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	39	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	40	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	41	}{	These are wonderful news, the Lord shall be praised. Here, take this as a wordly reward.	}{	These are wonderful news, the Lord shall be praised. Here, take this as a wordly reward.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	The ghost people at the temple are next.	}{	The ghost people at the temple are next.	}{	0	}{	G.Hunter_Temple == 0	}{	pc.SetQuest("Hunter Temple",1); G.Hunter_Temple = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	43	}{	I will expel the evil forces from the hotel now.	}{	I will expel the evil forces from the hotel now.	}{	0	}{	G.Hunter_Hallowbrook == 0 }{	pc.SetQuest("Hunter Hallowbrook",1); G.Hunter_Hallowbrook = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	44	}{	The mansion with the zombies is my new target.	}{	The mansion with the zombies is my new target.	}{	0	}{	G.Hunter_Giovanni == 0	}{	pc.SetQuest("Hunter Giovanni",1); G.Hunter_Giovanni = 1; G.GioBotchedInside = 1; G.GioBotchedOutside = 1; G.Bruno_Killed = 1; G.Dodge_Book = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	45	}{	Final death is coming to the vampires in Santa Monica.	}{	Final death is coming to the vampires in Santa Monica.	}{	0	}{	G.Hunter_Bloodhunt == 0	}{	pc.SetQuest("Hunter Bloodhunt",1); G.Hunter_Bloodhunt = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	41	}{	To jsou úžasné zprávy, chvála Pánu. Tady, vezmi si tuto světskou odměnu.	}{	To jsou úžasné zprávy, chvála Pánu. Tady, vezmi si tuto světskou odměnu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	42	}{	Další na řadě jsou lidé duchů v chrámu.	}{	Další na řadě jsou lidé duchů v chrámu.	}{	0	}{	G.Hunter_Temple == 0	}{	pc.SetQuest("Hunter Temple",1); G.Hunter_Temple = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	Teď vymetu síly zla z hotelu.	}{	Teď vymetu síly zla z hotelu.	}{	0	}{	G.Hunter_Hallowbrook == 0 }{	pc.SetQuest("Hunter Hallowbrook",1); G.Hunter_Hallowbrook = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	44	}{	Mým novým cílem je vila se zombiemi.	}{	Mým novým cílem je vila se zombiemi.	}{	0	}{	G.Hunter_Giovanni == 0	}{	pc.SetQuest("Hunter Giovanni",1); G.Hunter_Giovanni = 1; G.GioBotchedInside = 1; G.GioBotchedOutside = 1; G.Bruno_Killed = 1; G.Dodge_Book = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	45	}{	Upíry v Santa Monice čeká konečná smrt.	}{	Upíry v Santa Monice čeká konečná smrt.	}{	0	}{	G.Hunter_Bloodhunt == 0	}{	pc.SetQuest("Hunter Bloodhunt",1); G.Hunter_Bloodhunt = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	46	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	47	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	48	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	49	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	50	}{	Is there anything else to do to further His glory?	}{	Is there anything else to do to further His glory?	}{	51	}{	G.Hunter_Temple == 3 and G.Hunter_Hallowbrook == 3 and G.Hunter_Giovanni == 3 and G.Hunter_Bloodhunt == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	51	}{	Indeed, there is. We just got a call from a sentry near the main road to our base. He claims to have seen a truck full of vampires moving in our direction. }{	Indeed, there is. We just got a call from a sentry near the main road to our base. He claims to have seen a truck full of vampires moving in our direction. }{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	So what shall we do?	}{	So what shall we do?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	50	}{	Mohu pro Jeho slávu učinit ještě něco?	}{	Mohu pro Jeho slávu učinit ještě něco?	}{	51	}{	G.Hunter_Temple == 3 and G.Hunter_Hallowbrook == 3 and G.Hunter_Giovanni == 3 and G.Hunter_Bloodhunt == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	Vskutku ano. Právě volala hlídka od hlavní silnice k naší základně. Prý viděla nákladní auto plné upírů, které míří k nám.}{	Vskutku ano. Právě volala hlídka od hlavní silnice k naší základně. Prý viděla nákladní auto plné upírů, které míří k nám.}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	Co tedy uděláme?	}{	Co tedy uděláme?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,8 +58,8 @@
 {	58	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	59	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	60	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	61	}{	Brother, have you exorcised the ghost people at the temple?	}{	Sister, have you exorcised the ghost people at the temple?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	Of course. Their corpses are all that is left of their dark presence.	}{	Of course. Their corpses are all that is left of their dark presence.	}{	41	}{	}{	G.Hunter_Temple = 3; pc.SetQuest("Hunter Temple",2); pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	Bratře, vymítil jsi lidi duchů z chrámu?	}{	Sestro, vymítila jsi lidi duchů z chrámu?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	62	}{	Zajisté. Z jejich temné přítomnosti zbyly jen mrtvoly.	}{	Zajisté. Z jejich temné přítomnosti zbyly jen mrtvoly.	}{	41	}{	}{	G.Hunter_Temple = 3; pc.SetQuest("Hunter Temple",2); pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
 {	63	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	64	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	65	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -68,8 +68,8 @@
 {	68	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	69	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	70	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	71	}{	Has the Hallowbrook Hotel been cleansed of all evil forces, brother?	}{	Has the Hallowbrook Hotel been cleansed of all evil forces, sister?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	72	}{	Yes, it has. Their ashes and bodies mingle with the dirt there now.	}{	Yes, it has. Their ashes and bodies mingle with the dirt there now.	}{	41	}{	}{	pc.SetQuest("Hunter Hallowbrook",2); G.Hunter_Hallowbrook = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	Je hotel Hallowbrook očištěn ode všech sil zla, bratře?	}{	Je hotel Hallowbrook očištěn ode všech sil zla, sestro?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	72	}{	Ano, je. Jejich popel a těla se teď mísí s tamní špínou.	}{	Ano, je. Jejich popel a těla se teď mísí s tamní špínou.	}{	41	}{	}{	pc.SetQuest("Hunter Hallowbrook",2); G.Hunter_Hallowbrook = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
 {	73	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	75	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -78,8 +78,8 @@
 {	78	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	79	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	80	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	81	}{	So did you really find zombies at the Italian mansion?	}{	So did you really find zombies at the Italian mansion?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	Indeed, and I made sure they stay dead for good.	}{	Indeed, and I made sure they stay dead for good.	}{	41	}{	}{	pc.SetQuest("Hunter Giovanni",2); G.Hunter_Giovanni = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Našel jsi tedy v té italské vile opravdu zombie?	}{	Našla jsi tedy v té italské vile opravdu zombie?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	82	}{	Ano, a postaral jsem se, aby zůstaly mrtvé navždy.	}{	Ano, a postarala jsem se, aby zůstaly mrtvé navždy.	}{	41	}{	}{	pc.SetQuest("Hunter Giovanni",2); G.Hunter_Giovanni = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -88,8 +88,8 @@
 {	88	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	89	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	90	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	91	}{	Are the streets of Santa Monica safe once again for God's children?	}{	Are the streets of Santa Monica safe once again for God's children?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Yes, and a lot of demon spawn is burning in hell now.	}{	Yes, and a lot of demon spawn is burning in hell now.	}{	41	}{	}{	pc.SetQuest("Hunter Bloodhunt",2); G.Hunter_Bloodhunt = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	Jsou ulice Santa Moniky zase bezpečné pro Boží děti?	}{	Jsou ulice Santa Moniky zase bezpečné pro Boží děti?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	Ano, a v pekle se teď smaží spousta démonické havěti.	}{	Ano, a v pekle se teď smaží spousta démonické havěti.	}{	41	}{	}{	pc.SetQuest("Hunter Bloodhunt",2); G.Hunter_Bloodhunt = 3; pc.MoneyAdd(100)	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	95	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -98,8 +98,8 @@
 {	98	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	99	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	100	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	We already blocked the sewer pipe thus the path from the road is their only way in. They recently tested our defenses by sending ghouls, so the explosive trap there is still set to human. Your sub goal is to switch it to vampire, the password is soc.	}{	We already blocked the sewer pipe thus the path from the road is their only way in. They recently tested our defenses by sending ghouls, so the explosive trap there is still set to human. Your sub goal is to switch it to vampire, the password is soc.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Consider it done. And what is my main goal?	}{	Consider it done. And what is my main goal?	}{	121	}{	}{	pc.SetQuest("Hunter Society",1); G.Hunter_Society = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	Kanál už jsme zablokovali, takže se dovnitř dostanou jen po cestě od silnice. Nedávno zkoušeli naši obranu a poslali na nás ghúly, takže je tamní výbušná past pořád nastavená na lidi. Tvým dílčím úkolem je přepnout ji na upíry, heslo je soc.	}{	Kanál už jsme zablokovali, takže se dovnitř dostanou jen po cestě od silnice. Nedávno zkoušeli naši obranu a poslali na nás ghúly, takže je tamní výbušná past pořád nastavená na lidi. Tvým dílčím úkolem je přepnout ji na upíry, heslo je soc.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	Považujte to za hotové. A jaký je můj hlavní úkol?	}{	Považujte to za hotové. A jaký je můj hlavní úkol?	}{	121	}{	}{	pc.SetQuest("Hunter Society",1); G.Hunter_Society = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	103	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -118,8 +118,8 @@
 {	118	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	119	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	120	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Defending the monestary of course. We barricaded the backdoors, but they mustn't break in through the main entrance. We will lock it once the attack begins, but we are still understaffed and would not be able to defend the interior for long.	}{	Defending the monestary of course. We barricaded the backdoors, but they mustn't break in through the main entrance. We will lock it once the attack begins, but we are still understaffed and would not be able to defend the interior for long.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	This will not be necessary, because the Lord is fighting on my side.	}{	This will not be necessary, because the Lord is fighting on my side.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Bránit klášter, jak jinak. Zadní dveře jsme zatarasili, ale nesmějí prorazit hlavním vchodem. Až útok začne, zamkneme ho, ale stále nás je málo a uvnitř bychom se dlouho neubránili.	}{	Bránit klášter, jak jinak. Zadní dveře jsme zatarasili, ale nesmějí prorazit hlavním vchodem. Až útok začne, zamkneme ho, ale stále nás je málo a uvnitř bychom se dlouho neubránili.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	To nebude třeba, protože Pán bojuje na mé straně.	}{	To nebude třeba, protože Pán bojuje na mé straně.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	124	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -138,8 +138,8 @@
 {	138	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	139	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	140	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	141	}{	So have you set the explosive trap?	}{	So have you set the explosive trap?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	142	}{	Not yet, I'll do it right now.	}{	Not yet, I'll do it right now.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	Tak co, nastavil jsi tu výbušnou past?	}{	Tak co, nastavila jsi tu výbušnou past?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	142	}{	Ještě ne, hned to udělám.	}{	Ještě ne, hned to udělám.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	143	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	144	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	145	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -158,8 +158,8 @@
 {	158	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	159	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	160	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	161	}{	The Lord shall be praised, we twarted the unholy's attack! Now it's time to rest and rebuild your strength. I will call you if anything else is to be done.	}{	The Lord shall be praised, we twarted the unholy's attack! Now it's time to rest and rebuild your strength. I will call you if anything else is to be done.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	162	}{	I'll wait in humility until God needs me again.	}{	I'll wait in humility until God needs me again.	}{	0	}{	}{	pc.SetQuest("Hunter Society",3); G.Hunter_Finished = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	Chvála Pánu, zmařili jsme útok těch bezbožníků! Nyní je čas odpočinout si a nabrat síly. Zavolám tě, bude-li třeba něco dalšího.	}{	Chvála Pánu, zmařili jsme útok těch bezbožníků! Nyní je čas odpočinout si a nabrat síly. Zavolám tě, bude-li třeba něco dalšího.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	162	}{	Budu v pokoře čekat, až mě Bůh bude znovu potřebovat.	}{	Budu v pokoře čekat, až mě Bůh bude znovu potřebovat.	}{	0	}{	}{	pc.SetQuest("Hunter Society",3); G.Hunter_Finished = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	163	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	164	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	165	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -168,7 +168,7 @@
 {	168	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	169	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	170	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	171	}{	Sorry, but I have no new work for you.	}{	Sorry, but I have no new work for you.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	171	}{	Lituji, ale žádnou novou práci pro tebe nemám.	}{	Lituji, ale žádnou novou práci pro tebe nemám.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Amen.	}{	Amen.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	173	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	174	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -178,8 +178,8 @@
 {	178	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	179	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	180	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	181	}{	Are you ready to fight for our Lord now?	}{	So are you ready to fight for our Lord?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	182	}{	I'll go with His blessings.	}{	I'll go with His blessings.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	181	}{	Jsi teď připraven bojovat za našeho Pána?	}{	Jsi teď připravena bojovat za našeho Pána?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	182	}{	Půjdu s Jeho požehnáním.	}{	Půjdu s Jeho požehnáním.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	183	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	184	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	185	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -5,7 +5,7 @@
 {	5	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Někde jinde je něco, co musíš vidět...	}
 {	10	}{	Nic. Měj se.	}{	Nic. Měj se.	}{	0	}{	}{	G.Kerri_NoBiz = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	11	}{	[a little dreamily]Tak jo. Vrátím se do paláce rozkoše...	}{	[a little dreamily]Tak jo. Vrátím se do paláce rozkoše...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Kerri_Mesmerize = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	Go ahead.	}{	Go ahead.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I will be back there later.	}
+{	12	}{	Běž napřed.	}{	Běž napřed.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrátím se tam později.	}
 {	21	}{	Fajn. 200 babek za deset minut. Cokoliv budeš chtít, jen to musí být rychle, jasný?	}{	Fajn. 200 babek za deset minut. Cokoliv budeš chtít, jen to musí být rychle, jasný?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	200 babek? Pro štamgasta jako jsem já? Co takhle pozornost podniku?	}{	200 babek? Pro štamgastku jako jsem já? Co takhle pozornost podniku?	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Co například volná jízda pro známou tvář?	}
 {	23	}{	Nestačilo by 150? Doba je zlá...	}{	Nestačilo by 150? Doba je zlá...	}{	31	}{	Haggle 6 & pc.CurrentMoney() >= 150	}{	pc.MoneyRemove( 150 )	}{	}{	}{	}{	}{	}{	}{	150 vypadá lépe...	}
@@ -40,23 +40,23 @@
 {	93	}{	No tak, jsem tady pečenej vařenej. Jeden volňásek tě nezabije...	}{	No tak, jsem tady pečená vařená. Jeden volňásek tě nezabije...	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Co například volná jízda pro známou tvář?	}
 {	100	}{	Tolik nemám. Měj se.	}{	Tolik nemám. Měj se.	}{	0	}{	}{	G.Kerri_NoBiz = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	101	}{	[frightened]Uh... Promiň. Takový typy jako ty nedě-- teda... vlastně... musím nutně odejít. Je mi nějak divně... možná Chastity... měj se.	}{	[frightened]Uh... Promiň. Takový typy jako ty nedě-- teda... vlastně... musím nutně odejít. Je mi nějak divně... možná Chastity... měj se.	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Chastity_Attack = 1 ; G.Kerri_Nos = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Nobody loves me...	}{	Nobody loves me...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	Nikdo mě nemá rád...	}{	Nikdo mě nemá rád...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Hey, how ya doin'?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	123	}{	What do you want?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	124	}{	Get out of my face.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Čau, jak se vede?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	123	}{	Co chceš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	124	}{	Jdi mi z očí.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	Uh-huh.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	126	}{	Nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	127	}{	Uh, thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	128	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	129	}{	What'd you just say to me?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	130	}{	I dunno.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	131	}{	Sorry, can't help you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	132	}{	Oh. That's cool.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	133	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	134	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	135	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	126	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	127	}{	Eh, dík.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	128	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	129	}{	Cos mi to teď řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	130	}{	Nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	Promiň, s tím ti nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	132	}{	Jé. Tak to je bezva.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	133	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	134	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	135	}{	Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	143	}{	(Starting Condition)	}{	}{	101	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	144	}{	(Starting Condition)	}{	}{	81	}{	G.Kerri_Biz == 1 and G.Kerri_TimesUp == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

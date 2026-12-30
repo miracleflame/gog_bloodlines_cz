@@ -51,7 +51,7 @@
 {	114	}{	Mám na zádech vytetovanou tvou tvář. A jinde taky...	}{	Mám na zádech vytetovanou tvou tvář. A jinde taky...	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vytetovala jsem si tvou tvář na všechna svá tajná místa.	}
 {	115	}{	Svých prvních šest dětí jsem pojmenovala Ash.	}{	Svých prvních šest dětí jsem pojmenovala Ash.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všechno mé potomstvo slyší na tvé jméno.	}
 {	121	}{	Cože? To ne, pardon... To, že jsem Ash, to byla... jak se tomu říká... lež. Nejsem on. Rozhodně nejsem Ash. Tak mi zmiz z očí, psychopatko.	}{	Cože? To ne, pardon... To, že jsem Ash, to byla... jak se tomu říká... lež. Nejsem on. Rozhodně nejsem Ash. Tak mi zmiz z očí, psychopatko.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Ash_Switch = 4	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	I'll do.	}{	I'll do.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I am gone.	}
+{	122	}{	Udělám to.	}{	Udělám to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem pryč.	}
 {	131	}{	Proč se jednou na všechno se nevykašleš, nesedneš na loď, nějakej parník a ehm... neodjedeš. A... Víš, zrovna mě napadlo, možná bych ti mohl u tebe doma udělat soukromou show.	}{	Proč se jednou na všechno se nevykašleš, nesedneš na loď, nějakej parník a ehm... neodjedeš. A... Víš, zrovna mě napadlo, možná bych ti mohl u tebe doma udělat soukromou show.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Jestli to bude takhle hrozný, tak nemám zájem.	}{	Jestli to bude takhle hrozný, tak nemám zájem.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prosím, už ne... nic jsem ti neudělala!	}
 {	133	}{	Fajn, ale nejdřív bych od tebe něco potřebovala.	}{	Fajn, ale nejdřív bych od tebe něco potřebovala.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám jednu laskavost, na kterou musíš říci ano.	}
@@ -99,12 +99,12 @@
 {	230	}{	Asi ne. Nashle.	}{	Asi ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	231	}{	Dobrá, tady je máš.	}{	Dobrá, tady je máš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	Počkat. Tady ne. Jdi na toalety. Vyměň si šaty s Ashem. Vyjdi ven.	}{	Počkat. Tady ne. Jdi na toalety. Vyměň si šaty s Ashem. Vyjdi ven.	}{	0	}{	}{	G.Ash_Switch = 2	}{	}{	}{	}{	}{	}{	}{	Vstup na toalety a staň se tím, kdo je tvé dvojče.	}
-{	240	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	241	}{	Stewardess! One more for the thirsty gentleman in seat 3B!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	242	}{	Maybe your familiar with my work - the crowd shot in that commercial for Friggin Chicken? Background zombie in Zombie Montessori? I'm telling you, any day - boom! I'm big.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	243	}{	Who keeps playing this song? Damn, man, get a new CD.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	244	}{	I'm a lock to play Chris Flint's sidekick's mechanic in the new Lieutenant Von Vengeancemovie.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	245	}{	Hypothetical question time: Do you think it would be... okay to sleep with a producer... if he would give you a part in his next movie?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	240	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	241	}{	Stevardko! Ještě jednu pro žíznivého pána na sedadle 3B!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	242	}{	Možná mou práci znáš - davová scéna v tý reklamě na Zatracený kuře? Zombie v pozadí v Zombie Montessori? To ti povím, už každou chvíli - bum! - a jsem slavnej.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	243	}{	Kdo furt pouští tuhle písničku? Sakra, kámo, kup si nový cédéčko.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	244	}{	V novém filmu o poručíku von Pomstovi mám skoro jistou roli mechanika parťáka Chrise Flinta.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	245	}{	Čistě hypotetická otázka: myslíš, že by bylo... v pořádku vyspat se s producentem... kdyby ti dal roli ve svým dalším filmu?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	246	}{	[Scream of pain, throes of death]AAAHHH! Ah... ah... ah....	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	250	}{	(Starting Condition)	}{	}{	41	}{	G.Al_Offend == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	(Starting Condition)	}{	}{	41	}{	G.Ash_Switch == 4	}{	}{	}{	}{	}{	}{	}{	}{	}

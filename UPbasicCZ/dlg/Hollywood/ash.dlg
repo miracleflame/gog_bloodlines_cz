@@ -147,7 +147,7 @@
 {	392	}{	Tak odchod.	}{	Tak odchod.	}{	0	}{	}{	G.Ash_Sewers = 1	}{	}{	}{	}{	}{	}{	}{	Jsem tvůj stín.	}
 {	401	}{	Co je?	}{	Co je?	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	402	}{	Chci ti pomoct s útěkem.	}{	Chci ti pomoct s útěkem.	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pomohu ti zmizet z očí lovců.	}
-{	403	}{	Víš něco o snuff filmech v okolí?	}{	Víš něco o snuff filmech v okolí?	}{	101	}{	G.Isaac_Quest == 1 and G.Ash_Sinbin == 0	}{	}{	}{	}{	}{	}{	}{	}{	I seek a tape full of horrible sights.	}
+{	403	}{	Víš něco o snuff filmech v okolí?	}{	Víš něco o snuff filmech v okolí?	}{	101	}{	G.Isaac_Quest == 1 and G.Ash_Sinbin == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hledám pásku plnou hrůzných obrazů.	}
 {	404	}{	Nic. Hodně štěstí s těma lovcema.	}{	Nic. Hodně štěstí s těma lovcema.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem tu zase? To nebyl můj úmysl.	}
 {	411	}{	Máš ty hadry?	}{	Máš ty hadry?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	Jo. Běž na pánský toalety. Vyměň si šaty s tím týpkem, co tam je.	}{	Jo. Běž na pánský toalety. Vyměň si šaty s tím týpkem, co tam je.	}{	441	}{	G.Ash_Switch == 2	}{	}{	}{	}{	}{	}{	}{	}{	Muž na toaletách chce tvou kůži.	}
@@ -173,7 +173,7 @@
 {	473	}{	Jsem tvůj velký fanoušek.	}{	Jsem tvá velká fanynka.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	474	}{	Tvoje filmy stojí za hovno. Hraješ jak prkennej panák.	}{	Tvoje filmy stojí za hovno. Hraješ jak prkennej panák.	}{	451	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	481	}{	Ten byl myslím poslední... Na, tady máš něco za námahu. Víš, v Hollywoodu jsem byl jen deset let. Jsem zvědav, jak dlouho přežiju, až odejdu. Hm...	}{	Ten byl myslím poslední... Na, tady máš něco za námahu. Víš, v Hollywoodu jsem byl jen deset let. Jsem zvědav, jak dlouho přežiju, až odejdu. Hm...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.MoneyAdd( 500 )	}{	}{	}{	}{	}{	}{	}{	}
-{	482	}{	Thanks!	}{	Thanks!	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Gold!	}
+{	482	}{	Díky!	}{	Díky!	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zlato!	}
 {	491	}{	[Doing a famous line from one of his movies]Tak daleko jsem sešel, tak hluboko jsem klesl - cestou zapomnění až k místu zvanému negativní nula...	}{	[Doing a famous line from one of his movies]Tak daleko jsem sešel, tak hluboko jsem klesl - cestou zapomnění až k místu zvanému negativní nula...	}{	#	}{	npc.SetDisposition("Joy", 2)	}{	G.Ash_Leave = 1; pc.SetQuest("Hunters",4)	}{	}{	}{	}{	}{	}{	}{	}
 {	492	}{	A... střih!	}{	A... střih!	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To místo znám...	}
 {	501	}{	[At this point, Ash has been tortured with branding irons and has lost his swagger][Catatonic from the fire]...Už ne... už ne... už ne... oheň...	}{	[At this point, Ash has been tortured with branding irons and has lost his swagger][Catatonic from the fire]...Už ne... už ne... už ne... oheň...	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Ash_Burn = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -221,18 +221,18 @@
 {	601	}{	Ash. Tak, běž to vyřídit svým kámošům, ať neotravujou.	}{	Ash. Tak, běž to vyřídit svým kámošům, ať neotravujou.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Ash_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	602	}{	Tys ustaraný, padlý fénixi?	}{	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	603	}{	Chodím sem smrt často na sklenku? Zdá se, že na ni čekáš.	}{	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	610	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	611	}{	You again.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	612	}{	Get out of my club.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	613	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	614	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	615	}{	Thanks. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	616	}{	WHAT?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	617	}{	I have no idea.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	618	}{	Nothing I can do.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	619	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	620	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	621	}{	Whatever.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	610	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	611	}{	Zase ty.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	612	}{	Vypadni z mýho klubu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	613	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	614	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	615	}{	Díky...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	616	}{	COŽE?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	617	}{	Nemám tušení.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	618	}{	S tím nic nenadělám.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	619	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	620	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	To je fuk.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	631	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	632	}{	(Starting Condition)	}{	}{	561	}{	G.Ash_Saved == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -16,14 +16,14 @@
 {	42	}{	...	}{	...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	[Crying/Laughing/jabbering hysterically]He, he, heh...	}{	[Crying/Laughing/jabbering hysterically]He, he, heh...	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Tví kumpáni na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	Tví kumpáni na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	71	}{	Humanity 6 & (G.Pisha_Desire == 1 and not IsDead("Pisha"))	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	Tví přátelé jsou v břiše nemocnice, muško. Luxusní žertík na tvůj účet.	}
-{	53	}{	Your crew na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	Your crew na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	71	}{	Humanity -6 & (G.Pisha_Desire == 1 and not IsDead("Pisha"))	}{	}{	}{	}{	}{	}{	}{	}{	Tví přátelé jsou v břiše nemocnice, muško. Luxusní žertík na tvůj účet.	}
+{	53	}{	Tví kumpáni na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	Tví kumpáni na tebe čekají v suterénu té nemocnice. Celé to byl vtip... Baf :-).	}{	71	}{	Humanity -6 & (G.Pisha_Desire == 1 and not IsDead("Pisha"))	}{	}{	}{	}{	}{	}{	}{	}{	Tví přátelé jsou v břiše nemocnice, muško. Luxusní žertík na tvůj účet.	}
 {	54	}{	Tví přátelé jsou mrtví.	}{	Tví přátelé jsou mrtví.	}{	81	}{	G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha"))	}{	}{	}{	}{	}{	}{	}{	}{	Černá vdova požrala všechny mušky. Do mrtva.	}
 {	55	}{	Utíkej! A nikdy se sem do města nevracej.	}{	Utíkej! A nikdy se sem do města nevracej.	}{	0	}{	G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha"))	}{	G.Mill_Loose = 1	}{	}{	}{	}{	}{	}{	}{	Pospěš a odleť navždy z tohoto města!	}
-{	56	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	91	}{	(Dominate 3 & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))) | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1) & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))	}{	G.Mill_Dominated = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	56	}{	Nic jsi tady neviděl. Nic se nestalo. Všechno to zapomeneš.	}{	Nic jsi tady neviděl. Nic se nestalo. Všechno to zapomeneš.	}{	91	}{	(Dominate 3 & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))) | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1) & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))	}{	G.Mill_Dominated = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	57	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	151	}{	Dementation 3 & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))	}{	G.Mill_Dementated = 1	}{	}{	}{	}{	}{	}{	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}
-{	58	}{	Děcko...	}{	Děcko...	}{	101	}{	Intimidate 6 & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))	}{	G.Mill_Intimidate = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	59	}{	Right, you stay here and mumble incoherently. I'll be back.	}{	Right, you stay here and mumble incoherently. I'll be back.	}{	0	}{	not IsDead("Pisha")	}{	}{	}{	}{	}{	}{	}{	}{	The black widow waits for me. Do not flee, fly, I shall return.	}
-{	60	}{	Baby.	}{	Baby.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	For one so unlike a whale, you blubber well.	}
+{	58	}{	Dej mi svůj řidičák. Jestli o tomhle někomu řekneš, zabiju tě.	}{	Dej mi svůj řidičák. Jestli o tomhle někomu řekneš, zabiju tě.	}{	101	}{	Intimidate 6 & (G.Pisha_Desire == 1 or (G.Patch_Plus == 1 and IsDead("Pisha")))	}{	G.Mill_Intimidate = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	59	}{	Dobře, ty tu zůstaň a mumlej si dál nesmysly. Já se vrátím.	}{	Dobře, ty tu zůstaň a mumlej si dál nesmysly. Já se vrátím.	}{	0	}{	not IsDead("Pisha")	}{	}{	}{	}{	}{	}{	}{	}{	Černá vdova na mě čeká. Neutíkej, neulétej, já se vrátím.	}
+{	60	}{	Ufňukánku.	}{	Ufňukánku.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na to, že se velrybě tak málo podobáš, brečíš náramně.	}
 {	61	}{	Vy jste z té nemocnice! Ale co... co můj štáb? Jsou...?	}{	Vy jste z té nemocnice! Ale co... co můj štáb? Jsou...?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Byl to fór. Všichni čekají ve sklepě té nemocnice. Povedená parta...	}{	Byl to fór. Všichni čekají ve sklepě té nemocnice. Povedená parta...	}{	71	}{	Persuasion 3 & pc.humanity >= 6	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	}
 {	63	}{	Byl to fór. Všichni čekají ve sklepě té nemocnice. Povedená parta...	}{	Byl to fór. Všichni čekají ve sklepě té nemocnice. Povedená parta...	}{	71	}{	Persuasion 3 & pc.humanity < 6	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -38,11 +38,11 @@
 {	83	}{	Nic jsi tady neviděl. Nic se nestalo. Všechno to zapomeneš.	}{	Nic jsi tady neviděl. Nic se nestalo. Všechno to zapomeneš.	}{	91	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	G.Mill_Dominated = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}{	151	}{	Dementation 3	}{	G.Mill_Dementated = 1	}{	}{	}{	}{	}{	}{	}{	Volá tě tvůj měsíc... utíkej k němu až do konce svých dnů.	}
 {	85	}{	Utíkej! A už se do města nikdy nevracej.	}{	Utíkej! A už se do města nikdy nevracej.	}{	0	}{	}{	G.Mill_Loose = 1	}{	}{	}{	}{	}{	}{	}{	Pospěš a odleť navždy z tohoto města!	}
-{	86	}{	Já jsem tvůj vrah.	}{	Přišla jsem tě zabít.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Ruka smrti.	}
-{	87	}{	I am your killer.	}{	I am your killer.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	The hand of death.	}
+{	86	}{	To poslední, co kdy uvidíš.	}{	To poslední, co kdy uvidíš.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Tvůj poslední pohled.	}
+{	87	}{	Jsem tvůj vrah.	}{	Jsem tvoje vražedkyně.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Ruka smrti.	}
 {	91	}{	Nevím, co tady dělám. Musím jít.	}{	Nevím, co tady dělám. Musím jít.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Get in your truck and go.	}{	Get in your truck and go.	}{	0	}{	pc.GetQuestState("Necromantic") == 1 or pc.GetQuestState("Necromantic") == 2 	}{	FindPlayer().ChangeMasqueradeLevel( -1 ); pc.SetQuest("Necromantic",3)	}{	}{	}{	}{	}{	}{	}{	}
-{	93	}{	Get in your truck and go.	}{	Get in your truck and go.	}{	0	}{	IsDead("Pisha")	}{	FindPlayer().ChangeMasqueradeLevel( -1 )	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	Nasedni do auta a jeď.	}{	Nasedni do auta a jeď.	}{	0	}{	pc.GetQuestState("Necromantic") == 1 or pc.GetQuestState("Necromantic") == 2 	}{	FindPlayer().ChangeMasqueradeLevel( -1 ); pc.SetQuest("Necromantic",3)	}{	}{	}{	}{	}{	}{	}{	}
+{	93	}{	Nasedni do auta a jeď.	}{	Nasedni do auta a jeď.	}{	0	}{	IsDead("Pisha")	}{	FindPlayer().ChangeMasqueradeLevel( -1 )	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	Cože? Proč--	}{	Cože? Proč--	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Řidičák nebo život.	}{	Řidičák nebo život.	}{	111	}{	}{	pc.GiveItem("item_w_sabbatleader_attack")	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Tu máte!	}{	Tu máte!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,7 +58,7 @@
 {	142	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Měsíc? Ano! To je ono! MUSÍM CHYTIT MĚSÍC, HA HA! MUSÍM JEJ UCHOPIT DO NÁRUČE A ŘÍCT MU, JAK ZBOŽŇUJU JEHO SVIT! UHNĚTE Z CESTY!	}{	Měsíc? Ano! To je ono! MUSÍM CHYTIT MĚSÍC, HA HA! MUSÍM JEJ UCHOPIT DO NÁRUČE A ŘÍCT MU, JAK ZBOŽŇUJU JEHO SVIT! UHNĚTE Z CESTY!	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Běž!	}{	Běž!	}{	0	}{	pc.GetQuestState("Necromantic") == 1 or pc.GetQuestState("Necromantic") == 2 	}{	pc.SetQuest("Necromantic",3); FindPlayer().ChangeMasqueradeLevel( -1 )	}{	}{	}{	}{	}{	}{	}{	Běž!	}
-{	153	}{	Run!	}{	Run!	}{	0	}{	IsDead("Pisha")	}{	FindPlayer().ChangeMasqueradeLevel( -1 )	}{	}{	}{	}{	}{	}{	}{	Run!	}
+{	153	}{	Utíkej!	}{	Utíkej!	}{	0	}{	IsDead("Pisha")	}{	FindPlayer().ChangeMasqueradeLevel( -1 )	}{	}{	}{	}{	}{	}{	}{	Utíkej!	}
 {	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	165	}{	(Starting Condition)	}{	}{	61	}{	G.Pisha_Desire == 1 and not(IsClan(pc,"Malkavian") or IsClan(pc,"Nosferatu"))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	166	}{	(Starting Condition)	}{	}{	51	}{	G.Mill_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

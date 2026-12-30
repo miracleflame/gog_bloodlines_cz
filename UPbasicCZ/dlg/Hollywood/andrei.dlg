@@ -22,7 +22,7 @@
 {	45	}{	Já chci hlavně oddělit tu tvou tykev od zbytku těla.	}{	Já chci hlavně oddělit tu tvou tykev od zbytku těla.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci odrazit tvou ještěrčí hlavu...	}
 {	46	}{	Ani ne! Ale můžeš nabídnout něco jiného?	}{	Ani ne! Ale můžeš nabídnout něco jiného?	}{	51	}{	Humanity -5 & G.Patch_Plus == 1	}{	G.Sabbat_Side = G.Sabbat_Side +1	}{	}{	}{	}{	}{	}{	}{	Co jiného nám můžeš dát?	}
 {	51	}{	Možná se tedy chceš stát něčím ještě větším. Již ses oddal své vampírské přirozenosti, vyžíváš se ve svých nových dovednostech a nyní chce Bestie v tvém nitru jít dál. Takový dar spočívá na konečcích mých pařátů.	}{	Možná se tedy chceš stát něčím ještě větším. Již ses oddala své vampírské přirozenosti, vyžíváš se ve svých nových dovednostech a nyní chce Bestie v tvém nitru jít dál. Takový dar spočívá na konečcích mých pařátů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	Jestli to znamená vypadat jen trochu jako ty, tak si naser.	}{	Jestli to znamená vypadat jen trochu jako ty, tak si naser.	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	I long not to resemble your gory grill.	}
+{	52	}{	Jestli to znamená vypadat jen trochu jako ty, tak si naser.	}{	Jestli to znamená vypadat jen trochu jako ty, tak si naser.	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Toužím po tom, aby se má tvář nepodobala tvé krvavé tlamě.	}
 {	53	}{	Jen proto, žes sám propadnul Bestii, jí nepropadnu taky...	}{	Jen proto, žes sám propadnul Bestii, jí nepropadnu taky...	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bestie se do tebe zabořila svými spáry hluboko...	}
 {	54	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	Taky mám pro tebe dárek. Začíná na s a končí na mrt.	}{	Taky mám pro tebe dárek. Začíná na s a končí na mrt.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Převozník si přišel pro svou daň, démone! Zhyň!	}
@@ -41,7 +41,7 @@
 {	92	}{	A kdes na ně sebral... původní materiál?	}{	A kdes na ně sebral... původní materiál?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Odkud zvešly tyto krvavé prapory?	}
 {	93	}{	Ale každopádně jsou odporný.	}{	Ale každopádně jsou odporný.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jejich zjev je děsivý...	}
 {	94	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	98	}{	Paráda! Můžu se to naučit, když se přidám k Sabbatu?	}{	Paráda! Můžu se to naučit, když se přidám k Sabbatu?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dostanu tento dar, pokud se přidám ke Kainovým mečům?	}
+{	98	}{	Když mluvíme o výpadech... jsi mrtvej, zrůdo.	}{	Když mluvíme o výpadech... jsi mrtvej, zrůdo.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Smrt, temné stíny a tvůj kouřící popel! ZEMŘI!	}
 {	99	}{	Paráda! Můžu se to naučit, když se přidám k Sabbatu?	}{	Paráda! Můžu se to naučit, když se přidám k Sabbatu?	}{	141	}{	G.Sabbat_Side >= 2	}{	G.Player_Sabbat = 1	}{	}{	}{	}{	}{	}{	}{	Dostanu tento dar, pokud se přidám ke Kainovým mečům?	}
 {	101	}{	Ilegálové, bastardi, mdlá krev a kaitifové.[KATE-if] Zhouba společnosti, jak u našinců tak u ovcí. Vůči svým úřadům byli podobně zbyteční jako vůči mě. Dá se to nazvat redukcí stavů.	}{	Ilegálové, bastardi, mdlá krev a kaitifové.[KATE-if] Zhouba společnosti, jak u našinců tak u ovcí. Vůči svým úřadům byli podobně zbyteční jako vůči mě. Dá se to nazvat redukcí stavů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Ale ty tvoje "skořápky" jsou hnusné a brutální.	}{	Ale ty tvoje "skořápky" jsou hnusné a brutální.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tyto děsivé stroje jsou nechutné!	}
@@ -78,76 +78,76 @@
 {	173	}{	Mě neoblbneš.	}{	Mě neoblbneš.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé uši nebudou poslouchat ďábelské žblechty...	}
 {	174	}{	Sklapni, obludo.	}{	Sklapni, obludo.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tys pekelná příšera!	}
 {	175	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	177	}{	Buď pozdraven.	}{	Buď pozdravena.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	178	}{	Zdá se, že jsem přemohl všechny tvoje stvůry v kanálech. Prošel jsem a můžu se už přidat k Sabbatu?	}{	Zdá se, že jsem přemohla všechny tvoje stvůry v kanálech. Prošla jsem a můžu se už přidat k Sabbatu?	}{	187	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu se nyní přidat ke Kainovým mečům, když tvá krvavá zvířátka už nežijí?	}
+{	177	}{	Vidím v tvých očích únavu - jho, které ti na záda vložili zaprášení stařešinové Kamarilly, tě již zmáhá. Mrháš svým časem, vlečeš jejich mrtvou váhu kupředu - a kvůli čemu?	}{	Vidím v tvých očích únavu - jho, které ti na záda vložili zaprášení stařešinové Kamarilly, tě již zmáhá. Mrháš svým časem, vlečeš jejich mrtvou váhu kupředu - a kvůli čemu?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	178	}{	Možná máš pravdu, ale je Sabbat opravdu lepší volba?	}{	Možná máš pravdu, ale je Sabbat opravdu lepší volba?	}{	187	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vidíš do mě, ale je Kainův meč opravdu lepší?	}
 {	181	}{	Loutko! Moc tvé krve je to jediné, co tě chrání před tebou samým. [rage cracking the façade]Bídný slabomyslný bastarde! Tobě je takové krve škoda. Věčná škoda!	}{	Loutko! Moc tvé krve je to jediné, co tě chrání před tebou samotnou. [rage cracking the façade]Bídná slabomyslná čubko! Tobě je takové krve škoda. Věčná škoda!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Ovšem tebe žádná škoda nebude...	}{	Ovšem tebe žádná škoda nebude...	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Smrt si tě zvážila a říká, že máš tu správnou váhu...	}
 {	183	}{	Co to meleš?	}{	Co to meleš?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvá slova jsou nasáklá tvou černou krví!	}
 {	184	}{	Loutka? Čí loutka? LaCroixova? Nebo Rodriguezova?	}{	Loutka? Čí loutka? LaCroixova? Nebo Rodriguezova?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tuhle loutku nikdo neovládá...	}
 {	185	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	186	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	187	}{	Co chceš?	}{	Co chceš?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	188	}{	LaCroix mě posílá, abych tě zabil.	}{	LaCroix mě posílá, abych tě zabila.	}{	197	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přišli jsme tě zabít pro šaška.	}
+{	187	}{	Jak bys promarnil věčnost? Plížením ve stínech a skrýváním se před smrtelným dobytkem, který obývá náš svět? Na kolenou před Kamarillou, která se prohlašuje za tvého právoplatného pána? Nebo by ses nechal ovládat rozmarem samotných prastarých? Až přijmeš pravdu, Kainito, poznáš, jak absurdní je tvá otázka.	}{	Jak bys promarnila věčnost? Plížením ve stínech a skrýváním se před smrtelným dobytkem, který obývá náš svět? Na kolenou před Kamarillou, která se prohlašuje za tvého právoplatného pána? Nebo by ses nechala ovládat rozmarem samotných prastarých? Až přijmeš pravdu, Kainito, poznáš, jak absurdní je tvá otázka.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	188	}{	Ale LaCroix mě poslal, abych tě zabil. Mám se mu vzepřít a prostě tady zůstat?	}{	Ale LaCroix mě poslal, abych tě zabila. Mám se mu vzepřít a prostě tady zůstat?	}{	197	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ale šašek chtěl, ať tě spálím. Mám to vynechat a zůstat tady?	}
 {	191	}{	Mizerná ignorantská hnido! Nic nechápeš! Sarkofág musí být zničen!	}{	Mizerná ignorantská hnido! Nic nechápeš! Sarkofág musí být zničen!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	Smůla. To se nestane.	}{	Smůla. To se nestane.	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne. Temný otec přišel!	}
 {	193	}{	Cože? A co se jinak stane?	}{	Cože? A co se jinak stane?	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Čeho se na té pohádce tolik bojíš?	}
 {	194	}{	Jsem přímo tady. Tak si pojď.	}{	Jsem přímo tady. Tak si pojď.	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pekelná brána čeká...	}
-{	197	}{	Co jsi to řekl?	}{	Co jsi to řekla?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	198	}{	Klídek, prostě mu jen řeknu, že to je hotovo.	}{	Klídek, prostě mu jen řeknu, že to je hotovo.	}{	207	}{	}{	}{	}{	}{	}{	}{	}{	}{	Budu mu lhát jako vždy lžu sobě.	}
+{	197	}{	Ne. Vstup do Sabbatu se kuje ve výhni, tvá síla se zušlechtí, tvá věrnost zocelí. I když jde o někoho tak mocného, jako jsi ty. Tvá situace je... zvláštní. Nejprve musíš prokázat, že ses skutečně osvobodil z poroby Kamarilly.	}{	Ne. Vstup do Sabbatu se kuje ve výhni, tvá síla se zušlechtí, tvá věrnost zocelí. I když jde o někoho tak mocného, jako jsi ty. Tvá situace je... zvláštní. Nejprve musíš prokázat, že ses skutečně osvobodila z poroby Kamarilly.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	198	}{	Můžu mu lhát a říct, že jsem tě zabil. Tohle chceš?	}{	Můžu mu lhát a říct, že jsem tě zabila. Tohle chceš?	}{	207	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám šaškovi povědět hezkou pohádku, ve které jsi shořel?	}
 {	199	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	201	}{	Udělám to sám, když budu muset! A tebe... tebe očistím. Mluví skrze krev, krev svých figurek! Všechnu musíme očistit!	}{	Udělám to sám, když budu muset! A tebe... tebe očistím. Mluví skrze krev, krev svých figurek! Všechnu musíme očistit!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	Moment! Co se stane, když někdo sarkofág otevře...?!	}{	Moment! Co se stane, když někdo sarkofág otevře...?!	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Uvnitř je divoký plamen! Hranice hoří! Zhyň, špatný proroku!	}
 {	203	}{	No konečně. Tak jdeme na to...	}{	No konečně. Tak jdeme na to...	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Tvá cesta vede k věčnému spánku...	}
 {	205	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	206	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	207	}{	Yes! The air is rife with the potency of your blood, Cainite. Join me, and defy your masters. Unshackle the beast within. Allow your true potential to flow freely into the night, act as the Sword of Caine, be a servant to no one, and a brother to all Kindred that have found the truth of the Sabbat.	}{	Yes! The air is rife with the potency of your blood, Cainite. Join me, and defy your masters. Unshackle the beast within. Allow your true potential to flow freely into the night, act as the Sword of Caine, be a servant to no one, and a brother to all Kindred that have found the truth of the Sabbat.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	208	}{	What about the sarcophagus?	}{	What about the sarcophagus?	}{	217	}{	}{	}{	}{	}{	}{	}{	}{	}{	But what about the box?	}
+{	207	}{	Ano! Vzduch je prosycen mocí tvé krve, Kainito. Přidej se ke mně a vzepři se svým pánům. Zbav bestii v sobě pout. Nech svůj skutečný potenciál volně proudit do noci, jednej jako Kainův meč, nebuď nikomu sluhou a buď bratrem všem našincům, kteří nalezli pravdu Sabbatu.	}{	Ano! Vzduch je prosycen mocí tvé krve, Kainito. Přidej se ke mně a vzepři se svým pánům. Zbav bestii v sobě pout. Nech svůj skutečný potenciál volně proudit do noci, jednej jako Kainův meč, nebuď nikomu sluhou a buď sestrou všem našincům, kteří nalezli pravdu Sabbatu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	208	}{	Co ten sarkofág?	}{	Co ten sarkofág?	}{	217	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ale co ta skříňka?	}
 {	211	}{	Nestyď se za svůj vzhled, mláďátko. Bestie v nás má mnoho podob, ale všechny jsou svým způsobem krásné. A tohle může být pouhý začátek...	}{	Nestyď se za svůj vzhled, mláďátko. Bestie v nás má mnoho podob, ale všechny jsou svým způsobem krásné. A tohle může být pouhý začátek...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Ta páska je tvoje práce, že jo?	}{	Ta páska je tvoje práce, že jo?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	Začátek? Takže ty jsi natočil tu pásku.	}{	Začátek? Takže ty jsi natočil tu pásku.	}{	131	}{	Humanity -5 & G.Patch_Plus == 1	}{	G.Sabbat_Side = G.Sabbat_Side +1	}{	}{	}{	}{	}{	}{	}{	}
 {	215	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	216	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	217	}{	Nevím.	}{	Nevím.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	218	}{	Tak pojďme na to!	}{	Tak pojďme na to!	}{	227	}{	}{	}{	}{	}{	}{	}{	}{	}{	Začněme tedy, HNED!	}
-{	219	}{	Speaking of corrupt power. I changed my mind, after seeing what you did to this woman here! Is that your view of humanity and the Masquerade?	}{	Speaking of corrupt power. I changed my mind, after seeing what you did to this woman here! Is that your view of humanity and the Masquerade?	}{	237	}{	}{	}{	}{	}{	}{	}{	}{	}{	Not with me at your side. My other self doesn't like what you did to the flower on the wall. What was the reason?	}
+{	217	}{	Existují snad v myslích našinců tohoto města pochyby, co v té prokleté hrobce dřímá? Proč tě tvůj neschopný princ tak neúnavně žene, abys ji získal? Hamižně a dychtivě pokukuje po moci uvnitř. Po zvrácené moci! Po moci, která MUSÍ být přemožena!	}{	Existují snad v myslích našinců tohoto města pochyby, co v té prokleté hrobce dřímá? Proč tě tvůj neschopný princ tak neúnavně žene, abys ji získala? Hamižně a dychtivě pokukuje po moci uvnitř. Po zvrácené moci! Po moci, která MUSÍ být přemožena!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	218	}{	Dobrá, přidám se k Sabbatu, aby se to podařilo, ale zatím si nechám krytí. Máš něco, co by mi pomohlo?	}{	Dobrá, přidám se k Sabbatu, aby se to podařilo, ale zatím si nechám krytí. Máš něco, co by mi pomohlo?	}{	227	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem Kainův meč, ale zůstanu ve stínu toho šaška. Můžeš mě vyzbrojit?	}
+{	219	}{	Když už mluvíme o zvrácené moci... rozmyslel jsem si to, když jsem viděl, co jsi udělal té ženě tady! Takhle si představuješ lidskost a Maškarádu?	}{	Když už mluvíme o zvrácené moci... rozmyslela jsem si to, když jsem viděla, co jsi udělal té ženě tady! Takhle si představuješ lidskost a Maškarádu?	}{	237	}{	}{	}{	}{	}{	}{	}{	}{	}{	Se mnou po boku ne. Mému druhému já se nelíbí, co jsi provedl té květině na zdi. Jaký jsi měl důvod?	}
 {	221	}{	Jako Malkavovo dítě vidíš skrytou pravdu, že ano? Tvé požehnané a ohavné vize ti zajisté ukázaly, že Sabbat je jediným skutečným dědicem odkazu našeho temného otce.	}{	Jako Malkavovo dítě vidíš skrytou pravdu, že ano? Tvé požehnané a ohavné vize ti zajisté ukázaly, že Sabbat je jediným skutečným dědicem odkazu našeho temného otce.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	222	}{	Ne! Nevrháš jeho stín, špatný proroku!	}{	Ne! Nevrháš jeho stín, špatný proroku!	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	223	}{	Temný otec prochází mezi námi a tříme vážky...	}{	Temný otec prochází mezi námi a tříme vážky...	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	224	}{	To opravdu může být pravda. Ta páska je od tebe?	}{	To opravdu může být pravda. Ta páska je od tebe?	}{	131	}{	Humanity -5 & G.Patch_Plus == 1	}{	G.Sabbat_Side = G.Sabbat_Side +1	}{	}{	}{	}{	}{	}{	}{	}
 {	225	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	226	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	227	}{	Tohle je pro tebe.	}{	Tohle je pro tebe.	}{	#	}{	}{	pc.GiveItem("item_w_occultblade"); pc.SetQuest("Shangrila",5); G.Player_Sabbat = 3; G.Clean_Rubble = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	228	}{	Rozsekám tím naše nepřátele.	}{	Rozsekám tím naše nepřátele.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ó, kouzelný meč proti našim nepřátelům!	}
+{	227	}{	Náš osud leží v tvých rukou, Kainito. V tuto hodinu jsi Jeho mečem. Neměj s našimi nepřáteli slitování. Chtějí na náš svět přivolat apokalypsu? Ukaž jim zapomnění, po kterém touží. Ukaž jim plnou zuřivost Bestie zbavené pout.	}{	Náš osud leží v tvých rukou, Kainito. V tuto hodinu jsi Jeho mečem. Neměj s našimi nepřáteli slitování. Chtějí na náš svět přivolat apokalypsu? Ukaž jim zapomnění, po kterém touží. Ukaž jim plnou zuřivost Bestie zbavené pout.	}{	#	}{	}{	pc.GiveItem("item_w_occultblade"); pc.SetQuest("Shangrila",5); G.Player_Sabbat = 3; G.Clean_Rubble = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	228	}{	Díky! S tímhle mečem budu Jeho mečem.	}{	Díky! S tímhle mečem budu Jeho mečem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ó, kouzelný Kainův meč na zabíjení našich nepřátel!	}
 {	231	}{	Nezkoušej mě, mláďátko. Časem prohlédneš a pochopíš moudrost a moc Kainových dětí. Tvé tělo bude jako můj instruktážní nástroj...	}{	Nezkoušej mě, mláďátko. Časem prohlédneš a pochopíš moudrost a moc Kainových dětí. Tvé tělo bude jako můj instruktážní nástroj...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	To tys stvořil tu hroznou pásku!	}{	To tys stvořil tu hroznou pásku!	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	237	}{	Cože!?!	}{	Cože!?!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	238	}{	Změnil jsem názor, když jsem viděl, cos udělal té dívce!	}{	Změnila jsem názor, když jsem viděla, cos udělal té dívce!	}{	247	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mému druhému já se nelíbilo, co jsi provedl té nástěnné květině.	}
+{	237	}{	Krčit se před smrtelnými poddanými a hýčkat je... z toho se mi zvedá žaludek! Jsme bestie se silnější krví, předurčené podrobit si celé lidstvo. Jediná Maškaráda je ta, kterou starší hrají na nic netušící členy svých ubohých kamarillských dvorů. Jejich vrtkavá pravidla, jak zacházet s naší potravou, jsou jen nástrojem k vydírání mladých.	}{	Krčit se před smrtelnými poddanými a hýčkat je... z toho se mi zvedá žaludek! Jsme bestie se silnější krví, předurčené podrobit si celé lidstvo. Jediná Maškaráda je ta, kterou starší hrají na nic netušící členy svých ubohých kamarillských dvorů. Jejich vrtkavá pravidla, jak zacházet s naší potravou, jsou jen nástrojem k vydírání mladých.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	238	}{	Budu Maškarádu chránit a jako první teď zabiju tebe.	}{	Budu Maškarádu chránit a jako první teď zabiju tebe.	}{	247	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lidé neuvidí, jaké hrůzy pášeš, protože tě spálím.	}
 {	241	}{	Je to tak. A já se nebojím jeho hněvu ani soudu. Můžeš o sobě říci totéž, kamarillská figurko? Trapné pikle tvého nového prince vás před zničením nezachrání...	}{	Je to tak. A já se nebojím jeho hněvu ani soudu. Můžeš o sobě říci totéž, kamarillská figurko? Trapné pikle tvého nového prince vás před zničením nezachrání...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	To tys stvořil tu hroznou pásku!	}{	To tys stvořil tu hroznou pásku!	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	247	}{	Už s tebou nechci mluvit.	}{	Už s tebou nechci mluvit.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	248	}{	Jo, už žádný kecy. Nastal čas, zrůdo!	}{	Jo, už žádný kecy. Nastal čas, zrůdo!	}{	0	}{	}{	G.Player_Sabbat = 2	}{	}{	}{	}{	}{	}{	}{	Už žádné řeči. Místo toho umírání, falešný proroku!	}
-{	251	}{	Greetings.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	252	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	253	}{	What do you want?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	254	}{	I no longer wish to speak with you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	255	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	256	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	257	}{	Thank you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	258	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	259	}{	What did you say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	260	}{	I don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	261	}{	I cannot help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	262	}{	I am pleased.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	263	}{	One more thing...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	264	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	265	}{	I will send you an email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	247	}{	Výhrůžky?! Máš tentokrát sílu za svými slovy stát? Dokážeš vlastníma rukama pobít celou armádu? Raději bych se díval, jak se měníš v hromádku popela. Ukaž mi své zuby, Kainito!	}{	Výhrůžky?! Máš tentokrát sílu za svými slovy stát? Dokážeš vlastníma rukama pobít celou armádu? Raději bych se díval, jak se měníš v hromádku popela. Ukaž mi své zuby, Kainito!	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	248	}{	Fajn. Zabiju vás do jednoho!	}{	Fajn. Zabiju vás do jednoho!	}{	0	}{	}{	G.Player_Sabbat = 2	}{	}{	}{	}{	}{	}{	}{	Budiž. Po dnešní noci už Kainův meč nebude.	}
+{	251	}{	Buď pozdraven.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	252	}{	Ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	253	}{	Co chceš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	254	}{	Už si s tebou nepřeji mluvit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	255	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	256	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	257	}{	Děkuji ti.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	258	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	259	}{	Co jsi to řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	260	}{	Nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	261	}{	S tím ti nemohu pomoci.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	262	}{	Jsem potěšen.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	263	}{	Ještě jedna věc...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	264	}{	Vezmi si tohle.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	265	}{	Pošlu ti e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	271	}{	[Call-in Radio Line]Evening, Deb.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	277	}{	I have no patience for the lost, the timid and the hesitant. You came here with motive, Cainite. Are you so helpless to your fear that you lost your resolve... and with such ease? Perhaps I can help you find it in the last fleeting moments of your existence.	}{	I have no patience for the lost, the timid and the hesitant. You came here with motive, Cainite. Are you so helpless to your fear that you lost your resolve... and with such ease? Perhaps I can help you find it in the last fleeting moments of your existence.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Clean_Rubble = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	278	}{	Finally. Let's do this.	}{	Finally. Let's do this.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Yours is the path to final sleep.	}
-{	281	}{	[Call-in Radio Line][Weird laughter]Do you ever worry, Deb, that the world is going to end?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	287	}{	Tonight is a victory, for the Sabbat, for all children of Caine. Tonight, we rest easily knowing that we will not herald our doom, that another eve will bring Gehenna, but not tonight. One more ancient falls to the Sabbat and an end to the dark fathers' oppression is another step within our reach. 	}{	Tonight is a victory, for the Sabbat, for all children of Caine. Tonight, we rest easily knowing that we will not herald our doom, that another eve will bring Gehenna, but not tonight. One more ancient falls to the Sabbat and an end to the dark fathers' oppression is another step within our reach. 	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	291	}{	[Call-in Radio Line][More weird laughter]Do you have any idea how insignificant you are? When they start devouring the world, you will be but a bloodstain on their capes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	301	}{	[Call-in Radio Line]There is a red star in the night sky. The blood of mortals and the blood of ages, all will be consumed. They are coming - these are the final nights.[click of the phone being hung up]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	277	}{	Nemám trpělivost se ztracenými, bojácnými a váhavými. Přišel jsi sem se záměrem, Kainite. Jsi snad proti svému strachu tak bezmocný, že jsi ztratil odhodlání... a tak snadno? Možná ti ho pomohu najít v posledních prchavých okamžicích tvé existence.	}{	Nemám trpělivost se ztracenými, bojácnými a váhavými. Přišla jsi sem se záměrem, Kainite. Jsi snad proti svému strachu tak bezmocná, že jsi ztratila odhodlání... a tak snadno? Možná ti ho pomohu najít v posledních prchavých okamžicích tvé existence.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Clean_Rubble = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	278	}{	Konečně. Jdeme na to.	}{	Konečně. Jdeme na to.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Tvá cesta vede k poslednímu spánku.	}
+{	281	}{	[Call-in Radio Line][Weird laughter]Nemíváš někdy strach, Deb, že skončí svět?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	287	}{	Dnešní noc je vítězstvím Sabbatu a všech Kainových dětí. Dnes v noci budeme odpočívat v klidu, neboť víme, že neohlásíme svou zkázu, že Gehennu přinese jiná noc, ale ne tato. Další prastarý padl rukou Sabbatu a konec útlaku temných otců je zase o krok blíž.	}{	Dnešní noc je vítězstvím Sabbatu a všech Kainových dětí. Dnes v noci budeme odpočívat v klidu, neboť víme, že neohlásíme svou zkázu, že Gehennu přinese jiná noc, ale ne tato. Další prastarý padl rukou Sabbatu a konec útlaku temných otců je zase o krok blíž.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	291	}{	Víte vůbec, jak bezvýznamní jste? Jakmile začnou požírat svět, bude z vás jen krvavý flek na jejich pláštích.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	Na nočním nebi žhne rudá hvězda. Krev smrtelníků a krev věků, všechna bude pozřena. Už přicházejí. Konec se rychle blíží.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	305	}{	...	}{	...	}{	#	}{	G.Kingsway_Open = 1; G.Andrei_Talked = 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	306	}{	Co se to tady k čertu děje? To je šílenství!	}{	Co se to tady k čertu děje? To je šílenství!}{	21	}{	not IsClan(pc,"Malkavian") and not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	307	}{	Děsí? Podívej se na můj ksicht, kámo...	}{	Děsí? Podívej se na můj ksicht, kámo...	}{	211	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}

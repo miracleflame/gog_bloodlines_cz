@@ -6,11 +6,11 @@
 {	6	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Je někde poblíž Knox?	}
 {	7	}{	Nepiji to, co naléváš. Sbohem.	}{	Nepiji to, co naléváš. Sbohem.	}{	11	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Na konci ulice je nealko bar. Ovoce vám naservírují tam.	}{	Na konci ulice je nealko bar. Ovoce vám naservírují tam.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	Hledám Terezu. Víte, kde ji najdu?	}{	Hledám Terezu. Víte, kde ji najdu?	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	12	}{	Hledám dcery Janusovy.	}{	Hledám dcery Janusovy.	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	Hledám Terezu. Víte, kde ji najdu?	}{	Hledám Terezu. Víte, kde ji najdu?	}{	81	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	14	}{	No to je legrace. Budeš první sólový komik, kterýho složím.	}{	No to je legrace. Budeš první sólový komik, kterýho složím.	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Mám tě snad zfackovat a udeřit?	}
-{	15	}{	You're a funny guy. You'll be the first stand-up comedian I've knocked down.	}{	You're a funny guy. You'll be the first stand-up comedian I've knocked down.	}{	41	}{	Intimidate -4	}{	}{	}{	}{	}{	}{	}{	}{	Must I cuff you about the head and shoulders?	}
-{	16	}{	You're a funny guy. You'll be the first stand-up comedian I've knocked down.	}{	You're a funny guy. You'll be the first stand-up comedian I've knocked down.	}{	61	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Must I cuff you about the head and shoulders?	}
+{	14	}{	Hledám chlápka jménem Knox - hubený, samý šprým...	}{	Hledám chlápka jménem Knox - hubený, samý šprým...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Najdu u vašich dveří Knoxe?	}
+{	15	}{	Jsi vtipnej chlapík. Budeš první bavič, kterýho jsem kdy složil.	}{	Jsi vtipnej chlapík. Budeš první bavič, kterýho jsem kdy složila.	}{	41	}{	Intimidate -4	}{	}{	}{	}{	}{	}{	}{	}{	Mám ti dát pár pohlavků?	}
+{	16	}{	Jsi vtipnej chlapík. Budeš první bavič, kterýho jsem kdy složil.	}{	Jsi vtipnej chlapík. Budeš první bavič, kterýho jsem kdy složila.	}{	61	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Mám ti dát pár pohlavků?	}
 {	21	}{	Co vám můžu nalít, krásko?	}{	Co vám můžu nalít, krásko?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	S pitím chci přestat.	}{	S pitím chci přestat.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	Já nepiju... tedy alkohol.	}{	Já nepiju... tedy alkohol.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -22,7 +22,7 @@
 {	32	}{	O tom nepochybuji. Takový velký chlap toho určitě umí spoustu...	}{	O tom nepochybuji. Takový velký chlap toho určitě umí spoustu...	}{	51	}{	Seduction 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	33	}{	O tom nepochybuji. Takový velký chlap toho určitě umí spoustu...	}{	O tom nepochybuji. Takový velký chlap toho určitě umí spoustu...	}{	55	}{	Seduction -3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	34	}{	Hledám Terezu. Víte, kde ji najdu?	}{	Hledám Terezu. Víte, kde ji najdu?	}{	81	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	35	}{	I'm looking for a guy named Knox - lean build, giddy behaviour....	}{	I'm looking for a guy named Knox - lean build, giddy behaviour....	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	35	}{	Hledám chlápka jménem Knox, takový vysoký a ztřeštěný...	}{	Hledám chlápka jménem Knox, takový vysoký a ztřeštěný...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	Vychladni, frajírku. Tady s takovou nepochodíš. Ještě jeden takový kec a osobně seznámím tvou prdel s chodníkem. Takže co potřebuješ?	}{	Klídek, děvče. Tady s takovou nepochodíš. Nerad mlátím holky, tak mě neprovokuj. Prostě řekni, co chceš.	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	G.Cal_Known = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Hledám dvě sestry, dcery Janusovy.	}{	Hledám dvě sestry, dcery Janusovy.	}{	261	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	43	}{	Hledám Terezu. Víš, kde ji najdu?	}{	Hledám Terezu. Víš, kde ji najdu?	}{	81	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -61,18 +61,18 @@
 {	133	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Je někde poblíž Knox?	}
 {	134	}{	Tak já radši zmizím. Nashle.	}{	Tak já radši zmizím. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	Už jsem říkal, jeď za Terezou nahoru. Výtah je támhle.	}{	Už jsem říkal, jeď za Terezou nahoru. Výtah je támhle.	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	142	}{	Got it.	}{	Got it.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'm already gone.	}
+{	142	}{	Chápu.	}{	Chápu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem pryč.	}
 {	151	}{	Stejně mi to tady už lezlo krkem.	}{	Stejně mi to tady už lezlo krkem.	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	Whisper("Moaning")	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	Potřebuješ ještě něco, šéfe?	}{	Potřebuješ ještě něco, krásko?	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Potřebuju mluvit s Terezou nebo s Žanetou.	}{	Potřebuju mluvit s Terezou nebo s Žanetou.	}{	231	}{	G.Jeanette_Refuse > 0 and G.Jeanette_Fire == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hledám dcery Janusovy.	}
 {	163	}{	Hledám Terezu. Víš, kde ji najdu?	}{	Hledám Terezu. Víš, kde ji najdu?	}{	81	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	164	}{	Co víš o dcerách boha dvou tváří?	}{	Co víš o dcerách boha dvou tváří?	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	165	}{	Co víš o Tereze a Žanetě?	}{	Co víš o Tereze a Žanetě?	}{	291	}{	G.Cal_Permission == 1 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	164	}{	Hledám dcery Janusovy.	}{	Hledám dcery Janusovy.	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	165	}{	Co víš o dcerách boha dvou tváří?	}{	Co víš o dcerách boha dvou tváří?	}{	291	}{	G.Cal_Permission == 1 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	166	}{	Co víš o Tereze a Žanetě?	}{	Co víš o Tereze a Žanetě?	}{	181	}{	G.Cal_Permission == 1 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	167	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	Hledám chlápka jménem Knox, takový vysoký nabušenec...	}{	241	}{	G.Extra_Lines == 1 and G.Knox_Vamp == 3 and G.Mercurio_Quest >= 2 and G.Cal_Knox == 0	}{	G.Cal_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Je někde poblíž Knox?	}
 {	168	}{	Jen si potřebuju s někým pokecat o svých problémech.	}{	Jen si potřebuju s někým pokecat o svých problémech.	}{	191	}{	G.Cal_Troubles == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	169	}{	Sorry about your job.	}{	Sorry about your job.	}{	151	}{	G.Cal_Quits == 1	}{	}{	}{	}{	}{	}{	}{	}{	I'm still crying tears for you.	}
+{	169	}{	S tou prací je mi to líto.	}{	S tou prací je mi to líto.	}{	151	}{	G.Cal_Quits == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ještě pro tebe roním slzy.	}
 {	170	}{	Ne. Nashle.	}{	Ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Být někde jinde.	}
 {	171	}{	Nevylož si to špatně, ale i notoričtí pijani mají své meze. Jestli teda plánuješ najít někoho natolik sjetýho, kdo by s tebou šel domů.	}{	Nevylož si to špatně, ale i notoričtí pijani mají své meze. Jestli teda plánuješ najít někoho natolik sjetýho, kdo by s tebou šel domů.	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Potřebuju mluvit s Terezou nebo s Žanetou.	}{	Potřebuju mluvit s Terezou nebo s Žanetou.	}{	231	}{	G.Jeanette_Refuse > 0 and G.Jeanette_Fire == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -109,14 +109,14 @@
 {	232	}{	Aha, dík. Nashle.	}{	Aha, dík. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé aroma nelze popsat slovy. Sbohem.	}
 {	233	}{	To je až moc informací najednou. Zkusím to později.	}{	To je až moc informací najednou. Zkusím to později.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	Knox? Jo, obvykle se tady poflakuje. Prostě hledej týpka, co vypadá, že tady nemá absolutně co dělat. To bude Knox.	}{	Knox? Jo, obvykle se tady poflakuje. Prostě hledej týpka, co vypadá, že tady nemá absolutně co dělat. To bude Knox.	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	242	}{	Hledám Terezu. Víš, kde ji najdu?	}{	Hledám Terezu. Víš, kde ji najdu?	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	242	}{	Hledám dcery Janusovy.	}{	Hledám dcery Janusovy.	}{	251	}{	IsClan(pc,"Malkavian") and G.Mercurio_Quest == 2 and G.Cal_Permission == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	243	}{	Hledám Terezu. Víš, kde ji najdu?	}{	Hledám Terezu. Víš, kde ji najdu?	}{	81	}{	G.Mercurio_Quest == 2 and G.Cal_Permission == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	244	}{	Thanks. I'll go see if he's here.	}{	Thanks. I'll go see if he's here.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	244	}{	Díky. Půjdu se podívat, jestli tu je.	}{	Díky. Půjdu se podívat, jestli tu je.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	250	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	Janusovy? Co to k sakru meleš? Krucinál. Proč musím v jednom kuse narážet na pošuky?	}{	Janusovy? Co to k sakru meleš? Krucinál. Proč musím v jednom kuse narážet na pošuky?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	252	}{	Taky budeš pošuk, až zacvičím s tvým nosem.	}{	Taky budeš pošuk, až zacvičím s tvým nosem.	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	253	}{	Taky budeš pošuk, až zacvičím s tvým nosem.	}{	Taky budeš pošuk, až zacvičím s tvým nosem.	}{	41	}{	Intimidate -4	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	254	}{	Weird will be the place I move your nose.	}{	Weird will be the place I move your nose.	}{	61	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	252	}{	Sestry, zplozené dvouhlavým bohem...	}{	Sestry, zplozené dvouhlavým bohem...	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	253	}{	Divný bude místo, kam ti přesunu nos.	}{	Divný bude místo, kam ti přesunu nos.	}{	41	}{	Intimidate -4	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	254	}{	Divný bude místo, kam ti přesunu nos.	}{	Divný bude místo, kam ti přesunu nos.	}{	61	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	261	}{	Cože? Jediný sestry jsou tady Tereza a Žaneta a těm to tady patří. Obě jsou nahoře a zase se jako obvykle hádají. Co od nich potřebuješ?	}{	Cože? Jediný sestry jsou tady Tereza a Žaneta a těm to tady patří. Obě jsou nahoře a zase se jako obvykle hádají. Co od nich potřebuješ?	}{	#	}{	npc.SetDisposition("Bartender", 1)	}{	Whisper("Deluded")	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	Jejich hlasy jsou matkou mých uší...	}{	Jejich hlasy jsou matkou mých uší...	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	263	}{	Tereza říkala, že potřebuje novou barovou opičku.	}{	Tereza říkala, že potřebuje novou barovou opičku.	}{	111	}{	M_Persuasion 3	}{	}{	}{	}{	}{	}{	}{	}{	}

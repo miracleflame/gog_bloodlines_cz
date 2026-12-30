@@ -58,9 +58,9 @@
 {	104	}{	Jasně, v pohodě. Jeď za ním, on si tě tam najde.	}{	Jasně, v pohodě. Jeď za ním, on si tě tam najde.	}{	0	}{	G.Patty_Pisha == 1	}{	pc.SetQuest("Junky",2)	}{	}{	}{	}{	}{	}{	}{	Jistě bude rád, že má svého mazlíka zpět.	}
 {	105	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	0	}{	G.Skelter_Quest < 3 and G.Patty_SM == 1	}{	pc.SetQuest("Danielle",4)	}{	}{	}{	}{	}{	}{	}{	Ta louže venku je dost velká, aby jí mohli nadávat dva.	}
 {	106	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	0	}{	G.Skelter_Quest == 3 and G.Patty_SM == 1	}{	pc.SetQuest("Danielle",4); pc.SetQuest("Junky",2)	}{	}{	}{	}{	}{	}{	}{	Ta louže venku je dost velká, aby jí mohli nadávat dva.	}
-{	111	}{	[Scared]Wh-what are you doing here? Where's Kent?	}{	[Scared]Wh-what are you doing here? Where's Kent?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	Co-Copak ty tady děláš? Kde je Kent?	}{	Co-Copak ty tady děláš? Kde je Kent?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	113	}{	[Scared]Wh-Why are you looking at me like that?	}{	[Scared]Wh-Why are you looking at me like that?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 3	}{	}{	}{	}{	}{	}{	}{	}
+{	113	}{	Pr-proč se na mě takhle díváš?	}{	Pr-proč se na mě takhle díváš?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	114	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	115	}{	...	}{	...	}{	#	}{	}{	npc.SetRelationship("player D_FR 5"); G.Patty_Alley = 4	}{	}{	}{	}{	}{	}{	}{	}
 {	116	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

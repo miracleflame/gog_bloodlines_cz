@@ -3,7 +3,7 @@
 {	3	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Jediný a jedinečný. Nemusíš se představovat, zelenáči. Vím, kdo jseš.	}{	Jediný a jedinečný. Nemusíš se představovat, mláďátko. Vím, kdo jseš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Fakt?	}{	Fakt?	}{	31	}{	G.Patch_Plus == 0	}{	G.Bertram_Check = 1; pc.SetQuest("Warehouse",1)	}{	}{	}{	}{	}{	}{	}{	Tak to víš více nežli já.	}
-{	13	}{	You do?	}{	You do?	}{	31	}{	G.Patch_Plus == 1	}{	G.Bertram_Check = 1; pc.SetQuest("Warehouse",8)	}{	}{	}{	}{	}{	}{	}{	Then you know more than I do.	}
+{	13	}{	Víš?	}{	Víš?	}{	31	}{	G.Patch_Plus == 1	}{	G.Bertram_Check = 1; pc.SetQuest("Warehouse",8)	}{	}{	}{	}{	}{	}{	}{	Pak víš víc než já.	}
 {	21	}{	Naučil jsem se poznat, když mě někdo hledá.	}{	Naučil jsem se poznat, když mě někdo hledá.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Ty jseš Bertram Tung?	}{	Ty musíš být Bertram Tung.	}{	11	}{	not IsClan(pc,"Malkavian") and IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	Velký ošklivák!	}{	Velký ošklivák!	}{	811	}{	IsClan(pc,"Malkavian") and IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -40,7 +40,7 @@
 {	103	}{	Co bylo mezi tebou a Terezou?	}{	Co bylo mezi tebou a Terezou?	}{	41	}{	G.Bertram_Feud == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	Slyšels něco o tom seriovém vrahovi?	}{	Slyšels něco o tom seriovém vrahovi?	}{	681	}{	pc.GetQuestState("Serial") > 0 and pc.GetQuestState("Serial") < 8 and G.Bertram_Serial == 0	}{	G.Bertram_Serial = 1	}{	}{	}{	}{	}{	}{	}{	Viděl jsi zabijáka skrytého ve stínu?	}
 {	105	}{	Co ta válka s Janusovou dcerou?	}{	Co ta válka s Janusovou dcerou?	}{	861	}{	G.Bertram_Feud == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	106	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	781	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
+{	106	}{	Jen jsem ti chtěl říct, že LaCroix je pryč.	}{	Jen jsem ti chtěla říct, že LaCroix je pryč.	}{	781	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	Přináším zprávu, že šaškoprinc padl.	}
 {	107	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	G.Bertram_Ready == 2 and G.Bertram_Goodjob == 1	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
 {	108	}{	Ale nic. Měj se.	}{	Ale nic. Měj se.	}{	0	}{	not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	109	}{	Ale nic. Měj se.	}{	Ale nic. Měj se.	}{	511	}{	G.Bertram_Ready > 0 and G.Bertram_Map == 0 and IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -79,7 +79,7 @@
 {	173	}{	Co třeba klan Gangrel.	}{	Co třeba klan Gangrel.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozraď věci na klan Gangrel.	}
 {	174	}{	Co třeba klan Malkavian?	}{	Co třeba klan Malkavian?	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	Odhal tajemství klanu Malkavian.	}
 {	175	}{	(jiný klan)	}{	(jiný klan)	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	181	}{	Hmm?	}{	Hmm?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	181	}{	Hm?	}{	Hm?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Co třeba klan Nosferatu?	}{	Co třeba klan Nosferatu?	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uhnětej mi fakta o klanu Nosferatu.	}
 {	183	}{	Co třeba klan Toreador?	}{	Co třeba klan Toreador?	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Promluv pravdu o klanu Toreador.	}
 {	184	}{	Co třeba klan Tremere?	}{	Co třeba klan Tremere?	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz příběh klanu Tremere.	}
@@ -94,7 +94,7 @@
 {	202	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé pohrdáníhodné prdele?	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé pohrdáníhodné prdele?	}{	211	}{	IsClan(pc,"Brujah")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	204	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	205	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	205	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	210	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	211	}{	A neříkal jsem to? Je to pár dní, co tě uchvátili, nemáš žádný pořádný vztah ke svýmu klanu, ale stejně máš potřebu dělat ramena a bušit se do prsou jen proto, že jsem řekl, co si myslím. To je ta vaše svobodomyslnost, cucáku jeden.[derisively] Jasně, nejde odolat, co? Pche.	}{	A neříkal jsem to? Je to pár dní, co tě uchvátili, nemáš žádný pořádný vztah ke svýmu klanu, ale stejně máš potřebu dělat ramena a bušit se do prsou jen proto, že jsem řekl, co si myslím. To je ta vaše svobodomyslnost, mrcho jedna.[derisively] Jasně, nejde odolat, co? Pche.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Tak budeme radši kámoši. Ještě mám dotaz...	}{	Tak budeme radši kámoši. Ještě mám dotaz...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -104,7 +104,7 @@
 {	222	}{	A ty sis snad mohl vybrat, jak vypadáš? To je to samý.	}{	A ty sis snad mohl vybrat, jak vypadáš? To je to samý.	}{	231	}{	IsClan(pc,"Gangrel")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	223	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	224	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	225	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	225	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	230	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	231	}{	Nějak jsem se tě dotknul, špindíro? No hlavně mi tu nikde neudělej loužičku, až budeš na odchodu.	}{	Nějak jsem se tě dotknul, špindíro? No hlavně mi tu nikde neudělej loužičku, až budeš na odchodu.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	Tak budeme radši kámoši. Ještě mám dotaz...	}{	Tak budeme radši kámoši. Ještě mám dotaz...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -112,7 +112,7 @@
 {	241	}{	Malkaviani[mahl-CAY-vee-uhns] jsou... zajímaví. Něco na nich je. To jak dokážou rozlišit moudrost od keců, je fakt umění, a ne s každým má cenu se bavit, ale podle mě je s nima sranda.	}{	Malkaviani[mahl-CAY-vee-uhns] jsou... zajímaví. Něco na nich je. To jak dokážou rozlišit moudrost od keců, je fakt umění, a ne s každým má cenu se bavit, ale podle mě je s nima sranda.	}{	#	}{	npc.SetDisposition("sad",2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	243	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	244	}{	A co Tereza? S tou je taky sranda?	}{	A co Tereza? S tou je taky sranda?	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	244	}{	A co Tereza? S tou je taky sranda?	}{	A co Tereza? S tou je taky sranda?	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	245	}{	A co Tereza? S tou je taky sranda?	}{	A co Tereza? S tou je taky sranda?	}{	41	}{	G.Bertram_Feud == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	246	}{	Sranda jako s temnou Janusovou dcerou?	}{	Sranda jako s temnou Janusovou dcerou?	}{	861	}{	G.Bertram_Feud == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	250	}{	Dík za tvůj čas. Už půjdu.	}{	Dík za tvůj čas. Už půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
@@ -121,14 +121,14 @@
 {	253	}{	To máš teda kliku.	}{	To máš teda kliku.	}{	261	}{	not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Osud vrhnul dobré světlo na tvou zvrácenou vizáž...	}
 {	254	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	255	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	256	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	256	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	260	}{	Dík za tvůj čas. Už půjdu.	}{	Dík za tvůj čas. Už půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	261	}{	Nosferatu se drží při sobě a shromažďují prostředky. Máme toho pod palcem víc, než by si kdokoliv tipnul. Naše sítě dosáhnou kamkoliv.	}{	Nosferatu se drží při sobě a shromažďují prostředky. Máme toho pod palcem víc, než by si kdokoliv tipnul. Naše sítě dosáhnou kamkoliv.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	A můžeš teda bráchovi z klanu vypomoct?	}{	A můžeš teda ségře z klanu vypomoct?	}{	501	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 0	}{	G.Bertram_M = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	263	}{	Patří Nosferatu do Kamarilly?	}{	Patří Nosferatu do Kamarilly?	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou podzemní červové částí šaškovské rodiny?	}
 {	264	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	265	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	266	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	266	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	270	}{	Zatím.	}{	Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	271	}{	Jsem loajální vůči klanu, vůči primogenovi a tím pádem i vůči Kamarille.	}{	Jsem loajální vůči klanu, vůči primogenovi a tím pádem i vůči Kamarille.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	A můžeš teda bráchovi z klanu vypomoct?	}{	A můžeš teda ségře z klanu vypomoct?	}{	501	}{	IsClan(pc,"Nosferatu") and G.Bertram_Map == 0	}{	G.Bertram_M = 2	}{	}{	}{	}{	}{	}{	}{	}
@@ -136,13 +136,13 @@
 {	274	}{	A máš je rád?	}{	A máš je rád?	}{	371	}{	pc.charisma < 3 and pc.CalcFeat("inspection") < 3 and pc.intelligence < 3 and pc.manipulation < 3	}{	}{	}{	}{	}{	}{	}{	}{	A máš šaškovskou rodinu v oblibě?	}
 {	275	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	276	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	277	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	277	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	280	}{	Měj se.	}{	Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	281	}{	Pche. S těma vyfešákovanýma pijavkama si moc netykám, ale viděl jsem je, jak zachází s lidma jako s loutkama, a to se jim musí nechat. Kdyby taky někdy zvedli tu svou úlisnou prdel a udělali něco užitečnýho místo aby si jen krmili svoje ego...	}{	Pche. S těma vyfešákovanýma pijavkama si moc netykám, ale viděl jsem je, jak zachází s lidma jako s loutkama, a to se jim musí nechat. Kdyby taky někdy zvedli tu svou úlisnou prdel a udělali něco užitečnýho místo aby si jen krmili svoje ego...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	Moc vtipné komentáře z bezpečí krysí nory...	}{	Moc vtipné komentáře z bezpečí krysí nory...	}{	291	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	283	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	284	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	285	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	285	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	290	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	291	}{	Sklapni, Don Juane, tvůj stříbrný jazyk by se mohl ušpinit tady o můj kobereček.	}{	Sklapni, Kleopatro, tvůj stříbrný jazyk by se mohl ušpinit tady o můj kobereček.	}{	#	}{	npc.SetDisposition("anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	Červe nechutnej. Ještě mám otázku...	}{	Červe nechutnej. Ještě mám otázku...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -151,23 +151,23 @@
 {	302	}{	Jeden, kterýmu můžeš nevěřit, stojí přímo před tebou.	}{	Jeden, kterýmu můžeš nevěřit, stojí přímo před tebou.	}{	311	}{	IsClan(pc,"Tremere")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	303	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	304	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	305	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
-{	310	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I leave you to your black baths. Farewell.	}
+{	305	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
+{	310	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě tvým černým lázním. Sbohem.	}
 {	311	}{	No, slyšel jsem, že váš klan pomalu vymírá.	}{	No, slyšel jsem, že váš klan pomalu vymírá.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	Dobrý vědět. Zajímá mě jiný klan...	}{	Dobrý vědět. Zajímá mě jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	313	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	314	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	314	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	320	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	321	}{	Podle mě mají jen špatnou reputaci. Je jasný, že se každej rád strefuje do těch, co jsou nahoře, ale když dojde na nějakou práci, Ventrue je ten, co se prosadí. Dokážou riskovat.	}{	Podle mě mají jen špatnou reputaci. Je jasný, že se každej rád strefuje do těch, co jsou nahoře, ale když dojde na nějakou práci, Ventrue je ten, co se prosadí. Dokážou riskovat.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	Neříkáš to jen proto, že já jsem Ventrue?	}{	Neříkáš to jen proto, že já jsem Ventrue?	}{	331	}{	IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	323	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	324	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
-{	325	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	325	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	330	}{	Dík za tvůj čas. Už půjdu.	}{	Dík za tvůj čas. Už půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	331	}{	To víš, že jo. Mluvím tady o těch vlivných Ventrue. Ty jseš ještě štěně.	}{	To víš, že jo. Mluvím tady o těch vlivných Ventrue. Ty jseš ještě štěně.	}{	#	}{	npc.SetDisposition("joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	Všechno má svůj čas. Zajímá mě jiný klan...	}{	Všechno má svůj čas. Zajímá mě jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	333	}{	Jasně. Chci se taky něco dovědět o sektách.	}{	Jasně. Chci se taky něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	334	}{	I wanted to know more about the sects.	}{	I wanted to know more about the sects.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Can you open my eyes to the sects?	}
+{	334	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
 {	340	}{	Mír.	}{	Mír.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Anarchové, pro jejich snahu mám respekt, všechen ten boj za svobodu a vůbec, ale jen se tím oblbujou. Tam, kde se objeví trocha moci k mání, tam se o ni lidi porvou. Nebo myslíš, že to vynalezla Kamarilla?	}{	Anarchové, pro jejich snahu mám respekt, všechen ten boj za svobodu a vůbec, ale jen se tím oblbujou. Tam, kde se objeví trocha moci k mání, tam se o ni lidi porvou. Nebo myslíš, že to vynalezla Kamarilla?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	Co víš o Ninesovi Rodriguezovi?	}{	Co víš o Ninesovi Rodriguezovi?	}{	961	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co víš o tom, co má místo jména číslo?	}
@@ -185,7 +185,7 @@
 {	372	}{	Co si myslíš o princi LaCroixovi?	}{	Co si myslíš o princi LaCroixovi?	}{	481	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	373	}{	Pověz mi o tom šaškoprinci!	}{	Pověz mi o tom šaškoprinci!	}{	921	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	377	}{	Chci se zeptat na nějaký klan...	}{	Chci se zeptat na nějaký klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
-{	378	}{	Chci se zeptat na nějaký klan...	}{	Chci se zeptat na nějaký klan...	}{	451	}{	G.Bertram_Sects == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
+{	378	}{	Taky jsem se tě chtěl zeptat na sekty.	}{	Taky jsem se tě chtěla zeptat na sekty.	}{	451	}{	G.Bertram_Sects == 0	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš mi otevřít oči, pokud jde o sekty?	}
 {	379	}{	Chci se zeptat na jinou sektu.	}{	Chci se zeptat na jinou sektu.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
 {	380	}{	Zatím.	}{	Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	381	}{	Kaitifové jsou takoví vyvrhelové, co neví nic o společnosti vampírů a ani neví, do kterého klanu patří - ztracení vampíři. Mám za to, že ses taky málem jedním stal, nebýt princova zásahu.	}{	Kaitifové jsou takoví vyvrhelové, co neví nic o společnosti vampírů a ani neví, do kterého klanu patří - ztracení vampíři. Mám za to, že ses taky málem jedním stala, nebýt princova zásahu.	}{	#	}{	}{	G.Bertram_Caitiff = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -247,7 +247,7 @@
 {	491	}{	Něco jo. Vtrhli do Kalifornie před pár lety. A pořádně to Anarchům natřeli. Ale Anarchové mají vážně kliku, že se tu Kamarilla objevila zrovna v té době. Snad se nám podaří se zorganizovat a vykopat odsud ty Kuei-jiny[KWAY-jin].	}{	Něco jo. Vtrhli do Kalifornie před pár lety. A pořádně to Anarchům natřeli. Ale Anarchové mají vážně kliku, že se tu Kamarilla objevila zrovna v té době. Snad se nám podaří se zorganizovat a vykopat odsud ty Kuei-jiny[KWAY-jin].	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	492	}{	Jasně. Chci se zeptat na klany...	}{	Jasně. Chci se zeptat na klany...	}{	171	}{	G.Bertram_Clans == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
 {	493	}{	Fajn. Co jiná sekta?	}{	Fajn. Co jiná sekta?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči k sektám?	}
-{	494	}{	I had some questions about the clans.	}{	I had some questions about the clans.	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Shine the light on the clans.	}
+{	494	}{	Mám pár otázek na klany.	}{	Mám pár otázek na klany.	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Posviť si na klany.	}
 {	500	}{	Zatím.	}{	Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	501	}{	[pondering]Hm. Jasně, co by ne.	}{	[pondering]Hm. Jasně, co by ne.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	(Auto-Link)	}{	(Auto-Link)	}{	511	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -277,7 +277,7 @@
 {	572	}{	Jo. Tady ho máš...	}{	Jo. Tady ho máš...	}{	591	}{	pc.HasItem("item_g_bertrams_cd") and pc.GetQuestState("BertramCD") == 2	}{	pc.RemoveItem("item_g_bertrams_cd"); pc.SetQuest("BertramCD", 3)	}{	}{	}{	}{	}{	}{	}{	Ano. Přijmi sobě tento silikonový dar, tvá ošklivosti...	}
 {	573	}{	Jo. Tady ho máš...	}{	Jo. Tady ho máš...	}{	591	}{	G.Patch_Plus == 0 and pc.HasItem("item_g_bertrams_cd") and pc.GetQuestState("BertramCD") == 1	}{	pc.RemoveItem("item_g_bertrams_cd"); pc.SetQuest("BertramCD", 3)	}{	}{	}{	}{	}{	}{	}{	Ano. Přijmi sobě tento silikonový dar, tvá ošklivosti...	}
 {	574	}{	Jo. Tady ho máš...	}{	Jo. Tady ho máš...	}{	591	}{	G.Patch_Plus == 1 and pc.HasItem("item_g_bertrams_cd") and pc.GetQuestState("BertramCD") == 1	}{	pc.RemoveItem("item_g_bertrams_cd"); pc.SetQuest("BertramCD", 2); pc.SetQuest("BertramCD", 3)	}{	}{	}{	}{	}{	}{	}{	Ano. Přijmi sobě tento silikonový dar, tvá ošklivosti...	}
-{	575	}{	Ještě ne...	}{	Ještě ne...	}{	781	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	ROM uniká mým smyslům...	}
+{	575	}{	Ne, jen jsem ti přišel říct, že LaCroix je pryč.	}{	Ne, jen jsem ti přišla říct, že LaCroix je pryč.	}{	781	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ne, ale přináším ti zprávu, že šaškoprinc padl.	}
 {	576	}{	Ještě ne...	}{	Ještě ne...	}{	581	}{	}{	}{	}{	}{	}{	}{	}{	}{	ROM uniká mým smyslům...	}
 {	581	}{	Tak tam měj oči na stopkách. Může být fakt kdekoliv.	}{	Tak tam měj oči na stopkách. Může být fakt kdekoliv.	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	582	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
@@ -293,7 +293,7 @@
 {	621	}{	Ale Sabbati svou nestvůrnou náturu glorifikují. Odmítají ji skrývat a pěkně po svém ji dávají na odiv. Taky jsou vygumovaní a lehkomyslní, jejich průměrná délka života je stejná jako u vampírské jepice.	}{	Ale Sabbati svou nestvůrnou náturu glorifikují. Odmítají ji skrývat a pěkně po svém ji dávají na odiv. Taky jsou vygumovaní a lehkomyslní, jejich průměrná délka života je stejná jako u vampírské jepice.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	A tos říkal, že jsou tam nějací smrtelníci?	}{	A tos říkal, že jsou tam nějací smrtelníci?	}{	131	}{	G.Bertram_Goodjob == 0	}{	}{	}{	}{	}{	}{	}{	}{	A to tam jsou jacýsi smrtelníci?	}
 {	623	}{	Můžeš mě dostat k tomu skladu?	}{	Můžeš mě dostat k tomu skladu?	}{	151	}{	G.Bertram_Goodjob == 0	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš mě dostat do toho skladištního domu?	}
-{	628	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	101	}{	G.Bertram_Goodjob == 1	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
+{	628	}{	Hmmm. Bertrame... mám na tebe pár vážných otázek.	}{	Hmmm. Bertrame... mám na tebe pár vážných otázek.	}{	101	}{	G.Bertram_Goodjob == 1	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
 {	629	}{	Zatím.	}{	Zatím.	}{	661	}{	G.Bertram_Goodjob == 1 and G.Story_State < 10	}{	}{	}{	}{	}{	}{	}{	}{	Nechám tě ve tvé temné koupeli. Sbohem.	}
 {	630	}{	Měj se.	}{	Měj se.	}{	0	}{	G.Bertram_Goodjob == 1 and G.Story_State >= 10	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už tu není.	}
 {	631	}{	Pěkná prácička, zelenáči. Cítil jsem tu explozi až sem. Taky je to ve všech zprávách. Páni, někde teď určitě nějací Sabbati vyjou po krvi.	}{	Pěkná prácička, mláďátko. Cítil jsem tu explozi až sem. Taky je to ve všech zprávách. Páni, někde teď určitě nějací Sabbati vyjou po krvi.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Bertram_Goodjob = 1; pc.SetQuest("Warehouse",7)	}{	}{	}{	}{	}{	}{	}{	}
@@ -443,7 +443,7 @@
 {	955	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	956	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	961	}{	Z toho, co vím, je to sympaťák. A to je problém. Nines Rodriguez je týpek, na jehož straně chceš být a čím dál víc našinců přechází k Anarchům kvůli němu.	}{	Z toho, co vím, je to sympaťák. A to je problém. Nines Rodriguez je týpek, na jehož straně chceš být a čím dál víc našinců přechází k Anarchům kvůli němu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	962	}{	I had some questions about the clans.	}{	I had some questions about the clans.	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Shine the light on the clans.	}
+{	962	}{	Mám pár otázek na klany.	}{	Mám pár otázek na klany.	}{	441	}{	G.Bertram_Clans == 0	}{	G.Bertram_Clans = 1	}{	}{	}{	}{	}{	}{	}{	Posviť si na klany.	}
 {	963	}{	Chci se zeptat na někoho jiného...	}{	Chci se zeptat na někoho jiného...	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vidím někoho ve své hlavě...	}
 {	964	}{	Chtěl bych se něco dovědět o klanech.	}{	Chtěla bych se něco dovědět o klanech.	}{	171	}{	G.Bertram_Clans == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na klany...	}
 {	965	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}

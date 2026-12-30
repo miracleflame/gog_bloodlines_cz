@@ -1,5 +1,5 @@
 {	1	}{	[Altered Voice]Měl byste zájem ušetřit peníze za meziměstské hovory? [Laughs]Moc dobrá práce při zachraňování našeho kluka. Mám tu tvý informace, hrdino...	}{	[Altered Voice]Měla byste zájem ušetřit peníze za meziměstské hovory? [Laughs]Moc dobrá práce při zachraňování našeho kluka. Mám tu tvý informace, hrdinko...	}{	#	}{	}{	pc.SetQuest("Barabus",3)	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Yes?	}{	Yes?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	Ano?	}{	Ano?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Stejnou informaci, kterou jsem dal tvému princi, jsem vyměnil Giovanniům za něco málo [smacks lips grotesquely]šťavnatých drbů. Oba jste měli stejnou šanci si ho vzít a oni holt byli o něco iniciativnější.	}{	Stejnou informaci, kterou jsem dal tvému princi, jsem vyměnil Giovanniům za něco málo [smacks lips grotesquely]šťavnatých drbů. Oba jste měli stejnou šanci si ho vzít a oni holt byli o něco iniciativnější.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Giovanniům?	}{	Giovanniům?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	He?	}
 {	13	}{	Tak mi řekni, kde ty Giovannie najdu, a já princi nic neřeknu.	}{	Tak mi řekni, kde ty Giovannie najdu, a já princi nic neřeknu.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz, kde mají krabici, a já neprozradím tvůj trik princi.	}

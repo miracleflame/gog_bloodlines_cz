@@ -37,7 +37,7 @@
 {	92	}{	Už to na mě jde... GRRR...	}{	Už to na mě jde... GRRR...	}{	101	}{	}{	G.McFly_Coming = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	[Frightened]Co to... co to s váma je?!	}{	[Frightened]Co to... co to s váma je?!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Mcfly_Frenzy = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Argh... VRRAAU!	}{	Argh... VRRAAU!	}{	0	}{	G.McFly_Coming == 1	}{	pc.FrenzyTrigger()	}{	}{	}{	}{	}{	}{	}{	}
-{	103	}{	Calm down. There's been a misunderstanding.	}{	Calm down. There's been a misunderstanding.	}{	21	}{	G.McFly_Coming == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	103	}{	Uklidni se. Došlo k nedorozumění.	}{	Uklidni se. Došlo k nedorozumění.	}{	21	}{	G.McFly_Coming == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Ale no tak. Já to tak nemyslel. Já to věděl, že s tou ženskou není něco v pořádku... Hele, dám ti prachy, cokoliv, jen mě nech jít, okej? Hlavně mě nemlať, prosím... Bože, asi jsem se posral.	}{	Ale no tak. Já to tak nemyslel. Já to věděl, že s tou ženskou není něco v pořádku... Hele, dám ti prachy, cokoliv, jen mě nech jít, okej? Hlavně mě nemlať, prosím... Bože, asi jsem se posral.	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Zmiz odsud. Někomu o tom řekneš a najdu si tě. A to pak nebude hezký.	}{	Zmiz odsud. Někomu o tom řekneš a najdu si tě. A to pak nebude hezký.	}{	0	}{	}{	G.Mcfly_Leave = 1	}{	}{	}{	}{	}{	}{	}{	Nashledanou. Až na to, že pokud váš jazyk nezůstane za zuby, nebude to šťastné shledání...	}
 {	113	}{	Naval všechno, co máš, a nic se ti nestane.	}{	Naval všechno, co máš, a nic se ti nestane.	}{	121	}{	G.Mcfly_Money == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

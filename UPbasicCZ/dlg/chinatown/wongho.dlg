@@ -250,22 +250,22 @@
 {	651	}{	Opět máte pravdu. Unesli ji Tongové, místní pouliční gang. Nevím, kdo to nařídil, ale chci to vědět. Kdo jste, cizinče? Zdá se, že vídíte věci jakoby skrze oči bohů...	}{	Opět máte pravdu. Unesli ji Tongové, místní pouliční gang. Nevím, kdo to nařídil, ale chci to vědět. Kdo jste, cizinko? Zdá se, že vídíte věci jakoby skrze oči bohů...	}{	#	}{	}{	G.Tong_Known = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	652	}{	Bohové se často šatí jako démoni. Přicházím od Ming-Xiao, královny zrcadel...	}{	Bohové se často šatí jako démoni. Přicházím od Ming-Xiao, královny zrcadel...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	661	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	671	}{	It is good to see you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	672	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	673	}{	Why are you here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	674	}{	I no longer wish to speak with you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	671	}{	Rád vás vidím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	672	}{	Ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	673	}{	Proč jste tady?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	674	}{	Už si s vámi nepřeji mluvit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	675	}{	Hai!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	676	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	677	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	678	}{	Thank you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	679	}{	What did you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	680	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	681	}{	I do not know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	682	}{	I cannot help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	683	}{	This is very good!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	684	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	685	}{	This is for you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	686	}{	I will send you an email about this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	676	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	677	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	678	}{	Děkuji vám.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	679	}{	Co jste to právě řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	680	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	681	}{	To nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	682	}{	S tím vám pomoci nemohu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	683	}{	To je velmi dobré!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	684	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	685	}{	Toto je pro vás.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	686	}{	Pošlu vám o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	693	}{	(Starting Condition)	}{	}{	621	}{	G.WongHo_End == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	694	}{	(Starting Condition)	}{	}{	301	}{	G.WongHo_Info == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	695	}{	(Starting Condition)	}{	}{	171	}{	G.Kiki_Rescued == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

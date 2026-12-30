@@ -46,7 +46,7 @@
 {	104	}{	Vlastně by mě zajímalo něco jiného...	}{	Vlastně by mě zajímalo něco jiného...	}{	141	}{	G.Regent_Questions == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	Napadla mě jiná věc...	}{	Napadla mě jiná věc...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Lóže je menší shromaždiště členů klanu Tremere. Já zde žiji a mí učňové čas od času také.	}{	Lóže je menší shromaždiště členů klanu Tremere. Já zde žiji a mí učňové čas od času také.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	112	}{	Co jste myslel tím uchvácením uvnitř pyramidy?	}{	Co jste myslel tím uchvácením uvnitř pyramidy?	}{	81	}{	G.Regent_Apprentice == 0 and IsClan(pc,"Tremere") and G.Regent_Questions == 0	}{	}{	}{	}{	}{	}{	}{	}{	What did you mean, "Embraced within the pyramid"?	}
+{	112	}{	Co jste myslel tím uchvácením uvnitř pyramidy?	}{	Co jste myslel tím uchvácením uvnitř pyramidy?	}{	81	}{	G.Regent_Apprentice == 0 and IsClan(pc,"Tremere") and G.Regent_Questions == 0	}{	}{	}{	}{	}{	}{	}{	}{	Co jste myslel tím "uchvácen uvnitř pyramidy"?	}
 {	113	}{	Bezva. A vy jste regent? Co to je?	}{	Bezva. A vy jste regent? Co to je?	}{	121	}{	G.Regent_Questions == 0 and G.Regent_Regent == 0	}{	G.Regent_Regent = 1	}{	}{	}{	}{	}{	}{	}{	Regent je pro mě neprůhledný a zastřený...	}
 {	114	}{	Jsem tady novej, Maxi. Takže o čem si tu vrabci štěbetají?	}{	Jsem tady nová, Maxi. Takže o čem si tu vrabci štěbetají?	}{	151	}{	G.PC_Heardepidemic == 0 and G.Regent_Questpestilence == 0 and G.Regent_Talkedepidemic == 0 and not IsDead("Bishop_Vick")	}{	}{	}{	}{	}{	}{	}{	}{	Povězte mi o tomto temném městě andělů...	}
 {	115	}{	Slyšel jsem něco o jakési epidemiii. Prý se to začíná vymykat z rukou...	}{	Slyšel jsem něco o jakési epidemiii. Prý se to začíná vymykat z rukou...	}{	171	}{	G.PC_Heardepidemic == 1 and G.Regent_Questpestilence == 0 and G.Regent_Talkedepidemic == 0 and not IsDead("Bishop_Vick")	}{	}{	}{	}{	}{	}{	}{	}{	Nákaza a epidemie se šíří mezi našimi bratry...	}
@@ -154,10 +154,10 @@
 {	293	}{	Myslím, že vaše slova prozrazují neloajálnost vůči LaCroixovi...	}{	Myslím, že vaše slova prozrazují neloajálnost vůči LaCroixovi...	}{	741	}{	}{	G.Regent_LaCroix = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	301	}{	[laughs]Ne, mládě. O tak mrzké cíle neusiluji. Můj jediný zájem se týká mého klanu a Kamarilly.	}{	[laughs]Ne, mládě. O tak mrzké cíle neusiluji. Můj jediný zájem se týká mého klanu a Kamarilly.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	V tomto pořadí?	}{	V tomto pořadí?	}{	311	}{	G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Příznačné pořadí vašich zájmů...	}
-{	303	}{	Whatever, I am leaving the city anyway.	}{	Whatever, I am leaving the city anyway.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 125	}{	}{	}{	}{	}{	}{	}{	}{	My mind is bored and already looking forward to other places.	}
-{	304	}{	So somebody else will move in as prince. Good luck to them.	}{	So somebody else will move in as prince. Good luck to them.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 120	}{	}{	}{	}{	}{	}{	}{	}{	Then another jester will take the throne. Happy ruling!	}
-{	305	}{	Great, because LA belongs to the Anarchs again.	}{	Great, because LA belongs to the Anarchs again.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 115	}{	}{	}{	}{	}{	}{	}{	}{	Then the free children will rule again.	}
-{	306	}{	Keep that in mind when the Sabbat comes for you.	}{	Keep that in mind when the Sabbat comes for you.	}{	0	}{	G.Credits_Running == 1 and G.Story_State < 110	}{	}{	}{	}{	}{	}{	}{	}{	Until the sword of Caine comes for your clan and your people.	}
+{	303	}{	To je jedno, stejně z města odjíždím.	}{	To je jedno, stejně z města odjíždím.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 125	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl se nudí a už se těší na jiná místa.	}
+{	304	}{	Takže se princem stane někdo jiný. Přeju mu hodně štěstí.	}{	Takže se princem stane někdo jiný. Přeju mu hodně štěstí.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 120	}{	}{	}{	}{	}{	}{	}{	}{	Na trůn pak usedne jiný šašek. Šťastnou vládu!	}
+{	305	}{	Výborně, protože L.A. znovu patří Anarchům.	}{	Výborně, protože L.A. znovu patří Anarchům.	}{	0	}{	G.Credits_Running == 1 and G.Story_State == 115	}{	}{	}{	}{	}{	}{	}{	}{	Pak budou znovu vládnout svobodné děti.	}
+{	306	}{	Vzpomeňte si na to, až si pro vás přijde Sabbat.	}{	Vzpomeňte si na to, až si pro vás přijde Sabbat.	}{	0	}{	G.Credits_Running == 1 and G.Story_State < 110	}{	}{	}{	}{	}{	}{	}{	}{	Dokud si pro váš klan a vaše lidi nepřijde Kainův meč.	}
 {	311	}{	[chuckles again, a little menacing]Ty se ve svém novém životě neztratíš. Nejméně to je mi zřejmé už teď.	}{	[chuckles again, a little menacing]Ty se ve svém novém životě neztratíš. Nejméně to je mi zřejmé už teď.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	To doufám. Ještě bych se zeptal na Kamarillu...	}{	To doufám. Ještě bych se zeptala na Kamarillu...	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Odestřete Kamarillu víc!	}
 {	313	}{	Ještě minutku...	}{	Ještě minutku...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jedna další věc...	}
@@ -234,7 +234,7 @@
 {	472	}{	No výborně. Ještě mě zajímá něco o chrličích...	}{	No výborně. Ještě mě zajímá něco o chrličích...	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekněte více o krvavých golemech!	}
 {	473	}{	Ještě mám něco jiného...	}{	Ještě mám něco jiného...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě jedna věc...	}
 {	474	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	480	}{	I'm outta here.	}{	I'm outta here.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I am no longer here.	}
+{	480	}{	Já mizím.	}{	Já mizím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	481	}{	[Sigh]Ano. Leccos o chrličích vím a o tomto konkrétním zvlášť. Doufal jsem, že už jej zastihla konečná smrt, ale zdá se, že mé dílo stále existuje, aby mě trápilo.	}{	[Sigh]Ano. Leccos o chrličích vím a o tomto konkrétním zvlášť. Doufal jsem, že už jej zastihla konečná smrt, ale zdá se, že mé dílo stále existuje, aby mě trápilo.	}{	#	}{	}{	G.Regent_Gargoyleinside = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	482	}{	Cože? To je váš chrlič?	}{	Cože? To je váš chrlič?	}{	491	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	To vy jste zrodil toho ďábla?	}
 {	483	}{	Cože? To je váš chrlič?	}{	Cože? To je váš chrlič?	}{	491	}{	G.Patch_Plus == 1	}{	pc.AwardExperience("Gargoyle05")	}{	}{	}{	}{	}{	}{	}{	To vy jste zrodil toho ďábla?	}
@@ -342,7 +342,7 @@
 {	782	}{	Stejně to tu stojí za hovno. Dávej si bacha...	}{	Stejně to tu stojí za hovno. Dávej si bacha...	}{	0	}{	pc.GetQuestState("Regent") == 0 or pc.GetQuestState("Regent") == 6	}{	}{	}{	}{	}{	}{	}{	}{	Z této lóže se mi převrací žaludek. Sblohem...	}
 {	783	}{	Stejně to tu stojí za hovno. Dávej si bacha...	}{	Stejně to tu stojí za hovno. Dávej si bacha...	}{	0	}{	pc.GetQuestState("Regent") > 0 and pc.GetQuestState("Regent") != 6	}{	pc.SetQuest("Regent",7)	}{	}{	}{	}{	}{	}{	}{	Z této lóže se mi převrací žaludek. Sblohem...	}
 {	791	}{	Odejdi. My dva už spolu nebudeme nikdy mluvit.	}{	Odejdi. My dva už spolu nebudeme nikdy mluvit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	792	}{	But...	}{	But...	}{	1267	}{	}{	}{	}{	}{	}{	}{	}{	}{	What...	}
+{	792	}{	Ale...	}{	Ale...	}{	1267	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co...	}
 {	801	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	811	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	821	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -413,24 +413,24 @@
 {	1241	}{	Nic dalšího ti k tomu neřeknu.	}{	Nic dalšího ti k tomu neřeknu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1242	}{	Ještě mám jinou otázku...	}{	Ještě mám jinou otázku...	}{	141	}{	G.Regent_Ending == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1243	}{	Tak já jdu...	}{	Tak já jdu...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1251	}{	Greetings.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1252	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1253	}{	What are you doing here?	}{	What are you doing here?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1254	}{	I no longer wish to speak with you.	}{	I no longer wish to speak with you.	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Now the jester prince has fallen, will you rule the city of angeles?	}
-{	1255	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1256	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1257	}{	Thank you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1258	}{	What did you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1259	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1260	}{	I do not know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1261	}{	I cannot help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1262	}{	I am pleased.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1263	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1264	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1265	}{	I will send you an email concerning this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1266	}{	[not voiced] This spectacle serves no one.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1267	}{	I no longer wish to speak with you.	}{	I no longer wish to speak with you.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1268	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Whatever.	}
+{	1251	}{	Buď pozdraven.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1252	}{	Ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1253	}{	Co tady děláš?	}{	Co tady děláš?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1254	}{	Jen jsem chtěl vědět, co bude teď, když je LaCroix pryč. Stanete se princem?	}{	Jen jsem chtěla vědět, co bude teď, když je LaCroix pryč. Stanete se princem?	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Teď, když šaškoprinc padl, budete vládnout městu andělů?	}
+{	1255	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1256	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1257	}{	Děkuji ti.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1258	}{	Co jsi to právě řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1259	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1260	}{	To nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1261	}{	S tím ti nemohu pomoci.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1262	}{	Jsem potěšen.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1263	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1264	}{	Vezmi si tohle.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1265	}{	Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1266	}{	[not voiced] Tohle divadlo nikomu neslouží.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1267	}{	Už si s tebou nepřeji mluvit.	}{	Už si s tebou nepřeji mluvit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1268	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To je fuk.	}
 {	1269	}{	(Starting Condition)	}{	}{	1253	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1270	}{	(Starting Condition)	}{	}{	1241	}{	G.Story_State >= 100 and G.Regent_Ending == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1271	}{	(Starting Condition)	}{	}{	851	}{	G.Story_State >= 100	}{	}{	}{	}{	}{	}{	}{	}{	}

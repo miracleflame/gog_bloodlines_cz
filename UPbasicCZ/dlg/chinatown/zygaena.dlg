@@ -93,7 +93,7 @@
 {	233	}{	Jasně, stejně není můj typ. A peníze se můžou hodit. Nashle.	}{	Jasně, stejně není můj typ. A peníze se můžou hodit. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Holek je mnoho, ale pokladu nikdy dost.	}
 {	234	}{	Nic neslibuju, ale domluvte to, budu tam.	}{	Nic neslibuju, ale domluvte to, budu tam.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Objevíme se. A vy udělejte něco s tím pachem.	}
 {	241	}{	Už jsem řekl dost... Omluvte mě.	}{	Už jsem řekl dost... Omluvte mě.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	242	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Excuse accepted.	}
+{	242	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Omluva se přijímá.	}
 {	251	}{	[Laughing]Ha Ha hah ahahah...	}{	[Laughing]Ha Ha hah ahahah...	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	Co tady sakra děláte? Kde je Zygaena?	}{	Co tady sakra děláte? Kde je Zygaena?	}{	261	}{	not IsDead("Yukie")	}{	}{	}{	}{	}{	}{	}{	}{	Ten smrad...	}
 {	253	}{	Co je tak k smíchu, debile?	}{	Co je tak k smíchu, debile?	}{	261	}{	not IsDead("Yukie")	}{	}{	}{	}{	}{	}{	}{	}{	HA HA HA HA HA HA!	}
@@ -117,14 +117,14 @@
 {	312	}{	Má vaše matka syna jménem Zygaena?	}{	Má vaše matka syna jménem Zygaena?	}{	321	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	321	}{	Ne... A něco takového bych být vámi nenaznačoval. Je to obchodní partner. A nepatří zrovna k těm, které bych měl v lásce.	}{	Ne... A něco takového bych být vámi nenaznačoval. Je to obchodní partner. A nepatří zrovna k těm, které bych měl v lásce.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	Mluvte o něm...	}{	Mluvte o něm...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	331	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	332	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	333	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	334	}{	I don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	335	}{	There's nothing I can do.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	336	}{	The fish market tonight. Don't forget.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	337	}{	Excuse me.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	338	}{	As I said -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	331	}{	Ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	332	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	333	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	334	}{	Nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	335	}{	Nemohu nic dělat.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	336	}{	Dnes v noci na rybím trhu. Nezapomeňte.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	337	}{	Promiňte.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	338	}{	Jak jsem říkal -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	339	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	340	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

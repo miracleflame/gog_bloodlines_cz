@@ -37,7 +37,7 @@
 {	86	}{	Okej, možná mi můžeš trochu rozumět. Ale ne na úrovni 'Byla jsem mezinárodní úkaz a teď vypadám jako správce krypty'. Bez urážky, ale to je něco jinýho.	}{	Okej, možná mi můžeš trochu rozumět. Ale ne na úrovni 'Byla jsem mezinárodní úkaz a teď vypadám jako správce krypty'. Bez urážky, ale to je něco jinýho.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	87	}{	No to je jedno. Prostě ji zabij a bude pokoj.	}{	No to je jedno. Prostě ji zabij a bude pokoj.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč to koťátko prostě neusmrtit?	}
 {	88	}{	Vnímám to spíš na úrovni 'jseš povrchní zahořklá kráva'...	}{	Vnímám to spíš na úrovni 'jseš povrchní zahořklá kráva'...	}{	341	}{	G.Imalia_Pissed < 1 and G.Imalia_Gotmag == 0 and G.Imalia_Quest < 2	}{	}{	}{	}{	}{	}{	}{	}{	Ať tě ta hnusná žluč nezadusí...	}
-{	89	}{	Teda to se divím, že tě ten mindrák ještě nezašlapal do země...	}{	Teda to se divím, že tě ten mindrák ještě nezašlapal do země...	}{	351	}{	G.Imalia_Pissed == 1 and G.Imalia_Gotmag == 0 and G.Imalia_Quest < 2	}{	}{	}{	}{	}{	}{	}{	}{	Your shoulder seems strained under that chunky chip.	}
+{	89	}{	Teda to se divím, že tě ten mindrák ještě nezašlapal do země...	}{	Teda to se divím, že tě ten mindrák ještě nezašlapal do země...	}{	351	}{	G.Imalia_Pissed == 1 and G.Imalia_Gotmag == 0 and G.Imalia_Quest < 2	}{	}{	}{	}{	}{	}{	}{	}{	Zdá se, že máš pod tím křivdivým břemenem namožené rameno.	}
 {	90	}{	Tady chcípnul pes, jdu pryč.	}{	Tady chcípnul pes, jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé spojování slov je děsivé. Sbohem...	}
 {	91	}{	Nechci ji zabít. To je moc rychlý a bezbolestný. Chci ji v branži nadosmrti znemožnit. Chci na ni vyhrabat takovou špínu, aby si i bulvár dvakrát rozmyslel, jestli to otiskne.	}{	Nechci ji zabít. To je moc rychlý a bezbolestný. Chci ji v branži nadosmrti znemožnit. Chci na ni vyhrabat takovou špínu, aby si i bulvár dvakrát rozmyslel, jestli to otiskne.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	To zní dobře. Co ti brání?	}{	To zní dobře. Co ti brání?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co brání takové bulvární přilnavosti?	}
@@ -111,12 +111,12 @@
 {	234	}{	Je mi z tebe zle. Ale ty prachy, co mi visíš si pochopitelně vezmu...	}{	Je mi z tebe zle. Ale ty prachy, co mi visíš si pochopitelně vezmu...	}{	241	}{	Humanity 3 & not IsClan(pc,"Malkavian") and G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	235	}{	Je mi z tebe zle. Ale ty prachy, co mi visíš si pochopitelně vezmu...	}{	Je mi z tebe zle. Ale ty prachy, co mi visíš si pochopitelně vezmu...	}{	241	}{	Humanity 3 & not IsClan(pc,"Malkavian") and G.Patch_Plus == 1	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	}
 {	236	}{	Už se můžeš radovat, na co čekáš...? Prostě naval, co dlužíš.	}{	Už se můžeš radovat, na co čekáš...? Prostě naval, co dlužíš.	}{	241	}{	Humanity -3	}{	}{	}{	}{	}{	}{	}{	}{	Tvé štěstí je jako temná skvrna. Předej mi mé zlato...	}
-{	237	}{	On second thought, I don't want your blood money. See ya.	}{	On second thought, I don't want your blood money. See ya.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Keep your thirty pieces of silver. I leave you to your karmic doom.	}
+{	237	}{	Víš co, tvoje krvavý peníze nechci. Měj se.	}{	Víš co, tvoje krvavý peníze nechci. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nech si svých třicet stříbrných. Zanechávám tě tvé karmické zkáze.	}
 {	238	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	Tumáš... Zaslouženě vydělaný.	}{	Tumáš... Zaslouženě vydělaný.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.MoneyAdd( 400 )	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Dík. Měj se.	}{	Dík. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Život je pro bohaté a mrtvé. Nechávám tě.	}
 {	243	}{	Jseš úchylnější, než jsem myslel. Měj se.	}{	Jseš úchylnější, než jsem myslela. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tyto lupeny byly zaplaceny krví. Sbohem.	}
-{	251	}{	You idiot! I told you I didn't want you to kill her! Did you read the papers? They've gone and turned her into some kind of martyr! You ruined everything!	}{	You idiot! I told you I didn't want you to kill her! Did you read the papers? They've gone and turned her into some kind of martyr! You ruined everything!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Imalia_Quest = 5; pc.SetQuest("Imalia",6)	}{	}{	}{	}{	}{	}{	}{	}
+{	251	}{	Ty idiote! Řekla jsem ti, že nechci, abys ji zabil! Četls noviny? Udělali z ní nějakou mučednici! Všechnos zkazil!	}{	Ty krávo! Řekla jsem ti, že nechci, abys ji zabila! Četlas noviny? Udělali z ní nějakou mučednici! Všechnos zkazila!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Imalia_Quest = 5; pc.SetQuest("Imalia",6)	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	253	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	254	}{	Ale aspoň je po ní, ne? To má taky nějakou cenu...	}{	Ale aspoň je po ní, ne? To má taky nějakou cenu...	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	Její smrt nepřinese odměnu?	}
@@ -170,21 +170,21 @@
 {	396	}{	Fajn. Přinesu ti ho... Zatím.	}{	Fajn. Přinesu ti ho... Zatím.	}{	0	}{	}{	pc.SetQuest("Guy",1); G.Imalia_Guymag = 1	}{	}{	}{	}{	}{	}{	}{	Najdu ten žhavý magazín. Sbohem...	}
 {	397	}{	Rozmyslím si to. Měj se.	}{	Rozmyslím si to. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná nad tím budu hloubat.	}
 {	398	}{	Takže si tu hodláš sedět a hovět si v sebelítosti?	}{	Takže si tu hodláš sedět a hovět si v sebelítosti?	}{	381	}{	}{	pc.SetQuest("Guy",4)	}{	}{	}{	}{	}{	}{	}{	Libuješ si v sebelítostném kňučení...	}
-{	401	}{	Hey, what's up?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	403	}{	What are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	404	}{	Get the hell away from me!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	405	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	406	}{	No way.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	407	}{	Thanks a lot.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	408	}{	What did you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	409	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	410	}{	I have no idea.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	411	}{	Can't help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	412	}{	That's cool.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	413	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	414	}{	This is for you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	415	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	401	}{	Čau, co je?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	402	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	403	}{	Co tady děláš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	404	}{	Vypadni ode mě!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	405	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	406	}{	Ani náhodou.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	407	}{	Díky moc.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	408	}{	Cos to teď řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	409	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	410	}{	Nemám vůbec tušení, kurva!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	411	}{	S tím ti nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	412	}{	To je super.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	413	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	414	}{	Tohle je pro tebe.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	415	}{	Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	420	}{	(Starting Condition)	}{	}{	391	}{	G.Imalia_Pissed == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	421	}{	(Starting Condition)	}{	}{	395	}{	G.Imalia_Quest > 3 and G.Imalia_Guymag == 0 and G.Flynn_Dead == 0 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	422	}{	(Starting Condition)	}{	}{	281	}{	G.Tawni_Dead == 1 and G.Imalia_Paid == 1 and G.Imalia_Guymag == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

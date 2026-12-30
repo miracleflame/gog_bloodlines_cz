@@ -184,7 +184,7 @@
 {	381	}{	Naneštěstí pro posly zkázy se zdá, že Pandořinu skříňku otvírat nebudeme. Ty značky, pokud mohu posoudit, jsou asyrského původu. Je to pozoruhodné dílo, ale nic šokujícího.	}{	Naneštěstí pro posly zkázy se zdá, že Pandořinu skříňku otvírat nebudeme. Ty značky, pokud mohu posoudit, jsou asyrského původu. Je to pozoruhodné dílo, ale nic šokujícího.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	391	}{	Prozatím jsem neměl příležitost to přejet svým jemným štětečkem. Myslím, že mám jeden v tašce.	}{	Prozatím jsem neměl příležitost to přejet svým jemným štětečkem. Myslím, že mám jeden v tašce.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	401	}{	Vzhledem k tomu, že něco takové vidím vůbec poprvé, můj odhad je stejně dobrý jako váš.	}{	Vzhledem k tomu, že něco takové vidím vůbec poprvé, můj odhad je stejně dobrý jako váš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{	But you are the specialist here.	}{	But you are the specialist here.	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	You know old things, I do not.	}
+{	402	}{	Ale odborník jsi tu ty.	}{	Ale odborník jsi tu ty.	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znáš staré věci, já ne.	}
 {	411	}{	Jak hluboko se musím ponořit, abych prokázal svou pravdu... Mladí bývají tak temperamentní. Naštěstí pro - Sebastiana, je to on? - jsem se již rozhodl, že sarkofág otevřu, abych celému městu ukázal, že Gehenna, na rozdíl od rozšířeného přesvědčení, nezačala.	}{	Jak hluboko se musím ponořit, abych prokázal svou pravdu... Mladí bývají tak temperamentní. Naštěstí pro - Sebastiana, je to on? - jsem se již rozhodl, že sarkofág otevřu, abych celému městu ukázal, že Gehenna, na rozdíl od rozšířeného přesvědčení, nezačala.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	A jak ho teda otevřeme?	}{	A jak ho teda otevřeme?	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	A... jak se krabice rozevře?	}
 {	413	}{	Slyšel jsi ho, prostě mu to otevřeme, aby dal konečně pokoj.	}{	Slyšel jsi ho, prostě mu to otevřeme, aby dal konečně pokoj.	}{	601	}{	}{	}{	}{	}{	}{	}{	}{	}{	CHCI HO OTEVŘÍT! Kdo to jsem? Nač to potřebujeme vědět...	}
@@ -259,14 +259,14 @@
 {	596	}{	Ještě si chci promluvit s princem.	}{	Ještě si chci promluvit s princem.	}{	881	}{	G.Story_State < 70	}{	}{	}{	}{	}{	}{	}{	}{	Ještě chci pohovořit s pánem věže.	}
 {	601	}{	Chceš snad vystoupit z organizace? To by chudáčkovi Sebastianovi zlomilo srdce... Ale vážně, radím ti tu šarádu se sarkofágem dotáhnout do konce, než zkusíš zběhnout. Princové nemají odmítnutí v lásce.	}{	Chceš snad vystoupit z organizace? To by chudáčkovi Sebastianovi zlomilo srdce... Ale vážně, radím ti tu šarádu se sarkofágem dotáhnout do konce, než zkusíš zběhnout. Princové nemají odmítnutí v lásce.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	602	}{	A jak ho teda otevřeme?	}{	A jak ho teda otevřeme?	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	A... jak se krabice rozevře?	}
-{	603	}{	Can we use Disciplines to look inside?	}{	Can we use Disciplines to look inside?	}{	611	}{	Intelligence 5	}{	G.Beckett_Auspex = 1	}{	}{	}{	}{	}{	}{	}{	Is there vampire magic to look into the box?	}
+{	603	}{	Nemůžeme se dovnitř podívat pomocí disciplín?	}{	Nemůžeme se dovnitř podívat pomocí disciplín?	}{	611	}{	Intelligence 5	}{	G.Beckett_Auspex = 1	}{	}{	}{	}{	}{	}{	}{	Neexistuje upíří kouzlo, které do té skříňky nahlédne?	}
 {	604	}{	Co myslíš, že v něm je?	}{	Co myslíš, že v něm je?	}{	611	}{	}{	}{	}{	}{	}{	}{	}{	}{	O... Co je v krabici?	}
 {	605	}{	Nemáš dynamit? Odstřelíme ten dekl a bude to.	}{	Nemáš dynamit? Odstřelíme ten dekl a bude to.	}{	621	}{	Humanity -8	}{	}{	}{	}{	}{	}{	}{	}{	'TNT' a 'klíč' se skoro rýmují...	}
 {	611	}{	Ty k tomu přilož ucho, já s tím zaštěrchám a pak mi můžeš říct, co myslíš, že tam je.	}{	Ty k tomu přilož ucho, já s tím zaštěrchám a pak mi můžeš říct, co myslíš, že tam je.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	612	}{	Fajn, blbá otázka. Tak jak se do toho dostaneme?	}{	Fajn, blbá otázka. Tak jak se do toho dostaneme?	}{	431	}{	Intelligence 2	}{	}{	}{	}{	}{	}{	}{	}{	Lepší nápad?	}
 {	613	}{	Bezva nápad.	}{	Bezva nápad.	}{	631	}{	Intelligence -2	}{	}{	}{	}{	}{	}{	}{	}{	Úžasné! Proto máš také svůj televizní pořad.	}
 {	614	}{	Nemáš dynamit? Odstřelíme ten dekl a bude to.	}{	Nemáš dynamit? Odstřelíme ten dekl a bude to.	}{	621	}{	Humanity -8	}{	}{	}{	}{	}{	}{	}{	}{	'TNT' a 'klíč' se skoro rýmují...	}
-{	615	}{	So I guess we can't look through stone like that. How to open it then?	}{	So I guess we can't look through stone like that. How to open it then?	}{	431	}{	G.Beckett_Auspex == 1	}{	}{	}{	}{	}{	}{	}{	}{	So no magic vision through this magic stone... how does the box open?	}
+{	615	}{	Takže přes takový kámen asi neuvidíme. Jak ho tedy otevřít?	}{	Takže přes takový kámen asi neuvidíme. Jak ho tedy otevřít?	}{	431	}{	G.Beckett_Auspex == 1	}{	}{	}{	}{	}{	}{	}{	}{	Takže žádné kouzelné vidění skrz kouzelný kámen... jak se skříňka otevírá?	}
 {	621	}{	Ano, jsem já to ale hlupák, to je ten racionální a správný postup. Je to jen neocenitelný kousek historie, beze všeho doběhni pro nějaké výbušniny...	}{	Ano, jsem já to ale hlupák, to je ten racionální a správný postup. Je to jen neocenitelný kousek historie, beze všeho doběhni pro nějaké výbušniny...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	A máš lepší nápad?	}{	A máš lepší nápad?	}{	431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lepší nápad?	}
 {	623	}{	Jasně, kde se dají nejblíž sehnat?	}{	Jasně, kde se dají nejblíž sehnat?	}{	631	}{	}{	}{	}{	}{	}{	}{	}{	}{	Úžasné! Proto máš také svůj televizní pořad.	}
@@ -429,7 +429,7 @@
 {	983	}{	Tento vampírský apokryf by se ti mohl hodit.	}{	Tento vampírský apokryf by se ti mohl hodit.	}{	661	}{	pc.HasItem("item_g_vampyr_apocrypha") and G.Patch_Plus == 1	}{	pc.RemoveItem("item_g_vampyr_apocrypha")	}{	}{	}{	}{	}{	}{	}{	Tato stará zaprášená kniha snad pomůže.	}
 {	984	}{	Omluv mě, musím se jít připravit na ten útok. Nashle.	}{	Omluv mě, musím se jít připravit na ten útok. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nyní vyčistím sabbatí krev z tohoto města.	}
 {	991	}{	Musím během několika hodin dokončit práci na tom sarkofágu, protože už na mě čekají jiné záležitosti. Promluvíme si zase někdy jindy.	}{	Musím během několika hodin dokončit práci na tom sarkofágu, protože už na mě čekají jiné záležitosti. Promluvíme si zase někdy jindy.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	992	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Will do.	}
+{	992	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Udělám to.	}
 {	1001	}{	Počkej!	}{	Počkej!	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1002	}{	(Auto-Link)	}{	(Auto-Link)	}{	1011	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1011	}{	[Worried]Jde o ten sarkofág...	}{	[Worried]Jde o ten sarkofág...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

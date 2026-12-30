@@ -148,7 +148,7 @@
 {	352	}{	A co?	}{	A co?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký další úkol?	}
 {	353	}{	Milerád to napravím. Na Žanetu mám vztek.	}{	Mileráda to napravím. Na Žanetu mám vztek.	}{	371	}{	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Nechci nic jiného, než očistit se od bílé dcery...	}
 {	354	}{	Udělej si to sama. Ja pracuju pro prince.	}{	Udělej si to sama. Ja pracuju pro prince.	}{	321	}{	G.Therese_Prince == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mě zajímá pouze šaškův úkol...	}
-{	361	}{	What?!? You can't tell me what to do anymore, Father! You'll never tell me what to do ever again!	}{	What?!? You can't tell me what to do anymore, Mother! You'll never tell me what to do ever again!	}{	#	}{	npc.SetDisposition("Therese",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	Co?!? Už mi nemůžeš rozkazovat, otče! Už nikdy mi nebudeš říkat, co mám dělat!	}{	Co?!? Už mi nemůžeš rozkazovat, matko! Už nikdy mi nebudeš říkat, co mám dělat!	}{	#	}{	npc.SetDisposition("Therese",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	No dobře, dobře! Čím to můžu napravit?	}{	No dobře, dobře! Čím to můžu napravit?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jakým skutkem se musím kát?	}
 {	363	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	371	}{	[Sighs, composes herself]Trochu jsem sestře vyhrožovala. Byly to plané výhružky, něco o ohni a jejích bezbožných saténových prostěradlech. Vzala to poněkud vážně a teď se mi vyhýbá. Chci jí vysvětlit, že jsem to řekla jen v rozčilení.	}{	[Sighs, composes herself]Trochu jsem sestře vyhrožovala. Byly to plané výhružky, něco o ohni a jejích bezbožných saténových prostěradlech. Vzala to poněkud vážně a teď se mi vyhýbá. Chci jí vysvětlit, že jsem to řekla jen v rozčilení.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -163,11 +163,11 @@
 {	401	}{	Za všechny její otravné výstřelky a nemožné naschvály bych jí to měla spočítat. Ale je to má sestra a měla bych jí umět ty přestupky odpustit. Nakonec jsem její stvořitelka. Prosím, pospěš si.	}{	Za všechny její otravné výstřelky a nemožné naschvály bych jí to měla spočítat. Ale je to má sestra a měla bych jí umět ty přestupky odpustit. Nakonec jsem její stvořitelka. Prosím, pospěš si.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	402	}{	Dobře. Zařídím to.	}{	Dobře. Zařídím to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	411	}{	Chci ji vidět. Ano, jakmile s ní promluvím, odvolám ten spor. Jen udělej, co říkám.	}{	Chci ji vidět. Ano, jakmile s ní promluvím, odvolám ten spor. Jen udělej, co říkám.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	412	}{	I'll do.	}{	I'll do.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Done and done.	}
+{	412	}{	Udělám to.	}{	Udělám to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hotovo, a ještě jednou hotovo.	}
 {	421	}{	[Sighs]Musím si s Žanetou promluvit z očí do očí. Nemám cas se o tom dohadovat.	}{	[Sighs]Musím si s Žanetou promluvit z očí do očí. Nemám cas se o tom dohadovat.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	422	}{	I understand.	}{	I understand.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I feel you.	}
+{	422	}{	Rozumím.	}{	Rozumím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Cítím s tebou.	}
 {	431	}{	Už spolu nemáme o čem mluvit. Nezapomenu, co se tu stalo, ale ty raději zapomeň. Pokud budeš mlcet a nebudeš zasahovat, vyhneme se konfliktu. Pamatuj, komu toto město patří.	}{	Už spolu nemáme o čem mluvit. Nezapomenu, co se tu stalo, ale ty raději zapomeň. Pokud budeš mlcet a nebudeš zasahovat, vyhneme se konfliktu. Pamatuj, komu toto město patří.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	432	}{	I remember.	}{	I remember.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	We keep it between our minds.	}
+{	432	}{	Pamatuju si to.	}{	Pamatuju si to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Necháme si to mezi svými myslemi.	}
 {	441	}{	Dobrý večer. Předpokládám, že se ti vede dobře. Co tě přivádí zpět do mého panství?	}{	Dobrý večer. Předpokládám, že se ti vede dobře. Co tě přivádí zpět do mého panství?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	443	}{	Tak jak to teď v Santa Monice vypadá?	}{	Tak jak to teď v Santa Monice vypadá?	}{	451	}{	G.Story_State > 20 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi o dámě u moře...	}
 {	444	}{	Jak se daří tvému městu?	}{	Jak se daří tvému městu?	}{	461	}{	G.Story_State > 35	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o svém království...	}
@@ -223,15 +223,15 @@
 {	554	}{	Buď ten spor ihned odvoláš, nebo tě přinutím ho odvolat.	}{	Buď ten spor ihned odvoláš, nebo tě přinutím ho odvolat.	}{	311	}{	}{	G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Osvoboď červa nebo já osvobodím tvou úskočnou hlavu od tvého těla...	}
 {	561	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítl podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítla podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	#	}{	}{	pc.SetQuest("Tourette",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	(Auto-Link)	}{	(Auto-Link)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
-{	571	}{	Of course you weren't! Just like you weren't working with him.	}{	Of course you weren't! Just like you weren't working with him.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	581	}{	So vulgar. I can't even look at you sometimes, you jezebel.	}{	So vulgar. I can't even look at you sometimes, you jezebel.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	591	}{	Just the sight of you - the sight of that wicked, painted pout concealing that dirty, diseased mind. Sin! You have no shame.	}{	Just the sight of you - the sight of that wicked, painted pout concealing that dirty, diseased mind. Sin! You have no shame.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	601	}{	Go ahead and mock me. You pull your pranks, make fun of my ways. It suits you. You're just one big joke.	}{	Go ahead and mock me. You pull your pranks, make fun of my ways. It suits you. You're just one big joke.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	611	}{	Should I start calling a duck a pig as well?	}{	Should I start calling a duck a pig as well?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	621	}{	Is it any different than the way you treated Father?	}{	Is it any different than the way you treated Father?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	631	}{	You don't say a word about Father!	}{	You don't say a word about Father!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	641	}{	At least he loved me.	}{	At least he loved me.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	651	}{	That's it, Jeanette. Run away from the truth. I'll take care of everything, as always.	}{	That's it, Jeanette. Run away from the truth. I'll take care of everything, as always.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	571	}{	No ovšemže nepletla! Stejně jako jsi s ním nespolupracovala.	}{	No ovšemže nepletla! Stejně jako jsi s ním nespolupracovala.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	581	}{	Tak vulgární. Někdy se na tebe nemůžu ani podívat, ty Jezábel.	}{	Tak vulgární. Někdy se na tebe nemůžu ani podívat, ty Jezábel.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	591	}{	Už jen pohled na tebe - na ty zkažené, zmalované rty, za kterými se skrývá špinavá, nemocná mysl. Hřích! Nemáš žádný stud.	}{	Už jen pohled na tebe - na ty zkažené, zmalované rty, za kterými se skrývá špinavá, nemocná mysl. Hřích! Nemáš žádný stud.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	Jen se mi vysmívej. Vyváděj ty své kousky, dělej si legraci z mých způsobů. Sluší ti to. Jsi jen jeden velký vtip.	}{	Jen se mi vysmívej. Vyváděj ty své kousky, dělej si legraci z mých způsobů. Sluší ti to. Jsi jen jeden velký vtip.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	611	}{	To mám začít říkat kachně prase?	}{	To mám začít říkat kachně prase?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	A liší se to nějak od toho, jak ses chovala k otci?	}{	A liší se to nějak od toho, jak ses chovala k otci?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	631	}{	O otci ani slovo!	}{	O otci ani slovo!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	641	}{	Mě aspoň měl rád.	}{	Mě aspoň měl rád.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	651	}{	No právě, Žaneto. Jen před pravdou utíkej. Já se o všechno postarám, jako vždycky.	}{	No právě, Žaneto. Jen před pravdou utíkej. Já se o všechno postarám, jako vždycky.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	661	}{	A než zapomenu, vezmi si tohle. Teď v noci se k tomu hotelu dostaneš jedině tunelem z kanalizace. Tímto klíčem otevřeš vrátka do toho tunelu.	}{	A než zapomenu, vezmi si tohle. Teď v noci se k tomu hotelu dostaneš jedině tunelem z kanalizace. Tímto klíčem otevřeš vrátka do toho tunelu.	}{	#	}{	}{	pc.GiveItem("item_k_oceanhouse_sewer_key"); G.Therese_Questions = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	662	}{	Kanalizace? V pohodě.	}{	Kanalizace? V pohodě.	}{	241	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	663	}{	Kanalizace? Snad nečekáš, že se budu brodit takovým svinstvem?	}{	Kanalizace? Snad nečekáš, že se budu brodit takovým svinstvem?	}{	171	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}

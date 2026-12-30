@@ -92,7 +92,7 @@
 {	212	}{	Jste Hatter? Ten spisovatel?	}{	Jste Hatter? Ten spisovatel?	}{	21	}{	G.Hatter_Bugfix == 0 and G.Velvet_Quest == 3 and G.David_Writer == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	Zajímá mě ten váš rukopis. Máte nějakou kopii?	}{	Zajímá mě ten váš rukopis. Máte nějakou kopii?	}{	71	}{	G.Hatter_Bugfix == 0 and G.Velvet_Quest == 3 and G.David_Manuscript == 1 and not pc.HasItem("item_g_hatters_screenplay")	}{	}{	}{	}{	}{	}{	}{	}{	Ta vaše slova, máte s sebou jejich kopii?	}
 {	214	}{	Hledám Hattera, je tohle váš píseček?	}{	Hledám Hattera, je tohle váš píseček?	}{	281	}{	G.Hatter_Bugfix == 0 and G.Velvet_Quest == 3 and IsClan(pc,"Malkavian") and G.David_Writer == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hledám Hattera, je tohle váš píseček?	}
-{	215	}{	Chci se zeptat na vaše psaní. Na čem teď pracujete?	}{	I wanted to ask about your writing. What do you write?	}{	31	}{	G.Hatter_Bugfix == 0 and G.David_Writer == 1 and G.David_Manuscript == 0	}{	}{	}{	}{	}{	}{	}{	}{	What do you forge with your pen?	}
+{	215	}{	Chci se zeptat na vaše psaní. Na čem teď pracujete?	}{	Chci se zeptat na vaše psaní. Na čem teď pracujete?	}{	31	}{	G.Hatter_Bugfix == 0 and G.David_Writer == 1 and G.David_Manuscript == 0	}{	}{	}{	}{	}{	}{	}{	}{	Co kováte svým perem?	}
 {	216	}{	Jde o vaše psaní. Na čem teď děláte?	}{	Jde o vaše psaní. Na čem teď děláte?	}{	51	}{	G.Hatter_Bugfix == 0 and G.David_Writer == 2 and G.David_Manuscript == 0	}{	}{	}{	}{	}{	}{	}{	}{	Co kováte svým perem?	}
 {	217	}{	Víte, že v jednom z vašich pokojů je mrtvola?	}{	Víte, že v jednom z vašich pokojů je mrtvola?	}{	201	}{	G.Muddy_Dead == 1 and G.Body_Told == 0	}{	G.Body_Told = 1	}{	}{	}{	}{	}{	}{	}{	Mrtví se zabydleli ve vašem podniku.	}
 {	218	}{	Co? Ne, jen se tu rozhlížím.	}{	Co? Ne, jen se tu rozhlížím.	}{	11	}{	G.Hatter_Bugfix == 0 and G.Velvet_Quest != 4 and G.David_Writer == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -144,7 +144,7 @@
 {	323	}{	Je něco v nepořádku?	}{	Je něco v nepořádku?	}{	321	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	325	}{	Dobrý vědět, že tu zaměstnávají duševně choré. Radši půjdu.	}{	Dobrý vědět, že tu zaměstnávají duševně choré. Radši půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	326	}{	Zapomeňte, že jste mě viděl.	}{	Zapomeňte, že jste mě viděl.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	331	}{	[Nods]Uh huh.	}{	[Nods]Uh huh.	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	331	}{	[Nods]Jo.	}{	[Nods]Jo.	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	334	}{	Váš scénář. Chci ho.	}{	Váš scénář. Chci ho.	}{	351	}{	}{	G.David_Rob = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	338	}{	Jen se ptám. Nashle.	}{	Jen se ptám. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Tady!	}{	Tady!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	pc.SetQuest("Writer",8); pc.GiveItem("item_g_hatters_screenplay")	}{	}{	}{	}{	}{	}{	}{	}
@@ -160,36 +160,36 @@
 {	365	}{	Dej to sem. Za každou minutu čekání ti useknu prst.	}{	Dej to sem. Za každou minutu čekání ti useknu prst.	}{	91	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Buď si vezmu ten scénář a nebo ty ruce, co jej vytvořily.	}
 {	366	}{	Fajn... Já se vrátím.	}{	Fajn... Já se vrátím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jdu lovit bílé králíčky, kloboučníku, ale na čaj se vrátím.	}
 {	367	}{	Zkusil jsem to po dobrém, ale teď je čas na násilí.	}{	Zkusila jsem to po dobrém, ale teď je čas na násilí.	}{	0	}{	Humanity -5	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Kloboučníku, hlavu dolů!	}
-{	371	}{	I'll email you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	372	}{	How's it going?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	373	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	374	}{	Aw, man, what now?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	375	}{	Can't you just leave me alone already?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	376	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	377	}{	Nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	378	}{	Thanks a heap.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	379	}{	WHAT?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	380	}{	Yeah, don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	381	}{	Can't help.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	382	}{	Awesome!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	383	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	384	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	371	}{	Pošlu vám e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	372	}{	Jak to jde?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	373	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	374	}{	Ale ne, co zase?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	375	}{	To mě už nemůžete nechat na pokoji?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	376	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	377	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	378	}{	Mockrát díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	379	}{	COŽE?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	380	}{	Jo, to nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	381	}{	S tím nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	382	}{	Super!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	383	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	384	}{	Tady máte.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	385	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	386	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	387	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	388	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	391	}{	Shhh. Did you hear something?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	392	}{	No. If someone is out there, let him come to us. There's only one way in here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	393	}{	Yes.  I suppose.  But I don't know the man who can hold his breath for that long.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	394	}{	(A slight pause)Ah, yes. I see your point, brother.  We shall be cautious indeed.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	395	}{	Any second now...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	396	}{	Never know what hit them.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	397	}{	Hmm.... Let's hope so.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	398	}{	Does this mean I have to put my pants back on?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	399	}{	Hey! You see somethin' out there?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	400	}{	Out there... in the trains. I swear I saw somethin' movin'!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	401	}{	What? I ain't scared a nothin'. Scared for whoever decides to come and get a piece of this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{	Now who's scared?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	391	}{	Pššt. Slyšels něco?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	392	}{	Ne. Jestli tam někdo je, ať si přijde za námi. Dovnitř vede jen jedna cesta.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	393	}{	Ano, to asi jo, ale... neznám člověka, který by dokázal zadržet dech na tak dlouho.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	394	}{	[A slight pause]Aha, ano. Už ti rozumím, bratře. Ehm... opravdu budeme opatrní.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	395	}{	Už každou chvíli...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	396	}{	Ani nebudou vědět, co je trefilo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	397	}{	Hmm... Tak snad.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	398	}{	To si teď jako musím zase oblíct kalhoty?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	399	}{	Hele! Vidíš tam něco?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	400	}{	Tam venku... mezi vlaky. Přísahám, že se tam něco hnulo!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	401	}{	Co? Já se ničeho nebojím. Bojím se spíš o toho, kdo si sem pro něco přijde.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	402	}{	A kdo se bojí teď?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	411	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	421	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	431	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

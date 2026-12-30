@@ -33,11 +33,11 @@
 {	83	}{	Přeji dobrý večer.	}{	Přeji dobrý večer.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	Promiňte, zdá se, že jsem ztratil svou pozvánku, můžete se mi po ní podívat?	}{	Promiňte, zdá se, že jsem ztratil svou pozvánku, můžete se mi po ní podívat?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	Now is not the time to bring this up, dear. We're just going to go inside and act like there's absolutely nothing wrong.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	111	}{	For all they know, we're the happiest couple in the place - just keep it under two glasses of wine.  Do you think you could do that, Maria?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	Teď není vhodná chvíle to vytahovat, miláčku. Prostě půjdeme dovnitř a budeme dělat, že je všechno v naprostém pořádku.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	Pro ně jsme tady ten nejšťastnější pár. Hlavně nevypij víc než dvě skleničky vína! Myslíš, že to zvládneš, Marie?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	[Scream in fear]Ááá! Pomoc!!	}{	[Scream in fear]Ááá! Pomoc!!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	gio1_victorMariaFlee()	}{	}{	}{	}{	}{	}{	}{	}
-{	131	}{	Are you positive you haven't lost my invitation?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	Jste si jistí, že jste mou pozvánku neztratili?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	Zase bude v pořádku... Hned jak do ní naliju hrnek kafe.	}{	Zase bude v pořádku... Hned jak do ní naliju hrnek kafe.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Být vámi, tak se bojím, že mě ztrapní.	}{	Být vámi, tak se bojím, že mě ztrapní.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ona je chodící cirkus.	}
 {	143	}{	Strčte jí prst do krku a nechte ji vyzvracet se. To ji probere.	}{	Strčte jí prst do krku a nechte ji vyzvracet se. To ji probere.	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechte ji, ať vyvrhne své zlé kořalkové duchy...	}
@@ -51,13 +51,13 @@
 {	172	}{	Snad se uvidíme vevnitř, Viktore.	}{	Snad se uvidíme vevnitř, Viktore.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme v temné uličče. Nebo vevnitř. Odcházím.	}
 {	181	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	G.Victor_Dominate = 1; G.Victor_Know = 1; pc.GiveItem("item_g_giovanni_invitation_victor")	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Děkuju, já.	}{	Děkuju, já.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	191	}{	C'mon Maria, we're going home.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	194	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	195	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	196	}{	What is it now?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	197	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	198	}{	I can't help you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	199	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	191	}{	Pojď Mario, jdeme domů.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	194	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	195	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	196	}{	Co zase?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	197	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	198	}{	S tím vám nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	199	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	200	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	201	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

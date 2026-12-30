@@ -38,9 +38,9 @@
 {	124	}{	A co mám jako dělat?	}{	A co mám jako dělat?	}{	131	}{	Appearance 2 & not pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Jak zastavím hordy zombií?	}
 {	131	}{	Víš, já vím, že technicky už jseš mrtvá, ale... Sakra, ty jseš ale sexy prcina. Kdes byla, když jsi ještě dýchala, co? Asi bys neměla zájem si trochu...?	}{	Víš, já vím, že technicky už jseš mrtvá, ale... Sakra, ty jseš ale sexy prcina. Kdes byla, když jsi ještě dýchala, co? Asi bys neměla zájem si trochu...?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Romero_Crush = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Mohu si potřít přirození krví, až budeš přirážet do mé mrtvoly. Okej?	}{	Mohu si potřít přirození krví, až budeš přirážet do mé mrtvoly. Okej?	}{	341	}{	IsClan(pc,"Malkavian") and G.Player_Homo == 0	}{	G.Romero_Crush = 0	}{	}{	}{	}{	}{	}{	}{	}
-{	133	}{	Hele, neodbíhej od tématu, Romero.	}{	Hele, neodbíhej od tématu, Romero.	}{	511	}{	}{	G.Romero_Crush = 0	}{	}{	}{	}{	}{	}{	}{	I'd rather speak of your other love for the undead.	}
+{	133	}{	Hele, neodbíhej od tématu, Romero.	}{	Hele, neodbíhej od tématu, Romero.	}{	511	}{	}{	G.Romero_Crush = 0	}{	}{	}{	}{	}{	}{	}{	Raději bych mluvil o tvé druhé lásce k nemrtvým.	}
 {	134	}{	I kdybych byla technicky živá, stejně bych ti nedala. Vrať se k tomu, o čem jsme se bavili.	}{	I kdybych byla technicky živá, stejně bych ti nedala. Vrať se k tomu, o čem jsme se bavili.	}{	521	}{	not IsClan(pc,"Malkavian")	}{	G.Romero_Crush = 0	}{	}{	}{	}{	}{	}{	}{	}
-{	135	}{	Možná, ale nejdřív vyřídíme obchod.	}{	Možná, ale nejdřív vyřídíme obchod.	}{	531	}{	 G.Player_Homo == 0	}{	}{	}{	}{	}{	}{	}{	}{	Fleshy pleasure? Sounds like a laugh... but fleshy business first.	}
+{	135	}{	Možná, ale nejdřív vyřídíme obchod.	}{	Možná, ale nejdřív vyřídíme obchod.	}{	531	}{	 G.Player_Homo == 0	}{	}{	}{	}{	}{	}{	}{	}{	Tělesné potěšení? To by byla zábava... ale nejdřív tělesný obchod.	}
 {	141	}{	Budu zpátky tak za pět minut. Kdyby se tu ukázaly nějaký zombie, musíš je sundat. Ale jsou mrtvý, takže je musíš buď rozsekat na cucky, nebo jim odstřelit hlavu. Hlavně ať tě nekousnou.	}{	Budu zpátky tak za pět minut. Kdyby se tu ukázaly nějaký zombie, musíš je sundat. Ale jsou mrtvý, takže je musíš buď rozsekat na cucky, nebo jim odstřelit hlavu. Hlavně ať tě nekousnou.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Romero_Details = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Proč ne? Stala by se ze mě taky zombie?	}{	Proč ne? Stala by se ze mě taky zombie?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přivede mě to do stavu zombie? Je ve mě svěcená voda.	}
 {	143	}{	Tak fajn. Vezmu to za tebe. Ale radši tady za těch pět minut buď, jinak jdu pryč.	}{	Tak fajn. Vezmu to za tebe. Ale radši tady za těch pět minut buď, jinak jdu pryč.	}{	541	}{	G.Romero_Crush == 1	}{	}{	}{	}{	}{	}{	}{	}{	Za šest minut budu na jiném místě. Do té doby jsem ty.	}
@@ -87,7 +87,7 @@
 {	243	}{	Munici nechci, protože neumím střílet. Nauč mě něco.	}{	Munici nechci, protože neumím střílet. Nauč mě něco.	}{	271	}{	Firearms -3 & G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Kterým koncem míříš na věc, kterou chceš zabít?	}
 {	244	}{	Se zbraní zacházet umím. Můžu si tu pušku nechat?	}{	Se zbraní zacházet umím. Můžu si tu pušku nechat?	}{	261	}{	Firearms 4 & (G.Patch_Plus == 1 and G.Romero_Reward == 0)	}{	}{	}{	}{	}{	}{	}{	}{	Půjčenou pušku, prosím.	}
 {	245	}{	Munici nechci, protože neumím střílet. Nauč mě něco.	}{	Munici nechci, protože neumím střílet. Nauč mě něco.	}{	271	}{	Firearms -4 & (G.Patch_Plus == 1 and G.Romero_Reward == 0)	}{	}{	}{	}{	}{	}{	}{	}{	Kterým koncem míříš na věc, kterou chceš zabít?	}
-{	246	}{	Thanks, but I don't need anything right now.	}{	Thanks, but I don't need anything right now.	}{	0	}{	}{	G.Romero_Quest = 4	}{	}{	}{	}{	}{	}{	}{	I'm good as I am.	}
+{	246	}{	Dík, ale teď nic nepotřebuju.	}{	Dík, ale teď nic nepotřebuju.	}{	0	}{	}{	G.Romero_Quest = 4	}{	}{	}{	}{	}{	}{	}{	Mně je dobře tak, jak jsem.	}
 {	251	}{	A je to. Snad ti to bude líp mířit. A tu pušku si nech. Byla by hrozná škoda, kdyby se tomu tvýmu supr vymakanýmu tělu něco stalo. Dávej na sebe bacha, jasný?	}{	A je to. Snad ti to bude líp mířit. A tu pušku si nech. Byla by hrozná škoda, kdyby se tomu tvýmu supr vymakanýmu tělu něco stalo. Dávej na sebe bacha, jasný?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Romero_Ally = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	253	}{	Jasný, Romero.	}{	Jasný, Romero.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Buď sladký, páchneš kysele. Jsem pryč.	}
 {	254	}{	Díky za lekci...	}{	Díky za lekci...	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když zastřelím cizince, vzpomenu si na tebe. Sbohem.	}
@@ -125,11 +125,11 @@
 {	342	}{	Jak se provede epická bitva se zombiemi?	}{	Jak se provede epická bitva se zombiemi?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak se provede epická bitva se zombiemi?	}
 {	351	}{	To jsem si mohl myslet, že vylezou, když tu nebudu. To znamená, že se učí. Pomůžeš mi dodělat ty zbývající?	}{	To jsem si mohl myslet, že vylezou, když tu nebudu. To znamená, že se učí. Pomůžeš mi dodělat ty zbývající?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.SetQuest("Romero",2); G.Romero_Hammer = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	352	}{	Není třeba, vážně.	}{	Není třeba, vážně.	}{	211	}{	}{	}{	}{	}{	}{	}{	}{	}{	To nepotřebujeme.	}
-{	361	}{	Hi, Deb, this is... [making up a fake name]uh, Viggo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	371	}{	Um, I'm working the late shift... here at the... uh, Yacht Club.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	381	}{	Two.... Actually three, one is.... in the shop.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	391	}{	Um.... You probably wouldn't know the brand, I, uh.... bought them in Italy.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	401	}{	Um... yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	Ahoj, Deb, tady... [making up a fake name]ehm, Viggo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	371	}{	Ehm, mám noční... tady v... eh, v jachetním klubu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	381	}{	Dvě... Vlastně tři, jedna je... v servisu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	391	}{	Ehm... Tu značku asi nebudeš znát, já, eh... koupil jsem je v Itálii.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	401	}{	Ehm... ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	411	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	421	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	431	}{	Vždyť se na sebe podívej. Proč bych si měl myslet, že nejseš zombie?[shakes his head] Ti Nosferatu...	}{	Vždyť se na sebe podívej. Proč bych si měl myslet, že nejseš zombie?[shakes his head] Ti Nosferatu...	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -222,10 +222,10 @@
 {	665	}{	To je nějak málo... Co takhle přitlačit?	}{	To je nějak málo... Co takhle přitlačit?	}{	691	}{	Haggle 6	}{	pc.MoneyAdd( 75 )	}{	}{	}{	}{	}{	}{	}{	Více peněz!	}
 {	670	}{	Díky.	}{	Díky.	}{	651	}{	}{	}{	}{	}{	}{	}{	}{	}{	Peníze!	}
 {	671	}{	Někdy chlap potřebuje upustit páru a někdy mu v tom vystřelení zombie mozku z hlavy nepomůže. No tak, jseš taky chlap, chápeš, ne?	}{	Někdy chlap potřebuje upustit páru a někdy mu v tom vystřelení zombie mozku z hlavy nepomůže. Prostě... dočasný přetlak.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	672	}{	Ušetřím ti cestu a někoho ti přivedu...	}{	Ušetřím ti cestu a někoho ti přivedu...	}{	621	}{	G.Romero_Quest != 4	}{	}{	}{	}{	}{	}{	}{	}{	The trip is not your future, it is mine.	}
+{	672	}{	Ušetřím ti cestu a někoho ti přivedu...	}{	Ušetřím ti cestu a někoho ti přivedu...	}{	621	}{	G.Romero_Quest != 4	}{	}{	}{	}{	}{	}{	}{	}{	Ta cesta není tvá budoucnost, je má.	}
 {	673	}{	Někoho ti přivedu.	}{	Někoho ti přivedu.	}{	621	}{	G.Romero_Quest == 4	}{	}{	}{	}{	}{	}{	}{	}{	Ulovím ti nějakou oběť.	}
 {	674	}{	Jsi zase nadrženej?	}{	Jsi zase nadrženej?	}{	551	}{	Appearance 2 & G.Romero_Crush == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vidím, jak uvnitř sáláš!	}
-{	675	}{	I think I know what you mean.	}{	I think I know what you mean.	}{	551	}{	Appearance 2 & not pc.IsMale() and G.Player_Homo == 0	}{	G.Romero_Crush = 1	}{	}{	}{	}{	}{	}{	}{	I see what you are seeing.	}
+{	675	}{	Asi vím, co máš na mysli.	}{	Asi vím, co máš na mysli.	}{	551	}{	Appearance 2 & not pc.IsMale() and G.Player_Homo == 0	}{	G.Romero_Crush = 1	}{	}{	}{	}{	}{	}{	}{	Vidím to, co ty.	}
 {	680	}{	Ty jseš doopravdy ubožák.	}{	Ty jseš doopravdy ubožák.	}{	601	}{	}{	}{	}{	}{	}{	}{	}{	}{	Víří mi to v žaludku...	}
 {	681	}{	[little embarrassed]No, nevím... Co máš na mysli?	}{	[little embarrassed]No, nevím... Co máš na mysli?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	682	}{	Já taky nevím... Cos to chtěl vlastně zařizovat?	}{	Já taky nevím... Cos to chtěl vlastně zařizovat?	}{	671	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaké zařizování se ti chtělo dělat?	}

@@ -164,15 +164,15 @@
 {	463	}{	Má máma mi říkala, abych se nikdy nebavil s výplody své fantazie.	}{	Má máma mi říkala, abych se nikdy nebavila s výplody své fantazie.	}{	511	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	471	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	481	}{	Tak se podívejme, co tu mám. Pro spřátelenou kanálovou krysu to nebude nijak zvlášť drahý.	}{	Tak se podívejme, co tu mám. Pro spřátelenou kanálovou krysu to nebude nijak zvlášť drahý.	}{	#	}{	}{	spawnPack(); G.Pack_Given = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	482	}{	A free Elder Vitae, that's generous indeed, many thanks. Anything else?	}{	A free Elder Vitae, that's generous indeed, many thanks. Anything else?	}{	641	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	482	}{	Starší vitae zadarmo, to je vskutku štědré, mockrát díky. Ještě něco?	}{	Starší vitae zadarmo, to je vskutku štědré, mockrát díky. Ještě něco?	}{	641	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	483	}{	(Auto-Link)	}{	(Auto-Link)	}{	641	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	484	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	491	}{	Tak se podívejme, co tu mám...	}{	Tak se podívejme, co tu mám...	}{	#	}{	}{	spawnPack(); G.Pack_Given = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	492	}{	Thanks, you can never have enough blue blood. Anything else?	}{	Thanks, you can never have enough blue blood. Anything else?	}{	641	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	492	}{	Díky, modré krve není nikdy dost. Ještě něco?	}{	Díky, modré krve není nikdy dost. Ještě něco?	}{	641	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	493	}{	(Auto-Link)	}{	(Auto-Link)	}{	641	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	494	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	501	}{	Tak se podívejme, co tu mám... Pro někoho z vašeho klanu to nebude levný.	}{	Tak se podívejme, co tu mám... Pro někoho z vašeho klanu to nebude levný.	}{	#	}{	}{	spawnPack(); G.Pack_Given = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	502	}{	One measely blood pack? Very funny. Anything else?	}{	One measely blood pack? Very funny. Anything else?	}{	651	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	502	}{	Jeden mizerný sáček krve? Moc vtipné. Ještě něco?	}{	Jeden mizerný sáček krve? Moc vtipné. Ještě něco?	}{	651	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	503	}{	(Auto-Link)	}{	(Auto-Link)	}{	651	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	504	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	511	}{	Ztratil ses?	}{	Ztratila ses?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -261,20 +261,20 @@
 {	781	}{	[Menacing cackling]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	791	}{	[Haunting laughter]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	801	}{	[Frightening snickering/giggling]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	811	}{	[Chuckles to self]Am I the only one who saw this coming a million miles away?	}{	[Chuckles to self]Am I the only one who saw this coming a million miles away?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	814	}{	I'll send you an email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	815	}{	Look who's here....	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	816	}{	Oh, boy, my favorite person.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	817	}{	[Hostile]Disappear, boss.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	818	}{	Yup.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	819	}{	Nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	820	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	821	}{	WHAT?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	822	}{	I don't know... or do I?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	823	}{	Can't help ya.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	824	}{	[Excited]How about that!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	825	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	826	}{	[Giving player something]Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	811	}{	[Chuckles to self]To jsem fakt jediný, kdo to viděl přicházet na milion kilometrů?	}{	[Chuckles to self]To jsem fakt jediný, kdo to viděl přicházet na milion kilometrů?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	814	}{	Pošlu ti e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	815	}{	Podívejme, kdo je tu...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	816	}{	No paráda, můj oblíbenec.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	817	}{	[Hostile]Zmizni, šéfe.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	818	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	819	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	820	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	821	}{	COŽE?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	822	}{	Já nevím... nebo snad ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	823	}{	S tím ti nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	824	}{	[Excited]No co ty na to!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	825	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	826	}{	[Giving player something]Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	827	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	828	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	829	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

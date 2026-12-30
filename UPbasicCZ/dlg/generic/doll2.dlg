@@ -1,4 +1,4 @@
-{	1	}{	Um...	}{	Um...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	Ehm...	}{	Ehm...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Jen jsem chtěl slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	Jen jsem chtěla slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	151	}{	Seduction 4 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj hlas je andělský jako ty sama. V tom se nemýlím.	}
 {	3	}{	Jen jsem chtěl slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	Jen jsem chtěla slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	181	}{	Seduction 4 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj hlas je andělský jako ty sama. V tom se nemýlím.	}
 {	4	}{	Jen jsem chtěl slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	Jen jsem chtěla slyšet, jestli je tvůj hlas tak andělský jako ty. A vážně je.	}{	211	}{	Seduction 4 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj hlas je andělský jako ty sama. V tom se nemýlím.	}
@@ -25,7 +25,7 @@
 {	28	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	331	}{	Seduction -4 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	29	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	341	}{	Seduction -4 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	30	}{	O nic nejde, omluvte mě.	}{	O nic nejde, omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíte s mým stínem...	}
-{	31	}{	Hmm?	}{	Hmm?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	31	}{	Hm?	}{	Hm?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	151	}{	Seduction 4 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
 {	33	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	181	}{	Seduction 4 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
 {	34	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	211	}{	Seduction 4 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}

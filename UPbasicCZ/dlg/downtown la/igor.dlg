@@ -22,7 +22,7 @@
 {	51	}{	Chcípneš.	}{	Chcípneš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Už zase?	}{	Už zase?	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Už se stalo, díky za povšimnutí.	}
 {	53	}{	Na to nesázej.	}{	Na to nesázej.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Začala sezóna na medvědy.	}
-{	61	}{	Salmon? Must eat salmon.	}{	Salmon? Must eat salmon.	}{	#	}{	}{	G.Igor_Dementated = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	Lososi? Lososy musím sníst.	}{	Lososi? Lososy musím sníst.	}{	#	}{	}{	G.Igor_Dementated = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	64	}{	(Starting Condition)	}{	}{	41	}{	G.Igor_Dominated == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	65	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

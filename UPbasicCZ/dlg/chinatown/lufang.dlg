@@ -1,7 +1,7 @@
 {	1	}{	[Singing drunkenly, happily]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Didn't I- I just- what happened to my shot? I order another shot. Wha- Wha' happen to it? You bring? Bah-tendah. Bah-tendah! My shot!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	3	}{	No more yanky my wanky - the Fanger need food!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	Bah-tendah: Lu Fang got American history test for you. Who was president when I order my last drink? You know?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	Hej... hm... Neměl já - ? Hej, počkat - co se stát s můj panák? Já objednat další panák. Co - c-co se s ním stát? Vy - vy přinést? Bar-mane. B-b-bar-mane! Můj panák!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	Už žádné hrátky - Fanger chtít jídlo!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	Bar-mane: Lu Fang mít pro vás test z americká historie. Kdo být prezident, když já objednat poslední pití, he? Há, vy vědět?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	[drunken, Chinese accent]Pardon, Lu Fang nemluvit anglisky, když opitý.	}{	[drunken, Chinese accent]Pardon, Lu Fang nemluvit anglisky, když opitý.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Tak snad někdy jindy.	}{	Tak snad někdy jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zřejmě není čas na historky, sbohem.	}
 {	21	}{	[drunken, chinese accent]Něco vám povím, pojďte blíž, aby slyšet. Děcka. Děcka neví nic.	}{	[drunken, chinese accent]Něco vám povím, pojďte blíž, aby slyšet. Děcka. Děcka neví nic.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -56,7 +56,7 @@
 {	127	}{	Počítejte roky od tragédie s pokladem...	}{	Počítejte roky od tragédie s pokladem...	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	Je to asi 35 let.	}{	Je to asi 35 let.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	A co bylo pak?	}{	A co bylo pak?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak dál se potom odvíjel provázek?	}
-{	133	}{	Jasně, ale v čem je problém?	}{	Jasně, ale v čem je problém?	}{	141	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Yeah, so what's the problem?	}
+{	133	}{	Jasně, ale v čem je problém?	}{	Jasně, ale v čem je problém?	}{	141	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Jasně, a v čem je problém?	}
 {	134	}{	Víte, ale Ji Wen Ja říkal něco jiného.	}{	Víte, ale Ji Wen Ja říkal něco jiného.	}{	231	}{	G.Ji_Lu > 0	}{	}{	}{	}{	}{	}{	}{	}{	Ží Ven Žá vypráví jiný příběh, starý vlku.	}
 {	141	}{	Věci se, jak to říkáte... pokazily. Jo. Lu Fang nemůže Ji Wen Ja věřit. Ji Wen Ja chová divně! Lu Fang myslet Ji Wen Ja ho chce zabít. Ji Wen Ja má zrádný pohled. Lu Fang vidí. Lu Fang číst v lidech dobře. Ji Wen Ja chystá křivárnu.	}{	Věci se, jak to říkáte... pokazily. Jo. Lu Fang nemůže Ji Wen Ja věřit. Ji Wen Ja chová divně! Lu Fang myslet Ji Wen Ja ho chce zabít. Ji Wen Ja má zrádný pohled. Lu Fang vidí. Lu Fang číst v lidech dobře. Ji Wen Ja chystá křivárnu.	}{	#	}{	}{	G.Lu_Next = 4	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	A nemůžete to probrat?	}{	A nemůžete to probrat?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nelze vyměnit slova s Ží Ven Žá?	}
@@ -168,8 +168,8 @@
 {	372	}{	Jo, proč se radši nedohodnete s Ji Wen Ja?	}{	Jo, proč se radši nedohodnete s Ji Wen Ja?	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná lepší obchod bude s Ží Ven Žá...	}
 {	373	}{	Ne... Moment, udělám to, jen jsem tak--	}{	Ne... Moment, udělám to, jen jsem tak--	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Moment! Můj jazyk se jen příliš roztočil!	}
 {	381	}{	Lu Fang promluvit s Ji Wen Ja. A spraví to. Nebo umře. Stejně menší riziko... Lepší vyhlídky jednat s Ji Wen Ja než s vámi. Vy chladnokrevný, vypočítavý žoldáku! Pardon!	}{	Lu Fang promluvit s Ji Wen Ja. A spraví to. Nebo umře. Stejně menší riziko... Lepší vyhlídky jednat s Ji Wen Ja než s vámi. Vy chladnokrevný, vypočítavý žoldáku! Pardon!	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Lu_Ji = 7	}{	}{	}{	}{	}{	}{	}{	}
-{	382	}{	No problem.	}{	No problem.	}{	0	}{	G.Ji_Lu >= 6	}{	pc.SetQuest("Hitman",8); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	My pleasure!	}
-{	383	}{	No problem.	}{	No problem.	}{	0	}{	G.Ji_Lu < 6	}{	pc.SetQuest("Hitman",10)	}{	}{	}{	}{	}{	}{	}{	My pleasure!	}
+{	382	}{	Rádo se stalo.	}{	Rádo se stalo.	}{	0	}{	G.Ji_Lu >= 6	}{	pc.SetQuest("Hitman",8); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Potěšení je na mé straně!	}
+{	383	}{	Rádo se stalo.	}{	Rádo se stalo.	}{	0	}{	G.Ji_Lu < 6	}{	pc.SetQuest("Hitman",10)	}{	}{	}{	}{	}{	}{	}{	Potěšení je na mé straně!	}
 {	391	}{	Pfft. Lu Fang starý, ale stejně vás nakope. Uvidíme se na ulici, bledule!	}{	Pfft. Lu Fang starý, ale stejně vás nakope. Uvidíme se na ulici, bledule!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Lu_Kickass = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	392	}{	Jak myslíš.	}{	Jak myslíš.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dnes tedy žádná bitka.	}
 {	401	}{	To je správné rozhodnutí. Pro vás, Lu Fanga, čínskou čtvrť. Děti mohou hrát na ulici a nemusí bát! Ji Wen Jaův ubohý příběh došel k padnoucímu konci. Nyní dáte klíč?	}{	To je správné rozhodnutí. Pro vás, Lu Fanga, čínskou čtvrť. Děti mohou hrát na ulici a nemusí bát! Ji Wen Jaův ubohý příběh došel k padnoucímu konci. Nyní dáte klíč?	}{	#	}{	}{	G.Lu_Done = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -204,27 +204,27 @@
 {	501	}{	[drunken, chinese accent]Hej, ošklivče. Něco vám povím, pojďte blíž, ať je slyšet- [gags a little on the smell]ne, tak blízko ne. Páchnete tak zle, jak vypadáte. Ale ještě něco povím. Ty děcka. Děcka neví nic.	}{	[drunken, chinese accent]Hej, ošklivko. Něco vám povím, pojďte blíž, ať je slyšet- [gags a little on the smell]ne, tak blízko ne. Páchnete tak zle, jak vypadáte. Ale ještě něco povím. Ty děcka. Děcka neví nic.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	Proč to říkáte?	}{	Proč to říkáte?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	503	}{	Tak to máte recht, staříku.	}{	Tak to máte recht, staříku.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	504	}{	Radši si dávejte bacha na jazyk, dědku.	}{	Radši si dávejte bacha na jazyk, dědku.	}{	511	}{	}{	}{	}{	}{	}{	}{	}{	}{	You better watch what you're saying, old man.	}
+{	504	}{	Radši si dávejte bacha na jazyk, dědku.	}{	Radši si dávejte bacha na jazyk, dědku.	}{	511	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dávejte pozor na jazyk, starče.	}
 {	511	}{	Co? Ne, já nemíním urážku. Počkat! Možná když napiju víc, budete vypadat líp. [takes a big drink]Ne. Pardon! Pořád hnus! Asi jako ksicht od tchýně![laughs hysterically]	}{	Co? Ne, já nemíním urážku. Počkat! Možná když napiju víc, budete vypadat líp. [takes a big drink]Ne. Pardon! Pořád hnus! Asi jako ksicht od tchýně![laughs hysterically]	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	512	}{	Jo, jasně. Co jste to breptal předtím? Něco o děckách?	}{	Jo, jasně. Co jste to breptal předtím? Něco o děckách?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	521	}{	Somesing else? You no attention so good? Go do the thing, right?	}{	Somesing else? You no attention so good? Go do the thing, right?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	521	}{	Ještě něco? Vy moc nedávat pozor, že? Jít udělat ta věc, ano?	}{	Ještě něco? Vy moc nedávat pozor, že? Jít udělat ta věc, ano?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	Myslím, že mám váš klíč.	}{	Myslím, že mám váš klíč.	}{	401	}{	pc.HasItem("item_k_hitman_ji_key")	}{	}{	}{	}{	}{	}{	}{	}{	Dle mě mám váš klíč od pokladu.	}
 {	523	}{	Nezájem.	}{	Nezájem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nikoho to tu netrápi.	}
 {	531	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	541	}{	Ah! Hello, my friend!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	542	}{	Hello.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	543	}{	Huh? What you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	544	}{	Lu Fang no talk to you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	545	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	546	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	547	}{	Ah! Thank you, my friend.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	548	}{	Heh, what you say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	549	}{	I don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	550	}{	Lu Fang no help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	551	}{	Ah! Very good!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	552	}{	Uh, by the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	553	}{	This is for you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	554	}{	Lu Fang send you email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	541	}{	Á! Zdravím, příteli!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	542	}{	Zdravím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	543	}{	Co? Co vy tady dělat?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	544	}{	Lu Fang s vámi nemluvit!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	545	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	546	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	547	}{	Á! Děkovat, příteli.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	548	}{	He, co vy říkat?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	549	}{	Já nevědět.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	550	}{	S tím Lu Fang nepomoct.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	551	}{	Á! Velmi dobré!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	552	}{	Eh, mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	553	}{	To být pro vás.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	554	}{	Lu Fang vám poslat e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	572	}{	(Starting Condition)	}{	}{	521	}{	G.Lu_Kickass == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	573	}{	(Starting Condition)	}{	}{	471	}{	G.Lu_Ji == 6	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	574	}{	(Starting Condition)	}{	}{	481	}{	G.Lu_Ji == 7	}{	}{	}{	}{	}{	}{	}{	}{	}

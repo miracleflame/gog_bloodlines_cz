@@ -6,7 +6,7 @@
 {	6	}{	To mám. Ale ne pro tebe.	}{	To mám. Ale ne pro tebe.	}{	41	}{	IsClan(pc,"Nosferatu") and not pc.IsMale()	}{	G.Bum_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	7	}{	To mám. Ale ne pro tebe.	}{	To mám. Ale ne pro tebe.	}{	51	}{	IsClan(pc,"Nosferatu") and pc.IsMale()	}{	G.Bum_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	8	}{	Máš hlad? To já taky... vypadá to, že nás tu nikdo neuvidí...	}{	Máš hlad? To já taky... vypadá to, že nás tu nikdo neuvidí...	}{	0	}{	not IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Tady v té opuštěné uličce svou žízeň neuhasíš... Kdo by mohl? Hmm...	}
-{	9	}{	Máš hlad? To já taky... vypadá to, že nás tu nikdo neuvidí...	}{	Máš hlad? To já taky... vypadá to, že nás tu nikdo neuvidí...	}{	0	}{	G.Extra_Lines == 1 and not IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Tady v té opuštěné uličce svou žízeň neuhasíš... Kdo by mohl? Hmm...	}
+{	9	}{	Nejsi zrovna to, co jsem chtěl, ale když si můžu vybírat, vezmu i žebráka.	}{	Nejsi zrovna to, co jsem chtěla, ale když si můžu vybírat, vezmu i žebráka.	}{	0	}{	G.Extra_Lines == 1 and not IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Copak se to objevilo na prahu mé pavučiny? Pěkná, šťavnatá muška.	}
 {	10	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	To je od vás pěkné, děkuju.	}{	To je od vás pěkné, děkuju.	}{	#	}{	}{	G.Bum_Gift = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

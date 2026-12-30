@@ -29,7 +29,7 @@
 {	52	}{	Co třeba?	}{	Co třeba?	}{	171	}{	G.Nadia_Secret == 0 and G.ZombiesDead == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jaké pozoruhodnosti vaše oči spatřily?	}
 {	53	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	211	}{	G.Story_State < 60	}{	}{	}{	}{	}{	}{	}{	}{	Věříte v sarkofág?	}
 {	54	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pluji zpět do večírku.	}
-{	61	}{	[Pause, flattered, bites lip]Nadia. Nadia Milliner.	}{	[Pause, flattered, bites lip]Nadia. Nadia Milliner.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	[Pause, flattered, bites lip]Nadia. Nadia Millinerová.	}{	[Pause, flattered, bites lip]Nadia. Nadia Millinerová.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Jste sexy, Nadio. Chtěl bych vás poznat lépe. Není tu někde nějaká komůrka?	}{	Jste sexy, Nadio. Chtěla bych vás poznat lépe. Není tu někde nějaká komůrka?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci vlézt do vaší krásné hlavy a pomilovat vaši nevinnou duši.	}
 {	63	}{	Nadia... Jméno krásné jako divoká orchidej v květu.	}{	Nadia... Jméno krásné jako divoká orchidej v květu.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nadia... To zní jako slunná řeka vlévající se do klidného moře.	}
 {	64	}{	Vypadala jste tak osaměle, Nadio. Doufám, že vás neobtěžuji.	}{	Vypadala jste tak osaměle, Nadio. Doufám, že vás neobtěžuji.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vypadala jste jako že slyšíte pouze svůj hlas. Ruší vás ten můj?	}
@@ -39,8 +39,8 @@
 {	81	}{	Um... A vy jste?	}{	Um... A vy jste?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Viktor Rosselini. Těší mě.	}{	Maria Rosselini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Na mé pozvánce je napsáno Viktor Rosselini.	}{	Na mé pozvánce je napsáno Maria Rosselini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	84	}{	Viktor Rose-seili-ny.	}{	Maria Rose-seili-ny.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	85	}{	To ano, jsem...	}{	To ano, jsem...	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	84	}{	Viktor Rose-sel-lini.	}{	Viktor Rose-sel-lini.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	85	}{	Viktor Rossi.	}{	Viktor Rossi.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	To ano, jsem...	}{	To ano, jsem...	}{	111	}{	Persuasion -5 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	87	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pluji zpět do večírku.	}
 {	91	}{	Myslíte Rosselini?	}{	Myslíte Rosselini?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -57,7 +57,7 @@
 {	122	}{	Čím třeba?	}{	Čím třeba?	}{	171	}{	G.Nadia_Secret == 0 and G.ZombiesDead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	211	}{	G.Story_State < 60	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	124	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	131	}{	Um...	}{	Um...	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	Ehm...	}{	Ehm...	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Ze všech úspěchů této rodiny jste na mě vy udělala největší dojem.	}{	Ze všech úspěchů této rodiny jste na mě vy udělala největší dojem.	}{	141	}{	G.Nadia_Amazing == 0 and pc.IsMale()	}{	G.Nadia_Amazing = 1	}{	}{	}{	}{	}{	}{	}{	Peníze, moc a prestiž blednou před jménem Nadia.	}
 {	133	}{	Ze všech úspěchů této rodiny jste na mě vy udělala největší dojem.	}{	Ze všech úspěchů této rodiny jste na mě vy udělala největší dojem.	}{	111	}{	G.Nadia_Amazing == 0 and not pc.IsMale()	}{	G.Nadia_Amazing = 1	}{	}{	}{	}{	}{	}{	}{	Peníze, moc a prestiž blednou před jménem Nadia.	}
 {	134	}{	Jen si dělám legraci. Tak co, Nadio, bavíte se tu?	}{	Jen si dělám legraci. Tak co, Nadio, bavíte se tu?	}{	141	}{	G.Nadia_Party == 0 and pc.IsMale()	}{	G.Nadia_Party = 1	}{	}{	}{	}{	}{	}{	}{	Vtípek. Hi hi. Shledáváte tuto sešlost... zábavnou?	}
@@ -65,7 +65,7 @@
 {	136	}{	Co?	}{	Co?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám se přetočit na začátek a říci to znovu?	}
 {	137	}{	Jste vážně kus. Je na vás všechno pravé? Rád bych to zjistil.	}{	Jste vážně kus. Je na vás všechno pravé? Ráda bych to zjistila.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou z masa nebo z mořské vody?	}
 {	138	}{	Nikde nenajdete lepšího partnera do postele, než na rodinné sešlosti, že?	}{	Nikde nenajdete lepšího partnera do postele, než na rodinné sešlosti, že?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme my dva prozkoumat spojení na rodinném srocení.	}
-{	141	}{	[Sighs, lovestruck]Hmm...	}{	[Sighs, lovestruck]Hmm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	[Sighs, lovestruck]Hm...	}{	[Sighs, lovestruck]Hm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Jste kvůli mně nesvá?	}{	Jste kvůli mně nesvá?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Plaším vás?	}
 {	143	}{	Měla byste pózovat nahá. Vidíte, nemáte tu prázdný pokoj?	}{	Měla byste pózovat nahá. Vidíte, nemáte tu prázdný pokoj?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci z vás nadělat fotky jazykem.	}
 {	144	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že na tomto večírku jsou mrtvoly. Pojďme někam, kde živěji.	}
@@ -128,7 +128,7 @@
 {	293	}{	Hlavně neříkejte, že sex...	}{	Hlavně neříkejte, že sex...	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je o tom webová stránka?	}
 {	294	}{	Maso do karbenátků?	}{	Maso do karbenátků?	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Totéž, co se psy, když je chtějí dát do rohlíku?	}
 {	295	}{	Navlíknou je do kostýmů vikingů, zmrazí je a hodí do oceánu?	}{	Navlíknou je do kostýmů vikingů, zmrazí je a hodí do oceánu?	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uříznou jim ruce a přišijí je na velkou kouli z rukou?	}
-{	301	}{	Uh...	}{	Uh...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	Ehm...	}{	Ehm...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	(Auto-Link)	}{	(Auto-Link)	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Neměla bych to dělat, ale... proč vám to neukázat. Dál už to bude hodně výstřední, varovala jsem vás... A kdyžtak se připravte na útěk. Pochopíte, kdyby se to stalo. Pojďte za mnou.	}{	Neměla bych to dělat, ale... proč vám to neukázat. Dál už to bude hodně výstřední, varovala jsem vás... A kdyžtak se připravte na útěk. Pochopíte, kdyby se to stalo. Pojďte za mnou.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Nadia_DThree = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	Jdu.	}{	Jdu.	}{	0	}{	}{	gio2_nadiaLead()	}{	}{	}{	}{	}{	}{	}{	Jsem stále za mnou.	}
@@ -197,18 +197,18 @@
 {	572	}{	(Auto-Link)	}{	(Auto-Link)	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	581	}{	Proč sem vlastně chodím? Nesnáším, když jsem tu sama... Myslím, že jsem právě mluvila s mrtvolou. Bože Nadio, musíš si najít přátele.	}{	Proč sem vlastně chodím? Nesnáším, když jsem tu sama... Myslím, že jsem právě mluvila s mrtvolou. Bože Nadio, musíš si najít přátele.	}{	#	}{	npc.SetDisposition("Confused", 2)	}{	G.Nadia_Leave = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	582	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	591	}{	Turn right.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	592	}{	Turn left.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	593	}{	Go straight.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	594	}{	Through there.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	595	}{	After you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	596	}{	In there.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	597	}{	Not that way.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	601	}{	JDA im pissed JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
+{	591	}{	Doprava.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	592	}{	Doleva.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	593	}{	Rovně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	594	}{	Tudy.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	595	}{	Až po vás.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	596	}{	Tam dovnitř.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	597	}{	Tudy ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	JDA jsem naštvaná JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
 {	602	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	611	}{	JDA im seduced JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
+{	611	}{	JDA jsem svedená JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
 {	612	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	621	}{	JDA im persuaded JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	JDA jsem přesvědčená JDA	}{	}{	#	}{	}{	Sequence_pull_lever_Nadia()	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	631	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	641	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

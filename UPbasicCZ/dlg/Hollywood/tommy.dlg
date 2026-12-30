@@ -11,7 +11,7 @@
 {	33	}{	Přesně s vámi potřebuji mluvit.	}{	Přesně s vámi potřebuji mluvit.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Flayton... To je náhodička, hledám někoho jménem Flayton.	}
 {	35	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	191	}{	Seduction 5 & pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Ten Tommy Flayton! Mé srdce se muselo zastavit.	}
 {	36	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	181	}{	Seduction 5 & not pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Kdyby má děloha nebyla mrtvá, naplnila bych ji našimi dětmi.	}
-{	37	}{	I just love your work.	}{	I just love your work.	}{	111	}{	Seduction -5	}{	}{	}{	}{	}{	}{	}{	}{	THE Tommy Flayton! My heart has stopped beating.	}
+{	37	}{	Zbožňuju vaši práci.	}{	Zbožňuju vaši práci.	}{	111	}{	Seduction -5	}{	}{	}{	}{	}{	}{	}{	}{	TEN Tommy Flayton! Mé srdce přestalo bít.	}
 {	38	}{	Ale bylo by dost těžké jíst bez zubů, nemyslíte?	}{	Ale bylo by dost těžké jíst bez zubů, nemyslíte?	}{	171	}{	Intimidate 4	}{	G.Tommy_Threat = 1	}{	}{	}{	}{	}{	}{	}{	Odejdi od koryta, pašíku, a vyřiď ostatním pašíkům, ať sem nechodí jíst.	}
 {	40	}{	Nemám dost trpělivosti, abych vás vystál. Sbohem.	}{	Nemám dost trpělivosti, abych vás vystála. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až se vaše přerostlá hlava znova objeví na orbitě, možná si znovu promluvíme.	}
 {	41	}{	Mrháte mým časem.	}{	Mrháte mým časem.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -26,7 +26,7 @@
 {	71	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomho městě ani neškrtne!	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomho městě ani neškrtne!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Tommy_Review = 1; pc.SetQuest("Tommy",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	Také si myslím.	}{	Také si myslím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hi hi hi...	}
-{	75	}{	That's what I'm saying.	}{	That's what I'm saying.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hee hee hee....	}
+{	75	}{	Přesně to říkám.	}{	Přesně to říkám.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chi chi chi...	}
 {	81	}{	Nevím, co máte na mysli.	}{	Nevím, co máte na mysli.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	V té recenzi je strháte. Ani nit nezůstane suchá.	}{	V té recenzi je strháte. Ani nit nezůstane suchá.	}{	91	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	91	}{	Presence 2 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
@@ -35,7 +35,7 @@
 {	86	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	171	}{	Intimidate 4	}{	G.Tommy_Threat = 1	}{	}{	}{	}{	}{	}{	}{	Odejdi od koryta, pašíku, a vyřiď ostatním pašíkům, ať sem nechodí jíst.	}
 {	87	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	191	}{	Seduction 5 & pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Ten Tommy Flayton! Mé srdce se muselo zastavit.	}
 {	88	}{	Moc vaši práci obdivuju.	}{	Moc vaši práci obdivuju.	}{	181	}{	Seduction 5 & not pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Kdyby má děloha nebyla mrtvá, naplnila bych ji našimi dětmi.	}
-{	89	}{	I just love your work.	}{	I just love your work.	}{	111	}{	Seduction -5	}{	}{	}{	}{	}{	}{	}{	}{	THE Tommy Flayton! My heart has stopped beating.	}
+{	89	}{	Zbožňuju vaši práci.	}{	Zbožňuju vaši práci.	}{	111	}{	Seduction -5	}{	}{	}{	}{	}{	}{	}{	}{	TEN Tommy Flayton! Mé srdce přestalo bít.	}
 {	90	}{	No tak nic. Sbohem.	}{	No tak nic. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To ani já ne. Jsem pryč.	}
 {	91	}{	Ano... Ta recenze, co napíšu, tuhle restauraci zničí.	}{	Ano... Ta recenze, co napíšu, tuhle restauraci zničí.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Tommy_Review = 1; pc.SetQuest("Tommy",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	100	}{	Dobrá... Svou práci mám za sebou, takže sbohem.	}{	Dobrá... Svou práci mám za sebou, takže sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Desetimetrový robot by byl lepší, ale nevadí.	}
@@ -45,7 +45,7 @@
 {	111	}{	Vždycky mám radost z fanoušků. Mám se vám podepsat na ubrousek nebo tak něco?	}{	Vždycky mám radost z fanoušků. Mám se vám podepsat na ubrousek nebo tak něco?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	113	}{	Nemyslíte, že je ve vašem zájmu je tady setřít? Měl byste myslet na svou pověst.	}{	Nemyslíte, že je ve vašem zájmu je tady setřít? Měl byste myslet na svou pověst.	}{	51	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	To je vtip? Recenzujete tento podnik? Musím se smát...	}
-{	114	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	91	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	114	}{	Napíšete špatnou recenzi. Strašlivou.	}{	Napíšete špatnou recenzi. Strašlivou.	}{	91	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	115	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	91	}{	Presence 2 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	116	}{	Chutnají vám ti červi?	}{	Chutnají vám ti červi?	}{	61	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	Chutnají vám ti červi?	}
 {	117	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	Ve svém nejlepším zájmu byste měl téhle restauraci udělit velmi nízkou známku.	}{	171	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Odejdi od koryta, pašíku, a vyřiď ostatním pašíkům, ať sem nechodí jíst.	}
@@ -69,7 +69,7 @@
 {	163	}{	Nemohl byste se mi podívat na záda, jestli mi z toho vředu pořád teče hnis?	}{	Nemohl byste se mi podívat na záda, jestli mi z toho vředu pořád teče hnis?	}{	211	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	Tak poslouchej, blbečku. Nestal se ze mě největší recenzent v L.A., aniž bych neměl vlivné přátele. Půlka majitelů dobrých podniků jsou mafiáni a já s nimi jím u jednoho stolu.	}{	Tak poslouchej, krávo. Nestal se ze mě největší recenzent v L.A., aniž bych neměl vlivné přátele. Půlka majitelů dobrých podniků jsou mafiáni a já s nimi jím u jednoho stolu.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Tommy_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	173	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	91	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	173	}{	Napíšete špatnou recenzi. Strašlivou.	}{	Napíšete špatnou recenzi. Strašlivou.	}{	91	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	174	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	Lidé jako vy by mě měli varovat před špatnými restauracemi jako je tato.	}{	91	}{	Presence 2 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	177	}{	Chutnají vám ti červi?	}{	Chutnají vám ti červi?	}{	61	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	Chutnají vám ti červi?	}
 {	179	}{	A dost. Připrav se na nakládačku.	}{	A dost. Připrav se na nakládačku.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5"); pc.SetQuest("Tommy",3); G.Tommy_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Prožiji si sen každého umělce a zvalchuji kritika.	}
@@ -85,12 +85,12 @@
 {	211	}{	[Revolted, going to vomit]Probo... Sem už [gagging noise]na jídlo nikdy nepůjdu... [gagging noises, runs off to puke]	}{	[Revolted, going to vomit]Probo... Sem už [gagging noise]na jídlo nikdy nepůjdu... [gagging noises, runs off to puke]	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	G.Tommy_Disgusted = 1; pc.SetQuest("Tommy",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	221	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	227	}{	[Chewing]Hmph - The veal is a little chewy, and this marsala sauce - I could go either way.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	228	}{	What they call Romano, I call asbestos!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	229	}{	This bruschetta is to die for! That's what I would be saying if it had been served yesterday, when the tomatoes were fresh!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	230	}{	Rigatoni...? More like Riga-don't-i!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	231	}{	Oh, hey, waiter! I asked for a Cabernet Sauvignon, not a Merlot! Next thing you know he'll bring sparkling grape juice, ugh.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	232	}{	In my opinion, children should only be allowed in places with happy meals and grand slam breakfasts.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	227	}{	[Chewing]Hmm... mmmm... Telecí... je trochu tuhé... mmmm... a ta omáčka marsala - nevím, nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	228	}{	Oni tomu říkají Romano, já tomu říkám azbest!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	229	}{	Za takovou bruschettu by jeden UMŘEL! Tedy, to BYCH řekl, kdyby ji podávali včera, dokud byla rajčata čerstvá!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	230	}{	Rigatoni...? Spíš Rigať-to-ni!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	231	}{	Hej, číšníku! Objednal jsem si Cabernet Sauvignon, ne Merlot! Příště mi snad přinese dětské šampaňské, fuj.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	232	}{	Podle mého názoru by děti měly mít přístup jen do podniků, kde se podávají dětská menu s hračkou.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	233	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	237	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	247	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

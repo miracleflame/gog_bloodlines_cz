@@ -26,8 +26,8 @@
 {	42	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	... Já jsem Christopher - Giovanni. A vy?	}{	... Já jsem Christopher - Giovanni. A vy?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Chris_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Maria Rosselini. Ráda vás poznávám.	}{	Maria Rosselini. Ráda vás poznávám.	}{	61	}{	G.Maria_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Oslovujte mě Maria Rosselini, prosím.	}
-{	53	}{	Všechno, co jste kdy v ženě hledal.	}{	Všechno, co jste kdy v ženě hledal.	}{	61	}{	G.Maria_Know == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vaše osobní sukuba.	}
-{	54	}{	Everything you ever wanted in a girl.	}{	Everything you ever wanted in a girl.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Your very own succubus.	}
+{	53	}{	Maria Rossi. Ráda vás poznávám.	}{	Maria Rossi. Ráda vás poznávám.	}{	61	}{	G.Maria_Know == 0	}{	}{	}{	}{	}{	}{	}{	}{	Oslovujte mě Maria Rossi, prosím.	}
+{	54	}{	Všechno, co jste kdy v ženě hledal.	}{	Všechno, co jste kdy v ženě hledal.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše vlastní sukuba.	}
 {	61	}{	Druhý člověk na večírku, co není Giovanni. Ale... to je jedno.	}{	Druhý člověk na večírku, co není Giovanni. Ale... to je jedno.	}{	#	}{	}{	G.Chris_Introduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Je něco v nepořádku?	}{	Je něco v nepořádku?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Stahují se nad vás mračna. Pročpak?	}
 {	63	}{	Výborný večírek, že?	}{	Výborný večírek, že?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tohle je ale párty...	}
@@ -35,7 +35,7 @@
 {	66	}{	Těší mě, Christophere. A bavte se.	}{	Těší mě, Christophere. A bavte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To zajisté je.	}
 {	71	}{	Um... Toto je rodinná sešlost. Nemyslíte, že to bylo poněkud nevhodné? Možná jsme přímí příbuzní. Tedy ne že by to některým našim příbuzným v něčem bránilo, ale...	}{	Um... Toto je rodinná sešlost. Nemyslíte, že to bylo poněkud nevhodné? Možná jsme přímí příbuzní. Tedy ne že by to některým našim příbuzným v něčem bránilo, ale...	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Mé jméno je Rosselini. Jsem Maria.	}{	Mé jméno je Rosselini. Jsem Maria.	}{	61	}{	G.Maria_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Naše příjmení se nerýmují, jako u ostatních. Moje je Rosselini, následuje hned po Marii.	}
-{	73	}{	Určitě si nechcete někam zajít a trochu si 'promluvit'?	}{	Určitě si nechcete někam zajít a trochu si 'promluvit'?	}{	61	}{	G.Maria_Know == 0	}{	}{	}{	}{	}{	}{	}{	}{	Nechcete mě zavést někam do tmy a vlhka?	}
+{	73	}{	Mé příjmení je Rossi. Jsem Maria.	}{	Mé příjmení je Rossi. Jsem Maria.	}{	61	}{	G.Maria_Know == 0	}{	}{	}{	}{	}{	}{	}{	}{	Naše příjmení nejsou jako ta ostatní. Moje je Rossi, následuje hned po Marii.	}
 {	74	}{	Určitě si nechcete někam zajít a trochu si 'promluvit'?	}{	Určitě si nechcete někam zajít a trochu si 'promluvit'?	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechcete mě zavést někam do tmy a vlhka?	}
 {	81	}{	Nic, co by se vás týkalo. Omluvte mě.	}{	Nic, co by se vás týkalo. Omluvte mě.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -47,8 +47,8 @@
 {	102	}{	Díky.	}{	Díky.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Najdu to.	}
 {	111	}{	Jestli to není nějaký slang nebo heslo, na které už jsem moc starý, tak nevím, o čem to kruci mluvíte. Běžte otravovat někoho jiného. Na tohle nemám náladu.	}{	Jestli to není nějaký slang nebo heslo, na které už jsem moc starý, tak nevím, o čem to kruci mluvíte. Běžte otravovat někoho jiného. Na tohle nemám náladu.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Chris_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Ptám se naposledy. Kde je sarkofág?	}{	Ptám se naposledy. Kde je sarkofág?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nenuťte mě hledat přímo ve vás.	}
-{	113	}{	Řekněte, kde je sarkofág.	}{	Řekněte, kde je sarkofág.	}{	121	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	I'm beginning to lose my patience, and my marbles.	}
-{	114	}{	Řekněte, kde je sarkofág.	}{	Řekněte, kde je sarkofág.	}{	121	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	I'm beginning to lose my patience, and my marbles.	}
+{	113	}{	Řekněte, kde je sarkofág.	}{	Řekněte, kde je sarkofág.	}{	121	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	Začínám ztrácet trpělivost i rozum.	}
+{	114	}{	Řekněte, kde je sarkofág.	}{	Řekněte, kde je sarkofág.	}{	121	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	Začínám ztrácet trpělivost i rozum.	}
 {	115	}{	Začínám ztrácet trpělivost a příčetnost.	}{	Začínám ztrácet trpělivost a příčetnost.	}{	121	}{	Dementation 1	}{	}{	}{	}{	}{	}{	}{	}{	Začínám ztrácet trpělivost a příčetnost.	}
 {	116	}{	Potřebuji vědět, kde ten sarkofág je.	}{	Potřebuji vědět, kde ten sarkofág je.	}{	121	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	Začínám ztrácet trpělivost a příčetnost.	}
 {	117	}{	To je jedno. Bavte se.	}{	To je jedno. Bavte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co? Kdo, já? Ale já tady nejsem.	}
@@ -71,9 +71,9 @@
 {	164	}{	Ale to není to, co vás trápí, že ne? Svěřte se mi...	}{	Ale to není to, co vás trápí, že ne? Svěřte se mi...	}{	171	}{	Persuasion 9 & (G.Chris_Secret == 0 and G.Chris_Outdo == 0)	}{	}{	}{	}{	}{	}{	}{	}{	To byl závoj hozený přes oheň...	}
 {	165	}{	Když se mi něco donese, dám vám vědět.	}{	Když se mi něco donese, dám vám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znásilním mysli zdejších hostů a navrátím se.	}
 {	171	}{	Ani nevím, kdo jste... Já jsem Chris Giovanni, mimochodem.	}{	Ani nevím, kdo jste... Já jsem Chris Giovanni, mimochodem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	172	}{	Viktor. Viktor Rosselini.	}{	Maria. Maria Rosselini.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	173	}{	Na mé pozvánce je napsáno Viktor Rosselini.	}{	Na mé pozvánce je napsáno Maria Rosselini.	}{	181	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	174	}{	Těší mě, Christophere. A bavte se.	}{	Těší mě, Christophere. A bavte se.	}{	181	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	172	}{	Viktor. Viktor Rossi.	}{	Viktor. Viktor Rossi.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	173	}{	Jsem Viktor Rossellini.	}{	Jsem Viktor Rossellini.	}{	181	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	174	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	181	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	175	}{	Těší mě, Christophere. A bavte se.	}{	Těší mě, Christophere. A bavte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To zajisté je.	}
 {	181	}{	Možná jsem paranoidní, ale jak mám vědět, že se vám dá věřit?	}{	Možná jsem paranoidní, ale jak mám vědět, že se vám dá věřit?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Vypadáte mravně. Také mám tajemství, se kterým před lidi nemohu...	}{	Vypadáte mravně. Také mám tajemství, se kterým před lidi nemohu...	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem přehrada tajemství.	}
@@ -118,19 +118,19 @@
 {	281	}{	Adam a Mira budou totálně nahraní, až se to všechno donese Brunovi. Nezapomenu na to, a rozhodně se zasadím o vaše přijetí, až budu mít nějaký vliv.	}{	Adam a Mira budou totálně nahraní, až se to všechno donese Brunovi. Nezapomenu na to, a rozhodně se zasadím o vaše přijetí, až budu mít nějaký vliv.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	Hodně štěstí.	}{	Hodně štěstí.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ať se dílo podaří...	}
 {	283	}{	Pamatujte, kde máte přátele, Chrisi.	}{	Pamatujte, kde máte přátele, Chrisi.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nezapomeňte, upomínám lidi i po zlém.	}
-{	291	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	292	}{	[Annoyed]What?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	293	}{	Get out of here! You're lucky I don't hit you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	294	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	295	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	296	}{	Thanks again.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	297	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	298	}{	I don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	299	}{	Just leave me alone.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	300	}{	Fantastic.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	301	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	302	}{	Here, take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	303	}{	Huh?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	291	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	292	}{	[Annoyed]Co?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	293	}{	Zmizte odsud! Buďte rád, že vás nepraštím!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	294	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	295	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	296	}{	Ještě jednou díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	297	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	298	}{	Nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	299	}{	Nechte mě na pokoji.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	300	}{	Fantastický.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	302	}{	Tady, vezměte si to.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	303	}{	He?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	304	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	305	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	306	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

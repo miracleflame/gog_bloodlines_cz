@@ -124,11 +124,11 @@
 {	295	}{	Někoho hledám... Fakt hnusnej, takovej slídil. Viděl jste někoho takového?	}{	Někoho hledám... Fakt hnusnej, takovej slídil. Viděl jste někoho takového?	}{	161	}{	G.Ox_Barabus == 0 and not IsClan(pc,"Nosferatu") and G.Story_State < 55	}{	}{	}{	}{	}{	}{	}{	}{	Viděl jste nějakou kanálovou krysu?	}
 {	296	}{	Někoho hledám... Vypadá celkem jako já. Viděl jste někoho takového?	}{	Někoho hledám... Vypadá celkem jako já. Viděl jste někoho takového?	}{	161	}{	G.Ox_Barabus == 0 and IsClan(pc,"Nosferatu") and G.Story_State < 55	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	297	}{	Už mě nic nenapadá. Sbohem.	}{	Už mě nic nenapadá. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	OK, já už odcházím.	}
-{	301	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	302	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	302	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	303	}{	[Short laugh]Hehehehehe.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	304	}{	For you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	305	}{	Hmm. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	304	}{	Pro vás.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	305	}{	Hm...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	306	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	307	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	308	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

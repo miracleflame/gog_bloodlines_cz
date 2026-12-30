@@ -2,7 +2,7 @@
 {	2	}{	Doktor Johansen?	}{	Doktor Johansen?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak jak se daří, doktore?	}
 {	4	}{	Řekněte, co víte o Ankarském sarkofágu.	}{	Řekněte, co víte o Ankarském sarkofágu.	}{	71	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	Projev na téma sarkofágu... Projev! PROJEV!!	}{	Projev na téma sarkofágu... Projev! PROJEV!!	}{	181	}{	Dementation 3	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	7	}{	Ticho! Chci slyšet všechno o Ankarském sarkofágu.	}{	Ticho! Chci slyšet všechno o Ankarském sarkofágu.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Finish my sentence or I am unhappy. "The Ankaran Sarcophagus is..."	}
+{	7	}{	Ticho! Chci slyšet všechno o Ankarském sarkofágu.	}{	Ticho! Chci slyšet všechno o Ankarském sarkofágu.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dokončete mou větu, jinak budu nespokojen. "Ankarský sarkofág je..."	}
 {	8	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	AH! Nepřibližujte se ke mně! Pomoc! Neubližujte mi!	}{	AH! Nepřibližujte se ke mně! Pomoc! Neubližujte mi!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Story_State = 70	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Proč si myslíte, že vám chci ublížit?	}{	Proč si myslíte, že vám chci ublížit?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -158,10 +158,10 @@
 {	461	}{	Děkuji vám, to je milé. Nevím, jak je možné, že tu jste, ale nikdy vám to nezapomenu.	}{	Děkuji vám, to je milé. Nevím, jak je možné, že tu jste, ale nikdy vám to nezapomenu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	462	}{	Žadný problém.	}{	Žadný problém.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není, nebo vlastne je zač!	}
 {	463	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	471	}{	Help! Help! Does anybody hear me?	}{	Help! Help! Does anybody hear me?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	481	}{	You have no right to keep me here like this! I demand that you let me go!	}{	You have no right to keep me here like this! I demand that you let me go!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	471	}{	Pomoc! Pomoc! Slyší mě někdo?	}{	Pomoc! Pomoc! Slyší mě někdo?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	481	}{	Nemáte právo mě tu takhle držet! Žádám, abyste mě pustili!	}{	Nemáte právo mě tu takhle držet! Žádám, abyste mě pustili!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	491	}{	[long scream]HELP!	}{	[long scream]HELP!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	501	}{	Let me out of here! Why are you doing this?! Somebody help!	}{	Let me out of here! Why are you doing this?! Somebody help!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	511	}{	Please let me go! I promise I tell no one about any of this!	}{	Please let me go! I promise I tell no one about any of this!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	501	}{	Pusťte mě odsud! Prosím, proč mi to děláte?!? Pomozte mi někdo!	}{	Pusťte mě odsud! Prosím, proč mi to děláte?!? Pomozte mi někdo!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	511	}{	Prosím, pusťte mě! Slibuju, že o tomhle nikomu neřeknu!	}{	Prosím, pusťte mě! Slibuju, že o tomhle nikomu neřeknu!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	515	}{	(Starting Condition)	}{	}{	11	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	516	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

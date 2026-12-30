@@ -21,22 +21,22 @@
 {	62	}{	To je mateřské znaménko. Ty jseš Carson, že? Poslal mě Kilpatrick...	}{	To je mateřské znaménko. Ty jseš Carson, že? Poslal mě Kilpatrick...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	Ještě jednou dík. Bez obav... Postarám se o to tělo tady.	}{	Ještě jednou dík. Bez obav... Postarám se o to tělo tady.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Jo, radši se vrať s policií.	}{	Jo, radši se vrať s policií.	}{	0	}{	}{	G.No_Idle = 1	}{	}{	}{	}{	}{	}{	}{	Zavolej chlupaté na oholeného, až se vrátíš.	}
-{	81	}{	Check, check.  Is this thing recording? God, I hate these things. Uh, anyway. The, uh, McGee case is getting weirder all the time. I found where he's been hiding, and I saw some really creepy stuff down there. There was also no sign of McGee down there. I'm gonna follow up on another lead I got, too. Uh, this is Carson, signing off. Man, that sounds stupid...	}{	Check, check.  Is this thing recording? God, I hate these things. Uh, anyway. The, uh, McGee case is getting weirder all the time. I found where he's been hiding, and I saw some really creepy stuff down there. There was also no sign of McGee down there. I'm gonna follow up on another lead I got, too. Uh, this is Carson, signing off. Man, that sounds stupid...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	91	}{	Hey! How ya doin'?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Hey there...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	93	}{	Yeah? What do you want?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	94	}{	I ain't in the mood to talk with you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	95	}{	You got it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	96	}{	That's a negative.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	97	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	98	}{	What'd you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	99	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	100	}{	Don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	Can't help you with that, I'm afraid.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Well ain't that somethin'!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	103	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	104	}{	Go ahead and take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	105	}{	I'll shoot you an email on that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Zkouška, zkouška. Nahrává ten krám? Bože, tohle nesnáším. Co už, ten případ s McGeem je čím dál ujetější. Zjistil jsem, kde se schovával a našel tam dost hnusný věci. Ovšem ani stopa po McGeem. Mám ještě jednu stopu, nahrál jsem data do počítače. Tohle je Carson, končím. Bože, to zní tupě...	}{	Zkouška, zkouška. Nahrává ten krám? Bože, tohle nesnáším. Co už, ten případ s McGeem je čím dál ujetější. Zjistil jsem, kde se schovával a našel tam dost hnusný věci. Ovšem ani stopa po McGeem. Mám ještě jednu stopu, nahrál jsem data do počítače. Tohle je Carson, končím. Bože, to zní tupě...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	Čau! Jak se vede?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	Ahoj...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	93	}{	Jo? Co chceš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	94	}{	Nemám náladu se s tebou bavit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	95	}{	Máš to mít.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	96	}{	To je negativní.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	97	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	98	}{	Cos to teď řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	99	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	100	}{	Nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	S tím ti asi nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	No to je teda něco!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	103	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	104	}{	Klidně si to vem.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	105	}{	Brnknu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Starting Condition)	}{	}{	71	}{	G.Carson_Rescued == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	113	}{	(Starting Condition)	}{	}{	61	}{	IsClan(pc,"Nosferatu") and G.Gimble_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -33,7 +33,7 @@
 {	82	}{	Jasně.	}{	Jasně.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ocením pohádku.	}
 {	83	}{	Rozmyslím si to.	}{	Rozmyslím si to.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když mě tam nohy zanesou, proč ne.	}
 {	91	}{	Tohle je bídná existence. Dávej na sebe pozor.	}{	Tohle je bídná existence. Dávej na sebe pozor.	}{	#	}{	}{	G.Nines_Farewell = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	I'll try.	}{	I'll try.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Maybe, or maybe not.	}
+{	92	}{	Zkusím to.	}{	Zkusím to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná ano, možná ne.	}
 {	101	}{	Tak jseš tady. Fajn. Chci ti říct tohle - abys věděl, nebudu poučovat ani obviňovat, nejsem byrokrat, jsem prostě chlápek odnikud, co se zapletl do něčeho, co je asi tak pětsetkrát větší než my dva.	}{	Tak jseš tady. Fajn. Chci ti říct tohle - abys věděla, nebudu poučovat ani obviňovat, nejsem byrokrat, jsem prostě chlápek odnikud, co se zapletl do něčeho, co je asi tak pětsetkrát větší než my dva.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Nines_Chat = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Pokračuj.	}{	Pokračuj.	}{	131	}{	pc.GetQuestState("Dane") == 4	}{	pc.SetQuest("Dane",5)	}{	}{	}{	}{	}{	}{	}{	VÍCE!	}
 {	103	}{	Jen ne další podělanej proslov.	}{	Jen ne další podělanej proslov.	}{	111	}{	pc.GetQuestState("Dane") == 4	}{	pc.SetQuest("Dane",5)	}{	}{	}{	}{	}{	}{	}{	Z tvé pusy tečou slova, měl bys ji uzavřít.	}
@@ -271,7 +271,7 @@
 {	725	}{	Sejmeme je oba!	}{	Sejmeme je oba!	}{	751	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme si užívat do krve z jejich roztrhaných těl!	}
 {	731	}{	Násilí není vždycky řešení, ale někdy na něj máš setsakramentský právo. Takhle to vypadá. Jestli ten oheň založil LaCroix, chce tě zabít. A Xiao, i kdyby ten oheň nezaložila, doufá, že jsme po smrti oba.	}{	Násilí není vždycky řešení, ale někdy na něj máš setsakramentský právo. Takhle to vypadá. Jestli ten oheň založil LaCroix, chce tě zabít. A Xiao, i kdyby ten oheň nezaložila, doufá, že jsme po smrti oba.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	Tak dál.	}{	Tak dál.	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Povídej pravdu...	}
-{	733	}{	Tak dál.	}{	Tak dál.	}{	741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Povídej pravdu...	}
+{	733	}{	Ming-Xiao říkala, že mají spojenectví.	}{	Ming-Xiao říkala, že mají spojenectví.	}{	741	}{	}{	}{	}{	}{	}{	}{	}{	}{	LaCroix a Xiao si vyměnili tajné sliby, ještě než se ucházel o tebe.	}
 {	734	}{	LaCroix? Nevím, jestli by to udělal.	}{	LaCroix? Nevím, jestli by to udělal.	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vážně upustil první pochodeň? Jak nevhodné pro jeho majestát...	}
 {	735	}{	Xiao? Ke mě se vždycky chovala zdvořile.	}{	Xiao? Ke mě se vždycky chovala zdvořile.	}{	781	}{	}{	}{	}{	}{	}{	}{	}{	}{	Xiao je upřímný nepřítel.	}
 {	741	}{	Cože? Kuei-Jinové a LaCroix? Tohle mu u Kamarilly neprojde. Chtěl spojenectví se mnou, protože jeho druhý selhalo. Tak to už je podruhý, co se mě pokusil zabít. A kluku, tady to neskončí. Buď oni nebo my. Na čí jseš straně?	}{	Cože? Kuei-Jinové a LaCroix? Tohle mu u Kamarilly neprojde. Chtěl spojenectví se mnou, protože jeho druhý selhalo. Tak to už je podruhý, co se mě pokusil zabít. A děvče, tady to neskončí. Buď oni nebo my. Na čí jseš straně?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Dirty = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -304,7 +304,7 @@
 {	813	}{	Jo, tipuju, že teď jsem ten nejdrsnější bouchač ve městě. Kdo pude první?	}{	Jo, tipuju, že teď jsem ten nejdrsnější mrcha ve městě. Kdo pude první?	}{	761	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Špína mi nevadí a krev také ne.	}
 {	814	}{	Oba dva je nikdy nezastavíme.	}{	Oba dva je nikdy nezastavíme.	}{	791	}{	Humanity 5 & G.Nines_Killxiao == 0	}{	}{	}{	}{	}{	}{	}{	}{	Marnost!	}
 {	821	}{	[Irritated]To mě mělo napadnout, že vykládat něco podělanýmu pošukovi bude ztráta času. Táhni mi z očí, Malku.	}{	[Irritated]To mě mělo napadnout, že vykládat něco podělanýmu pošukovi bude ztráta času. Táhni mi z očí, Malku.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	822	}{	I am gone.	}{	I am gone.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I am gone.	}
+{	822	}{	Jsem pryč.	}{	Jsem pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem pryč.	}
 {	831	}{	Pokud teď odejdeš, nebudeš mít kam jít. Na černé listině Kamarilly už jseš díky LaCroixovi. Sabbati si nedají pokoj, dokud tě neuloví. A v L.A. nebo kdekoliv jinde, kde vlaje prapor Anarchů, tě taky nikdo nepřivítá.	}{	Pokud teď odejdeš, nebudeš mít kam jít. Na černé listině Kamarilly už jseš díky LaCroixovi. Sabbati si nedají pokoj, dokud tě neuloví. A v L.A. nebo kdekoliv jinde, kde vlaje prapor Anarchů, tě taky nikdo nepřivítá.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	832	}{	(Auto-Link)	}{	(Auto-Link)	}{	841	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	841	}{	Bude z tebe osamocený vyvrhel. Takhle chceš skončit, kluku? Páč já myslel, že jsi chytřejší. Nemůžu ti říkat, co máš dělat, je to tvůj osud. Ale jestli odejdeš, budeš zatracený mezi zatracenými. Vážně to chceš?	}{	Bude z tebe osamocený vyvrhel. Takhle chceš skončit, děvče? Páč já myslel, že jsi chytřejší. Nemůžu ti říkat, co máš dělat, je to tvůj osud. Ale jestli odejdeš, budeš zatracená mezi zatracenými. Vážně to chceš?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Choice = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -334,33 +334,33 @@
 {	896	}{	OK.	}{	OK.	}{	0	}{	}{	G.Nines_Ending = 1	}{	}{	}{	}{	}{	}{	}{	Pak jsem jednicka.	}
 {	901	}{	... To samý, co se stalo už spoustě jiných Anarchů, Malku. Ale o tom už něco víš, že jo?	}{	... To samý, co se stalo už spoustě jiných Anarchů, Malku. Ale o tom už něco víš, že jo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	902	}{	(Auto-Link)	}{	(Auto-Link)	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	907	}{	[Courtroom][Pissed, mumbling under his breath.]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	908	}{	[Courtroom]All's I'm saying is that he better not do it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	909	}{	[Courtroom]THIS IS BULLSHIT!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	910	}{	[Saves the player]Leave.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	911	}{	[Saves the player]Keep moving.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	912	}{	[Saves the player]Trouble sure seems to like you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	913	}{	[Saves the player]Good effort.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	914	}{	[Saves the player]Execution needs a little work.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	915	}{	[Saves the player]You look like shit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	916	}{	[Lone Wolf Ending]Damn.  Kid, I knew your reputation, but. . . hell, I don't think any of us could have done LaCroix like that -  Kid, where're you going?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	917	}{	[Lone Wolf Ending]Hey, hear me out!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	918	}{	[Lone Wolf Ending]We could use someone like you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	919	}{	[Lone Wolf Ending]. . .Kid?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	920	}{	[As Ming-Xiao]You! What are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	907	}{	[Courtroom][Pissed, mumbling under his breath.]Tohle je... kravina. Do prdele, to není mož... Ten chlap se úplně... úplně pos... ách... sejměte už toho zasranýho kreténa.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	908	}{	[Courtroom]Jenom říkám, že mu radím, aby to nedělal.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	909	}{	[Courtroom]TOHLE JE SRAČKA!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	910	}{	[Saves the player]Odejdi.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	911	}{	[Saves the player]Pohyb.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	912	}{	Asi se ti lepí smůla na paty.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	913	}{	Pěknej pokus.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	914	}{	Ale na té koncovce to chce zapracovat.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	915	}{	Vypadáš příšerně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	916	}{	No teda. Znám tvou reputaci, ale-- myslím, že takhle by nikdo z nás LaCroixe nevyřídil. Hej, kam jdeš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	917	}{	Hej, vyslechni mě!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	918	}{	Někoho jako tebe bysme potřebovali!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	919	}{	[Lone Wolf Ending]...Hochu?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	920	}{	[As Ming-Xiao]Ty! Co tady děláš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	921	}{	[As Ming Xiao]No-	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	922	}{	[As Ming-Xiao]You should get out of here. This place is bad news. Uh... pardon me.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	923	}{	Later. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	924	}{	Out. Now.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	925	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	926	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	927	}{	No idea.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	928	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	929	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	930	}{	Can't do nothing for you, kid.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	931	}{	Nice.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	932	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	933	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	922	}{	[As Ming-Xiao]Měl bys odsud vypadnout. Tohle místo smrdí průšvihem. Ehm... promiň mi.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	923	}{	Později...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	924	}{	Ven. Hned.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	925	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	926	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	927	}{	Nemám tušení.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	928	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	929	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	930	}{	S tím ti nijak nepomůžu, chlapče.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	931	}{	Pěkně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	932	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	933	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	934	}{	Prostě jdi až na konec téhle ulice.	}{	Prostě jdi až na konec téhle ulice.	}{	#	}{	}{	pc.SetQuest("Ming",2); G.Nines_Mission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	935	}{	Dobrá.	}{	Dobrá.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bum!	}
 {	936	}{	(Starting Condition)	}{	}{	881	}{	G.Nines_Mission == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

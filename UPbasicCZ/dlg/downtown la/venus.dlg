@@ -64,7 +64,7 @@
 {	129	}{	Ten chlápek... udělám to.	}{	Ten chlápek... udělám to.	}{	201	}{	G.Venus_Boris == 1	}{	}{	}{	}{	}{	}{	}{	}{	Zničím bíleho Rusa.	}
 {	130	}{	Ale nic. Nashle.	}{	Ale nic. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	131	}{	Nic neslyším, promluvíme si u mě v kanclu.	}{	Nic neslyším, promluvíme si u mě v kanclu.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	132	}{	OK.	}{	OK.	}{	0	}{	}{	G.Venus_Office = 1	}{	}{	}{	}{	}{	}{	}{	Done.	}
+{	132	}{	OK.	}{	OK.	}{	0	}{	}{	G.Venus_Office = 1	}{	}{	}{	}{	}{	}{	}{	Hotovo.	}
 {	141	}{	Larry? Takže ty jseš ten [paraphrasing a reference she does not understand]'hustej bouchač', co mi sem poslal?	}{	Larry? Takže ty jseš ta [paraphrasing a reference she does not understand]'zabijácká Kleopatra', co mi sem poslal?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Larry_Venus = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	G.Venus_Job == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	143	}{	Jo, to jsem.	}{	Jo, to jsem.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -110,7 +110,7 @@
 {	252	}{	Neboj se, ještě se uvidíme. Měj se, Venuše.	}{	Neboj se, ještě se uvidíme. Měj se, Venuše.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Budu se vracet spolu s hvězdami, bohyně.	}
 {	253	}{	Vlastně bych měl nějaký návrhy ke klubu...	}{	Vlastně bych měla nějaký návrhy ke klubu...	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ovoce mých horečnatých snů by výborně vymalovalo okolní zdi.	}
 {	261	}{	To bych si ráda poslechla, ale teď musím najít novýho dýdžeje. Ten náš furt točí tu hopsací elektroniku z osmdesátých - příšerně ojetá pakárna. Ale stejně, díky moc.	}{	To bych si ráda poslechla, ale teď musím najít novýho dýdžeje. Ten náš furt točí tu hopsací elektroniku z osmdesátých - příšerně ojetá pakárna. Ale stejně, díky moc.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	262	}{	My pleasure.	}{	My pleasure.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Heaps of pleasures.	}
+{	262	}{	Potěšení je na mé straně.	}{	Potěšení je na mé straně.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Horo potěšení.	}
 {	271	}{	No to je dost, že jdeš. Hotovo?	}{	No to je dost, že jdeš. Hotovo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	Radši si promluvme v kanceláři.	}{	Radši si promluvme v kanceláři.	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jen pro tvé uši.	}
 {	276	}{	Ještě ne. Nashle.	}{	Ještě ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hotovo? Ne, zapomenuto. Jsem pryč.	}

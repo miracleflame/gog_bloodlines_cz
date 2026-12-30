@@ -60,7 +60,7 @@
 {	138	}{	Mám dotaz.	}{	Mám dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
 {	139	}{	Dneska nic nepotřebuju. Mějte se.	}{	Dneska nic nepotřebuju. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když nakoupím nové zbraně, ty staré budou závidět. Jsem na jiném místě.	}
 {	141	}{	[Softer, concerned]Vy jste z imigračního?	}{	[Softer, concerned]Vy jste z imigračního?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	142	}{	To si nemyslím...	}{	To si nemyslím...	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Umm, I don't think so.	}
+{	142	}{	To si nemyslím...	}{	To si nemyslím...	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ehm, to si nemyslím.	}
 {	143	}{	Co myslíte vy?	}{	Co myslíte vy?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Jste od... policie?	}{	Jste od... policie?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Ne, ale opruzovat lidi mě baví.	}{	Ne, ale opruzovat lidi mě baví.	}{	51	}{	}{	G.Tseng_Guns = 1	}{	}{	}{	}{	}{	}{	}{	}

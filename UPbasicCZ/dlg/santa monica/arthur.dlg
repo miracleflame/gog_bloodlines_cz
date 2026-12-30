@@ -1,7 +1,7 @@
 {	1	}{	To je jedno! Potřebuju ho najít, aby on mohl najít toho druhého! Tady je řeč o mých 250 tácech! [looks up] Podívejte, promluvíme si pozdějc, OK? Dejte mi vědět, pokud zjistíte něco o kterémkoli z nich!	}{	To je jedno! Potřebuju ho najít, aby on mohl najít toho druhého! Tady je řeč o mých 250 tácech! [looks up] Podívejte, promluvíme si pozdějc, OK? Dejte mi vědět, pokud zjistíte něco o kterémkoli z nich!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Zdravím! Jak se vede?	}{	Zdravím! Jak se vede?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	3	}{	Brýden.	}{	Brýden.	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zdravíčko!	}
-{	4	}{	Just let me know if you need anything....	}{	Just let me know if you need anything....	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	Kdybyste něco potřeboval, stačí říct...	}{	Kdybyste něco potřebovala, stačí říct...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	6	}{	Krásná noc, že?	}{	Krásná noc, že?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	7	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -22,7 +22,7 @@
 {	35	}{	Rozumím. Chci se na něco zeptat...	}{	Rozumím. Chci se na něco zeptat...	}{	81	}{	G.Arthur_BJ == 1 and G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Můj mozek potřebuje od vašeho odpovědi.	}
 {	40	}{	Jasan. Musím padat.	}{	Jasan. Musím padat.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	41	}{	Obchody se docela hýbou, to nemůžu popřít. Se Santa Monikou to jde s kopce. Dřív to tu bylo celkem v pohodě. Teď máme víc případu než před několika lety, ale zase musíme honit víc těch, co zdrhnou z podmínky a takový věci.	}{	Obchody se docela hýbou, to nemůžu popřít. Se Santa Monikou to jde s kopce. Dřív to tu bylo celkem v pohodě. Teď máme víc případu než před několika lety, ale zase musíme honit víc těch, co zdrhnou z podmínky a takový věci.	}{	#	}{	npc.SetDisposition("Neutral",1); G.Arthur_BJ = 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	Santa Monika už zřejmě zažila lepší časy.	}{	Santa Monika už zřejmě zažila lepší časy.	}{	61	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	The lady's beauty has faded?	}
+{	42	}{	Santa Monika už zřejmě zažila lepší časy.	}{	Santa Monika už zřejmě zažila lepší časy.	}{	61	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	Krása té dámy uvadla?	}
 {	43	}{	Máte tu takových hodně?	}{	Máte tu takových hodně?	}{	71	}{	G.Arthur_BH == 0	}{	}{	}{	}{	}{	}{	}{	}{	A zdrhá jich větší než malé množství?	}
 {	44	}{	Můžu se na něco zeptat?	}{	Můžu se na něco zeptat?	}{	81	}{	G.Arthur_SM == 1 and G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Mohu z vás vytáhnout nějakou odpověď?	}
 {	50	}{	Tak to máte asi spoustu práce. Tak zatím.	}{	Tak to máte asi spoustu práce. Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
@@ -62,15 +62,15 @@
 {	103	}{	Co mi můžete říct o zdější jídelně?	}{	Co mi můžete říct o zdější jídelně?	}{	151	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	Varhany, kolo v nebi a pod nimi oceán jako hrob...	}{	Varhany, kolo v nebi a pod nimi oceán jako hrob...	}{	641	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	Co víte o promenádě?	}{	Co víte o promenádě?	}{	161	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	106	}{	What know you of the club of the insane?	}{	What know you of the club of the insane?	}{	601	}{	IsClan(pc,"Malkavian") and G.Arthur_Knoxold == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	107	}{	What do you know about The Asylum?	}{	What do you know about The Asylum?	}{	121	}{	not IsClan(pc,"Malkavian") and G.Arthur_Knoxold == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	106	}{	Co víte o klubu šílenců?	}{	Co víte o klubu šílenců?	}{	601	}{	IsClan(pc,"Malkavian") and G.Arthur_Knoxold == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	107	}{	Co víte o Azylu?	}{	Co víte o Azylu?	}{	121	}{	not IsClan(pc,"Malkavian") and G.Arthur_Knoxold == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Oh you mean that club? Knox, the bounty hunter, he goes there sometimes - I ain't never been. We get drunk and disorderlies and drug busts outta there sometimes. Some fights. The owners run it pretty tight though.	}{	Oh you mean that club? Knox, the bounty hunter, he goes there sometimes - I ain't never been. We get drunk and disorderlies and drug busts outta there sometimes. Some fights. The owners run it pretty tight though.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	123	}{	I'm curious about your business.	}{	I'm curious about your business.	}{	551	}{	G.Arthur_BH == 0 and G.Arthur_BJ == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	124	}{	Who are the owners?	}{	Who are the owners?	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	125	}{	I see. I wanted to ask you about another place.	}{	I see. I wanted to ask you about another place.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	126	}{	I have a question about something else.	}{	I have a question about something else.	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	127	}{	Thanks Arthur. Catch you later.	}{	Thanks Arthur. Catch you later.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Jo, myslíte ten klub? Občas tam chodí Knox, ten lovec lidí, já tam nikdy nebyl. Občas odtamtud máme opilce, výtržníky nebo drogovou razii. Nějaký ty rvačky. Majitelé to tam ale mají pevně v rukou.	}{	Jo, myslíte ten klub? Občas tam chodí Knox, ten lovec lidí, já tam nikdy nebyl. Občas odtamtud máme opilce, výtržníky nebo drogovou razii. Nějaký ty rvačky. Majitelé to tam ale mají pevně v rukou.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	123	}{	Zajímalo by mě vaše podnikání.	}{	Zajímalo by mě vaše podnikání.	}{	551	}{	G.Arthur_BH == 0 and G.Arthur_BJ == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	124	}{	Kdo jsou majitelé?	}{	Kdo jsou majitelé?	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	125	}{	Chápu. Chtěl jsem se zeptat na jiné místo.	}{	Chápu. Chtěla jsem se zeptat na jiné místo.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	126	}{	Mám otázku na něco jiného.	}{	Mám otázku na něco jiného.	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	127	}{	Díky, Arthure. Zatím se mějte.	}{	Díky, Arthure. Zatím se mějte.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	Jde z něj mráz po zádech, že jo? Prý tam straší. Ale jinak budova k pohledání. Ať patří komukoliv, měl by s ní něco udělat a nenechat ji tam jen tak prázdnou stát.	}{	Jde z něj mráz po zádech, že jo? Prý tam straší. Ale jinak budova k pohledání. Ať patří komukoliv, měl by s ní něco udělat a nenechat ji tam jen tak prázdnou stát.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Taky si myslím. Zajímá mě ještě jiné místo.	}{	Taky si myslím. Zajímá mě ještě jiné místo.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	133	}{	Můžu se zeptat ještě na něco jiného?	}{	Můžu se zeptat ještě na něco jiného?	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -172,7 +172,7 @@
 {	360	}{	Ozvu se.	}{	Ozvu se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sbohem.	}
 {	361	}{	Takže co tedy víte o Muddym?	}{	Takže co tedy víte o Muddym?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Muddy = 4; pc.SetQuest("Bail Jumper", 3)	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	Utekl z města, nevím, kde je.	}{	Utekl z města, nevím, kde je.	}{	381	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Špinavec opustil dámu.	}
-{	363	}{	He's gone, but I'm not sure where.	}{	He's gone, but I'm not sure where.	}{	381	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	He's someplace that isn't here.	}
+{	363	}{	Je pryč, ale nevím jistě kde.	}{	Je pryč, ale nevím jistě kde.	}{	381	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Je někde, kde to není tady.	}
 {	364	}{	Utekl do centra.	}{	Utekl do centra.	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	V daleké předaleké galaxii...	}
 {	371	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	372	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -225,15 +225,15 @@
 {	520	}{	Jen jdu kolem. Mějte se.	}{	Jen jdu kolem. Mějte se.	}{	4	}{	}{	}{	}{	}{	}{	}{	}{	}{	Váš průměr hovoří o velkém množství koblih. Sbohem.	}
 {	521	}{	Nazdar! Potřebujete něco konkrétního nebo jen jdete kolem?	}{	Nazdar! Potřebujete něco konkrétního nebo jen jdete kolem?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	Můžu se na něco zeptat?	}{	Můžu se na něco zeptat?	}{	541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj mozek potřebuje odpovědi od vašeho mozku.	}
-{	523	}{	Actually I came back because your roughness makes me hot.	}{	Actually I came back because your roughness makes me hot.	}{	821	}{	Seduction 4 & (not IsMale(pc) and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	524	}{	Actually I came back because your roughness makes me hot.	}{	Actually I came back because your roughness makes me hot.	}{	831	}{	Seduction 4 & (IsMale(pc) and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	523	}{	Vlastně jsem se vrátil, protože mě ta vaše drsnost rajcuje.	}{	Vlastně jsem se vrátila, protože mě ta vaše drsnost rajcuje.	}{	821	}{	Seduction 4 & (not IsMale(pc) and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	524	}{	Vlastně jsem se vrátil, protože mě ta vaše drsnost rajcuje.	}{	Vlastně jsem se vrátila, protože mě ta vaše drsnost rajcuje.	}{	831	}{	Seduction 4 & (IsMale(pc) and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	530	}{	Jen jdu kolem. Mějte se.	}{	Jen jdu kolem. Mějte se.	}{	6	}{	}{	}{	}{	}{	}{	}{	}{	}{	Váš průměr hovoří o velkém množství koblih. Sbohem.	}
 {	531	}{	Nazdárek. Doufal jsem, že se ještě zastavíte. Doslechl jsem se o Muddym. Prý padl za oběť tomu sériovýmu vrahovi. Drsný, co? Teď už ho každopádně nemusíte hledat...	}{	Nazdárek. Doufal jsem, že se ještě zastavíte. Doslechl jsem se o Muddym. Prý padl za oběť tomu sériovýmu vrahovi. Drsný, co? Teď už ho každopádně nemusíte hledat...	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Muddyrecord = 1; G.Arthur_Muddy = 5; G.Arthur_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	532	}{	Bezva. Měl bych na vás otázku.	}{	Bezva. Měla bych na vás otázku.	}{	81	}{	pc.GetQuestState("Bail Jumper") < 3	}{	pc.SetQuest("Bail Jumper", 4)	}{	}{	}{	}{	}{	}{	}{	Z hlavy mi lezou další otázky.	}
 {	533	}{	Díky Arture.	}{	Díky Arture.	}{	0	}{	pc.GetQuestState("Bail Jumper") < 3	}{	pc.SetQuest("Bail Jumper", 4)	}{	}{	}{	}{	}{	}{	}{	Jsem úplně někde jinde.	}
-{	534	}{	Cool. I have a few questions for you, actually.	}{	Cool. I have a few questions for you, actually.	}{	81	}{	pc.GetQuestState("Bail Jumper") == 3	}{	}{	}{	}{	}{	}{	}{	}{	I have more questions bursting my brain.	}
-{	535	}{	Thanks Arthur.	}{	Thanks Arthur.	}{	0	}{	pc.GetQuestState("Bail Jumper") == 3	}{	}{	}{	}{	}{	}{	}{	}{	I am already gone.	}
-{	541	}{	Yeah? What do you want to know?	}{	Yeah? What do you want to know?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	534	}{	Bezva. Vlastně na vás mám pár otázek.	}{	Bezva. Vlastně na vás mám pár otázek.	}{	81	}{	pc.GetQuestState("Bail Jumper") == 3	}{	}{	}{	}{	}{	}{	}{	}{	Z hlavy mi lezou další otázky.	}
+{	535	}{	Díky, Arthure.	}{	Díky, Arthure.	}{	0	}{	pc.GetQuestState("Bail Jumper") == 3	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem pryč.	}
+{	541	}{	Jo? Co chcete vědět?	}{	Jo? Co chcete vědět?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	Chci se zeptat na něco ve městě...	}{	Chci se zeptat na něco ve městě...	}{	91	}{	G.Arthur_BJ == 1 and G.Arthur_BH >= 1 and G.Arthur_SM == 1	}{	}{	}{	}{	}{	}{	}{	}{	Mluv o dámě a jejích místech...	}
 {	543	}{	Jak se vám líbí v Santa Monice?	}{	Jak se vám líbí v Santa Monice?	}{	41	}{	G.Arthur_BJ == 0	}{	}{	}{	}{	}{	}{	}{	}{	Máte rád dámu u moře?	}
 {	544	}{	Santa Monika už zřejmě zažila lepší časy.	}{	Santa Monika už zřejmě zažila lepší časy.	}{	61	}{	G.Arthur_BJ == 1 and G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	Krása dámy vybledla...	}
@@ -260,11 +260,11 @@
 {	593	}{	Umí váš lovec dobře lovit?	}{	Umí váš lovec dobře lovit?	}{	671	}{	G.Arthur_BH >= 1 and G.Arthur_Knox < 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	594	}{	Můj mozek potřebuje odpovědi od vašeho mozku.	}{	Můj mozek potřebuje odpovědi od vašeho mozku.	}{	81	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	595	}{	Jsem někde jinde.	}{	Jsem někde jinde.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	601	}{	Oh you mean that club, The Asylum? Knox, the bounty hunter, he goes there sometimes, I ain't never been. We get drunk and disorderlies and drug busts outta there sometimes. Some fights. The owners run it pretty tight though.	}{	Oh you mean that club, The Asylum? Knox, the bounty hunter, he goes there sometimes, I ain't never been. We get drunk and disorderlies and drug busts outta there sometimes. Some fights. The owners run it pretty tight though.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	603	}{	Who owns this house of cracked mirrors?	}{	Who owns this house of cracked mirrors?	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	604	}{	I have more places I need your words to show me.	}{	I have more places I need your words to show me.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	605	}{	I have more questions bursting my brain.	}{	I have more questions bursting my brain.	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	606	}{	You make me feel like a yeti at yuletide. Farewell.	}{	You make me feel like a yeti at yuletide. Farewell.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	Jo, myslíte ten klub, Azyl? Občas tam chodí Knox, ten lovec lidí, já tam nikdy nebyl. Občas odtamtud máme opilce, výtržníky nebo drogovou razii. Nějaký ty rvačky. Majitelé to tam ale mají pevně v rukou.	}{	Jo, myslíte ten klub, Azyl? Občas tam chodí Knox, ten lovec lidí, já tam nikdy nebyl. Občas odtamtud máme opilce, výtržníky nebo drogovou razii. Nějaký ty rvačky. Majitelé to tam ale mají pevně v rukou.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	603	}{	Komu patří ten dům rozbitých zrcadel?	}{	Komu patří ten dům rozbitých zrcadel?	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	604	}{	Mám další místa, která mi mají ukázat vaše slova.	}{	Mám další místa, která mi mají ukázat vaše slova.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	605	}{	Z hlavy mi lezou další otázky.	}{	Z hlavy mi lezou další otázky.	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	606	}{	Díky vám si připadám jako yetti na Vánoce. Sbohem.	}{	Díky vám si připadám jako yetti na Vánoce. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	611	}{	Jediní duchové, o kterých jsem slyšel, jsou v tom starém hotelu Ocean House. Jde z něj mráz po zádech. Prý tam straší. Ale jinak budova k pohledání. Ať patří komukoliv, měl by s ní něco udělat a nenechat ji tam jen tak prázdnou stát.	}{	Jediní duchové, o kterých jsem slyšel, jsou v tom starém hotelu Ocean House. Jde z něj mráz po zádech. Prý tam straší. Ale jinak budova k pohledání. Ať patří komukoliv, měl by s ní něco udělat a nenechat ji tam jen tak prázdnou stát.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	612	}{	Je tu víc míst, o kterých potřebuji něco znát.	}{	Je tu víc míst, o kterých potřebuji něco znát.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	613	}{	Z hlavy se mi derou otázky.	}{	Z hlavy se mi derou otázky.	}{	81	}{	G.Arthur_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -317,7 +317,7 @@
 {	722	}{	To si nemůžete najít někoho jinýho?	}{	To si nemůžete najít někoho jinýho?	}{	681	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	723	}{	Tak ho vyhoďte.	}{	Tak ho vyhoďte.	}{	681	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	724	}{	Možná bych ho mohl najít já.	}{	Možná bych ho mohla najít já.	}{	681	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	725	}{	Use the bounty hunter you had before then.	}{	Use the bounty hunter you had before then.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Just use the set of brass balls you owned before.	}
+{	725	}{	Tak použijte toho lovce lidí, co jste měl předtím.	}{	Tak použijte toho lovce lidí, co jste měl předtím.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak použijte ty mosazné koule, které jste měl předtím.	}
 {	731	}{	Hej, tak počkat. Začínáte to trochu přehánět.	}{	Hej, tak počkat. Začínáte to trochu přehánět.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	Pravda. Omlouvám se. Nepotřebujete výpomoc?	}{	Pravda. Omlouvám se. Nepotřebujete výpomoc?	}{	741	}{	G.Arthur_Knox < 2	}{	G.Player_Asked = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	733	}{	Copak, ranil jsem tvé city, sádlo?	}{	Copak, ranila jsem tvé city, sádlo?	}{	751	}{	}{	G.Arthur_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -387,16 +387,16 @@
 {	872	}{	(Auto-Link)	}{	(Auto-Link)	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	881	}{	[hostile] Koukejte odsud zmizet!	}{	[hostile] Koukejte odsud zmizet!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	882	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	891	}{	Yeah.	}{	Yeah.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	901	}{	Nope.	}{	Nope.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	911	}{	Thanks, buddy.	}{	Thanks a lot, miss.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	921	}{	What?!	}{	What?!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	931	}{	[uncertain] I don't know.	}{	[uncertain] I don't know.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	941	}{	I can't help you.	}{	I can't help you.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	951	}{	That's great!	}{	That's great!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	961	}{	By the way...	}{	By the way...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	971	}{	Here, take this.	}{	Here, take this.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	981	}{	I'll contact you through email later.	}{	I'll contact you through email later.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	891	}{	Jo.	}{	Jo.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	901	}{	Ne.	}{	Ne.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	911	}{	Dík, kámo.	}{	Mockrát děkuju, slečno.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	921	}{	Co?!	}{	Co?!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	931	}{	[Uncertain]Já... ehm, nevím.	}{	[Uncertain]Já... ehm, nevím.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	941	}{	S tím vám nepomůžu.	}{	S tím vám nepomůžu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	951	}{	To je skvělý!	}{	To je skvělý!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	961	}{	Mimochodem...	}{	Mimochodem...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	971	}{	Tady, vemte si to.	}{	Tady, vemte si to.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	981	}{	Později se vám ozvu e-mailem.	}{	Později se vám ozvu e-mailem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	991	}{	Páni, tak to je blbý. Lovec odměn bez ukazováčku je v podstatě k ničemu.	}{	Páni, tak to je blbý. Lovec odměn bez ukazováčku je v podstatě k ničemu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	992	}{	(Auto-Link)	}{	(Auto-Link)	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	999	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

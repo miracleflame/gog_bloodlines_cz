@@ -3,12 +3,12 @@
 {	3	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	51	}{	G.Slater_Serial == 0 and not IsClan(pc,"Malkavian") and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	Možná bys mi mohl pomoct... Hledám jednu pásku...	}{	Možná bys mi mohl pomoct... Hledám jednu pásku...	}{	21	}{	G.Isaac_Movie > 1 and G.Isaac_Show == 0 and G.Slater_Flynn == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	Co přede mnou tohle město schovává...	}{	Co přede mnou tohle město schovává...	}{	201	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Co přede mnou tohle město schovává...	}
-{	6	}{	I need weapons and Flynn told me you sell some.	}{	I need weapons and Flynn told me you sell some.	}{	91	}{	G.Flynn_Slater == 1	}{	}{	}{	}{	}{	}{	}{	}{	The Prince of Porn told me you sell boom-sticks.	}
+{	6	}{	Potřebuju zbraně a Flynn mi řekl, že nějaké prodáváš.	}{	Potřebuju zbraně a Flynn mi řekl, že nějaké prodáváš.	}{	91	}{	G.Flynn_Slater == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pornoprinc mi řekl, že prodáváš hromové hole.	}
 {	10	}{	Ne, jen se tu rozhlížím.	}{	Ne, jen se tu rozhlížím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nepotřebuji... To vy. Sbohem.	}
 {	11	}{	Jasan. Měl by ses přijít kouknout na mou kapelu Ebolový vločky. Hrajem zítra večer v Krematoriu. Pět babek, a sou v tom dva panáky. Srovnáme to tam se zemí.	}{	Jasan. Měla by ses přijít kouknout na mou kapelu Ebolový vločky. Hrajem zítra večer v Krematoriu. Pět babek, a sou v tom dva panáky. Srovnáme to tam se zemí.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Slater_Exciting = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Hele, hledám jednu pásku...	}{	Hele, hledám jednu pásku...	}{	21	}{	G.Isaac_Movie > 1 and G.Isaac_Show == 0 and G.Slater_Flynn == 0	}{	}{	}{	}{	}{	}{	}{	}{	Sháním pásku s bezejmenným zvěrstvem...	}
 {	13	}{	Zajímavý. Ještě něco, o čem bych měl vědět?	}{	Zajímavý. Ještě něco, o čem bych měla vědět?	}{	41	}{	G.Slater_Vesuvius == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jsou tu i jiné situace, do kterých se mám vložit?	}
-{	14	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	51	}{	G.Slater_Serial == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Has the killer that walks these streets bloodied his hands again?	}
+{	14	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	Slyšels něco novýho o tom sériovém vrahovi?	}{	51	}{	G.Slater_Serial == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Nezkrvavil si vrah, který chodí po těchto ulicích, znovu ruce?	}
 {	20	}{	To věřím. Tak zatím nashle.	}{	To věřím. Tak zatím nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	Něco jako dvě holky a klokan v akci? Jo, jo, můj známej Flynn z Kotle hříchu mě a kámoše sem tam zásobí matrošem, co ani na netu nejde sehnat.	}{	Něco jako dvě holky a klokan v akci? Jo, jo, můj známej Flynn z Kotle hříchu mě a kámoše sem tam zásobí matrošem, co ani na netu nejde sehnat.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Já sháním spíš hororovej snuff film.	}{	Já sháním spíš hororovej snuff film.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřísní krví nevinných zvrácené oči...	}
@@ -73,10 +73,10 @@
 {	163	}{	Hrozně často se rvu s lidma, co mají narážky na můj obličej.	}{	Hrozně často se rvu s lidma, co mají narážky na můj obličej.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	170	}{	Radši půjdu. Nashle.	}{	Radši půjdu. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	Takže... Potřebujete obličej? Propána, pardon, chci říct, potřebujete něco?	}{	Takže... Potřebujete obličej? Propána, pardon, chci říct, potřebujete něco?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	172	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tell me more of the city of stars.	}
+{	172	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi víc o městě hvězd.	}
 {	173	}{	Slyšels něco novýho o tom sériovým vrahovi?	}{	Slyšels něco novýho o tom sériovým vrahovi?	}{	51	}{	G.Slater_Serial == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Zakrvácel si vrah své ruce znovu?	}
-{	174	}{	Možná mi můžete pomoct... Hledám jednu pásku.	}{	Možná mi můžete pomoct... Hledám jednu pásku.	}{	21	}{	G.Isaac_Movie > 1 and G.Isaac_Show == 0 and G.Slater_Flynn == 0	}{	}{	}{	}{	}{	}{	}{	}{	I seek a tape full of nameless atrocity.	}
-{	180	}{	Ne, jen se tu rozhlížím. Nashle.	}{	Ne, jen se tu rozhlížím. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I need nothing you have. I am gone.	}
+{	174	}{	Možná mi můžeš pomoct... Hledám jednu pásku.	}{	Možná mi můžeš pomoct... Hledám jednu pásku.	}{	21	}{	G.Isaac_Movie > 1 and G.Isaac_Show == 0 and G.Slater_Flynn == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hledám pásku plnou bezejmenných zvěrstev.	}
+{	180	}{	Ne, jen se tu rozhlížím. Nashle.	}{	Ne, jen se tu rozhlížím. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nic, co máš, nepotřebuji. Jsem pryč.	}
 {	181	}{	Čéče promiň.... Nechtěl jsem se tě dotknout, podělal jsem to. Potřebuješ něco?	}{	Čéče promiň.... Nechtěl jsem se tě dotknout, podělal jsem to. Potřebuješ něco?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	Jo. Jak to tu žije? Je tu něco zajímavýho nebo mimořádnýho?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	183	}{	Slyšels něco novýho o tom sériovým vrahovi?	}{	Slyšels něco novýho o tom sériovým vrahovi?	}{	51	}{	G.Slater_Serial == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -94,16 +94,16 @@
 {	212	}{	Sháním pásku s bezejmenným zvěrstvem...	}{	Sháním pásku s bezejmenným zvěrstvem...	}{	21	}{	G.Isaac_Movie > 1 and G.Isaac_Show == 0 and G.Slater_Flynn == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	Zakrvácel si vrah své ruce znovu?	}{	Zakrvácel si vrah své ruce znovu?	}{	51	}{	G.Slater_Serial == 0 and pc.GetQuestState("Serial") > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	217	}{	Jelikož nerozumíte, nechápete svou chybu. Sbohem.	}{	Jelikož nerozumíte, nechápete svou chybu. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	221	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	222	}{	[Kind of pissed]What, dude?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	223	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	224	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	225	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	226	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	227	}{	Don't know, man.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	228	}{	Whatever.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	229	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	230	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	221	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	222	}{	[Kind of pissed]Co je, vole?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	223	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	224	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	225	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	226	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	227	}{	Já nevím, vole.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	228	}{	To je fuk.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	229	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	230	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	231	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	Musíte mít výšku aspoň jako tahle přepážka, abych vám prodal chlast, porno nebo cigára.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -112,8 +112,8 @@
 {	246	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	Koupíte si něco? Tady nejste u mamky na návštěvě, nedáváme tu nic zadarmo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	[Singing, Death Metal]Razor blades, strawberries, scorpions, marshmallows, cyanide, tootsie rolls - HELL'S JELLO MOULD!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	253	}{	[Singing, Death Metal]Crack you on the ass, cut you with broken glass, choke you until you gasp[makes guitar noises]We're gonna' have a baby...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	254	}{	[Singing, death metal]Death, death, death. Spend, spend, spend. Sex, sex, sex. Happy Mother's Day!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	253	}{	[Singing, death metal]Naplácám ti na zadek, pořežu tě střepinou, budu tě škrtit, než dojde ti dech.[makes guitar noises] Budeme mít děťátkóóó.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	254	}{	[Singing, death metal]Smrt, smrt, smrt. Plať, plať, plať. Sex, sex, sex. Hezký Den matek!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	261	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	(Starting Condition)	}{	}{	141	}{	G.Slater_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	263	}{	(Starting Condition)	}{	}{	131	}{	G.Slater_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

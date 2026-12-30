@@ -8,8 +8,8 @@
 {	8	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	9	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	10	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	11	}{	[CSI1:]Some kind of symbol -	}{	[CSI1:]Some kind of symbol -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	[CSI1:]Some kind of symbol -	}{	[CSI1:]Some kind of symbol -	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	11	}{	[CSI1:]Nějaký symbol -	}{	[CSI1:]Nějaký symbol -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	12	}{	[CSI1:]Nějaký symbol -	}{	[CSI1:]Nějaký symbol -	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	15	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -18,8 +18,8 @@
 {	18	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	19	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	20	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	21	}{	[CSI2:][to a 3rd, unheard person]Are you guys in touch with Deepwater, NVMC, or who? Who do we have here?	}{	[CSI2:][to a 3rd, unheard person]Are you guys in touch with Deepwater, NVMC, or who? Who do we have here?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	[CSI2:][to a 3rd, unheard person]Are you guys in touch with Deepwater, NVMC, or who? Who do we have here?	}{	[CSI2:][to a 3rd, unheard person]Are you guys in touch with Deepwater, NVMC, or who? Who do we have here?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	[CSI2:][to a 3rd, unheard person]Jste ve spojení s Deepwater, NVMC, nebo s kým? Koho tu vůbec máme?	}{	[CSI2:][to a 3rd, unheard person]Jste ve spojení s Deepwater, NVMC, nebo s kým? Koho tu vůbec máme?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	22	}{	[CSI2:][to a 3rd, unheard person]Jste ve spojení s Deepwater, NVMC, nebo s kým? Koho tu vůbec máme?	}{	[CSI2:][to a 3rd, unheard person]Jste ve spojení s Deepwater, NVMC, nebo s kým? Koho tu vůbec máme?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	24	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	25	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -28,8 +28,8 @@
 {	28	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	29	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	30	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	31	}{	[CSI1:]Not immediately familiar -	}{	[CSI1:]Not immediately familiar -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	[CSI1:]Not immediately familiar -	}{	[CSI1:]Not immediately familiar -	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	31	}{	[CSI1:]Na první pohled mi to nic neříká -	}{	[CSI1:]Na první pohled mi to nic neříká -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	32	}{	[CSI1:]Na první pohled mi to nic neříká -	}{	[CSI1:]Na první pohled mi to nic neříká -	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	33	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	34	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	35	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -38,8 +38,8 @@
 {	38	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	39	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	40	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	41	}{	[CSI2:]Well, look, dammit - this is something we need to get squared away before anyone puts any stakes down here, I mean, look, this'll save all of us some work later if we can get this shit squared away now, agreed? We go through this every goddamn time -[pause]	}{	[CSI2:]Well, look, dammit - this is something we need to get squared away before anyone puts any stakes down here, I mean, look, this'll save all of us some work later if we can get this shit squared away now, agreed? We go through this every goddamn time -[pause]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	[CSI2:]Well, look, dammit - this is something we need to get squared away before anyone puts any stakes down here, I mean, look, this'll save all of us some work later if we can get this shit squared away now, agreed? We go through this every goddamn time -[pause]	}{	[CSI2:]Well, look, dammit - this is something we need to get squared away before anyone puts any stakes down here, I mean, look, this'll save all of us some work later if we can get this shit squared away now, agreed? We go through this every goddamn time -[pause]	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	41	}{	[CSI2:]No tak hele, sakra - tohle si musíme ujasnit, než tady někdo začne zapichovat kolíky. Všem nám to později ušetří práci, když si tuhle blbost vyjasníme hned, souhlas? Takhle to dopadne pokaždý, sakra -[pause]	}{	[CSI2:]No tak hele, sakra - tohle si musíme ujasnit, než tady někdo začne zapichovat kolíky. Všem nám to později ušetří práci, když si tuhle blbost vyjasníme hned, souhlas? Takhle to dopadne pokaždý, sakra -[pause]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	42	}{	[CSI2:]No tak hele, sakra - tohle si musíme ujasnit, než tady někdo začne zapichovat kolíky. Všem nám to později ušetří práci, když si tuhle blbost vyjasníme hned, souhlas? Takhle to dopadne pokaždý, sakra -[pause]	}{	[CSI2:]No tak hele, sakra - tohle si musíme ujasnit, než tady někdo začne zapichovat kolíky. Všem nám to později ušetří práci, když si tuhle blbost vyjasníme hned, souhlas? Takhle to dopadne pokaždý, sakra -[pause]	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	43	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	45	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -48,8 +48,8 @@
 {	48	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	49	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	50	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	51	}{	[CSI2:]Alright, fine then. Find out and we'll save us all some trouble.	}{	[CSI2:]Alright, fine then. Find out and we'll save us all some trouble.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	[CSI2:]Alright, fine then. Find out and we'll save us all some trouble.	}{	[CSI2:]Alright, fine then. Find out and we'll save us all some trouble.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	[CSI2:]No dobře, fajn. Zjistěte to a všem nám ušetříme starosti.	}{	[CSI2:]No dobře, fajn. Zjistěte to a všem nám ušetříme starosti.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	[CSI2:]No dobře, fajn. Zjistěte to a všem nám ušetříme starosti.	}{	[CSI2:]No dobře, fajn. Zjistěte to a všem nám ušetříme starosti.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,8 +58,8 @@
 {	58	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	59	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	60	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	61	}{	[CSI1:]Bill, what do you make of this?	}{	[CSI1:]Bill, what do you make of this?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	[CSI1:]Bill, what do you make of this?	}{	[CSI1:]Bill, what do you make of this?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	[CSI1:]Bille, co na to říkáš?	}{	[CSI1:]Bille, co na to říkáš?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	62	}{	[CSI1:]Bille, co na to říkáš?	}{	[CSI1:]Bille, co na to říkáš?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	63	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	64	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	65	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -68,8 +68,8 @@
 {	68	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	69	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	70	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	71	}{	[CSI2:]Huh?	}{	[CSI2:]Huh?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	72	}{	[CSI2:]Huh?	}{	[CSI2:]Huh?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	[CSI2:]Hm?	}{	[CSI2:]Hm?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	72	}{	[CSI2:]Hm?	}{	[CSI2:]Hm?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	73	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	75	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -78,8 +78,8 @@
 {	78	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	79	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	80	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	81	}{	[CSI1:]It's nothing local; no similarity to any local gang signs, I didn't know if the Coast Guard would know if perhaps it was associated with any pirate organizations -	}{	[CSI1:]It's nothing local; no similarity to any local gang signs, I didn't know if the Coast Guard would know if perhaps it was associated with any pirate organizations -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	[CSI1:]It's nothing local; no similarity to any local gang signs, I didn't know if the Coast Guard would know if perhaps it was associated with any pirate organizations -	}{	[CSI1:]It's nothing local; no similarity to any local gang signs, I didn't know if the Coast Guard would know if perhaps it was associated with any pirate organizations -	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	[CSI1:]Nic místního. Nepodobá se to žádným značkám místních gangů. Napadlo mě, jestli by pobřežní stráž nevěděla, jestli to nemá co dělat s nějakou pirátskou organizací -	}{	[CSI1:]Nic místního. Nepodobá se to žádným značkám místních gangů. Napadlo mě, jestli by pobřežní stráž nevěděla, jestli to nemá co dělat s nějakou pirátskou organizací -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	82	}{	[CSI1:]Nic místního. Nepodobá se to žádným značkám místních gangů. Napadlo mě, jestli by pobřežní stráž nevěděla, jestli to nemá co dělat s nějakou pirátskou organizací -	}{	[CSI1:]Nic místního. Nepodobá se to žádným značkám místních gangů. Napadlo mě, jestli by pobřežní stráž nevěděla, jestli to nemá co dělat s nějakou pirátskou organizací -	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -88,8 +88,8 @@
 {	88	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	89	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	90	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	91	}{	[CSI2:]It's a bunny.	}{	[CSI2:]It's a bunny.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	[CSI2:]It's a bunny.	}{	[CSI2:]It's a bunny.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	[CSI2:]To je zajíček.	}{	[CSI2:]To je zajíček.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	[CSI2:]To je zajíček.	}{	[CSI2:]To je zajíček.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	95	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -98,8 +98,8 @@
 {	98	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	99	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	100	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	[CSI1:]Wha?	}{	[CSI1:]Wha?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	[CSI1:]Wha?	}{	[CSI1:]Wha?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	[CSI1:]Co?	}{	[CSI1:]Co?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	[CSI1:]Co?	}{	[CSI1:]Co?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	103	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -108,8 +108,8 @@
 {	108	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	109	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	110	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	111	}{	[CSI2:]The symbol. It's a bunny -	}{	[CSI2:]The symbol. It's a bunny -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	112	}{	[CSI2:]The symbol. It's a bunny -	}{	[CSI2:]The symbol. It's a bunny -	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	[CSI2:]Ten symbol. Je to zajíček -	}{	[CSI2:]Ten symbol. Je to zajíček -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	112	}{	[CSI2:]Ten symbol. Je to zajíček -	}{	[CSI2:]Ten symbol. Je to zajíček -	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	113	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	114	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	115	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -118,6 +118,6 @@
 {	118	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	119	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	120	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	[CSI1:]The bunny, yes -	}{	[CSI1:]The bunny, yes -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	[CSI1:]The bunny, yes -	}{	[CSI1:]The bunny, yes -	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	[CSI1:]Zajíček, jasně -	}{	[CSI1:]Zajíček, jasně -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	[CSI1:]Zajíček, jasně -	}{	[CSI1:]Zajíček, jasně -	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

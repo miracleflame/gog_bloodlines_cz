@@ -18,8 +18,8 @@
 {	31	}{	[unconscious, pained, open-mouthed groaning]Ngh...	}{	[unconscious, pained, open-mouthed groaning]Ngh...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Napij se mé krve a budeš žít.	}{	Napij se mé krve a budeš žít.	}{	0	}{	G.Patch_Plus == 1 and pc.bloodpool > 1	}{	G.Heather_Steve = 1	}{	}{	}{	}{	}{	}{	}{	Ochutnej mě a buď má!	}
 {	33	}{	Je mi líto, neumím vám pomoci.	}{	Je mi líto, neumím vám pomoci.	}{	0	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Neumím nijak pomoci...	}
-{	34	}{	(feed her your blood)	}{	(feed her your blood)	}{	0	}{	G.Patch_Plus == 0 and pc.bloodpool > 1	}{	G.Heather_Steve = 1	}{	}{	}{	}{	}{	}{	}{	(feed her your blood)	}
-{	35	}{	(do nothing)	}{	(do nothing)	}{	0	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	(do nothing)	}
+{	34	}{	(dát napít své krve)	}{	(dát napít své krve)	}{	0	}{	G.Patch_Plus == 0 and pc.bloodpool > 1	}{	G.Heather_Steve = 1	}{	}{	}{	}{	}{	}{	}{	(dát napít své krve)	}
+{	35	}{	(nic nedělat)	}{	(nic nedělat)	}{	0	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	(nic nedělat)	}
 {	41	}{	[pain groaning, drinking sound, perking up]Mmm...	}{	[pain groaning, drinking sound, perking up]Mmm...	}{	#	}{	npc.SetDisposition("lay", 1)	}{	G.Heather_Drank = 1; G.Heather_Steve = 2; FindPlayer().HumanityAdd( 1 ); pc.Bloodloss(1); heatherQuest2()	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Je ti líp?	}{	Je ti líp?	}{	51	}{	not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Tvé tělo se spravuje...	}
 {	43	}{	Chutná? To je nejlepší medicína na světě.	}{	Chutná? To je nejlepší medicína na světě.	}{	51	}{	not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	Povstaň - mé božství budiž tvou spásou.	}
@@ -177,7 +177,7 @@
 {	454	}{	Řekni mi něco o sobě.	}{	Řekni mi něco o sobě.	}{	471	}{	G.Heather_Bio == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz příběh o své osobě.	}
 {	455	}{	Pro teď to bude stačit. Kdyžtak sežeň další, okej?	}{	Pro teď to bude stačit. Kdyžtak sežeň další, okej?	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až se vrátím, čekám, že uvidím jejich známé. Jsem pryč.	}
 {	461	}{	Prosím, vezmi mě do sebe.	}{	Prosím, vezmi mě do sebe.	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	G.Heather_Feed = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	462	}{	I will.	}{	I will.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Come in!	}
+{	462	}{	Udělám to.	}{	Udělám to.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Pojď dál!	}
 {	471	}{	O mě? Nejsem nijak zvláštní... Chodím na výšku, dělám módní návrhářství... Myslím, že jsem v tom dobrá... Školu jsem začala o rok později, protože... rodiče zahynuli, při bouračce... Zatím jsem neměla nikoho, na kom by mi doopravdy záleželo... dokud ses neobjevil ty.	}{	O mě? Nejsem nijak zvláštní... Chodím na výšku, dělám módní návrhářství... Myslím, že jsem v tom dobrá... Školu jsem začala o rok později, protože... rodiče zahynuli, při bouračce... Zatím jsem neměla nikoho, na kom by mi doopravdy záleželo... dokud ses neobjevila ty.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Heather_Bio = 1	}{	}{	}{	}{	}{	}{	}{	Je to jen jedna velká nesmyslná šmouha. Radši na svou minulost a neznalost zapomenu a budu sledovat cestičku z drobků, co vede do říše divů.	}
 {	472	}{	To je smutný... Ale neboj, teď jsem tu já, drahá Heather.	}{	To je smutný... Ale neboj, teď jsem tu já, drahá Heather.	}{	481	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ať ta nora vede, kam chce, vždy mi budeš po boku.	}
 {	473	}{	Tak ten život pro tebe skončil. Teď patříš mě. Nezapomeň na to.	}{	Tak ten život pro tebe skončil. Teď patříš mě. Nezapomeň na to.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano, protože teď mi patříš. Pamatuj na to.	}
@@ -255,7 +255,7 @@
 {	643	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	985	}{	G.Heather_Clothes == 0	}{	}{	}{	}{	}{	}{	}{	}{	Tvá kůže... změň ji.	}
 {	644	}{	Fajn. Zase se vrátím, kdybys mi chtěla dát něco dalšího.	}{	Fajn. Zase se vrátím, kdybys mi chtěla dát něco dalšího.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až se vrátím, překvap mě.	}
 {	651	}{	S radostí...	}{	S radostí...	}{	#	}{	npc.SetDisposition("Joy",1)	}{	G.Heather_Feed = 1	}{	}{	}{	}{	}{	}{	}{	Zahřeju tě zevnitř...	}
-{	652	}{	It's all mine.	}{	It's all mine.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Yes, light me up.	}
+{	652	}{	Celé je to moje.	}{	Celé je to moje.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Ano, zapal mě.	}
 {	661	}{	Pro tebe cokoliv...	}{	Pro tebe cokoliv...	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	662	}{	Dej mi trochu své krve.	}{	Dej mi trochu své krve.	}{	651	}{	G.Heather_Feed == 0	}{	}{	}{	}{	}{	}{	}{	}{	Otevři se.	}
 {	663	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	985	}{	G.Heather_Clothes == 0	}{	}{	}{	}{	}{	}{	}{	}{	Tvá kůže... změň ji.	}
@@ -264,9 +264,9 @@
 {	672	}{	Cože?! Kde je teď?	}{	Cože?! Kde je teď?	}{	681	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne, ne, ne, ne, ne... ryby cestují v hejnech! Kde je?	}
 {	673	}{	To miluju, když se vrátím domů a čeká na mě večeře. Díky, miláčku.	}{	To miluju, když se vrátím domů a čeká na mě večeře. Díky, miláčku.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	674	}{	No proto, viju hlady. Konečně jsi k nečemu dobrá.	}{	No proto, viju hlady. Konečně jsi k nečemu dobrá.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dobře, že je tu on, jinak bych se mé zuby pustily do tebe. Hodný mazlík.	}
-{	675	}{	I already did. Dump his body somewhere inconspicuous, would you?	}{	I already did. Dump his body somewhere inconspicuous, would you?	}{	711	}{	IsDead("McFly") and G.Mcfly_Dump == 0	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Fish stink up the place. Clean up, would you.	}
-{	676	}{	I already noticed and let him go. Never, ever do that again, Heather.	}{	I already noticed and let him go. Never, ever do that again, Heather.	}{	721	}{	(G.Mcfly_Leave == 1 or G.Mcfly_Dominated == 1 or G.Mcfly_Dementated == 1) and G.Mcfly_Free == 0	}{	G.Mcfly_Free = 1; G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	I found the fish and put it back in the pond.	}
-{	677	}{	I already fed on him but let him live. Get him out as long as the trance is lasting.	}{	I already fed on him but let him live. Get him out as long as the trance is lasting.	}{	711	}{	not IsDead("McFly") and G.Mcfly_Dump == 0 and G.Mcfly_Feed == 1	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	I already took a sip, now throw the fish out.	}
+{	675	}{	To už jsem udělal. Zbav se jeho těla někde, kde nebude na očích, ano?	}{	To už jsem udělala. Zbav se jeho těla někde, kde nebude na očích, ano?	}{	711	}{	IsDead("McFly") and G.Mcfly_Dump == 0	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Ryba tu smrdí. Ukliď to, ano?	}
+{	676	}{	Už jsem si ho všiml a pustil ho. Tohle už nikdy, ale nikdy nedělej, Heather.	}{	Už jsem si ho všimla a pustila ho. Tohle už nikdy, ale nikdy nedělej, Heather.	}{	721	}{	(G.Mcfly_Leave == 1 or G.Mcfly_Dominated == 1 or G.Mcfly_Dementated == 1) and G.Mcfly_Free == 0	}{	G.Mcfly_Free = 1; G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Našla se ryba a já ji vrátil do rybníka.	}
+{	677	}{	Už jsem se z něj napil, ale nechal ho žít. Dostaň ho pryč, dokud je omámený.	}{	Už jsem se z něj napila, ale nechala ho žít. Dostaň ho pryč, dokud je omámený.	}{	711	}{	not IsDead("McFly") and G.Mcfly_Dump == 0 and G.Mcfly_Feed == 1	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Lok už mám za sebou, teď tu rybu vyhoď.	}
 {	681	}{	No... V koupelně. Držím... držím ho tam. Zvorala jsem něco?	}{	No... V koupelně. Držím... držím ho tam. Zvorala jsem něco?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	Nechutnají ti ryby? [upset]A já myslela, že by bylo pro změnu dobré, kdyby tvá večeře čekala doma.	}
 {	682	}{	Já to vyřídím. Tu zůstaň tady.	}{	Já to vyřídím. Tu zůstaň tady.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ten pach přitáhne mouchy. Zůstaň. Sedni a nezlob.	}
 {	683	}{	To ještě nevím. Uvidíme, co se dá dělat.	}{	To ještě nevím. Uvidíme, co se dá dělat.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -309,7 +309,7 @@
 {	771	}{	Můj pane...?	}{	Má paní...?	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	772	}{	Odtáhni jeho tělo na nějaký nenápadný místo, ok?	}{	Odtáhni jeho tělo na nějaký nenápadný místo, ok?	}{	711	}{	IsDead("McFly") and G.Mcfly_Dump == 0	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Páchne tu rybí zdechlina. Pouklízej, ano?	}
 {	773	}{	Pustil jsem ho. Něco takového už nikdy nedělej, Heather.	}{	Pustila jsem ho. Něco takového už nikdy nedělej, Heather.	}{	721	}{	(G.Mcfly_Leave == 1 or G.Mcfly_Dominated == 1 or G.Mcfly_Dementated == 1) and G.Mcfly_Free == 0	}{	G.Mcfly_Free = 1; G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Kapr skončil zpátky v rybníce.	}
-{	774	}{	I fed on him but let him live. Get him out as long as the trance is lasting.	}{	I fed on him but let him live. Get him out as long as the trance is lasting.	}{	711	}{	not IsDead("McFly") and G.Mcfly_Dump == 0 and G.Mcfly_Feed == 1	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	I took a sip, now throw the fish out.	}
+{	774	}{	Napil jsem se z něj, ale nechal ho žít. Dostaň ho pryč, dokud je omámený.	}{	Napila jsem se z něj, ale nechala ho žít. Dostaň ho pryč, dokud je omámený.	}{	711	}{	not IsDead("McFly") and G.Mcfly_Dump == 0 and G.Mcfly_Feed == 1	}{	G.Heather_Lure = 2	}{	}{	}{	}{	}{	}{	}{	Lok mám za sebou, teď tu rybu vyhoď.	}
 {	775	}{	Potřebuju krev...	}{	Potřebuju krev...	}{	0	}{	G.Heather_Feed == 0	}{	G.Heather_Feed = 1; G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Krvácej pro mě.	}
 {	776	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	985	}{	G.Heather_Clothes == 0	}{	}{	}{	}{	}{	}{	}{	}{	Tvá kůže... změň ji.	}
 {	777	}{	Vrátím se jindy.	}{	Vrátím se jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kde? Tady ne.	}
@@ -355,32 +355,32 @@
 {	873	}{	Už musím...	}{	Už musím...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ha ha ha, ghúlko.	}
 {	874	}{	V pohodě. Nashle, ghúlko.	}{	V pohodě. Nashle, ghúlko.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hmph. Nejsem zde.	}
 {	881	}{	Chceš mou krev? Ale jistě...	}{	Chceš mou krev? Ale jistě...	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	Otevři si mě...	}
-{	882	}{	Thanks.	}{	Thanks.	}{	0	}{	}{	G.Heather_Feed = 1; G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Feed me.	}
+{	882	}{	Díky.	}{	Díky.	}{	0	}{	}{	G.Heather_Feed = 1; G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Nakrm mě.	}
 {	891	}{	Můj pane...?	}{	Má paní...?	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	892	}{	Můžu si dát--	}{	Můžu si dát--	}{	881	}{	G.Heather_Feed == 0	}{	}{	}{	}{	}{	}{	}{	}{	Víš, proč jsem tu?	}
 {	893	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	Bylo by fajn, kdybys něco udělala se svým vzhledem...	}{	985	}{	G.Heather_Clothes == 0	}{	}{	}{	}{	}{	}{	}{	}{	Tvá kůže... změň ji.	}
 {	894	}{	O nic nejde. Zatím se měj.	}{	O nic nejde. Zatím se měj.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co tu dělám?	}
-{	901	}{	[Terrified scream]Pomoc!	}{	[Terrified scream]Pomoc!	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	[Terrified scream]Ahhh... help!	}
-{	911	}{	[Terrified scream]Zachraň mě!	}{	[Terrified scream]Zachraň mě!	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	[Terrified scream]Ahhh... save me!	}
+{	901	}{	[Terrified scream]Pomoc!	}{	[Terrified scream]Pomoc!	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	[Terrified scream]Ááá... pomoc!	}
+{	911	}{	[Terrified scream]Zachraň mě!	}{	[Terrified scream]Zachraň mě!	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	[Terrified scream]Ááá... zachraň mě!	}
 {	921	}{	[Terror, panic, struggling crying - she is chained up, scared, crying, hoping she will be heard and saved - loop]	}{	[Terror, panic, struggling crying - she is chained up, scared, crying, hoping she will be heard and saved - loop]	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	931	}{	[Bloodcurdling death scream and gasp]	}{	[Bloodcurdling death scream and gasp]	}{	#	}{	npc.SetDisposition("Sad",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	941	}{	[Saying goodbye as someone walks out]Goodbye.	}{	[Saying goodbye as someone walks out]Goodbye.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	951	}{	[Saying goodbye as someone walks out]See you later.	}{	[Saying goodbye as someone walks out]See you later.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	961	}{	[Saying goodbye as someone walks out]I'll miss you.	}{	[Saying goodbye as someone walks out]I'll miss you.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	971	}{	I'll send you an email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	972	}{	I'm so happy to see you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	973	}{	Hey.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	974	}{	What now?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	975	}{	Go away.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	976	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	977	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	978	}{	Thank you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	979	}{	WHAT?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	980	}{	I'm not sure.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	981	}{	I'm sorry, I can't.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	982	}{	That's so cool!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	983	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	984	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	941	}{	[Saying goodbye as someone walks out]Sbohem.	}{	[Saying goodbye as someone walks out]Sbohem.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	951	}{	[Saying goodbye as someone walks out]Tak zatím.	}{	[Saying goodbye as someone walks out]Tak zatím.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	961	}{	[Saying goodbye as someone walks out]Budeš mi chybět.	}{	[Saying goodbye as someone walks out]Budeš mi chybět.	}{	#	}{	npc.SetDisposition("Joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	971	}{	Pošlu ti e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	972	}{	Jsem tak ráda, že tě vidím!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	973	}{	Čau.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	974	}{	Co zase?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	975	}{	Jdi pryč.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	976	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	977	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	978	}{	Děkuju!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	979	}{	COŽE?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	980	}{	Nejsem si jistá.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	981	}{	Promiň, nemůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	982	}{	To je tak super!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	983	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	984	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	985	}{	Jasně.	}{	Jasně.	}{	#	}{	}{	G.Heather_Clothes = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	986	}{	Až se vrátím, doufám, že mě příjemně překvapíš.	}{	Až se vrátím, doufám, že mě příjemně překvapíš.	}{	0	}{	G.Heather_Outfit == 0 or G.Heather_Outfit == 1	}{	G.Heather_Outfit = 2	}{	}{	}{	}{	}{	}{	}{	Roztoč svou kuklu, malá housenko. Přístě chci vidět motýla.	}
 {	987	}{	Mám to rád temné a gotické.	}{	Mám to ráda temné a gotické.	}{	0	}{	G.Heather_Outfit == 0 or G.Heather_Outfit == 2	}{	G.Heather_Outfit = 1	}{	}{	}{	}{	}{	}{	}{	Líbi se mi, když šaty padnou k temnotě mé duše.	}

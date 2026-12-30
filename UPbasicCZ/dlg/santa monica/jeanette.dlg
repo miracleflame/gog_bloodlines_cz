@@ -189,14 +189,14 @@
 {	487	}{	Zůstaň pořád stejně praštěná. Sbohem.	}{	Zůstaň pořád stejně praštěná. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé šílenství je jako mateřské mléko. Sbohem...	}
 {	491	}{	Příliv klesá, pak se vzdouvá a pak se znovu odporoučí do moře. Bude trvat několik let, než toto město probudím k životu.	}{	Příliv klesá, pak se vzdouvá a pak se znovu odporoučí do moře. Bude trvat několik let, než toto město probudím k životu.	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	492	}{	Není ti tu smutno?	}{	Není ti tu smutno?	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Plaveš tu v moři samoty, bílá princezno?	}
-{	493	}{	Rád jsem tě zase viděl. Nashle.	}{	Rád jsem tě zase viděl. Nashle.	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
-{	494	}{	Jasně. Měj se.	}{	Jasně. Měj se.	}{	501	}{	G.Story_State > 40 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
+{	493	}{	Dostal jsem tvůj e-mail. Takže je ti smutno, jo?	}{	Dostala jsem tvůj e-mail. Takže je ti smutno, jo?	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	To káčátko se přikolébalo zpátky. Pořád je ti smutno?	}
+{	494	}{	Něco novýho?	}{	Něco novýho?	}{	501	}{	G.Story_State > 40 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jaké zprávy, bílá bohyně?	}
 {	495	}{	Rád jsem tě zase viděl. Nashle.	}{	Rád jsem tě zase viděl. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
 {	496	}{	Jasně. Měj se.	}{	Jasně. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	501	}{	Kamarilla se mi snažila strkat ruce pod sukni, tak jsem je pěkně propleskla. Prej princ! Jediný titul, co chci, je pro krvavě červené Porsche. Je jasné, že jdou po krvi, ale já teď mám nový kamarády - Ninese a Izáka, znáš je?	}{	Kamarilla se mi snažila strkat ruce pod sukni, tak jsem je pěkně propleskla. Prej princ! Jediný titul, co chci, je pro krvavě červené Porsche. Je jasné, že jdou po krvi, ale já teď mám nový kamarády - Ninese a Izáka, znáš je?	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	502	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Já též nesu vlajku Anarchů. Sbohem...	}
-{	503	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	Následuj Kamarilu, divoško, nebo tě plameny vlastního nerozumu sežehnou.	}
-{	504	}{	Yeah, I do. Glad to see you didn't join the Cam. Goodbye.	}{	Yeah, I do. Glad to see you didn't join the Cam. Goodbye.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I too fly the Anarch flag. Farewell.	}
+{	502	}{	Není ti tu smutno?	}{	Není ti tu smutno?	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Plaveš tu v moři samoty, bílá princezno?	}
+{	503	}{	Dostal jsem tvůj e-mail. Takže je ti smutno, jo?	}{	Dostala jsem tvůj e-mail. Takže je ti smutno, jo?	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	To káčátko se přikolébalo zpátky. Pořád je ti smutno?	}
+{	504	}{	Jo, vím. Jsem rád, že ses nepřidala ke Kamarille. Sbohem.	}{	Jo, vím. Jsem ráda, že ses nepřidala ke Kamarille. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Také já vlaju pod vlajkou Anarchů. Sbohem.	}
 {	505	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Následuj Kamarilu, divoško, nebo tě plameny vlastního nerozumu sežehnou.	}
 {	511	}{	No poslední dobou hrozně, zlatíčko. Jsem malá opuštěná holka v deštivém dni. Neznáš nějakou hru, co bysme si mohli zahrát?	}{	No poslední dobou hrozně, zlatíčko. Jsem malá opuštěná holka v deštivém dni. Neznáš nějakou hru, co bysme si mohli zahrát?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	512	}{	Máš tu Člověče, nezlob se?	}{	Máš tu Člověče, nezlob se?	}{	521	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohli bychom vrhat kostky...	}
@@ -211,11 +211,11 @@
 {	525	}{	Zabíjení je sranda. Co kdybysme zašli na pláž, našli si tam pobudu a...	}{	Zabíjení je sranda. Co kdybysme zašli na pláž, našli si tam pobudu a...	}{	531	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme lovit dohromady a užijme si rudosti utečenců a pobudů...	}
 {	526	}{	Možná jindy. Měj se.	}{	Možná jindy. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hraní zůstalo ležet v mém předchozím prostoduchém životě. Sbohem...	}
 {	531	}{	Na to zrovna nejsem. Asi bys měl jít sám.	}{	Na to zrovna nejsem. Asi bys měla jít sama.	}{	#	}{	npc.SetDisposition("apathy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	532	}{	Maybe I will.	}{	Maybe I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'll discuss it between myself.	}
+{	532	}{	Možná jo.	}{	Možná jo.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proberu to sám mezi sebou.	}
 {	541	}{	No je to trochu jiné, ale určitě to jde. Pojď si sem vedle mě sednout, předvedu ti to...	}{	No je to trochu jiné, ale určitě to jde. Pojď si sem vedle mě sednout, předvedu ti to...	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Boink = 1; pc.Bloodloss(1)	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	...	}{	...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	551	}{	Mám ti snad nakreslit plánek? Galerie je přímo na Hlavní ulici.	}{	Mám ti snad nakreslit plánek? Galerie je přímo na Hlavní ulici.	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	552	}{	No need, I'll find it.	}{	No need, I'll find it.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I have a map in my head already.	}
+{	552	}{	Netřeba, najdu to.	}{	Netřeba, najdu to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mapu už mám v hlavě.	}
 {	561	}{	Čau sluníčko, zase jsi mě přišel spálit?	}{	Čau sluníčko, zase jsi mě přišla spálit?	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	Cože to mám vlastně udělat?	}{	Cože to mám vlastně udělat?	}{	311	}{	G.Jeanette_Refuse == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi, co je třeba udělat.	}
 {	563	}{	Jako bych měl na výběr...	}{	Jako bych měla na výběr...	}{	311	}{	G.Jeanette_Refuse == 1	}{	}{	}{	}{	}{	}{	}{	}{	Volba je iluze poskytovaná těmi, co vládnou...	}
@@ -235,21 +235,21 @@
 {	592	}{	Asi jo.	}{	Asi jo.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	593	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	151	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
 {	594	}{	Aspoň někdo to chápe.	}{	Aspoň někdo to chápe.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	601	}{	She's crazy! HELP!	}{	She's crazy! HELP!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	611	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	621	}{	Your city? Last time I looked it was called Santa Monica, not Stuck-up Bitch.	}{	Your city? Last time I looked it was called Santa Monica, not Stuck-up Bitch.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	631	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs. I always assumed you could do nothing but look down on me.	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs. I always assumed you could do nothing but look down on me.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	641	}{	[Laughs]Let she who is without sin, cast the fierce tone.	}{	[Laughs]Let she who is without sin, cast the fierce tone.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	651	}{	[Upset]Don't you call me that!	}{	[Upset]Don't you call me that!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	661	}{	I'm your sister! How can you treat me like this?	}{	I'm your sister! How can you treat me like this?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	671	}{	Father? Oh, Therese... you poor, deluded dear... I treated father exactly the way he deserved to be treated... and he treated you like a -	}{	Father? Oh, Therese... you poor, deluded dear... I treated father exactly the way he deserved to be treated... and he treated you like a -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	681	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	691	}{	You take that back, you bitch!	}{	You take that back, you bitch!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	701	}{	Hello, kitten.	}{	Hello, kitten.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	Ona je šílená! POMOC!	}{	Ona je šílená! POMOC!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	611	}{	Já se nikomu do ničeho nepletla, drahá sestro.	}{	Já se nikomu do ničeho nepletla, drahá sestro.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	Tvoje město? Když jsem se dívala naposled, jmenovalo se Santa Monica, ne Nafoukaná mrcha.	}{	Tvoje město? Když jsem se dívala naposled, jmenovalo se Santa Monica, ne Nafoukaná mrcha.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	631	}{	Ach, Terezo, ty mě vážně umíš vylíčit lichotivě, s těmi svými urážkami z předminulého století. Vždycky jsem měla za to, že na mě umíš jen shlížet svrchu.	}{	Ach, Terezo, ty mě vážně umíš vylíčit lichotivě, s těmi svými urážkami z předminulého století. Vždycky jsem měla za to, že na mě umíš jen shlížet svrchu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	641	}{	[Laughs]Kdo jsi bez hříchu, zvyš hlas jako první.	}{	[Laughs]Kdo jsi bez hříchu, zvyš hlas jako první.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	651	}{	[Upset]Takhle mi neříkej!	}{	[Upset]Takhle mi neříkej!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	661	}{	Jsem tvoje sestra! Jak se ke mně můžeš takhle chovat?	}{	Jsem tvoje sestra! Jak se ke mně můžeš takhle chovat?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	671	}{	Otec? Ach, Terezo... ty ubohá, pomýlená drahoušku... chovala jsem se k otci přesně tak, jak si zasloužil... a on se k tobě choval jako k -	}{	Otec? Ach, Terezo... ty ubohá, pomýlená drahoušku... chovala jsem se k otci přesně tak, jak si zasloužil... a on se k tobě choval jako k -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	681	}{	Po tolika letech tvé srdce pořád patří tatínkovi, co, sestřičko?	}{	Po tolika letech tvé srdce pořád patří tatínkovi, co, sestřičko?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	691	}{	Vezmi to zpátky, ty mrcho!	}{	Vezmi to zpátky, ty mrcho!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	701	}{	Ahoj, koťátko.	}{	Ahoj, koťátko.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	702	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	711	}{	Hmm... mmm, heh-heh.	}{	Hmm... mmm, heh-heh.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	711	}{	Hmm... mmm, che che.	}{	Hmm... mmm, che che.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	712	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	721	}{	Here kitty, kitty, kitty, kitty.	}{	Here kitty, kitty, kitty, kitty.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 0	}{	}{	}{	}{	}{	}{	}{	}
+{	721	}{	Čiči, čiči, čiči, čiči.	}{	Čiči, čiči, čiči, čiči.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	722	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	731	}{	[Hiss.]	}{	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
@@ -271,7 +271,7 @@
 {	802	}{	Temná dcera tvého otce slíbila prominout skrytému červu...	}{	Temná dcera tvého otce slíbila prominout skrytému červu...	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	803	}{	Naneštěstí tvé šimrání není přímo vzácná výsada.	}{	Naneštěstí tvé šimrání není přímo vzácná výsada.	}{	211	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	}
 {	811	}{	Jo, tam byl nějaký problém s těmi obrazy... Co to bylo... Nemůžu si vzpomenout. No nevadí, užij si to, kachňátko.	}{	Jo, tam byl nějaký problém s těmi obrazy... Co to bylo... Nemůžu si vzpomenout. No nevadí, užij si to, kachňátko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	812	}{	I will.	}{	I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	We will.	}
+{	812	}{	Udělám to.	}{	Udělám to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uděláme to.	}
 {	821	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	831	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	832	}{	(Starting Condition)	}{	}{	481	}{	G.Jeanette_Baron == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

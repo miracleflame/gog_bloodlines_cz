@@ -4,7 +4,7 @@
 {	4	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	21	}{	Persuasion 7 & G.Johnny_Dead == 0	}{	}{	}{	}{	}{	}{	}{	}{	Johnny mi chce říct své tajemství...	}
 {	5	}{	Johnny mě očekává, nebo to na mě není vidět?	}{	Johnny mě očekává, nebo to na mě není vidět?	}{	61	}{	Seduction 7 & (not pc.IsMale() and G.Johnny_Dead == 0)	}{	}{	}{	}{	}{	}{	}{	}{	Johnny potřebuje něco, kolem čeho omotat nohy.	}
 {	6	}{	Ahoj, já jsem chlap, co tě zavraždil.	}{	Ahoj, já jsem holka, co tě zavraždila.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem tvůj vrah. Pá pá!	}
-{	7	}{	No, and it doesn't matter anymore.	}{	No, and it doesn't matter anymore.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	You don't know me, but I know you.	}
+{	7	}{	Ne, a už na tom stejně nezáleží.	}{	Ne, a už na tom stejně nezáleží.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ty mě neznáš, ale já tebe ano.	}
 {	8	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	9	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	10	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -104,7 +104,7 @@
 {	104	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	21	}{	Persuasion 7 & G.Johnny_Dead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	Máš problém?	}{	Máš problém?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	106	}{	Já jsem možná obluda, ale ty jseš mrtvola.	}{	Já jsem možná obluda, ale ty jseš mrtvola.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	107	}{	Thanks, Captain Obvious, I'll be going now.	}{	Thanks, Captain Obvious, I'll be going now.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	107	}{	Dík, kapitáne Samozřejmosti, tak já zase půjdu.	}{	Dík, kapitáne Samozřejmosti, tak já zase půjdu.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	108	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	109	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	110	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -112,19 +112,19 @@
 {	112	}{	Ty jseš Johnny?	}{	Ty jseš Johnny?	}{	11	}{	G.Johnny_Dead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	113	}{	Kde je Johnny?	}{	Kde je Johnny?	}{	11	}{	G.Johnny_Dead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	114	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	Hledám Johnnyho, musím s ním něco projednat.	}{	21	}{	Persuasion 7 & G.Johnny_Dead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	115	}{	Sorry to hear that, I'll leave now.	}{	Sorry to hear that, I'll leave now.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	115	}{	To je mi líto, už půjdu.	}{	To je mi líto, už půjdu.	}{	0	}{	G.Johnny_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	116	}{	Fakt? Já taky. A svý problémy obvykle reším násilím...	}{	Fakt? Já taky. A svý problémy obvykle reším násilím...	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vážně? Já též. A své problémy běžně řeším násilím...	}
 {	117	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	118	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	119	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	120	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	You got a problem?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	123	}{	I'm crazy, you don't want to know what I'll do to you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	124	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	125	}{	Nah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	126	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	127	}{	Hell I care?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	Máš nějakej problém?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	123	}{	Já jsem blázen, nechtěj vědět, co ti udělám!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	124	}{	Jo.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	125	}{	Ale ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	126	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	127	}{	Co je mi do toho.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	128	}{	Už jsem řek, Johnny je nahoře.	}{	Už jsem řek, Johnny je nahoře.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	129	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	130	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -138,9 +138,9 @@
 {	138	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	139	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	140	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	141	}{	So I was all like 'pop, pop' and dude was all like, I can't feel my legs! Ain't nobody better forget to put MY fries in the bag, dawg.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	142	}{	Where did you find this guy? What kind of whack-ass DJ calls himself the Flow?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	143	}{	I think Johnny's getting a little too high on our own supply. Coke don't grow on trees, bro.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	A já na to "prásk, prásk" a ten týpek začal řvát: "Necejtím nohy!" Ať si nikdo ani nezkusí zapomenout mi do pytlíku dát MOJE hranolky, brácho.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	142	}{	Kdes toho týpka sebral? Jakej magor si jako DJ říká Flow?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	143	}{	Mám dojem, že si Johnny bere trochu moc z našich vlastních zásob. Koks neroste na stromech, brácho.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	144	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	145	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	146	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -157,9 +157,9 @@
 {	351	}{	V tom případě se nemáme o čem bavit.	}{	V tom případě se nemáme o čem bavit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	352	}{	Ještě se chci na něco zeptat.	}{	Ještě se chci na něco zeptat.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji dolovat v tvé šedé kůře...	}
 {	360	}{	Tak já jdu.	}{	Tak já jdu.	}{	461	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
-{	361	}{	Price check on a gallon jug of Backside-Glide. Price check on Backside-Glide.	}{	Price check on a gallon jug of Backside-Glide. Price check on Backside-Glide.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	Cenu na galon Zadního klouzáku. Prosím cenu na Zadní klouzák.	}{	Cenu na galon Zadního klouzáku. Prosím cenu na Zadní klouzák.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	363	}{	I tell ya, you can never stock enough jelly 'ginas.	}{	I tell ya, you can never stock enough jelly 'ginas.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	363	}{	To ti povím, gelovejch vagín nemáš na skladě nikdy dost.	}{	To ti povím, gelovejch vagín nemáš na skladě nikdy dost.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	364	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	365	}{	Hej ty! Ruce, ať je na ně vidět, jasný? Drž je hezky nad pasem.	}{	Hej ty! Ruce, ať je na ně vidět, jasný? Drž je hezky nad pasem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	366	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -189,21 +189,21 @@
 {	462	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	466	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	471	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	481	}{	Hey, how ya doin'?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	482	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	483	}{	What are you want?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	484	}{	I got nothin' to say to you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	485	}{	Yeah, sure.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	486	}{	Forget it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	487	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	488	}{	What'd you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	489	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	490	}{	I dunno.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	491	}{	Can't help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	492	}{	That's great.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	493	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	494	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	495	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	481	}{	Čau... jak se vede?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	482	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	483	}{	Co chceš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	484	}{	S tebou se nemám o čem bavit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	485	}{	Jo, jasně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	486	}{	Zapomeň na to.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	487	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	488	}{	Cos to teď řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	489	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	490	}{	Já nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	491	}{	S tím ti nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	492	}{	To je super.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	493	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	494	}{	Vem si to.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	495	}{	Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	501	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	503	}{	(Starting Condition)	}{	}{	221	}{	G.Flynn_Cop == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	504	}{	(Starting Condition)	}{	}{	31	}{	G.Flynn_Knows == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

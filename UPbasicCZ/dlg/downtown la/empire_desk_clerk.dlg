@@ -15,7 +15,7 @@
 {	29	}{	Poslyšte, vážně se musím dostat do jejího apartmá.	}{	Poslyšte, vážně se musím dostat do jejího apartmá.	}{	41	}{	IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Prosím! Musím najít královnu temnoty!	}
 {	30	}{	Jak chcete. Nashle.	}{	Jak chcete. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	31	}{	Aha. Tak v tom případě bych snad mohl udělat výjimku. Zde je klíč od jejího apartmánu. Přeji příjemný večer.	}{	Aha. Tak v tom případě bych snad mohl udělat výjimku. Zde je klíč od jejího apartmánu. Přeji příjemný večer.	}{	#	}{	}{	pc.AwardExperience("Plague02"); pc.GiveItem("item_k_empire_jezebel_key")	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	Díky a nashle.	}{	Díky a nashle.	}{	0	}{	}{	G.Clerk_End = 1	}{	}{	}{	}{	}{	}{	}{	Thanks. That Locke shall now open up to me.	}
+{	32	}{	Díky a nashle.	}{	Díky a nashle.	}{	0	}{	}{	G.Clerk_End = 1	}{	}{	}{	}{	}{	}{	}{	Díky. Ten Locke se mi teď otevře jako zámek.	}
 {	41	}{	Je mi líto. Kdybych přinesl z kanceláře klíč každému, kdo si řekne, už bych dávno přišel o práci. Pokud tedy nemáte něco jiného, mám tady práci.	}{	Je mi líto. Kdybych přinesl z kanceláře klíč každému, kdo si řekne, už bych dávno přišel o práci. Pokud tedy nemáte něco jiného, mám tady práci.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	No tak, dejte mi ten klíč a já vám pak poskytnu jistou pokojovou službu.	}{	No tak, dejte mi ten klíč a já vám pak poskytnu jistou pokojovou službu.	}{	31	}{	Seduction 4 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Královnin klíc pro mě znací jistou pokojovou službu pro vás.	}
 {	43	}{	Chápu, mějte se.	}{	Chápu, mějte se.	}{	0	}{	}{	G.Clerk_End = 1	}{	}{	}{	}{	}{	}{	}{	Můj stín již dopadá na jiná místa. Sbohem.	}

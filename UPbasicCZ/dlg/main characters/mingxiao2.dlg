@@ -149,8 +149,8 @@
 {	302	}{	Souhlasím a udělám to.	}{	Souhlasím a udělám to.	}{	311	}{	}{	G.Ming_Faction = G.Ming_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Provedu ten skutek.	}
 {	303	}{	No dobrá.	}{	No dobrá.	}{	311	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Jdi tedy, šampióne. Já zde musím zůstat a strážit klíč, ale ve správnou chvíli se k tobě přidám. Kéž je tvá pěst naplněna hněvem tisíců pekel.	}{	Jdi tedy, šampiónko. Já zde musím zůstat a strážit klíč, ale ve správnou chvíli se k tobě přidám. Kéž je tvá pěst naplněna hněvem tisíců pekel.	}{	#	}{	}{	G.Ming_Ending = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	312	}{	It will.	}{	It will.	}{	0	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	I'll go to hell.	}
-{	313	}{	It will.	}{	It will.	}{	0	}{	G.Patch_Plus == 1	}{	pc.SetQuest("Prince",3)	}{	}{	}{	}{	}{	}{	}{	I'll go to hell.	}
+{	312	}{	Rozhodne.	}{	Rozhodne.	}{	0	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu do pekla.	}
+{	313	}{	Rozhodnu.	}{	Rozhodnu.	}{	0	}{	G.Patch_Plus == 1	}{	pc.SetQuest("Prince",3)	}{	}{	}{	}{	}{	}{	}{	Půjdu do pekla.	}
 {	321	}{	[cold,angry]Nanejvýš jsi mě zklamal, našinče. Zde neměl být tvůj cíl, ovšem tvá cesta zde končí.	}{	[cold,angry]Nanejvýš jsi mě zklamala, našinko. Zde neměl být tvůj cíl, ovšem tvá cesta zde končí.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	pc.SetQuest("Ming", 4)	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	O mém osudu nebudete rozhodovat vy.	}{	O mém osudu nebudete rozhodovat vy.	}{	331	}{	IsClan(pc,"Ventrue") or IsClan(pc,"Toreador") or pc.humanity > 6	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	323	}{	Nechte si ty pindy. Nevíte o nic víc, než kdokoliv z nás.	}{	Nechte si ty pindy. Nevíte o nic víc, než kdokoliv z nás.	}{	331	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má cesta není z těch, na jejíž konec vidíte, královno...	}

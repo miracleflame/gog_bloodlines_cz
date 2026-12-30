@@ -19,10 +19,10 @@
 {	43	}{	Když máš toho Pána tak rád, dám ti lístek do první třídy na setkání s ním.	}{	Když máš toho Pána tak rád, dám ti lístek do první třídy na setkání s ním.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kdyby byl Pán na tvé straně, mé já by tu dnes nebylo.	}
 {	44	}{	Zabití taky... Připiš mi to na futro.	}{	Zabití taky... Připiš mi to na futro.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hříchy baštím, co můžu. Třeba vražda chutná výborně.	}
 {	45	}{	Tvou krev si vychutnám, až ji budu lízat ze zdi...	}{	Tvou krev si vychutnám, až ji budu lízat ze zdi...	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	51	}{	Bear witness!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	61	}{	Faith, shield me!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	71	}{	Show yourself!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	81	}{	Out, devil!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	Jen pohleď!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	Víra mě ochrání!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	Ukaž se!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Zmiz, ďáble!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	Tvůj čas zúčtování nadešel.	}{	Tvůj čas zúčtování nadešel.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	[rage, cleanched teeth]Groute, zalez a nech plameny, ať tě očistí!	}{	[rage, cleanched teeth]Groute, zalez a nech plameny, ať tě očistí!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -71,8 +71,8 @@
 {	157	}{	Ten chlápek nahoře? Toho už jsem zabil.	}{	Ten chlápek nahoře? Toho už jsem zabila.	}{	365	}{	IsDead("Milligan")	}{	}{	}{	}{	}{	}{	}{	}{	Muška byla zaplácnuta.	}
 {	158	}{	Jdu to zařídit.	}{	Jdu to zařídit.	}{	0	}{	G.Mill_Loose == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jdu nalákat mušku na med.	}
 {	161	}{	To je zklamání... Přivede další... muže zákona... To je nepříjemné. Mělo mě napadnout, že novici nemohu takovou věc svěřit. Odcházím.	}{	To je zklamání... Přivede další... muže zákona... To je nepříjemné. Mělo mě napadnout, že novici nemohu takovou věc svěřit. Odcházím.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	162	}{	Wait...	}{	Wait...	}{	0	}{	G.Pisha_Leave == 0	}{	G.Pisha_Leave = 1; pc.SetQuest("Necromantic",6)	}{	}{	}{	}{	}{	}{	}{	You are gone.	}
-{	163	}{	Wait...	}{	Wait...	}{	0	}{	G.Pisha_Leave == 1	}{	}{	}{	}{	}{	}{	}{	}{	You are gone.	}
+{	162	}{	Počkej...	}{	Počkej...	}{	0	}{	G.Pisha_Leave == 0	}{	G.Pisha_Leave = 1; pc.SetQuest("Necromantic",6)	}{	}{	}{	}{	}{	}{	}{	Je po tobě.	}
+{	163	}{	Počkej...	}{	Počkej...	}{	0	}{	G.Pisha_Leave == 1	}{	}{	}{	}{	}{	}{	}{	}{	Je po tobě.	}
 {	171	}{	Možná to je dostatečné, ale jediné spolehlivé řešení by bylo ho zabít. Nemá smysl diskutovat o morálce. Když člověk vleze do lvího revíru, tak se prostě může stát, že bude sežrán.	}{	Možná to je dostatečné, ale jediné spolehlivé řešení by bylo ho zabít. Nemá smysl diskutovat o morálce. Když člověk vleze do lvího revíru, tak se prostě může stát, že bude sežrán.	}{	#	}{	}{	G.Pisha_Please = 1; pc.SetQuest("Necromantic",4)	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Dnes ne. Cos to říkala o těch okultních předmětech?	}{	Dnes ne. Cos to říkala o těch okultních předmětech?	}{	181	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Dnes ne. A co ty ceny na výhru?	}
 {	173	}{	Ta věc s ním je vyřízena. Předtím jsi mluvila o nějakých artefaktech...	}{	Ta věc s ním je vyřízena. Předtím jsi mluvila o nějakých artefaktech...	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Muška má ustřižená křidélka. Pověz o mé výhře.	}
@@ -138,14 +138,14 @@
 {	312	}{	Ještě mám další dotaz.	}{	Ještě mám další dotaz.	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci z vdovy získat ještě něco.	}
 {	313	}{	Jde o ty věci, které hledáš.	}{	Jde o ty věci, které hledáš.	}{	241	}{	G.Pisha_Desire == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jedná se o ceny, co sháníš.	}
 {	314	}{	Co děláš tady, v opuštěném baráku?	}{	Co děláš tady, v opuštěném baráku?	}{	111	}{	G.Pisha_Desire == 0	}{	}{	}{	}{	}{	}{	}{	}{	Proč tkáš svou pavučinu zde, vdovo?	}
-{	315	}{	Cpeš se masem a studuješ smrt. No radši půjdu. Je to na mě moc.	}{	Cpeš se masem a studuješ smrt. No radši půjdu. Je to na mě moc.	}{	181	}{	G.Pisha_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Život černé vdovy mě nudí. Jsem pryč.	}
-{	316	}{	About the items you want...	}{	About the items you want...	}{	201	}{	G.Pisha_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	About the prizes you seek...	}
-{	317	}{	You eat flesh and study death. I think I'll go, the excitement's just too much.	}{	You eat flesh and study death. I think I'll go, the excitement's just too much.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	The life of a black widow bores me. I am gone.	}
+{	315	}{	Jde o ty věci, které chceš...	}{	Jde o ty věci, které chceš...	}{	181	}{	G.Pisha_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jde o ty ceny, které sháníš...	}
+{	316	}{	Jde o ty věci, které chceš...	}{	Jde o ty věci, které chceš...	}{	201	}{	G.Pisha_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jde o ty ceny, které sháníš...	}
+{	317	}{	Jíš maso a zkoumáš smrt. Radši půjdu, takové vzrušení už na mě je moc.	}{	Jíš maso a zkoumáš smrt. Radši půjdu, takové vzrušení už na mě je moc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Život černé vdovy mě nudí. Jsem pryč.	}
 {	321	}{	Pokud ti to nějak pomůže, snažím se lovit výhradně slabé a bezcenné... Jejich maso nekonzumuji ze zášti, ale z pudu sebezáchovy. Bez něj bych chřadla a rozložila se. Díky němu mohu existovat.	}{	Pokud ti to nějak pomůže, snažím se lovit výhradně slabé a bezcenné... Jejich maso nekonzumuji ze zášti, ale z pudu sebezáchovy. Bez něj bych chřadla a rozložila se. Díky němu mohu existovat.	}{	#	}{	}{	G.Pisha_Flesh = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	Ještě mám další dotaz.	}{	Ještě mám další dotaz.	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci z vdovy získat ještě něco.	}
 {	323	}{	Jde o ty věci, které hledáš.	}{	Jde o ty věci, které hledáš.	}{	241	}{	G.Pisha_Desire == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jedná se o ceny, co sháníš.	}
-{	324	}{	About the items you want...	}{	About the items you want...	}{	181	}{	G.Pisha_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	About the prizes you seek...	}
-{	325	}{	Stejně je to hnus. Sbohem.	}{	Stejně je to hnus. Sbohem.	}{	201	}{	G.Pisha_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Život černé vdovy mě nudí. Jsem pryč.	}
+{	324	}{	Jde o ty věci, které chceš...	}{	Jde o ty věci, které chceš...	}{	181	}{	G.Pisha_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jde o ty ceny, které sháníš...	}
+{	325	}{	Jde o ty věci, které chceš...	}{	Jde o ty věci, které chceš...	}{	201	}{	G.Pisha_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jde o ty ceny, které sháníš...	}
 {	326	}{	Stejně je to hnus. Sbohem.	}{	Stejně je to hnus. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Život černé vdovy mě nudí. Jsem pryč.	}
 {	331	}{	Ta holka, cos mi poslal... Už jsem navykla se přestrojovat za takové jako ona a vyhledávat podobně ubohé typy, o které bych mohla zredukovat stádo. Ale ještě mi nikdo žádnou nepřihrál.	}{	Ta holka, cos mi poslala... Už jsem navykla se přestrojovat za takové jako ona a vyhledávat podobně ubohé typy, o které bych mohla zredukovat stádo. Ale ještě mi nikdo žádnou nepřihrál.	}{	#	}{	}{	G.Pisha_Full = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	Tady je ta věc z muzea.	}{	Tady je ta věc z muzea.	}{	251	}{	G.Pisha_Quest > 0 and pc.HasItem("item_g_pisha_fetish")	}{	}{	}{	}{	}{	}{	}{	}{	Muzejní cena.	}

@@ -405,7 +405,7 @@
 {	953	}{	No a?	}{	No a?	}{	961	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Tvé šetření je nespravedlivé, démone...	}
 {	961	}{	Pamatuješ si, co jsem ti říkal o tom sarkofágu? O tom, kdo by tam mohl vyspávat?	}{	Pamatuješ si, co jsem ti říkal o tom sarkofágu? O tom, kdo by tam mohl vyspávat?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	962	}{	Jo aha. Ty myslíš, že princ...? Už je mi to jasný.	}{	Jo aha. Ty myslíš, že princ...? Už je mi to jasný.	}{	971	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Aha! Temná krev a temná moc!	}
-{	963	}{	Hmmm...	}{	Hmmm...	}{	971	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé uši zachytili tvá slova...	}
+{	963	}{	Hmmm...	}{	Hmmm...	}{	971	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hmmm...	}
 {	964	}{	A je to tu. Další spiknutí Kamarilly, co, Jacku?	}{	A je to tu. Další spiknutí Kamarilly, co, Jacku?	}{	971	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Takové zakázané ovoce šašek nechce...	}
 {	970	}{	Tyhle kecy nemusím poslouchat. Měj se.	}{	Tyhle kecy nemusím poslouchat. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	971	}{	Princ je ochoten srovnat L.A. se zemí, jen aby ten krám mohl mít. Proč? K čemu by byl mocichtivýmu vampírovi, jako je LaCroix, spící prapředek? Těžká otázka...	}{	Princ je ochoten srovnat L.A. se zemí, jen aby ten krám mohl mít. Proč? K čemu by byl mocichtivýmu vampírovi, jako je LaCroix, spící prapředek? Těžká otázka...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -455,11 +455,11 @@
 {	1051	}{	Tak kde teď je?	}{	Tak kde teď je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1052	}{	Má ho LaCroix.	}{	Má ho LaCroix.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má svou kořist.	}
 {	1053	}{	Nevím.	}{	Nevím.	}{	1061	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Vím méně než nic...	}
-{	1061	}{	Kluku, když to neuděláš ty, najde se někdo jinej.	}{	Děvče, když to neuděláš ty, najde se někdo jinej.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1061	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho Licka jako já, koukej honem změnit strategii.	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho Licka jako já, koukej honem změnit strategii.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1062	}{	Tak když to víš, proč se ptáš?	}{	Tak když to víš, proč se ptáš?	}{	1066	}{	}{	G.Jack_Faction = G.Jack_Faction - 3	}{	}{	}{	}{	}{	}{	}{	Tvá nevědomost je průhledná, démona...	}
 {	1063	}{	Princ ho má.	}{	Princ ho má.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má v moci ten děsivý talisman.	}
 {	1066	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Jack_Bitch = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	1067	}{	I will.	}{	I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'm running.	}
+{	1067	}{	Budu.	}{	Budu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už běžím.	}
 {	1071	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1072	}{	Proč princovi pomáhá?	}{	Proč princovi pomáhá?	}{	1081	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč starý vlk pomáhá šaškovi?	}
 {	1073	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
@@ -480,7 +480,7 @@
 {	1120	}{	Jo, to já taky. Měj se.	}{	Jo, to já taky. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úplně pryč.	}
 {	1121	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1196	}{	Hoď sebou a nastup! Za chvíli vyleze slunko! Musíme odsud zmizet!	}{	Hoď sebou a nastup! Za chvíli vyleze slunko! Musíme odsud zmizet!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1197	}{	I'm coming.	}{	I'm coming.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Highway to hell, I come.	}
+{	1197	}{	Už jdu.	}{	Už jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dálnice do pekla, už jedu.	}
 {	1201	}{	Vstávej. Nedělej mrtvolu. Měl bys radši rychle vyskočit a otřepat se.	}{	Vstávej. Nedělej mrtvolu. Měla bys radši rychle vyskočit a otřepat se.	}{	#	}{	}{	G.Jack_Huntpc = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	1202	}{	Jacku? Co tady děláš?	}{	Jacku? Co tady děláš?	}{	1211	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč vrháš svůj stín v mém úkrytu?	}
 {	1203	}{	Cože? Co se stalo?	}{	Cože? Co se stalo?	}{	1221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemohu rozeznat pletivo této pavučiny...	}
@@ -546,14 +546,14 @@
 {	1357	}{	Tak jdem na to.	}{	Tak jdem na to.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1358	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
 {	1359	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1360	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
-{	1361	}{	Tell me about the Sabbat.	}{	Tell me about the Sabbat.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tell me the secrets of the Sabbat!	}
+{	1360	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vyprávěj mi o Anarších!	}
+{	1361	}{	Pověz mi o Sabbatu.	}{	Pověz mi o Sabbatu.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi tajemství Sabbatu!	}
 {	1362	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
 {	1363	}{	Tak co máš dalšího?	}{	Tak co máš dalšího?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1364	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
 {	1365	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1366	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
-{	1367	}{	Tell me about the Sabbat.	}{	Tell me about the Sabbat.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tell me the secrets of the Sabbat!	}
+{	1366	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vyprávěj mi o Anarších!	}
+{	1367	}{	Pověz mi o Sabbatu.	}{	Pověz mi o Sabbatu.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi tajemství Sabbatu!	}
 {	1368	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
 {	1369	}{	Tak co to bude?	}{	Tak co to bude?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1370	}{	Smrtelníci...	}{	Smrtelníci...	}{	1801	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o nešťastných smrtelnících...	}

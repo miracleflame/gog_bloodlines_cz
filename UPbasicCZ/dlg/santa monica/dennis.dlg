@@ -72,12 +72,12 @@
 {	172	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	Hej, někdo tu je.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	191	}{	Hey, look over here!	}{	Hey, look over here!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	191	}{	Hej, koukej sem!	}{	Hej, koukej sem!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	201	}{	What the hell?!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	Co to sakra je?!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	211	}{	Someone fix the goddamn lights!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	221	}{	Hey! Fix the lights, damn it!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	211	}{	Ať někdo spraví ty zatracený světla!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	221	}{	Hej! Spravte ty světla, sakra!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	231	}{	[Dies]Ah, ugh!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	A určitě je máš? Protože jestli ne, tak to znamená jen to, že si s chlapama vyjedeme na noční lov žraloků, jestli to chápeš. Na. Vem si to, ale jak mi nezaplatíš, jseš v prdeli. Jasný?	}{	A určitě je máš? Protože jestli ne, tak to znamená jen to, že si s chlapama vyjedeme na noční lov žraloků, jestli to chápeš. Na. Vem si to, ale jak mi nezaplatíš, jseš v prdeli. Jasný?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	pc.GiveItem("item_g_astrolite"); G.Dennis_Astrolite = 1; G.Dennis_Owe = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	0	}{	pc.GetQuestState("Astrolite") == 1	}{	pc.SetQuest("Astrolite",2)	}{	}{	}{	}{	}{	}{	}{	Chápačka. Břicho velké ryby není místo pro mě.	}

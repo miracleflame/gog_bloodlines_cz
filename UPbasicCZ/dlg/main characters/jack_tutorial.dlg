@@ -74,7 +74,7 @@
 {	292	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	301	}{	Tupí krvelační zběsilí syčáci. No nic, musíme se rychle zdejchnout zadem. Já budu hlídat tady a ty se vlámeš do toho kanclu. Dveře jsou hned za rohem.	}{	Tupí krvelační zběsilí syčáci. No nic, musíme se rychle zdejchnout zadem. Já budu hlídat tady a ty se vlámeš do toho kanclu. Dveře jsou hned za rohem.	}{	#	}{	}{	G.Tut_Jack = 4; pc.SetQuest("Tutorial",5)	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	Jdu na to.	}{	Jdu na to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Však já s kanclíkem zatočím.	}
-{	311	}{	Go on ahead, just keep it down.	}{	Go on ahead, just keep it down.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	311	}{	Tak padej a drž se při zemi.	}{	Tak padej a drž se při zemi.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	321	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	331	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	[sheepishly]Á, zkratka. Ale jinak dobrá práce. V lidským životě jsi nebyl zrovna andílek, co?	}{	[sheepishly]Á, zkratka. Ale jinak dobrá práce. V lidským životě jsi nebyla zrovna andílek, co?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -138,7 +138,7 @@
 {	521	}{	Nic moc, co? Ale může bejt hůř. Támhle na druhé straně jsou nějaký krysy. Myslíš, že si dělám srandu? Krev zvířat tě může zachránit, jestli na to teda máš žaludek. Fuj.	}{	Nic moc, co? Ale může bejt hůř. Támhle na druhé straně jsou nějaký krysy. Myslíš, že si dělám srandu? Krev zvířat tě může zachránit, jestli na to teda máš žaludek. Fuj.	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	Hůř než žebrákův krk? Chutnal jako měsíc starý ponožky.	}{	Hůř než žebrákův krk? Chutnal jako měsíc starý ponožky.	}{	531	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bleee! Jeho krk byl hnusný jako tvůj dech...	}
 {	523	}{	Myslím, že z něj mám v zubech nějaký nitě...	}{	Myslím, že z něj mám v zubech nějaký nitě...	}{	531	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	524	}{	The blood of that bum was bad enough, I won't feed on a rat!	}{	The blood of that bum was bad enough, I won't feed on a rat!	}{	541	}{	IsClan(pc,"Ventrue") & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	524	}{	Krev toho bezdomovce stačila, z krysy pít nebudu!	}{	Krev toho bezdomovce stačila, z krysy pít nebudu!	}{	541	}{	IsClan(pc,"Ventrue") & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	531	}{	Co už, běž si to zkusit...	}{	Co už, běž si to zkusit...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Tut_Jack = 7; pc.SetQuest("Tutorial",9)	}{	}{	}{	}{	}{	}{	}{	}
 {	532	}{	No, uvidíme...	}{	No, uvidíme...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuju si očistit tesáky od nití...	}
 {	541	}{	[laugh]Vyměknuls, co? To je v pohodě. *Kulturní* část společnosti našinců se na tyhle věci stejně dívá zvrchu.	}{	[laugh]Vyměknulas, co? To je v pohodě. *Kulturní* část společnosti našinců se na tyhle věci stejně dívá zvrchu.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -182,13 +182,13 @@
 {	692	}{	Dobrej nápad.	}{	Dobrej nápad.	}{	711	}{	pc.HasItem("item_w_tire_iron")	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu a udělám to.	}
 {	693	}{	Dobrej nápad.	}{	Dobrej nápad.	}{	701	}{	not pc.HasItem("item_w_tire_iron")	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu a udělám to.	}
 {	701	}{	Dojdi si pro tu montážní páku, co tam ten mamlas nechal. Už ji nebude potřebovat.	}{	Dojdi si pro tu montážní páku, co tam ten mamlas nechal. Už ji nebude potřebovat.	}{	#	}{	}{	G.Tut_Jack = 10	}{	}{	}{	}{	}{	}{	}{	}
-{	702	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I need it.	}
+{	702	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji to.	}
 {	705	}{	Tak dělej.	}{	Tak dělej.	}{	#	}{	}{	G.Tut_Jackquip = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	706	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	707	}{	Přestaň tu zevlovat. Dojdi pro tu posranou páku.	}{	Přestaň tu zevlovat. Dojdi pro tu posranou páku.	}{	#	}{	}{	G.Tut_Jackquip = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	708	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	711	}{	Fajn, slez dolů do sklepa, co je pod tou mříží. A měj tu páku po ruce. Za chvilku jsem tam.	}{	Fajn, slez dolů do sklepa, co je pod tou mříží. A měj tu páku po ruce. Za chvilku jsem tam.	}{	#	}{	}{	G.Tut_Jack = 11; pc.SetQuest("Tutorial",12)	}{	}{	}{	}{	}{	}{	}{	}
-{	712	}{	See ya.	}{	See ya.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I will not wait for you.	}
+{	712	}{	Tak zatím.	}{	Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nebudu na tebe čekat.	}
 {	721	}{	Tak mazej, hlavně potichu.	}{	Tak mazej, hlavně potichu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	731	}{	Těžko říct, co se děje. Jako by Sabbaty někdo rozháněl. Jdu to dál sledovat. Dávej tady dole pozor. Možná jich je tu pěkná řádka zalezlá.	}{	Těžko říct, co se děje. Jako by Sabbaty někdo rozháněl. Jdu to dál sledovat. Dávej tady dole pozor. Možná jich je tu pěkná řádka zalezlá.	}{	#	}{	}{	G.Tut_Jack = 12	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	Čím víc, tím větší sranda...	}{	Čím víc, tím větší sranda...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu a dám si pozor.	}
@@ -223,7 +223,7 @@
 {	851	}{	Upřímně řečeno, dostal ses sem v docela zajímavou dobu. Kamarilla a Sabbat jsou v L.A. pořád ještě noví přistěhovalci. Spousta jiných skupin našinců už tu byla dávno před nima.	}{	Upřímně řečeno, dostala ses sem v docela zajímavou dobu. Kamarilla a Sabbat jsou v L.A. pořád ještě noví přistěhovalci. Spousta jiných skupin našinců už tu byla dávno před nima.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	852	}{	(Auto-Link)	}{	(Auto-Link)	}{	861	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	861	}{	Teď se tu po celým městě mezi sebou mydlí všemožný frakce. Je tu pěkně dusno. [dark]Spousta strachu a nervozity. Každej predátor se snaží urvat si svůj kousek věčnosti.	}{	Teď se tu po celým městě mezi sebou mydlí všemožný frakce. Je tu pěkně dusno. [dark]Spousta strachu a nervozity. Každej predátor se snaží urvat si svůj kousek věčnosti.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	862	}{	Hmmm...	}{	Hmmm...	}{	871	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já už mám urváno.	}
+{	862	}{	Hmmm...	}{	Hmmm...	}{	871	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hmmm...	}
 {	863	}{	Nějak se přestávám chytat...	}{	Nějak se přestávám chytat...	}{	871	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	871	}{	[Grumbling, peeved]Myslím, že na tebe venku čekají. Měl bys stíhat svůj taxík. Doufal jsem, že tě zasvětím trochu líp, ale co... Však to poznáš sám.	}{	[Grumbling, peeved]Myslím, že na tebe venku čekají. Měla bys stíhat svůj taxík. Doufal jsem, že tě zasvětím trochu líp, ale co... Však to poznáš sama.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	872	}{	(Auto-Link)	}{	(Auto-Link)	}{	881	}{	G.Patch_Plus == 0 and pc.HasItem("item_w_thirtyeight")	}{	pc.RemoveItem("item_w_thirtyeight")	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}

@@ -28,26 +28,26 @@
 {	29	}{	Chcete mě zastavit?	}{	Chcete mě zastavit?	}{	51	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Nějaký smrtelník mě nemůže zastavit.	}
 {	30	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Rozumím.	}
 {	31	}{	A dost. Tohle je poslední varování.	}{	A dost. Tohle je poslední varování.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Guard_Warning = G.Guard_Warning + 1	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	Really?	}{	Really?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	It is?	}
+{	32	}{	Opravdu?	}{	Opravdu?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vážně?	}
 {	41	}{	Zavolám posily. Zůstaňte, kde jste!	}{	Zavolám posily. Zůstaňte, kde jste!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	And if I don't?	}{	And if I don't?	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	And if we move?	}
+{	42	}{	A když ne?	}{	A když ne?	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	A když se pohneme?	}
 {	43	}{	Dobře.	}{	Dobře.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Rozumím.	}
 {	51	}{	Stůjte nebo budu střílet!	}{	Stůjte nebo budu střílet!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	61	}{	Hej, stůjte!	}{	Hej, stůjte!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	Who, me?	}{	Who, me?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	63	}{	I'm here to fix the network. Nurse downstairs told me to talk to you.	}{	I'm here to fix the network. Nurse downstairs told me to talk to you.	}{	121	}{	G.Nurse_Persuade == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	The computers refuse to speak. The nurse sent me here to reconcile them.	}
-{	71	}{	You're in a lot of trouble!	}{	You're in a lot of trouble!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	62	}{	Kdo, já?	}{	Kdo, já?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	63	}{	Přišel jsem opravit síť. Sestra dole mi řekla, ať si promluvím s vámi.	}{	Přišla jsem opravit síť. Sestra dole mi řekla, ať si promluvím s vámi.	}{	121	}{	G.Nurse_Persuade == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Počítače odmítají mluvit. Sestra mě poslala, abych je usmířil.	}
+{	71	}{	Máte pěknej průšvih!	}{	Máte pěknej průšvih!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	81	}{	Come quietly and there's no need for me to use force.	}{	Come quietly and there's no need for me to use force.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Pojďte v klidu a nebudu muset použít sílu.	}{	Pojďte v klidu a nebudu muset použít sílu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	91	}{	Hmm. . .	}{	Hmm. . .	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Don't dare to handle me on your own?	}{	Don't dare to handle me on your own?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	You are a coward running from himself.	}
-{	101	}{	Cancel that backup.	}{	Cancel that backup.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Now you are talking.	}{	Now you are talking.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	The coward has found courage.	}
+{	91	}{	Hm...	}{	Hm...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	Sám si na mě netroufnete?	}{	Sám si na mě netroufnete?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jste zbabělec, který utíká sám před sebou.	}
+{	101	}{	Zrušte ty posily.	}{	Zrušte ty posily.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	To už zní líp.	}{	To už zní líp.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zbabělec našel odvahu.	}
 {	111	}{	[Dies]	}{	[Dies]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	Jo, volala. Nevím o žádných problémech s počítači, ale to budete vědět líp než já. Otevřu vám dveře, pojďte se mnou.	}{	Jo, volala. Nevím o žádných problémech s počítači, ale to budete vědět líp než já. Otevřu vám dveře, pojďte se mnou.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Guard_Open = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	Thanks.	}{	Thanks.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Cool.	}
+{	122	}{	Díky.	}{	Díky.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bezva.	}
 {	131	}{	Cestu ven jistě najdete sám.	}{	Cestu ven jistě najdete sama.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Potřebuji se dostat do místnosti se sledovanými látkami.	}{	Potřebuji se dostat do místnosti se sledovanými látkami.	}{	161	}{	Persuasion 3 & (G.Guard_Dominated < 1 and OneOfSet(1,2) and G.Guard_CS == 0 and G.CS_Key == 0 and G.Werewolf_Quest > 0)	}{	}{	}{	}{	}{	}{	}{	}{	Musím ke sledovaným látkám, jinak počítače zůstanou v nekomunikaci.	}
 {	133	}{	Potřebuji se dostat do místnosti se sledovanými látkami.	}{	Potřebuji se dostat do místnosti se sledovanými látkami.	}{	171	}{	Persuasion 3 & (G.Guard_Dominated < 1 and OneOfSet(2,2) and G.Guard_CS == 0 and G.CS_Key == 0 and G.Werewolf_Quest > 0)	}{	}{	}{	}{	}{	}{	}{	}{	Musím ke sledovaným látkám, jinak počítače zůstanou v nekomunikaci.	}
@@ -68,7 +68,7 @@
 {	174	}{	Nechte mě dělat mou práci.	}{	Nechte mě dělat mou práci.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dělejte, co děláte a já budu dělat, co já dělám.	}
 {	175	}{	Jestli to neopravím teď hned, mohl by se tu vyskytnout vážný bezpečnostní problém.	}{	Jestli to neopravím teď hned, mohl by se tu vyskytnout vážný bezpečnostní problém.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Celý systém vyteče, pokud ho nevyléčím.	}
 {	181	}{	Promiňte, ale nemůžu tam nikoho pustit, pokud nejde o stav nouze.	}{	Promiňte, ale nemůžu tam nikoho pustit, pokud nejde o stav nouze.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	182	}{	Understood.	}{	Understood.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	We know.	}
+{	182	}{	Rozumím.	}{	Rozumím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	My víme.	}
 {	191	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	193	}{	(Starting Condition)	}{	}{	131	}{	G.Guard_Open == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	194	}{	(Starting Condition)	}{	}{	41	}{	G.Guard_Warning > 2	}{	}{	}{	}{	}{	}{	}{	}{	}

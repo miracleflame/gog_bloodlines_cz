@@ -105,7 +105,7 @@
 {	165	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jistě se někomu nelíbíš, ale já nejsem ten případ.	}
 {	166	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jistě se někomu nelíbíš, ale já nejsem ten případ.	}
 {	167	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	Třeba nejseš ta pravá pro každého, ale každopádně jseš můj typ.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jistě se někomu nelíbíš, ale já nejsem ten případ.	}
-{	181	}{	[Laughs]Hmm...	}{	[Laughs]Hmm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	181	}{	[Laughs]Hm...	}{	[Laughs]Hm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Vypadáš skoro jako má bývalka...	}{	Vypadáš skoro jako má bývalka...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Má dávná milenka vypadá jako ty.	}
 {	183	}{	Vypadáš skoro jako má bývalka...	}{	Vypadáš skoro jako má bývalka...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Má dávná milenka vypadá jako ty.	}
 {	184	}{	Vypadáš skoro jako má bývalka...	}{	Vypadáš skoro jako má bývalka...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Má dávná milenka vypadá jako ty.	}

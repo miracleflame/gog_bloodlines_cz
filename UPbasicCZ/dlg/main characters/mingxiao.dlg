@@ -80,7 +80,7 @@
 {	121	}{	Právě naopak. Je to pro nás další příležitost najít své místo ve vesmíru, šance povznést naši existenci. Nejsme zatracení a zatížení nějakým prastarým hříchem, jak je tomu v legendě o vašem biblickém praotci.	}{	Právě naopak. Je to pro nás další příležitost najít své místo ve vesmíru, šance povznést naši existenci. Nejsme zatracení a zatížení nějakým prastarým hříchem, jak je tomu v legendě o vašem biblickém praotci.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Když už mluvíme o legendách, slyšela jste o Ankarském sarkofágu?	}{	Když už mluvíme o legendách, slyšela jste o Ankarském sarkofágu?	}{	351	}{	G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Slyšely vaše uši o Ankarském sarkofágu?	}
 {	123	}{	To je legrace. Vy tomu doopravdy věříte?	}{	To je legrace. Vy tomu doopravdy věříte?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vy vážně těm zmateným blábolům věříte?	}
-{	124	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	124	}{	Měla byste vědět... že jsem v Santa Monice zabil jednoho z vašich špehů.	}{	Měla byste vědět... že jsem v Santa Monice zabila jednoho z vašich špehů.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	Už musím běžet.	}{	Už musím běžet.	}{	491	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	126	}{	Už musím běžet.	}{	Už musím běžet.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	127	}{	Uf, musím se jít povznést nad tyhle kydy. Nashle.	}{	Uf, musím se jít povznést nad tyhle kydy. Nashle.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechť osud přesáhne mou bytost daleko od těchto volovin. Sbohem.	}
@@ -201,7 +201,7 @@
 {	286	}{	Hledám nezvěstného Nosferatu...	}{	Hledám nezvěstného Nosferatu...	}{	421	}{	G.Ming_Barrabus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Sháním noční dítě od Nosferatu...	}
 {	287	}{	Stále hledám toho Nosferatu? Kam že mám jít?	}{	Stále hledám toho Nosferatu? Kam že mám jít?	}{	441	}{	G.Ming_Barrabus > 0 and pc.GetQuestState("Barabus") > 3	}{	}{	}{	}{	}{	}{	}{	}{	Kde že mohu najít noční dítě od Nosferatu?	}
 {	288	}{	Kde najdu Tongy?	}{	Kde najdu Tongy?	}{	581	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Kde najdu Tongy?	}
-{	289	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	289	}{	Měla byste vědět... že jsem v Santa Monice zabil jednoho z vašich špehů.	}{	Měla byste vědět... že jsem v Santa Monice zabila jednoho z vašich špehů.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	290	}{	Vlastně s ničím, nashle.	}{	Vlastně s ničím, nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	291	}{	Je toho mnoho, co se našinci o naší kultuře musí naučit.	}{	Je toho mnoho, co se našinci o naší kultuře musí naučit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	Zajímá mě společnost Kuei-jinů...	}{	Zajímá mě společnost Kuei-jinů...	}{	711	}{	}{	}{	}{	}{	}{	}{	}{	}{	Povězte o svém tajném společenství...	}
@@ -224,7 +224,7 @@
 {	314	}{	Víte, kdo jej má?	}{	Víte, kdo jej má?	}{	391	}{	G.Ming_Sarcophagus == 2	}{	}{	}{	}{	}{	}{	}{	}{	Kdo vlastní toto temné tajemství?	}
 {	315	}{	Říkala jste, že vaši lidé ten sarkofág hledají...	}{	Říkala jste, že vaši lidé ten sarkofág hledají...	}{	411	}{	G.Ming_Sarcophagus == 3	}{	}{	}{	}{	}{	}{	}{	}{	Mluvila jste o agentech, kteří vám talisman hledají...	}
 {	316	}{	Nevíte, kde bych ho našel?	}{	Nevíte, kde bych ho našla?	}{	411	}{	G.Ming_Sarcophagus == 3	}{	}{	}{	}{	}{	}{	}{	}{	Kde je ten hrozný talisman?	}
-{	317	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	I thought you should know... I killed one of your spies in Santa Monica.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	317	}{	Měla byste vědět... že jsem v Santa Monice zabil jednoho z vašich špehů.	}{	Měla byste vědět... že jsem v Santa Monice zabila jednoho z vašich špehů.	}{	741	}{	not IsClan(pc,"Malkavian") and G.Ming_Spy == 0 and G.Kjspy_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	318	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	319	}{	Tak já už půjdu.	}{	Tak já už půjdu.	}{	491	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	320	}{	Tak já už půjdu.	}{	Tak já už půjdu.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
@@ -312,10 +312,10 @@
 {	484	}{	Už budu muset jít. Nashle.	}{	Už budu muset jít. Nashle.	}{	0	}{	npc.times_talked > 1 and G.Ming_Pissed < 3	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	485	}{	Proč jste najednou tak vstřícná?	}{	Proč jste najednou tak vstřícná?	}{	701	}{	G.Ming_Pissed == 3	}{	}{	}{	}{	}{	}{	}{	}{	Váš náhlý altruizmus je znepokojivý!	}
 {	491	}{	Dávám ti tímto svolení působit v panství Kuei-jinů. Prozatím. Nechť nalezneš svou cestu, našinče.	}{	Dávám ti tímto svolení působit v panství Kuei-jinů. Prozatím. Nechť nalezneš svou cestu, našinko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	492	}{	Thanks.	}{	Thanks.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Coolies!	}
+{	492	}{	Děkuji.	}{	Děkuji.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Paráda!	}
 {	501	}{	Vítám tě zpět, našinče. Hledáš zde poučení?	}{	Vítám tě zpět, našinko. Hledáš zde poučení?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	Znáte muže se stříbrnými vlasy?	}{	Znáte muže se stříbrnými vlasy?	}{	601	}{	G.Silver_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hledám muže s kadeřemi ze stříbra...	}
-{	503	}{	I found out about your little project with the Fu Syndicate.	}{	I found out about your little project with the Fu Syndicate.	}{	751	}{	G.Silver_Know == 2	}{	}{	}{	}{	}{	}{	}{	}{	I foiled your freakish plot with the Fu!	}
+{	503	}{	Zjistil jsem o tom vašem malém projektu se Syndikátem Fu.	}{	Zjistila jsem o tom vašem malém projektu se Syndikátem Fu.	}{	751	}{	G.Silver_Know == 2	}{	}{	}{	}{	}{	}{	}{	}{	Váš zrůdný komplot s Fu je zmařen!	}
 {	504	}{	Slyšela jste o Ankarském sakrofágu?	}{	Slyšela jste o Ankarském sakrofágu?	}{	351	}{	G.Ming_Sarcophagus == 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Neviděly vaše uši ankarský sarkofág?	}
 {	505	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	311	}{	G.Ming_Sarcophagus > 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte se mnou o tom hrozném ankarském talismanu!	}
 {	506	}{	Znáte pana Wong Ho?	}{	Znáte pana Wong Ho?	}{	511	}{	G.Tong_Known == 1	}{	}{	}{	}{	}{	}{	}{	}{	Poučila jste také pana Wong Ho?	}
@@ -383,7 +383,7 @@
 {	683	}{	Já jsem ta budoucnost, čubko...	}{	Já jsem ta budoucnost, čubko...	}{	0	}{	G.Ming_Wongho == 0	}{	}{	}{	}{	}{	}{	}{	}{	Budoucnost jsem já, dámo. Sbohem.	}
 {	684	}{	Nad budoucností už jsem přemýšlel hodně. Vy v ní nejste...	}{	Nad budoucností už jsem přemýšlela hodně. Vy v ní nejste...	}{	696	}{	G.Ming_Wongho == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pro vás není v receptu pro budoucnost místo, démonko...	}
 {	691	}{	Zkoušíš mou trpělivost. Toto je mé panství. Nezapomínej, kde je tvé místo. Sbohem.	}{	Zkoušíš mou trpělivost. Toto je mé panství. Nezapomínej, kde je tvé místo. Sbohem.	}{	#	}{	}{	G.Ming_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	692	}{	Bye.	}{	Bye.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'm already gone.	}
+{	692	}{	Sbohem.	}{	Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem pryč.	}
 {	696	}{	Už mám té tvojí omezenosti akorát dost. Prosím, vyprovoď se ke dveřím a už se sem nevracej.	}{	Už mám té tvojí omezenosti akorát dost. Prosím, vyprovoď se ke dveřím a už se sem nevracej.	}{	#	}{	}{	G.Ming_Pissed = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	697	}{	To je slza, co vám teče po tváři? Tak sbohem...	}{	To je slza, co vám teče po tváři? Tak sbohem...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bulíte jako rozmazlená školačka. Nechám vás.	}
 {	698	}{	Až se tu příště ukážu, srovnám to tu se zemí...	}{	Až se tu příště ukážu, srovnám to tu se zemí...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až se příště vrátím, chrám bude hořet. Sbohem.	}
@@ -411,21 +411,21 @@
 {	731	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	741	}{	O ano. Jsem informována, žes odstranil našeho agenta. Pramálo na tom záleží. Pokud jde o něj, smrt byla vhodnější než zostuzení porážkou od našince...	}{	O ano. Jsem informována, žes odstranila našeho agenta. Pramálo na tom záleží. Pokud jde o něj, smrt byla vhodnější než zostuzení porážkou od našinky...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	742	}{	Vtipné. Ještě bych se chtěl na něco zeptat...	}{	Vtipné. Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	G.Ming_Spy = 1	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
-{	751	}{	[unruffled]You did? Interesting. Might I inquire as to who gave you that piece of information?	}{	[unruffled]You did? Interesting. Might I inquire as to who gave you that piece of information?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	752	}{	I did a little digging in their computer files... after I trashed the place.	}{	I did a little digging in their computer files... after I trashed the place.	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	I unearthed your mischievous machinations... after I sacked the Syndicate.	}
-{	761	}{	Hahaha! I applaud you, Kindred. You must be a great warrior indeed.	}{	Hahaha! I applaud you, Kindred. You must be a great warrior indeed.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	762	}{	Yeah, I am. But that doesn't let you off the hook.	}{	Yeah, I am. But that doesn't let you off the hook.	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Great I am, but greater my wrath at your betrayal!	}
-{	763	}{	I don't get it. Why are you involved with them?	}{	I don't get it. Why are you involved with them?	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Why did you swim with these Syndicate sharks?	}
-{	764	}{	Don't kiss my ass, bitch. You set me up.	}{	Don't kiss my ass, bitch. You set me up.	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	You placed me in the path of peril.	}
-{	771	}{	I'm sorry. I thought you were aware...our peoples are at war. Do you think your elders would do any different?	}{	I'm sorry. I thought you were aware...our peoples are at war. Do you think your elders would do any different?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	772	}{	But they tried to kill me, too!	}{	But they tried to kill me, too!	}{	791	}{	}{	}{	}{	}{	}{	}{	}{	}{	The sharks tried to feed.	}
-{	773	}{	No. And neither would I. Next time we meet, it's as enemies.	}{	No. And neither would I. Next time we meet, it's as enemies.	}{	781	}{	}{	}{	}{	}{	}{	}{	}{	}{	We wear the mask of enemies when next we meet.	}
-{	774	}{	Fuck off, you creepy ninja vampire bitch. See ya.	}{	Fuck off, you creepy ninja vampire bitch. See ya.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	751	}{	[unruffled]Vážně? Zajímavé. Mohu se zeptat, od koho tu informaci máš?	}{	[unruffled]Vážně? Zajímavé. Mohu se zeptat, od koho tu informaci máš?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	752	}{	Trochu jsem se jim prohrabal v počítači... hned potom, co jsem to tam rozmlátil.	}{	Trochu jsem se jim prohrabala v počítači... hned potom, co jsem to tam rozmlátila.	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše zlomyslné pletichy vyšly najevo... hned po vyplenění Syndikátu.	}
+{	761	}{	Haha! Tleskám ti, našinče. Vskutku musíš být veliký bojovník.	}{	Haha! Tleskám ti, našinko. Vskutku musíš být veliká bojovnice.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	762	}{	To ano. Ale tím to pro vás nekončí.	}{	To ano. Ale tím to pro vás nekončí.	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úžasný, ale můj hněv nad vaší zradou je větší!	}
+{	763	}{	Nechápu to. Proč s nimi máte něco společného?	}{	Nechápu to. Proč s nimi máte něco společného?	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč jste plavala s těmi žraloky ze Syndikátu?	}
+{	764	}{	Nelez mi do prdele, mrcho. Ušila jsi na mě boudu.	}{	Nelez mi do prdele, mrcho. Ušila jsi na mě boudu.	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vystavila jste mě nebezpečí.	}
+{	771	}{	Omlouvám se. Měla jsem za to, že to víš... naše národy jsou ve válce. Myslíš, že by se tví starší zachovali jinak?	}{	Omlouvám se. Měla jsem za to, že to víš... naše národy jsou ve válce. Myslíš, že by se tví starší zachovali jinak?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	772	}{	Ale mě se taky pokusili zabít!	}{	Ale mě se taky pokusili zabít!	}{	791	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ti žraloci se pokusili nakrmit.	}
+{	773	}{	Ne. A já také ne. Až se potkáme příště, budeme nepřátelé.	}{	Ne. A já také ne. Až se potkáme příště, budeme nepřátelé.	}{	781	}{	}{	}{	}{	}{	}{	}{	}{	}{	Při příštím setkání si nasadíme masky nepřátel.	}
+{	774	}{	Jdi do hajzlu, ty nindžovská upíří mrcho. Měj se.	}{	Jdi do hajzlu, ty nindžovská upíří mrcho. Měj se.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	775	}{	Tak já už půjdu.	}{	Tak já už půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
-{	781	}{	My dear Kindred, we have never been otherwise. Farewell.	}{	My dear Kindred, we have never been otherwise. Farewell.	}{	#	}{	}{	G.Ming_Pissed = 3	}{	}{	}{	}{	}{	}{	}{	}
+{	781	}{	Můj milý našinče, ničím jiným jsme nikdy nebyli. Sbohem.	}{	Má milá našinko, ničím jiným jsme nikdy nebyly. Sbohem.	}{	#	}{	}{	G.Ming_Pissed = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	782	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	791	}{	Yes, I'm sure they did.	}{	Yes, I'm sure they did.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	792	}{	You're a cold-hearted bitch. Next time we meet, it's as enemies.	}{	You're a cold-hearted bitch. Next time we meet, it's as enemies.	}{	781	}{	}{	}{	}{	}{	}{	}{	}{	}{	We wear the mask of enemies when next we meet.	}
+{	791	}{	Ano, jistě se pokusili.	}{	Ano, jistě se pokusili.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	792	}{	Jste bezcitná mrcha. Až se potkáme příště, budeme nepřátelé.	}{	Jste bezcitná mrcha. Až se potkáme příště, budeme nepřátelé.	}{	781	}{	}{	}{	}{	}{	}{	}{	}{	}{	Při příštím setkání si nasadíme masky nepřátel.	}
 {	793	}{	Když myslíte... Už musím jít.	}{	Když myslíte... Už musím jít.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}
 {	801	}{	Co prosím? Asi jsem nerozuměla správně...	}{	Co prosím? Asi jsem nerozuměla správně...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	802	}{	Povrch je prasklý a poskvrněný, ale odhaluje další a další zrcadla...	}{	Povrch je prasklý a poskvrněný, ale odhaluje další a další zrcadla...	}{	811	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -443,21 +443,21 @@
 {	842	}{	Máte vědomost, kde je umístěn sarkofág?	}{	Máte vědomost, kde je umístěn sarkofág?	}{	391	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	851	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	861	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	862	}{	Greetings.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	863	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	864	}{	What are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	865	}{	I no longer wish to speak with you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	866	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	867	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	868	}{	Thank you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	869	}{	What did you just say?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	870	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	871	}{	I do not know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	872	}{	I cannot help you with that.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	873	}{	I am pleased.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	874	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	875	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	876	}{	I will send you an email concerning this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	862	}{	Buď pozdraven.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	863	}{	Ano?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	864	}{	Co tady děláš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	865	}{	Už si s tebou nepřeji mluvit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	866	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	867	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	868	}{	Děkuji ti.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	869	}{	Co jsi to řekl?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	870	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	871	}{	To nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	872	}{	S tím ti nemohu pomoci.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	873	}{	Jsem potěšena.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	874	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	875	}{	Vezmi si tohle.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	876	}{	Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	881	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	882	}{	(Starting Condition)	}{	}{	11	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	883	}{	(Starting Condition)	}{	}{	611	}{	G.Story_State >= 65 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -15,7 +15,7 @@
 {	52	}{	Fakt? Je to tak špatný?	}{	Fakt? Je to tak špatný?	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vidím zuby a hrůzu a dívku ztracenou v krvavé bouři...	}
 {	53	}{	Nebuď posera. Je to jen kazeta. Jak zlý to může být?	}{	Nebuď posera. Je to jen kazeta. Jak zlý to může být?	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	Vím, jak ti je. Taky jsem v poslední době viděl věci, kterým bys nevěřil.	}{	Vím, jak ti je. Taky jsem v poslední době viděla věci, kterým bys nevěřil.	}{	61	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	55	}{	No když myslíš... Tak mi tu kazetu dej.	}{	No když myslíš... Tak mi tu kazetu dej.	}{	61	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	55	}{	Podívej se na mě. Je to video horší než můj obličej?	}{	Podívej se na mě. Je to video horší než můj obličej?	}{	61	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	56	}{	No když myslíš... Tak mi tu kazetu dej.	}{	No když myslíš... Tak mi tu kazetu dej.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zbav se té kletby a předej ji mně.	}
 {	61	}{	Nemáš ani ponětí... je to hnus... ta holka... a co se tam s ní stane... to není správný. Prostě ne. A teď ještě... něco po mně jde. Jde to po mně, přísahám bohu že jo...	}{	Nemáš ani ponětí... je to hnus... ta holka... a co se tam s ní stane... to není správný. Prostě ne. A teď ještě... něco po mně jde. Jde to po mně, přísahám bohu že jo...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Cože? Co to meleš?	}{	Cože? Co to meleš?	}{	71	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -26,25 +26,25 @@
 {	72	}{	Fajn, fajn, jen mi dej tu pásku...	}{	Fajn, fajn, jen mi dej tu pásku...	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zbav se té kletby a předej ji mně.	}
 {	73	}{	Co to tu smrdí? Ty sis nadělal do gatí? Dej to sem...	}{	Co to tu smrdí? Ty sis nadělal do gatí? Dej to sem...	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé trenýrky vypadají divně umazané... Dej, co tu hledám.	}
 {	81	}{	Nemám to s sebou. Bezpečně jsem to schoval. Musíš najít zrzavou labuť. Co? Co to sakra bylo? Kurva! Viděls to? Musím kurva zmizet...!	}{	Nemám to s sebou. Bezpečně jsem to schoval. Musíš najít zrzavou labuť. Co? Co to sakra bylo? Kurva! Vidělas to? Musím kurva zmizet...!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	See what?	}{	See what?	}{	0	}{	G.GingerSwanKnowledge == 0	}{	G.Ginger_Swan = 1; pc.SetQuest("Courier",3)	}{	}{	}{	}{	}{	}{	}{	I expect dead people.	}
-{	83	}{	See what?	}{	See what?	}{	0	}{	G.GingerSwanKnowledge == 1	}{	G.Ginger_Swan = 1; pc.SetQuest("Courier",4); pc.AwardExperience("Dead02")	}{	}{	}{	}{	}{	}{	}{	I expect dead people.	}
+{	82	}{	Viděl co?	}{	Viděl co?	}{	0	}{	G.GingerSwanKnowledge == 0	}{	G.Ginger_Swan = 1; pc.SetQuest("Courier",3)	}{	}{	}{	}{	}{	}{	}{	Čekám mrtvé lidi.	}
+{	83	}{	Viděl co?	}{	Viděl co?	}{	0	}{	G.GingerSwanKnowledge == 1	}{	G.Ginger_Swan = 1; pc.SetQuest("Courier",4); pc.AwardExperience("Dead02")	}{	}{	}{	}{	}{	}{	}{	Čekám mrtvé lidi.	}
 {	91	}{	Kdo? Krvavý baron? Co to je? Kdo jseš? Neposlal tě Izák... sakra, ty musíš bejt někdo jinej. Nevím, co to meleš, zmiz.	}{	Kdo? Krvavý baron? Co to je? Kdo jseš? Neposlal tě Izák... sakra, ty musíš bejt někdo jinej. Nevím, co to meleš, zmiz.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Jen po mě hoď tu hroznou pásku a můžeš se vzdálit.	}{	Jen po mě hoď tu hroznou pásku a můžeš se vzdálit.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	Stíny se k tobě blíží, malý poslíčku... Pověz, čeho se bojíš...	}{	Stíny se k tobě blíží, malý poslíčku... Pověz, čeho se bojíš...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	Krvavý baron bude nespokojen, až se k němu vrátí mé prázdné ruce...	}{	Krvavý baron bude nespokojen, až se k němu vrátí mé prázdné ruce...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	What? Man, I don't have to take this crap. You can tell Isaac to get his own goddamn...What the hell was that? Oh shit! Did you see that? I'm getting the fuck out of here...!	}{	What? Man, I don't have to take this crap. You can tell Isaac to get his own goddamn...What the hell was that? Oh shit! Did you see that? I'm getting the fuck out of here...!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Not yet. Where is the tape?	}{	Not yet. Where is the tape?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Only after you tell me where the horror is hidden.	}
-{	111	}{	Uh, hey.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	112	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	113	}{	What're you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	114	}{	Get outta here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	115	}{	Uh, sure.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	116	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	117	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	118	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	119	}{	I dunno.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	120	}{	I can't help you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Uh, that's great.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	123	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	124	}{	I'll, uh, drop you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	Co? Kámo, tyhle kecy nemusím poslouchat. Řekni Isaacovi, ať si tu zatracenou - co? Co to sakra bylo? Do prdele! Viděls to? Já odsud mizím...!	}{	Co? Kámo, tyhle kecy nemusím poslouchat. Řekni Isaacovi, ať si tu zatracenou - co? Co to sakra bylo? Do prdele! Vidělas to? Já odsud mizím...!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	102	}{	Ještě ne. Kde je ta páska?	}{	Ještě ne. Kde je ta páska?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až mi řekneš, kde se ta hrůza ukrývá.	}
+{	111	}{	Eh, čau.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	112	}{	Jo?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	113	}{	Co tady děláš?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	114	}{	Vypadni odsud.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	115	}{	Eh, jasně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	116	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	117	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	118	}{	Co!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	119	}{	Já nevím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	120	}{	S tím ti nepomůžu.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Eh, to je super.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	Mimochodem...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	123	}{	Vem si to.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	124	}{	Já, eh... Pošlu ti o tom e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -104,7 +104,7 @@
 {	244	}{	Vrátím se, až budu zase něco potřebovat.	}{	Vrátím se, až budu zase něco potřebovat.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pluji jako papírová loďka - rovnou do kanálu!	}
 {	251	}{	Měl bych práci pro strašidelnýho sado maso skřeta jako jseš ty, aby mi pomohl zahnat pár lidí pryč od jedné kořisti. Chytáš se?	}{	Měl bych práci pro strašidelnýho sado maso skřeta jako jseš ty, aby mi pomohl zahnat pár lidí pryč od jedné kořisti. Chytáš se?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Larry_Action = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	Co tím myslíš?	}{	Co tím myslíš?	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	253	}{	Poslouchám.	}{	Poslouchám.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	253	}{	Přejdi k věci.	}{	Přejdi k věci.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	254	}{	Na to zapomeň. To není můj styl. Promiň.	}{	Na to zapomeň. To není můj styl. Promiň.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	261	}{	Čéče, ty na tom sajrajtu pěkně jedeš, co? Ne, ne, ne, brácho, já už tenhle šmejd nevedu... [pauses, looks at player]Máš pěkně divoký voči. To mi věř, nemusím vidět sublimačně sušenou zmrzku, abych poznal ztřeštěnce, když na ňákýho narazím.	}{	Holka, ty na tom sajrajtu pěkně jedeš, co? Ne, ne, ne, bejby, já už tenhle šmejd nevedu... [pauses, looks at player]Máš pěkně divoký voči. To mi věř, nemusím vidět sublimačně sušenou zmrzku, abych poznal ztřeštěnce, když na ňákýho narazím.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	Ale já mám tolik naloupených perníčků do tvého břicha...	}{	Ale já mám tolik naloupených perníčků do tvého břicha...	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -128,11 +128,11 @@
 {	331	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	356	}{	I got watches, got jerseys, got stereos - this week only I got a Galapagos tortoise - man, I got what you need guaranteed!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	357	}{	I'm the man with the van supplying the Southland! If you want it, I got it, and if you need it, I can get it!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	358	}{	Yo, at Fat Larry's, everything must go! Especially this koala! And I know somebody needs some genuine celebrity loot! I got Alec Baldwin's sink - make me an offer!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	359	}{	I don't speak Chinese, but I got a crate with what I think is a genuine dinosaur skeleton. And if that ain't your thing, I got a dwarf saddle.	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	360	}{	Can't get tickets to your favorite band - yo, I got demos, got bootlegs, got their instruments, even got some house keys!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	356	}{	Mám hodinky, mám dresy, mám rádia - a jen tenhle týden mám galapážskou želvu! Kámo, mám všechno, co potřebuješ, to ti garantuju!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	357	}{	Jsem chlápek s dodávkou, co zásobuje celý L.A.! Jestli to chceš, mám to, a jestli to potřebuješ, seženu to!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	358	}{	Hej, u Tlustýho Larryho musí všechno pryč! Hlavně tahle koala! A vím, že někdo potřebuje pravý věcičky po celebritách! Mám umyvadlo Aleca Baldwina - kolik za něj dáš?	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	359	}{	Čínsky neumím, ale mám bednu, ve který je asi pravá dinosauří kostra. A jestli to není nic pro tebe, mám taky sedlo pro trpaslíka.	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	360	}{	Nemůžeš sehnat lístky na oblíbenou kapelu? Hej, mám dema, mám bootlegy, mám jejich nástroje, dokonce mám i pár klíčů od jejich baráků!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	361	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	(Starting Condition)	}{	}{	61	}{	G.Larry_Buy == 1 and G.Larry_Bought == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	363	}{	(Starting Condition)	}{	}{	231	}{	G.Larry_Quest == 2	}{	}{	}{	}{	}{	}{	}{	}{	}

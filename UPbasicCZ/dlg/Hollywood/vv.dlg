@@ -8,7 +8,7 @@
 {	14	}{	Pokud mi chcete něco říct, tak mluvte rovnou...	}{	Pokud mi chcete něco říct, tak mluvte rovnou...	}{	41	}{	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Prostě hoďte svá slova na podlahu zde.	}
 {	15	}{	Tak mě veďte.	}{	Tak mě veďte.	}{	0	}{	}{	G.Velvet_Stairs = 1	}{	}{	}{	}{	}{	}{	}{	Od teďka jsem váš duch.	}
 {	21	}{	Zrovna mě napadlo totéž.	}{	Zrovna mě napadlo totéž.	}{	#	}{	}{	G.Velvet_Stairs = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Lead the way.	}{	Lead the way.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I will haunt you for now.	}
+{	22	}{	Veďte mě.	}{	Veďte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozatím vás budu strašit.	}
 {	31	}{	O mnohé přijdeš, pokud není.	}{	O mnohé přijdeš, pokud není.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	33	}{	To zrovna. Můžeme mluvit tady.	}{	To zrovna. Můžeme mluvit tady.	}{	41	}{	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Prostě hoďte svá slova na podlahu zde.	}
 {	34	}{	Tak mě veďte.	}{	Tak mě veďte.	}{	0	}{	}{	G.Velvet_Stairs = 1	}{	}{	}{	}{	}{	}{	}{	Od teďka jsem váš duch.	}
@@ -39,8 +39,8 @@
 {	111	}{	Ano, stejně jako neschopnost vašeho klanu porozumět. Ale odložme starou zášť, měla jsem důvod s tebou mluvit o samotě.	}{	Ano, stejně jako neschopnost vašeho klanu porozumět. Ale odložme starou zášť, měla jsem důvod s tebou mluvit o samotě.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Auto-Link)	}{	(Auto-Link)	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	Pozvala jsem si tě sem, protože já i ostatní našinci v Hollywoodu jsme poslední dobou pod dohledem lovců. Nechtěla jsem před tebou mluvit o ničem, co by mohlo přitáhnout pozornost.	}{	Pozvala jsem si tě sem, protože já i ostatní našinci v Hollywoodu jsme poslední dobou pod dohledem lovců. Nechtěla jsem před tebou mluvit o ničem, co by mohlo přitáhnout pozornost.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	A určitě je to jediný důvod?	}{	A určitě je to jediný důvod?	}{	131	}{	Seduction 4 & not IsClan(pc,"Malkavian")	}{	G.Velvet_Like = G.Velvet_Like +1	}{	}{	}{	}{	}{	}{	}{	Are you sure that's the only reason?	}
-{	123	}{	To vítám.	}{	To vítám.	}{	141	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	I appreciate it.	}
+{	122	}{	A určitě je to jediný důvod?	}{	A určitě je to jediný důvod?	}{	131	}{	Seduction 4 & not IsClan(pc,"Malkavian")	}{	G.Velvet_Like = G.Velvet_Like +1	}{	}{	}{	}{	}{	}{	}{	Určitě je to jediný důvod?	}
+{	123	}{	To vítám.	}{	To vítám.	}{	141	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Vážím si toho.	}
 {	124	}{	Já? A přitahovat pozornost? Pod plíživým stínem pelyňku? Nikdy.	}{	Já? A přitahovat pozornost? Pod plíživým stínem pelyňku? Nikdy.	}{	911	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Já? A přitahovat pozornost? Pod plíživým stínem pelyňku? Nikdy.	}
 {	125	}{	Lovci... Jsou to jen ovce! Primitivní, ubohé ovce...	}{	Lovci... Jsou to jen ovce! Primitivní, ubohé ovce...	}{	151	}{	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Lovci loví, lovci bulí, lovci tančí a lovci jančí.	}
 {	126	}{	Jasně. Hele, dámo, vím, že máte nějaký postranní motiv. Tak ven s tím.	}{	Jasně. Hele, dámo, vím, že máte nějaký postranní motiv. Tak ven s tím.	}{	161	}{	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Vytaste obruč a nechte mě konečně skočit.	}
@@ -261,31 +261,31 @@
 {	655	}{	To snad nemusím poslouchat. Už po mně doufám nebudete nic chtít.	}{	To snad nemusím poslouchat. Už po mně doufám nebudete nic chtít.	}{	0	}{	}{	G.Velvet_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	Seď a tvař se sladce, panenko. Až tě někdo upustí, rozbiješ se a já se budu smát.	}
 {	661	}{	Aha... Zřejmě bych ho teď měla roztrhat, ale... Já prostě nemohu, nemohu zničit produkt jeho duše... Tumáš, roztrhal bys ho za mne?	}{	Aha... Zřejmě bych ho teď měla roztrhat, ale... Já prostě nemohu, nemohu zničit produkt jeho duše... Tumáš, roztrhala bys ho za mne?	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Velvet_Rip = 1; pc.RemoveItem("item_g_hatters_screenplay")	}{	}{	}{	}{	}{	}{	}{	}
 {	662	}{	Jasně.	}{	Jasně.	}{	671	}{	}{	G.Velvet_Like = G.Velvet_Like +1	}{	}{	}{	}{	}{	}{	}{	Raději trhat než číst. Dejte!	}
-{	663	}{	Udělejte si to sama, vy nafoukané pozérské ubulené toreadorské děcko.	}{	Udělejte si to sama, vy nafoukané pozérské ubulené toreadorské děcko.	}{	681	}{	not IsClan(pc, "Toreador")	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Tear for a teary Toreador? Never!	}
+{	663	}{	Udělejte si to sama, vy nafoukané pozérské ubulené toreadorské děcko.	}{	Udělejte si to sama, vy nafoukané pozérské ubulené toreadorské děcko.	}{	681	}{	not IsClan(pc, "Toreador")	}{	G.Velvet_Like = G.Velvet_Like -1	}{	}{	}{	}{	}{	}{	}{	Slzy pro uslzenou Toreadorku? Nikdy!	}
 {	664	}{	Myslím... Ani já toho nejsem schopen...	}{	Myslím... Ani já toho nejsem schopna...	}{	691	}{	IsClan(pc, "Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	671	}{	Děkuji...	}{	Děkuji...	}{	#	}{	npc.SetDisposition("Joy", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	672	}{	Hatter je mrtev.	}{	Hatter je mrtev.	}{	701	}{	IsDead("DHatter")	}{	}{	}{	}{	}{	}{	}{	}{	Hatterova hlava již není na svém místě.	}
 {	673	}{	Už vím, kdo je jeho kontakt...	}{	Už vím, kdo je jeho kontakt...	}{	721	}{	G.David_Julius == 1 and G.Velvet_Quest < 4	}{	}{	}{	}{	}{	}{	}{	}{	Vím, kdo je Hatterův brebentil...	}
 {	674	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočil.	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočila.	}{	761	}{	G.David_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hatter drží svůj jazyk. Někdy zavtipkuji a nikdo se nesměje.	}
-{	675	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
+{	675	}{	A neříkala jste něco o soukromém představení?	}{	A neříkala jste něco o soukromém představení?	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Krásko, nechtěla jste znovu rozbušit mé srdce?	}
 {	676	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
 {	681	}{	...[Pauses, looks wounded emotionally] Dobrá...	}{	...[Pauses, looks wounded emotionally] Dobrá...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	682	}{	Hatter je mrtev.	}{	Hatter je mrtev.	}{	701	}{	IsDead("DHatter")	}{	}{	}{	}{	}{	}{	}{	}{	Hatterova hlava již není na svém místě.	}
 {	683	}{	Už vím, kdo je jeho kontakt...	}{	Už vím, kdo je jeho kontakt...	}{	721	}{	G.David_Julius == 1 and G.Velvet_Quest < 4	}{	}{	}{	}{	}{	}{	}{	}{	Vím, kdo je Hatterův brebentil...	}
 {	684	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočil.	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočila.	}{	761	}{	G.David_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hatter drží svůj jazyk. Někdy zavtipkuji a nikdo se nesměje.	}
-{	685	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
+{	685	}{	Promiňte, ale neříkala jste něco o soukromém představení?	}{	Promiňte, ale neříkala jste něco o soukromém představení?	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Má chyba, ale nechtěla jste znovu rozbušit mé srdce?	}
 {	686	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
 {	691	}{	...[Pauses, looks wounded emotionally] Dobrá, rozumím.	}{	...[Pauses, looks wounded emotionally] Dobrá, rozumím.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	692	}{	Hatter je mrtev.	}{	Hatter je mrtev.	}{	701	}{	IsDead("DHatter")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	693	}{	Už vím, kdo je jeho kontakt...	}{	Už vím, kdo je jeho kontakt...	}{	721	}{	G.David_Julius == 1 and G.Velvet_Quest < 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	694	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočil.	}{	Jo, ale on už asi nepromluví. Nejspíš jsem ho vytočila.	}{	761	}{	G.David_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	695	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
+{	695	}{	Díky, a neříkala jste něco o soukromém představení?	}{	Díky, a neříkala jste něco o soukromém představení?	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Dobře, a nechtěla jste znovu rozbušit mé srdce?	}
 {	696	}{	Ještě se vrátím.	}{	Ještě se vrátím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nyní jsem někde jinde.	}
 {	701	}{	[Shocked, dismayed, icy daggers through the heart]Hatter je mrtev...	}{	[Shocked, dismayed, icy daggers through the heart]Hatter je mrtev...	}{	#	}{	npc.SetDisposition("Sad", 3)	}{	G.Velvet_Pissed = 2; G.David_Julius = 2; G.Velvet_Email = 0; G.Velvet_Doll = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	702	}{	(Auto-Link)	}{	(Auto-Link)	}{	711	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	711	}{	[Somber, cold and despondent]Zmiz odsud... Vrahu... Zabil jsi mého drahocenného, úžasného, mého milého umělce... nikdy ti to neodpustím...	}{	[Somber, cold and despondent]Zmiz odsud... Vrahu... Zabilas mého drahocenného, úžasného, mého milého umělce... nikdy ti to neodpustím...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	712	}{	Sorry.	}{	Sorry.	}{	0	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	My fault only.	}
-{	713	}{	Whatever.	}{	Whatever.	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	We don't care.	}
+{	712	}{	Promiňte.	}{	Promiňte.	}{	0	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Je to jen má vina.	}
+{	713	}{	To je fuk.	}{	To je fuk.	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Nás to nezajímá.	}
 {	721	}{	A už je... Tedy, udělal jsi... ?	}{	A už je... Tedy, udělala jsi... ?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	722	}{	Je to vyřízené.	}{	Je to vyřízené.	}{	741	}{	IsDead("Julius") or G.Julius_Release == 1	}{	}{	}{	}{	}{	}{	}{	}{	Už mu žádná slova neuniknou...	}
 {	723	}{	Jak jsem říkal, zabíjet ho nebudu. Jmenuje se Julius. Bývá u promenády.	}{	Jak jsem říkala, zabíjet ho nebudu. Jmenuje se Julius. Bývá u promenády.	}{	731	}{	G.Velvet_Pacifist == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jmenuje se Julius a žije pod santamonickou promenádou. Jeho hlava je vaše zodpovědnost.	}
@@ -305,7 +305,7 @@
 {	751	}{	Ty to nepoznáš? Jednoduše tě zbožňuji. Jsi ke mně tak milý a ochraňuješ mě. Co bych si počala, kdyby ses tu neukázal? Proč nemohou být všichni jako ty... Svět by byl tak... tak krásný. Vezmi si tohle, jako upomínku na krásnou dívku, které jsi ukradl srdce.	}{	Ty to nepoznáš? Jednoduše tě zbožňuji. Jsi ke mně tak milá a ochraňuješ mě. Co bych si počala, kdyby ses tu neukázala? Proč nemohou být všichni jako ty... Svět by byl tak... tak krásný. Vezmi si tohle, jako upomínku na krásnou dívku, které jsi ukradla srdce.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	pc.GiveItem("item_g_vv_photo"); G.Velvet_Email = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	752	}{	Mám tu pro tebe ten scénář.	}{	Mám tu pro tebe ten scénář.	}{	661	}{	pc.HasItem("item_g_hatters_screenplay")	}{	}{	}{	}{	}{	}{	}{	}{	Hatterova slova, také pro vás.	}
 {	753	}{	Mimochodem, musel jsem Hattera zabít.	}{	Mimochodem, musela jsem Hattera zabít.	}{	701	}{	IsDead("DHatter")	}{	}{	}{	}{	}{	}{	}{	}{	A ještě, Hatterova hlava není, kde byla.	}
-{	754	}{	Potěšení je na mé straně, díky.	}{	Potěšení je na mé straně, díky.	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Uchovám si vás v srdci a fotografii v kapse.	}
+{	754	}{	Díky, ale neříkala jste něco o soukromém představení?	}{	Díky, ale neříkala jste něco o soukromém představení?	}{	911	}{	G.Velvet_Dance == 1 and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Krásné, ale nechtěla jste znovu rozbušit i mé srdce?	}
 {	755	}{	Potěšení je na mé straně, díky.	}{	Potěšení je na mé straně, díky.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uchovám si vás v srdci a fotografii v kapse.	}
 {	761	}{	Zdá se, že máš dar vytáčet ostatní. I právě teď projevuješ svůj talent. Hatterův génius není zrovna výnosný... zatím. Už jsi mu zkusil nabídnout peníze? Ten chudáček žije jen z polévkových nudlí a levné koly. Určitě si dá říct.	}{	Zdá se, že máš dar vytáčet ostatní. I právě teď projevuješ svůj talent. Hatterův génius není zrovna výnosný... zatím. Už jsi mu zkusila nabídnout peníze? Ten chudáček žije jen z polévkových nudlí a levné koly. Určitě si dá říct.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	762	}{	Říkám vytočil, ale myslím zabil.	}{	Říkám vytočila, ale myslím zabila.	}{	701	}{	IsDead("DHatter")	}{	pc.SetQuest("Writer",3)	}{	}{	}{	}{	}{	}{	}{	Hatter se mnou nemluví, poněvadž nemá hlavu na svém místě.	}
@@ -329,7 +329,7 @@
 {	796	}{	Co mi můžete říct o Ashovi?	}{	Co mi můžete říct o Ashovi?	}{	861	}{	(G.Ash_Know == 1 or G.Isaac_Ash == 1) and G.Velvet_Ash == 0	}{	}{	}{	}{	}{	}{	}{	}{	Povězte o Izákově potomkovi.	}
 {	797	}{	Řekněte mi něco o Izákovi.	}{	Řekněte mi něco o Izákovi.	}{	871	}{	G.Isaac_Self == 1 and G.Velvet_Isaac == 0	}{	}{	}{	}{	}{	}{	}{	}{	Povězte o starém stromu Abramsovi, co zde má tak hluboké kořeny.	}
 {	798	}{	To je jedno. Už musím jít...	}{	To je jedno. Už musím jít...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co? To je omyl, já jsem pryč.	}
-{	801	}{	Mmm-hmm....	}{	Mmm-hmm....	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	801	}{	Mmm-hmm...	}{	Mmm-hmm...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	803	}{	Takže vy jste striptérka, že?	}{	Takže vy jste striptérka, že?	}{	811	}{	G.Velvet_Dancer == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jak to, že když spustí hudba, spadnou z vás šaty?	}
 {	804	}{	Je Velvet vaše skutečné jméno?	}{	Je Velvet vaše skutečné jméno?	}{	821	}{	G.Velvet_Real == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	805	}{	Jak se z vás stal vampír?	}{	Jak se z vás stal vampír?	}{	831	}{	G.Velvet_Origin == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -372,12 +372,12 @@
 {	903	}{	Nepotřebuju váš souhlas, vy nafoukaná náno! Jděte k čertu!	}{	Nepotřebuju váš souhlas, vy nafoukaná náno! Jděte k čertu!	}{	0	}{	}{	G.Velvet_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	Koho zajímá, co mluvící panenka odpustí! Jsem PRYČ!	}
 {	911	}{	No to bude ještě zajímavé...	}{	No to bude ještě zajímavé...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	912	}{	(Auto-Link)	}{	(Auto-Link)	}{	171	}{	G.Velvet_Dance == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	913	}{	I really hope so.	}{	I really hope so.	}{	0	}{	G.Velvet_Dance == 1	}{	G.Velvet_Dance = 0; Find("vv_lapdance_cut").Trigger()	}{	}{	}{	}{	}{	}{	}{	I love it already.	}
+{	913	}{	Moc v to doufám.	}{	Moc v to doufám.	}{	0	}{	G.Velvet_Dance == 1	}{	G.Velvet_Dance = 0; Find("vv_lapdance_cut").Trigger()	}{	}{	}{	}{	}{	}{	}{	Už teď to miluji.	}
 {	921	}{	Je jen jedna část mého těla, do které nehodlám nikoho pustit, a to je má hlava. To druhé jméno, už ho nikdy nevyslovuj, patří mrtvé dívce.	}{	Je jen jedna část mého těla, do které nehodlám nikoho pustit, a to je má hlava. To druhé jméno, už ho nikdy nevyslovuj, patří mrtvé dívce.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Velvet_Real = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	922	}{	Proč se schováváš před svou minulostí, panenko?	}{	Proč se schováváš před svou minulostí, panenko?	}{	931	}{	G.Velvet_Origin == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	923	}{	Lhářko.	}{	Lhářko.	}{	931	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	931	}{	[Flustered]Já neskrývám svou minulost... Ta dívka nejsem já. Ona byla zkažená a naivní... Ona byla nikdo a teď je mrtvá. Nechme zesnulé odpočívat v pokoji. Já jsem VV. Odejdi, ráda bych se pomodlila za někoho blízkého.	}{	[Flustered]Já neskrývám svou minulost... Ta dívka nejsem já. Ona byla zkažená a naivní... Ona byla nikdo a teď je mrtvá. Nechme zesnulé odpočívat v pokoji. Já jsem VV. Odejdi, ráda bych se pomodlila za někoho blízkého.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	932	}{	Pray then.	}{	Pray then.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pray then.	}
+{	932	}{	Tak se modlete.	}{	Tak se modlete.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak se modlete.	}
 {	941	}{	Ano... Tak tedy... A dál?	}{	Ano... Tak tedy... A dál?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	942	}{	(Auto-Link)	}{	(Auto-Link)	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	951	}{	[Whispering, concerned]Co to děláš? S takovou vizáží sem nemůžeš jen tak nakráčet! Pokud se mnou musíš mluvit, pojď se mnou nahoru. A prosím, nepřitahuj pozornost.	}{	[Whispering, concerned]Co to děláš? S takovou vizáží sem nemůžeš jen tak nakráčet! Pokud se mnou musíš mluvit, pojď se mnou nahoru. A prosím, nepřitahuj pozornost.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Velvet_Stairs = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -392,7 +392,7 @@
 {	974	}{	Co jste to...?! Jste snad úplně tupá? Právě jste mě urazila podruhé!	}{	Co jste to...?! Jste snad úplně tupá? Právě jste mě urazila podruhé!	}{	981	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	975	}{	Za to bych vás měl obrátit naruby. Pak by se vidělo, kdo je ten pěkný.	}{	Za to bych vás měla obrátit naruby. Pak by se vidělo, kdo je ta pěkná.	}{	981	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	981	}{	[Apologetic]Zapomeň, že jsem s tím začala--	}{	[Apologetic]Zapomeň, že jsem s tím začala--	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	982	}{	No problem.	}{	No problem.	}{	991	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	982	}{	Není zač.	}{	Není zač.	}{	991	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	985	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	986	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	987	}{	Zmiz odsud!	}{	Zmiz odsud!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -44,7 +44,7 @@
 {	81	}{	Hodinky? To je limitovaná řada od Quantamu - na světě jich je jen padesát. Hotový poklad. Dostal jsem je od manželky k výročí...	}{	Hodinky? To je limitovaná řada od Quantamu - na světě jich je jen padesát. Hotový poklad. Dostal jsem je od manželky k výročí...	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Určitě se nebude zlobit, když se dozví, že jste je vyměnil za svůj život.	}{	Určitě se nebude zlobit, když se dozví, že jste je vyměnil za svůj život.	}{	91	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Berte je jako hypotéku na svou smrtelnost...	}
 {	83	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	90	}{	Mějte se hezky. Jdu se lidem pochlubit, kolik je hodin.	}{	Mějte se hezky. Jdu se lidem pochlubit, kolik je hodin.	}{	0	}{	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	Hold on to your trinket. Farewell.	}
+{	90	}{	Mějte se hezky. Jdu se lidem pochlubit, kolik je hodin.	}{	Mějte se hezky. Jdu se lidem pochlubit, kolik je hodin.	}{	0	}{	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	Té své cetky se držte. Sbohem.	}
 {	91	}{	Ano, tak tedy... Tu máte.	}{	Ano, tak tedy... Tu máte.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Smblue_Mug = 2; spawnWatch()	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	A když už jste v tom, dejte mi i ten zbytek peněz.	}{	A když už jste v tom, dejte mi i ten zbytek peněz.	}{	101	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Přidejte k těm tiktakům i ty zelené papírky...	}
 {	100	}{	Teď jsem spokojen. Na nějakou dobu.	}{	Teď jsem spokojená. Na nějakou dobu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Trocha důstojnosti je lepší než nic.	}
@@ -76,7 +76,7 @@
 {	134	}{	Mohl byste mi vypomoct? Ukradli mi peněženku...	}{	Mohl byste mi vypomoct? Ukradli mi peněženku...	}{	41	}{	Persuasion -4	}{	}{	}{	}{	}{	}{	}{	}{	Mohl byste mi poskytnout peněžní prostředky, co mi byly nedávno ukradeny?	}
 {	135	}{	Mohl byste postrádat pár dolarů? Poslední dobou se mi nějak nedaří.	}{	Mohl byste postrádat pár dolarů? Poslední dobou se mi nějak nedaří.	}{	71	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Štěstěna se na vás usmívá. A teď se rozdělíte o své bohatství.	}
 {	136	}{	Promiňte. Dobrou noc.	}{	Promiňte. Dobrou noc.	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já už tady nejsem.	}
-{	141	}{	Uh...	}{	Uh...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	Ehm...	}{	Ehm...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Víte, máte vážně moc pěkné hodinky.	}{	Víte, máte vážně moc pěkné hodinky.	}{	81	}{	Intimidate 3 & G.Smblue_Mug == 1	}{	}{	}{	}{	}{	}{	}{	}{	Obdivuji váš zlatý časoměřič...	}
 {	143	}{	To jen na začátek, ale vaše hodinky by mi skutečně pomohly.	}{	To jen na začátek, ale vaše hodinky by mi skutečně pomohly.	}{	81	}{	Intimidate 3 & (G.Smblue_Mug == 1 and not IsClan(pc,"Malkavian"))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	145	}{	Jen jsem vám chtěl znovu poděkovat za spolupráci...	}{	Jen jsem vám chtěla znovu poděkovat za spolupráci...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Noc je lascivní úlitba. Sbohem.	}

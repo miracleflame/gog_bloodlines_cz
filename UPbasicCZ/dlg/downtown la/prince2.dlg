@@ -358,7 +358,7 @@
 {	1067	}{	Asi vezmu svůj klíč a kouknu se do svého sarkofágu.	}{	Asi vezmu svůj klíč a kouknu se do svého sarkofágu.	}{	0	}{	G.Patch_Plus == 1	}{	G.Prince_Keepkey = 1; pc.SetQuest("Prince",10)	}{	}{	}{	}{	}{	}{	}{	Hmm... Copak je v krabici? Kdo to ví? Počkat, já mám klíč!	}
 {	1068	}{	Je to moje. Všechno je to moje. Já vyhrál. Los angeles se podřídí mé vůli.	}{	Je to moje. Všechno je to moje. Já vyhrála. Los angeles se podřídí mé vůli.	}{	0	}{	G.Patch_Plus == 0	}{	G.Prince_Keepkey = 1	}{	}{	}{	}{	}{	}{	}{	Já mám klíč! Jsem vítěz! Podívejme se tedy na tu úžasnou kořist!	}
 {	1069	}{	Je to moje. Všechno je to moje. Já vyhrál. Los angeles se podřídí mé vůli.	}{	Je to moje. Všechno je to moje. Já vyhrála. Los angeles se podřídí mé vůli.	}{	0	}{	G.Patch_Plus == 1	}{	G.Prince_Keepkey = 1; pc.SetQuest("Prince",10)	}{	}{	}{	}{	}{	}{	}{	Já mám klíč! Jsem vítěz! Podívejme se tedy na tu úžasnou kořist!	}
-{	1070	}{	Jednou jsem viděl tajného vlka, chci vidět i tajný konec!	}{	Jednou jsem viděla tajného vlka, chci vidět i tajný konec!	}{	0	}{	G.Patch_Plus == 1 and G.Lucky_Wolf > 0	}{	G.Wolf_Ending = 1; pc.SetQuest("Prince",11)	}{	}{	}{	}{	}{	}{	}{	I saw the easter wolfie, now I want to see the easter ending!	}
+{	1070	}{	Jednou jsem viděl tajného vlka, chci vidět i tajný konec!	}{	Jednou jsem viděla tajného vlka, chci vidět i tajný konec!	}{	0	}{	G.Patch_Plus == 1 and G.Lucky_Wolf > 0	}{	G.Wolf_Ending = 1; pc.SetQuest("Prince",11)	}{	}{	}{	}{	}{	}{	}{	Velikonočního vlka už jsem viděl, teď chci vidět velikonoční konec!	}
 {	1071	}{	[Astounded, happy, laughs]Blázne! Bylo to v tvých rukou - celé Los Angeles a ty to takto zahodíš! Proto nemůžeš být nikdy vůdce, nikdy nebudeš víc než obyčený poskok! Já teď vybuduji nový řád! Vyřiď to svým anarchům! Jejich dny jsou sečteny!	}{	[Astounded, happy, laughs]Blázne! Bylo to v tvých rukou - celé Los Angeles a ty to takto zahodíš! Proto nemůžeš být nikdy vůdce, nikdy nebudeš víc než obyčený poskok! Já teď vybuduji nový řád! Vyřiď to svým anarchům! Jejich dny jsou sečteny!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1072	}{	(Auto-Link)	}{	(Auto-Link)	}{	1081	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1081	}{	[Laughs]A teď má oběti, kdo jsi zač? [Sees the bomb, cracks up, starts to giggle insanely]	}{	[Laughs]A teď má oběti, kdo jsi zač? [Sees the bomb, cracks up, starts to giggle insanely]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -448,18 +448,18 @@
 {	1287	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1288	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1289	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1290	}{	Something else?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1291	}{	What?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1292	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1293	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1294	}{	Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1295	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1296	}{	Excellent.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1297	}{	I'm not certain.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1298	}{	There's nothing I can do.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1299	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1300	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1301	}{	I'll send you an email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1290	}{	Ještě něco?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1291	}{	Co?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1292	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1293	}{	Ne.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1294	}{	Díky.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1295	}{	Co?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1296	}{	Výborně.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1297	}{	Nejsem si jistý.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1298	}{	Nemohu nic dělat.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1299	}{	Mimochodem -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1300	}{	Vezmi si tohle.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1301	}{	Pošlu ti e-mail.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1302	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1303	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1304	}{	(Starting Condition)	}{	}{	1061	}{	G.Prince_Decision == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
