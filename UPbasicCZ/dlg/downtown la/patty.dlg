@@ -10,7 +10,7 @@
 {	21	}{	Ale no tak. [dismissive]To je totálně v klidu. Já jsem Patty. Mě zná fakticky každej. A mimoto jsem se tě chtěla zeptat, jestlis někoho neviděl.	}{	Ale no tak. [dismissive]To je totálně v klidu. Já jsem Patty. Mě zná fakticky každej. A mimoto jsem se tě chtěla zeptat, jestlis někoho neviděla.	}{	#	}{	}{	G.Patty_Known = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Fajn. Koho?	}{	Fajn. Koho?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Někoho? Stále a všude, jen nemají jména.	}
 {	23	}{	A kdo je ten šťastný někdo?	}{	A kdo je ten šťastný někdo?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hraj si s někým jiným. Má mysl putuje do jiných končin.	}
-{	24	}{	No.... Tak jo.	}{	No.... Tak jo.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	24	}{	No... Tak jo.	}{	No... Tak jo.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	25	}{	Hele, musím už jít.	}{	Hele, musím už jít.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	Jmenuje se Kent Alan Ryan a je to Toreador[TOR-ee-uh-door]; vypadá doopravdy dobře, umí se oblíkat, obvykle má všechno od Prady.	}{	Jmenuje se Kent Alan Ryan a je to Toreador[TOR-ee-uh-door]; vypadá doopravdy dobře, umí se oblíkat, obvykle má všechno od Prady.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Toho znám. Nedávno jsem ho potkal.	}{	Toho znám. Nedávno jsem ho potkala.	}{	91	}{	G.Skelter_Quest == 3 or (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	O ano, Toreador, uhlazený jako na přehlídku. Ano, můj zrak jej spatřil.	}

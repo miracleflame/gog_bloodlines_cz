@@ -46,7 +46,7 @@
 {	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	Maria... Maria Rossellini.	}{	Maria... Maria Rossellini.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Snad se tam uvidíme, Mario.	}{	Snad se tam uvidíme, Mario.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme ve slepé uličce. Nebo vevnitř. Pá pá.	}
-{	181	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	G.Maria_Dominate = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	181	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava... Bože...[queasy, sick noises]	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava... Bože...[queasy, sick noises]	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	G.Maria_Dominate = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Udělejte ze mě sebe a já to zastavím.	}{	Udělejte ze mě sebe a já to zastavím.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	183	}{	Točí se to dokola, mé já zastav nevolá.	}{	Točí se to dokola, mé já zastav nevolá.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	191	}{	Tady! Vemte si to!	}{	Tady! Vemte si to!	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	G.Maria_Know = 1; pc.GiveItem("item_g_giovanni_invitation_maria")	}{	}{	}{	}{	}{	}{	}{	}

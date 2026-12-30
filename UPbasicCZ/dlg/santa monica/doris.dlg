@@ -25,7 +25,7 @@
 {	84	}{	BU BU BU BU BU!	}{	BU BU BU BU BU!	}{	91	}{	G.Doris_Scare == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity 3 & G.Doris_Scare == 3	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity -3 & G.Doris_Scare == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	91	}{	[Screams and faints]. . .	}{	[Screams and faints]. . .	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	[Screams and faints]...	}{	[Screams and faints]...	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	101	}{	Můj... Ježíši... mé srdce! [Has heart attack, dies]	}{	Můj... Ježíši... mé srdce! [Has heart attack, dies]	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}

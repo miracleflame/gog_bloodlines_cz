@@ -93,7 +93,7 @@
 {	422	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	431	}{	Mnoho režimů užívá elektřinu k mučení a výslechům zajatců. Bylo by užitečné, kdyby to bylo možné provádět i u vás. Nebo bude mít elektrické napětí podobné účinky jako oheň? Uvidíme, spusťte generátory.	}{	Mnoho režimů užívá elektřinu k mučení a výslechům zajatců. Bylo by užitečné, kdyby to bylo možné provádět i u vás. Nebo bude mít elektrické napětí podobné účinky jako oheň? Uvidíme, spusťte generátory.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	441	}{	Bolí to? Cítíš bolest jako my? Nerad bych se dověděl, že ne, ale tvůj nervový systém by již neměl fungovat. Vskutku jsem ztracen, pokud jde o vaši fyziologii. Můžeš aspoň řvát, pokud to bolí? To by mi velmi pomohlo.	}{	Bolí to? Cítíš bolest jako my? Nerad bych se dověděl, že ne, ale tvůj nervový systém by již neměl fungovat. Vskutku jsem ztracen, pokud jde o vaši fyziologii. Můžeš aspoň řvát, pokud to bolí? To by mi velmi pomohlo.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	441	}{	Bolí to?	}{	Bolí to?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	442	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	451	}{	Podařilo se ti prokázat pozoruhodnou mentální a fyzickou způsobilost a já jsem poněkud zmaten, jak něco tak mrtvého může mít tak vyvinuté schopnosti k přežití... Začneme tedy s posledním testem, jdi do vedlejší místnosti.	}{	Podařilo se ti prokázat pozoruhodnou mentální a fyzickou způsobilost a já jsem poněkud zmaten, jak něco tak mrtvého může mít tak vyvinuté schopnosti k přežití... Začneme tedy s posledním testem, jdi do vedlejší místnosti.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -111,7 +111,7 @@
 {	511	}{	Ty zdi jsou z půlmetrového železobetonu - žádný jiný východ tu není, věř mi, sám jsem to navrhoval.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	521	}{	Subjekt nechce vstoupit do další místnosti. Možná je to díky teoretickému šestému smyslu a nebo se prostě bojí.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	(Auto-Link)	}{	(Auto-Link)	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	531	}{	Subjekt nespolupracuje. . . tohle může být vedlejší účinek jeho současné kondice nebo reziduální defekt osobnosti.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	531	}{	Subjekt nespolupracuje... tohle může být vedlejší účinek jeho současné kondice nebo reziduální defekt osobnosti.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	532	}{	(Auto-Link)	}{	(Auto-Link)	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	541	}{	Pokud budeš spolupracovat, dostaneš za dobré chování psa. Zjistil jsem, že testovací osoby mají raději psí krev než krysí, kterou jim běžně dávám.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	551	}{	[Laughs to himself]Uhmmhmmhmhmhmm.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

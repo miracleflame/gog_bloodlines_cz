@@ -51,7 +51,7 @@
 {	121	}{	Všichni sem, hned!	}{	Všichni sem, hned!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	<Sténá bolestí>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	141	}{	<Dies>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	<Umírá>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Tak ale teď si to užiju, debile!	}{	Tak ale teď si to užiju, krávo!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Já taky.	}{	Já taky.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

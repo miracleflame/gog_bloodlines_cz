@@ -14,6 +14,15 @@ TAIL = re.compile(rb' ?([\d.]+) +([\d.]+)')
 DLG_LINE = re.compile(r'sound/character/(dlg/.*)/line(\d+)_col_(\w)\.lip$')
 MALE, FEMALE, MALKAVIAN = 1, 2, 12
 
+# sounds that do not speak the text of their .dlg line
+SPOKEN = {
+    # background muttering over the prince's speech; the English subtitle is <Mutters to self>
+    'main characters/nines/line907_col_e.lip': '<Mumlá si pro sebe>',
+    # begins in the middle of the line
+    'downtown la/prince1/line1015_col_m.lip': 'Jsme tady, protože zákony naší společnosti - zákony, které jsou samotným základem naší existence - byly porušeny. '
+        'Jako princ tohoto města mám podle zákonů Kamarilly pravomoc udělovat, případně neudělovat svolení k vytváření potomstva.',
+}
+
 def spoken(text):
     """dialogue text without the notes for actors"""
     return re.sub(r'\s+', ' ', re.sub(r'\[[^\]]*\]', '', text)).strip()

@@ -109,7 +109,7 @@
 {	274	}{	Pěkná hra, ale tohle byl špatný tah.	}{	Pěkná hra, ale tohle byl špatný tah.	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	DOBRÝ VTIP!	}
 {	281	}{	[Laughs again]HA Ha ha haha... He he... Překvapení.	}{	[Laughs again]HA Ha ha haha... He he... Překvapení.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	(Auto-Link)	}{	(Auto-Link)	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	291	}{	[Sound of pain, transforms into monster]. . .	}{	[Sound of pain, transforms into monster]. . .	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	291	}{	[Sound of pain, transforms into monster]...	}{	[Sound of pain, transforms into monster]...	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	G.Zyg_Shark = 1 }{	}{	}{	}{	}{	}{	}{	}
 {	301	}{	Na dodání produktu stojí má pověst. Mám větší důvod podezřívat vás.	}{	Na dodání produktu stojí má pověst. Mám větší důvod podezřívat vás.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	Ten puch je neskutečný...	}{	Ten puch je neskutečný...	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

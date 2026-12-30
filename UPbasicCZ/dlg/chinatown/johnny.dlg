@@ -30,7 +30,7 @@
 {	111	}{	[Muttering to self]Óó... Jo... t-to je ono.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	[Muttering to self]Zatracenej Zhao... Zrovna MĚ zradit.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	[Muttering to self]Je to moje město... svět je můj.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	141	}{	<Dies>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	<Umírá>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Nic neříkej, Johnny. Střílej.	}{	Nic neříkej, Johnny. Střílej.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	(Auto-Link)	}{	(Auto-Link)	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	Střílej, uvidíš.	}{	Střílej, uvidíš.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}

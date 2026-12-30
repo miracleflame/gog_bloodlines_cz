@@ -105,7 +105,7 @@
 {	243	}{	Kdo furt pouští tuhle písničku? Sakra, kámo, kup si nový cédéčko.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	244	}{	V novém filmu o poručíku von Pomstovi mám skoro jistou roli mechanika parťáka Chrise Flinta.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	245	}{	Čistě hypotetická otázka: myslíš, že by bylo... v pořádku vyspat se s producentem... kdyby ti dal roli ve svým dalším filmu?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	246	}{	[Scream of pain, throes of death]AAAHHH! Ah... ah... ah....	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	246	}{	[Scream of pain, throes of death]AAAHHH! Ah... ah... ah...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	250	}{	(Starting Condition)	}{	}{	41	}{	G.Al_Offend == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	(Starting Condition)	}{	}{	41	}{	G.Ash_Switch == 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	(Starting Condition)	}{	}{	221	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}

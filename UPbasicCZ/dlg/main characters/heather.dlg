@@ -10,9 +10,9 @@
 {	16	}{	Vydržte, zachráním vás!	}{	Vydržte, zachráním vás!	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Neodcházejte, dokud vás nezachráním, malá květino!	}
 {	17	}{	[In pain, fighting it]Nnnnghhhh-	}{	[In pain, fighting it]Nnnnghhhh-	}{	#	}{	}{	G.Heather_Groan = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	18	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	19	}{	[unconscious, pained groaning]Ngh. . .	}{	[unconscious, pained groaning]Ngh. . .	}{	#	}{	}{	G.Heather_Groan = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	19	}{	[unconscious, pained groaning]Ngh...	}{	[unconscious, pained groaning]Ngh...	}{	#	}{	}{	G.Heather_Groan = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	20	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	21	}{	[unconscious, pained groaning]Ngh. . .	}{	[unconscious, pained groaning]Ngh. . .	}{	#	}{	}{	G.Heather_Grandma = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	[unconscious, pained groaning]Ngh...	}{	[unconscious, pained groaning]Ngh...	}{	#	}{	}{	G.Heather_Grandma = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	(Auto-Link)	}{	(Auto-Link)	}{	31	}{	G.Knox_Ghoul == 2 or G.Mercurio_Ghoul == 1	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	23	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	31	}{	[unconscious, pained, open-mouthed groaning]Ngh...	}{	[unconscious, pained, open-mouthed groaning]Ngh...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -37,11 +37,11 @@
 {	81	}{	Mám pocit, že tě znám. Jako bych tě vždycky znala.	}{	Mám pocit, že tě znám. Jako bych tě vždycky znala.	}{	#	}{	npc.SetDisposition("lay", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Už musím odejít.	}{	Už musím odejít.	}{	0	}{	}{	G.Heather_SM = 2	}{	}{	}{	}{	}{	}{	}{	Musím jít, má krvavá lásko. Sbohem.	}
 {	84	}{	Jsem vampír. Má krev tě uzdravila.	}{	Jsem vampír. Má krev tě uzdravila.	}{	101	}{	}{	G.Heather_SM = 3	}{	}{	}{	}{	}{	}{	}{	Jsem dítě noci, krvelačné a zatracené. Má krev tě vyléčila.	}
-{	91	}{	[confused]. . . Hm? Kdo jste? Potřebujete ode mě něco?	}{	[confused]. . . Hm? Kdo jste? Potřebujete ode mě něco?	}{	#	}{	npc.SetDisposition("lay", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	[confused]... Hm? Kdo jste? Potřebujete ode mě něco?	}{	[confused]... Hm? Kdo jste? Potřebujete ode mě něco?	}{	#	}{	npc.SetDisposition("lay", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Jen jdu kolem.	}{	Jen jdu kolem.	}{	103	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	Cože? Doktore! Ochranka!!	}{	Cože? Doktore! Ochranka!!	}{	#	}{	npc.SetDisposition("lay", 2)	}{	G.Nurse_Warn = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	103	}{	Potřebuju. . . se vyspat. . .[falls asleep].	}{	Potřebuju. . . se vyspat. . .[falls asleep].	}{	#	}{	npc.SetDisposition("Dead",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	103	}{	Potřebuju... se vyspat...[falls asleep]	}{	Potřebuju... se vyspat...[falls asleep]	}{	#	}{	npc.SetDisposition("Dead",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	111	}{	[seeing Nos player]Nechte mě být!! [Screams]	}{	[seeing Nos player]Nechte mě být!! [Screams]	}{	#	}{	npc.SetDisposition("lay", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

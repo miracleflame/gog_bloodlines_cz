@@ -156,7 +156,7 @@
 {	255	}{	Ty přestaň.	}{	Ty přestaň.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	256	}{	Ty přestaň.	}{	Ty přestaň.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	257	}{	Nejde to, ani kdybych chtěl.	}{	Nejde to, ani kdybych chtěla.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemohu se přemoci.	}
-{	271	}{	[Seduced]Mmm. . .	}{	[Seduced]Mmm. . .	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Doll1_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	271	}{	[Seduced]Mmm...	}{	[Seduced]Mmm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Doll1_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	Chci ti něco říct, pojď blíž...	}{	Chci ti něco říct, pojď blíž...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Pošeptám ti něco sladkého...	}
 {	273	}{	Ukážu ti slast, jakou jsi ještě nezažila.	}{	Ukážu ti slast, jakou jsi ještě nezažila.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Chci ti ukázat extázi.	}
 {	274	}{	Co takhle pusu na rozloučenou?	}{	Co takhle pusu na rozloučenou?	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Než se rozejdeme, musím tě políbit.	}

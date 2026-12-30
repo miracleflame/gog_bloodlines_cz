@@ -68,7 +68,7 @@
 {	143	}{	Musíš hrozně trpět. Můžu pro tebe něco udělat?	}{	Musíš hrozně trpět. Můžu pro tebe něco udělat?	}{	131	}{	G.Mercurio_Aid == 0 and pc.GetQuestState("Morphine") == 0	}{	G.Mercurio_Asked = 1	}{	}{	}{	}{	}{	}{	}{	Tvé tělo řve bolestí. Můžu to nějak zastavit?	}
 {	144	}{	Vypomůžeš? Jen se na sebe podívej! Jseš troska. Jen počkej, až se to dozví princ.	}{	Vypomůžeš? Jen se na sebe podívej! Jseš troska. Jen počkej, až se to dozví princ.	}{	851	}{	G.Mercurio_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	Má ústa si budou říkat, co budou chtít.	}
 {	145	}{	Uvidíme. Měj se.	}{	Uvidíme. Měj se.	}{	0	}{	}{	npc.SetDisposition("Dead",1)	}{	}{	}{	}{	}{	}{	}{	Nebude snadné to schovat před hlasy. Ale pokusím se. Už jsem pryč.	}
-{	151	}{	[Takes a deep breath]Unh. . .	}{	[Takes a deep breath]Unh. . .	}{	#	}{	npc.SetDisposition("lay", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	151	}{	[Takes a deep breath]Unh...	}{	[Takes a deep breath]Unh...	}{	#	}{	npc.SetDisposition("lay", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Mám tu pro tebe morfium. Tak se nevrť.	}{	Mám tu pro tebe morfium. Tak se nevrť.	}{	161	}{	G.Mercurio_Aid == 0 and pc.HasItem("item_g_drugs_morphine_bottle") and pc.GetQuestState("Morphine") > 0	}{	pc.RemoveItem("item_g_drugs_morphine_bottle"); pc.SetQuest("Morphine",3)	}{	}{	}{	}{	}{	}{	}{	Mám s sebou otupovací šťávičku.	}
 {	153	}{	Mám tu pro tebe morfium. Tak se nevrť.	}{	Mám tu pro tebe morfium. Tak se nevrť.	}{	161	}{	G.Mercurio_Aid == 0 and pc.HasItem("item_g_drugs_morphine_bottle") and pc.GetQuestState("Morphine") == 0	}{	pc.RemoveItem("item_g_drugs_morphine_bottle"); pc.SetQuest("Morphine",3)	}{	}{	}{	}{	}{	}{	}{	Mám s sebou otupovací šťávičku.	}
 {	154	}{	Už mám ten Astrolit.	}{	Už mám ten Astrolit.	}{	171	}{	G.Mercurio_Quest == 1 and pc.HasItem("item_g_astrolite")	}{	}{	}{	}{	}{	}{	}{	}{	Mám bouchátko.	}
@@ -136,7 +136,7 @@
 {	302	}{	Možná jsem staromódní, ale řekl bych, že koleno v rozkroku vždycky přinutí chlapa mluvit.	}{	Možná jsem staromódní, ale řekla bych, že koleno v rozkroku vždycky přinutí chlapa mluvit.	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě jednou odmítneš a udělám z tebe kastráta...	}
 {	303	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	331	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	304	}{	Aha. Tak já radši půjdu. Sbohem.	}{	Aha. Tak já radši půjdu. Sbohem.	}{	0	}{	}{	npc.SetDisposition("Dead",1)	}{	}{	}{	}{	}{	}{	}{	Mluvíš s někým, kdo už odešel.	}
-{	311	}{	[Mercurio appears to be dead]. . .	}{	[Mercurio appears to be dead]. . .	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	311	}{	[Mercurio appears to be dead]...	}{	[Mercurio appears to be dead]...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	Mercurio?	}{	Mercurio?	}{	151	}{	pc.GetQuestState("Astrolite") != 4	}{	}{	}{	}{	}{	}{	}{	}{	Ty už jsi přeplul temnou řeku, Merkure?	}
 {	313	}{	Sakra práce. Tys tu chcípnul?	}{	Sakra práce. Tys tu chcípnul?	}{	151	}{	pc.GetQuestState("Astrolite") != 4	}{	}{	}{	}{	}{	}{	}{	}{	Vstávej, ospalá mrtvolo...	}
 {	314	}{	Hej, nulo, vstávej.	}{	Hej, nulo, vstávej.	}{	901	}{	pc.GetQuestState("Astrolite") == 4	}{	}{	}{	}{	}{	}{	}{	}{	Vstávej, ospalá mrtvolo...	}
@@ -405,7 +405,7 @@
 {	883	}{	Nemůžu se dočkat, až princi řeknu, jakýho blba zaměstnával.	}{	Nemůžu se dočkat, až princi řeknu, jakýho blba zaměstnával.	}{	891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Princ pozná tvou bezcennost.	}
 {	891	}{	[resigned, angry but calm] Jakmile zařídíme tenhle úkol pro prince, tak si to my dva pěkně vyříkáme.	}{	[resigned, angry but calm] Jakmile zařídíme tenhle úkol pro prince, tak si to my dva pěkně vyříkáme.	}{	#	}{	npc.SetDisposition("lay", 4)	}{	pc.SetQuest("Astrolite",4); G.Mercurio_Quest = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	900	}{	Ne, ty tu zůstaneš a budeš si tu tiše krvácet...	}{	Ne, ty tu zůstaneš a budeš si tu tiše krvácet...	}{	861	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj pes má duši, ty ne.	}
-{	901	}{	[Takes a deep breath]Unh. . .	}{	[Takes a deep breath]Unh. . .	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	901	}{	[Takes a deep breath]Unh...	}{	[Takes a deep breath]Unh...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	910	}{	Jseš k ničemu.	}{	Jseš k ničemu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvá cena nemůže být nižší.	}
 {	911	}{	[reserved, but pissed]Takže se ti to povedlo. Máš i ten Astrolit? Výborně. Ten mi to u LaCroixe vyžehlí.	}{	[reserved, but pissed]Takže se ti to povedlo. Máš i ten Astrolit? Výborně. Ten mi to u LaCroixe vyžehlí.	}{	#	}{	npc.SetDisposition("anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	918	}{	Vypadáš líp, Mercurio.	}{	Vypadáš líp, Mercurio.	}{	921	}{	pc.GetQuestState("Morphine") == 1	}{	pc.SetQuest("Morphine",4)	}{	}{	}{	}{	}{	}{	}{	Rychlonohý zase chodí!	}

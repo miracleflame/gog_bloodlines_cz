@@ -162,7 +162,7 @@
 {	435	}{	Myslím, že bysme na to měli jít jinak.	}{	Myslím, že bysme na to měli jít jinak.	}{	301	}{	}{	G.Ash_Escort = 0	}{	}{	}{	}{	}{	}{	}{	Chci se otočit a vydat se jinou cestou.	}
 {	441	}{	Radši doufej, že tyhle lovce mají z pracáku, protože profík by se takovýmu triku vysmál. Jestli to klapne, vypadnu z města. Tumáš,  jako výraz mých díků.	}{	Radši doufej, že tyhle lovce mají z pracáku, protože profík by se takovýmu triku vysmál. Jestli to klapne, vypadnu z města. Tumáš,  jako výraz mých díků.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.MoneyAdd( 250 ); G.Ash_Leave = 1; pc.SetQuest("Hunters",3)	}{	}{	}{	}{	}{	}{	}{	}
 {	442	}{	Dobře to investuju.	}{	Dobře to investuju.	}{	0	}{	}{	G.Ash_Fake = 1	}{	}{	}{	}{	}{	}{	}{	Zlato na dobrou věc!	}
-{	451	}{	[Sarcastic]Tvůj názor pro mě tolik znamená....	}{	[Sarcastic]Tvůj názor pro mě tolik znamená....	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	451	}{	[Sarcastic]Tvůj názor pro mě tolik znamená...	}{	[Sarcastic]Tvůj názor pro mě tolik znamená...	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Hele, nechci tě mlátit, ale jestli hodláš takhle pokračovat, asi budu muset.	}{	Hele, nechci tě mlátit, ale jestli hodláš takhle pokračovat, asi budu muset.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	453	}{	Jen pokračuj, fešáku a brzo nebudeš takovej fešák.	}{	Jen pokračuj, fešáku a brzo nebudeš takovej fešák.	}{	91	}{	not IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	461	}{	Ještě něco?	}{	Ještě něco?	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

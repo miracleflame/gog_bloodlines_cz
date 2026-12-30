@@ -55,7 +55,7 @@
 {	89	}{	Musí se tomu přijít na chuť. Nashle.	}{	Musí se tomu přijít na chuť. Nashle.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Nemluvte, dokud neochutnáte naši červenou krmi. Odcházím...	}
 {	90	}{	Vám bych nejradši vysál tělesný tekutiny, vy mrcho. Nashle...	}{	Vám bych nejradši vysála tělesný tekutiny, vy mrcho. Nashle...	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše tekutiny se spustí s takovými slovy, démonská kněžko. Sbohem.	}
 {	91	}{	Druhý dech. To je naše zrození do nadpřirozené podoby. Jedná se o duševní probuzení, ne o nějaký mrzký krvavý rituál, skrze který se šíří ohavná kletba.	}{	Druhý dech. To je naše zrození do nadpřirozené podoby. Jedná se o duševní probuzení, ne o nějaký mrzký krvavý rituál, skrze který se šíří ohavná kletba.	}{	#	}{	}{	G.Ming_Breath = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Ale máme leccos společného.	}{	Ale máme leccos společného.	}{	81	}{	G.Ming_Unlife == 0 and G.Ming_Feed == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ale vrháme podobné stíny....	}
+{	92	}{	Ale máme leccos společného.	}{	Ale máme leccos společného.	}{	81	}{	G.Ming_Unlife == 0 and G.Ming_Feed == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ale vrháme podobné stíny...	}
 {	93	}{	Takže už za smrtelného života máte volbu stát se nadpřirozeným?	}{	Takže už za smrtelného života máte volbu stát se nadpřirozeným?	}{	101	}{	G.Ming_Unlife == 0 and G.Ming_Feed == 1	}{	}{	}{	}{	}{	}{	}{	}{	Volíte si tento nadpřirozený stav?	}
 {	94	}{	Jo aha. Takže vy jste andělé a my jenom krvelačný zrůdy, že jo?	}{	Jo aha. Takže vy jste andělé a my jenom krvelačný zrůdy, že jo?	}{	131	}{	G.Ming_Unlife == 0 and G.Ming_Sorry < 2	}{	}{	}{	}{	}{	}{	}{	}{	Ohavná je vidlice vašeho démonského jazyku!	}
 {	96	}{	Jasně. A mohla jste si tento život vybrat předem?	}{	Jasně. A mohla jste si tento život vybrat předem?	}{	101	}{	G.Ming_Unlife == 1	}{	}{	}{	}{	}{	}{	}{	}{	Za smrtelna jste si zvolila tuto nadpozemskou existenci?	}
@@ -409,7 +409,7 @@
 {	725	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	726	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	731	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	741	}{	O ano. Jsem informována, žes odstranil našeho agenta. Pramálo na tom záleží. Pokud jde o něj, smrt byla vhodnější než zostuzení porážkou od našince...	}{	O ano. Jsem informována, žes odstranila našeho agenta. Pramálo na tom záleží. Pokud jde o něj, smrt byla vhodnější než zostuzení porážkou od našinky...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	741	}{	O ano. Jsem informována, žes odstranil našeho agenta. Pramálo na tom záleží.	}{	O ano. Jsem informována, žes odstranila našeho agenta. Pramálo na tom záleží.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	742	}{	Vtipné. Ještě bych se chtěl na něco zeptat...	}{	Vtipné. Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	G.Ming_Spy = 1	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	751	}{	[unruffled]Vážně? Zajímavé. Mohu se zeptat, od koho tu informaci máš?	}{	[unruffled]Vážně? Zajímavé. Mohu se zeptat, od koho tu informaci máš?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	752	}{	Trochu jsem se jim prohrabal v počítači... hned potom, co jsem to tam rozmlátil.	}{	Trochu jsem se jim prohrabala v počítači... hned potom, co jsem to tam rozmlátila.	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše zlomyslné pletichy vyšly najevo... hned po vyplenění Syndikátu.	}

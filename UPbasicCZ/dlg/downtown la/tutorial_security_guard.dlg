@@ -2,7 +2,7 @@
 {	2	}{	[Frightened security guard]	}{	[Frightened security guard]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	11	}{	[scared]Stůjte! Vy tam - zůstaňte, kde jste! Držte si odstup....	}{	[scared]Stůjte! Vy tam - zůstaňte, kde jste! Držte si odstup....	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	11	}{	[scared]Stůjte! Vy tam - zůstaňte, kde jste! Držte si odstup...	}{	[scared]Stůjte! Vy tam - zůstaňte, kde jste! Držte si odstup...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	G.Tut_Secg = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	A vy jste k sakru kdo? Máte v tomhle všem prsty? Ohlásím to a zásahovka tu bude raz dva!	}{	A vy jste k sakru kdo? Máte v tomhle všem prsty? Ohlásím to a zásahovka tu bude raz dva!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Ukážeš mi cestu ven.	}{	Ukážeš mi cestu ven.	}{	61	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -11,7 +11,7 @@
 {	25	}{	Se mnou po boku to můžete přežít.	}{	Se mnou po boku to můžete přežít.	}{	61	}{	Presence 1 & (G.Patch_Plus == 1 and not IsClan(pc,"Ventrue"))	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	26	}{	Ne, ale jestli přijede URNA, zažene ty střelce sem. To chcete?	}{	Ne, ale jestli přijede URNA, zažene ty střelce sem. To chcete?	}{	31	}{	Persuasion 1	}{	}{	}{	}{	}{	}{	}{	}{	Nemám s tím nic společného, ale klaďasové naženou zloduchy sem.	}
 {	27	}{	Většina mužů se mě začne bát, až když je pozdě. Páni - chytrý a sexy...	}{	Většina mužů se mě začne bát, až když je pozdě. Páni - chytrý a sexy...	}{	51	}{	Seduction 1	}{	}{	}{	}{	}{	}{	}{	}{	Z bojácných mužů mi bývá horko. Má poklona!	}
-{	28	}{	Možná mám. A možná si to chci ještě užít....	}{	Možná mám. A možná si to chci ještě užít....	}{	41	}{	Intimidate 1	}{	}{	}{	}{	}{	}{	}{	}{	Ano, za vším stojím já! A vtáhnu tě do toho ještě hlouběji.	}
+{	28	}{	Možná mám. A možná si to chci ještě užít...	}{	Možná mám. A možná si to chci ještě užít...	}{	41	}{	Intimidate 1	}{	}{	}{	}{	}{	}{	}{	}{	Ano, za vším stojím já! A vtáhnu tě do toho ještě hlouběji.	}
 {	31	}{	Ne. Já vlastně... vlastně jsem nechal tu vysílačku v autě.	}{	Ne. Já vlastně... vlastně jsem nechal tu vysílačku v autě.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Hele, jenom se snažím odsud dostat, je tu i jiná cesta ven?	}{	Hele, jenom se snažím odsud dostat, je tu i jiná cesta ven?	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak už můžem jít?	}
 {	41	}{	Po-Poslyšte, dostávám dvě stovky na hodinu, abych koukal, jak tu na ty krámy padá prach. Nehodlám kvůli téhle práci schytat kulku.	}{	Po-Poslyšte, dostávám dvě stovky na hodinu, abych koukal, jak tu na ty krámy padá prach. Nehodlám kvůli téhle práci schytat kulku.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -232,7 +232,7 @@
 {	471	}{	[Irritated growl]...Otevřeno.	}{	[Irritated growl]...Otevřeno.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Vandal_Permission = 1; G.Vandal_Seen = 1	}{	}{	}{	}{	}{	}{	}{	}	
 {	472	}{	Žádný strach, moc tam nenadělám.	}{	Žádný strach, moc tam nenadělám.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dítě ve mně ti děkuje za otevření obchodu s cukrátky.	}		
 {	473	}{	A teď se vrať ke své práci.	}{	A teď se vrať ke své práci.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrať se ke své práci, krvavý sluho. Sbohem.	}		
-{	481	}{	[Starts Laughing]He, he. . .hm, hm, mmm, hngh, hi hi hi. . .	}{	[Starts Laughing]He, he. . .hm, hm, mmm, hngh, hi hi hi. . .	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	481	}{	[Starts Laughing]He, he... hm, hm, mmm, hngh, hi hi hi...	}{	[Starts Laughing]He, he... hm, hm, mmm, hngh, hi hi hi...	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	482	}{	A HA HA HA HA...	}{	A HA HA HA HA...	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	491	}{	[Maniacal laughter]A HA HA HA HA HA HAAAAA! HO HO HO HOO... AH! AH! HA... Hoo... ho ho... haa... Oh, ho ho, ha... Čemu že se vlastně smějeme?	}{	[Maniacal laughter]A HA HA HA HA HA HAAAAA! HO HO HO HOO... AH! AH! HA... Hoo... ho ho... haa... Oh, ho ho, ha... Čemu že se vlastně smějeme?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.E_Missing = 3; G.Vandal_Pissed = 0	}{	}{	}{	}{	}{	}{	}{	}	
 {	492	}{	Ceně rudého nektaru, který mi chceš prodat.	}{	Ceně rudého nektaru, který mi chceš prodat.	}{	0	}{	G.Patch_Plus == 0	}{	G.Vandal_Blood = G.Vandal_Blood +1; npc.StartBarter(G.Story_State, 0); preBarter("Vandal")	}{	}{	}{	}{	}{	}{	}{	}	

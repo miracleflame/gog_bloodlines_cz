@@ -184,7 +184,7 @@
 {	492	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	501	}{	[Hurt sound#1]Ah!	}{	[Hurt sound#1]Ah!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	511	}{	[Hurt Sound#2]Uh!	}{	[Hurt Sound#2]Uh!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	521	}{	[Dying sound]Ooaahhh....	}{	[Dying sound]Ooaahhh....	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	521	}{	[Dying sound]Ooaahhh...	}{	[Dying sound]Ooaahhh...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	531	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	541	}{	Ano! Hengeyokai páchne po rybě! Víš něco?	}{	Ano! Hengeyokai páchne po rybě! Víš něco?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	Něco cítím. Co to je?	}{	Něco cítím. Co to je?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

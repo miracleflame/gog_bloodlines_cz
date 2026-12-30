@@ -83,6 +83,7 @@ class Build:
             row = m and self.lines(up, m[1] + '.dlg').get(m[2])
             if m and version == 'basic' and not own and not (row and row[1]): continue        # cut content, never heard
             t = self.dlg_text(name, en[0][3]) if len(en) == 1 else None
+            t = lips.SPOKEN.get(name.split('dlg/', 1)[-1], t)
             if t: texts = [None if en[0][2] == 99 else t]
             elif mine:
                 if len(mine) != len(en): base = own                      # own timing, e.g. the radio
