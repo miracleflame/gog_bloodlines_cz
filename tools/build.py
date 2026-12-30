@@ -103,7 +103,7 @@ class Build:
             out.append(stem); src = self.up['basic'].get(stem + 'e.lip')
             if src and cz[2]:
                 base = open(src, 'rb').read(); k = len(lips.phrases(base))
-                if k == 1: self.write('basic', stem + 'f.lip', lips.rewrite(base, [lips.spoken(cz[2])], WRAP_SAFE))
+                if k == 1: self.write('basic', stem + 'f.lip', lips.speaker(lips.rewrite(base, [lips.spoken(cz[2])], WRAP_SAFE), None))
         with open(os.path.join(self.out, 'female.iss'), 'w', encoding='ascii', newline='') as f:
             f.write('[Files]\r\n')
             for stem in out:

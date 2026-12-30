@@ -35,10 +35,12 @@ def phrases(data):
     return out
 
 def quotes(text):
-    """conversations hold several voices, one after another: »Yes?« »No.«  A plain " could end the subtitle"""
+    """Conversations hold several voices, marked » in the sources. The game breaks subtitles after each sentence,
+    so every voice begins with a dash. A plain " could end the subtitle."""
     if '»' in text:
-        turns = [t.strip(' "»«') for t in text.split('»')]
-        return ' '.join(f'»{t}«' for t in turns if t)
+        first, *turns = [t.strip(' "\r\n') for t in text.replace('«', '').split('»')]
+        gap = '\r\n' if '\r\n' in text else '\n' if '\n' in text else ' '
+        text = gap * text.startswith(('\r', '\n')) + gap.join([first] * bool(first) + [f'- {t}' for t in turns if t])
     return text.replace('"', "'")
 
 def raw(text):
@@ -72,7 +74,21 @@ def pick_column(suffix, english, row):
 
 SPEAKER = re.compile(rb'speaker_name[ \t]+([^\r\n]*)')
 
+# English speaker names in files that take no name from the repository
+NAMES = {'Male': 'Muž', 'Man': 'Muž', 'Guy': 'Muž', 'Female': 'Žena', 'Woman': 'Žena', 'Prince': 'Princ', 'prince': 'Princ',
+         'Therese': 'Tereza', 'Jeanette': 'Žaneta', 'Venus': 'Venuše', 'Victor': 'Viktor', 'Hannah': 'Hana',
+         'Cop': 'Policajt', 'Cops': 'Policajti', 'Police': 'Policie', 'Dirty Cop': 'Zkorumpovaný policajt', 'Thug': 'Gangster', 'Thugs': 'Gangsteři',
+         'Bum': 'Tulák', 'Prostitute': 'Prostitutka', 'Nurse': 'Sestra', 'Driver': 'Řidič', 'Cabbie': 'Taxikář', 'Courier': 'Kurýr',
+         'Newscaster': 'Hlasatel', 'Phone': 'Telefon', 'Hostess': 'Hosteska', 'Dealer': 'Dealer', 'Desk Clerk': 'Recepční', 'Girl': 'Dívka',
+         'Security Guard': 'Ochrankář', 'Clinic Guard': 'Ochrankář', 'Bodyguard': 'Bodyguard', 'Hunter': 'Lovec', 'Vendor': 'Obchodník',
+         'Doomsayer': 'Prorok zkázy', 'Vampire': 'Vampír', 'Ghost': 'Duch', 'Sire': 'Stvořitel', 'Answering Machine': 'Záznamník',
+         'Patron': 'Host', 'Tongs': 'Tongové', 'The Mandarin': 'Mandarin', 'Mandarin': 'Mandarin'}
+
 def speaker(data, own):
-    """keeps the Czech speaker name"""
+    """the Czech speaker name"""
     m = own and SPEAKER.search(own)
-    return SPEAKER.sub(lambda _: b'speaker_name ' + encode(m[1].decode('utf-8')), data, count=1) if m else data
+    def name(old):
+        if m: return encode(m[1].decode('utf-8'))
+        czech = NAMES.get(old[1].decode('latin-1').strip())
+        return encode(czech) if czech else old[1]
+    return SPEAKER.sub(lambda old: b'speaker_name ' + name(old), data, count=1)
