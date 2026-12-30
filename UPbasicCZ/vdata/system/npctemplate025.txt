@@ -10,7 +10,7 @@ ClanDataTables
 		Text
 		{
 			"TemplateName"			"Chastity"
-			"ParentTemplateName"	""	// changed by wesp
+			"ParentTemplateName"	""
 			"Name"					"Stydlivka"
 			"Description"			"Chastity"
 		}

@@ -12,11 +12,14 @@ Vampire
 the Masquerade
 Bloodlines
 
+$10 170 5 255
+@PercolatorSmall
+klávesou Přeskočit scénu se vrátíš do hry, pokud tvůj vampír ještě existuje
 
 
 $255 251 226 255
 @BenguiatBig
-TROIKA GAMES
+Čeština
 
 @PercolatorMedium
 Český překlad
@@ -50,6 +53,11 @@ Testeři aktualizované češtiny
 @Dlg_Base
 maarten93
 Honzixx
+
+
+$255 251 226 255
+@BenguiatBig
+Troika Games
 
 @PercolatorMedium
 Creative Director
@@ -215,7 +223,12 @@ Culinary Specialist
 Judy Marsh
 
 
+$10 170 5 255
+@PercolatorSmall
+klávesou Přeskočit scénu se vrátíš do hry, pokud tvůj vampír ještě existuje
 
+
+$255 251 226 255
 @BenguiatBig
 Womb Music
 
@@ -245,6 +258,7 @@ Voice Over Actors
 Andre Sogliuzzo
 Andy Milder
 Armando Valdes-Kennedy
+Brian Mitsoda
 Courtenay Taylor
 Dana Lee
 Daran Norris
@@ -277,7 +291,12 @@ Robin Atkin Downes
 Steve Blum
 
 
+$10 170 5 255
+@PercolatorSmall
+klávesou Přeskočit scénu se vrátíš do hry, pokud tvůj vampír ještě existuje
 
+
+$255 251 226 255
 @BenguiatBig
 Unofficial Patch
 
@@ -314,10 +333,14 @@ Psycho-A (Alex)
 @PercolatorMedium
 Additional Programming by
 @Dlg_Base
+AJ
 Jor
 in9
+Davi
+L@Zar0
 Wabbite
 Frank7777
+c6 (Niko)
 SomeCommentJoe
 Drog Black Tooth
 
@@ -339,8 +362,10 @@ miracle.flame
 Zer0morph (Brad Bolenbaugh)
 Malkav (Ludger Arnold)
 SunBlade
+Rendara
 maxoku
 Exulx
+_xMAX_
 mzz
 Doe
 AJ
@@ -372,6 +397,8 @@ Wesp5 (Werner Spahl)
 Barabbah (Lebowski)
 thewarsend (Serkan Yurukoglu)
 Norrwin (Mike Roberts)
+Strawberry_milk
+Ilex
 
 @PercolatorMedium
 Graphics
@@ -382,7 +409,9 @@ Psycho-A (Alex)
 Lenuska (Elena)
 Candy Narwhal
 p0rnstar13
+TheKraken
 Xealous
+L@Zar0
 Nivea
 
 @PercolatorMedium
@@ -406,10 +435,12 @@ Kendrel
 @PercolatorMedium
 Localization
 @Dlg_Base
-voermann (Christoph Niestrat)
-Yannick Lange
-Jan Marcinkowski
-Psycho-A (Alex)
+voermann (Christoph Niestrat, German)
+Yannick Lange (French)
+Jan Marcinkowski (Polish)
+Psycho-A (Alex, Russian)
+L@Zar0 (Spanish)
+tesivo (Italian)
 
 @PercolatorMedium
 Support
@@ -471,6 +502,7 @@ DarkProphet (Matt Strickland)
 Wilhelm Streicher 19
 FrederickVael
 sunsmountain
+Romka Poet
 Zenith
 QUAKE
 UDM
@@ -488,7 +520,7 @@ Acleacius
 Paul Moloney
 Doug Thompson
 Executor
-
+L@Zar0
 
 
 @BenguiatBig
@@ -991,7 +1023,7 @@ Written and Performed by Al Jourgensen / Ministry
 Courtesy of Sanctuary Records
 Published by 13th Planet Music, Inc.
 © 2004
-www.ministrymusic.org   
+www.ministrymusic.org 
 
 "Needle's Eye" courtesy of Die My Darling
 Written by F.G. Reiche
@@ -1044,11 +1076,11 @@ Ignited Minds, LLC
 Uses Bink Video. Copyright (C) 1997-2004 by RAD Game Tools, Inc
 
 @ParagraphText
-© 2004 White Wolf Publishing, Inc.  Vampire: The Masquerade, White Wolf and the World of 
+© 2004 White Wolf Publishing, Inc. Vampire: The Masquerade, White Wolf and the World of 
 Darkness are registered trademarks and Vampire: The Masquerade - Bloodlines is a
-trademark of White Wolf Publishing, Inc.  Game code © 2004 Activision, Inc. Published by 
-Activision Publishing, Inc. Activision is a registered trademark of Activision, Inc.  All rights reserved.
-Developed by Troika Games, LLC.  This product contains Valve Source technology. © 2004 Valve Corporation.
+trademark of White Wolf Publishing, Inc. Game code © 2004 Activision, Inc. Published by 
+Activision Publishing, Inc. Activision is a registered trademark of Activision, Inc. All rights reserved.
+Developed by Troika Games, LLC. This product contains Valve Source technology. © 2004 Valve Corporation.
 All rights reserved. Valve, Half-Life, Valve Source and the Source logo are trademarks or registered 
 trademarks of Valve Corporation. PC CD-ROM logo TM and © IEMA 2003. The ratings icon is a registered
 trademark of the Entertainment Software Association. All other trademarks and 

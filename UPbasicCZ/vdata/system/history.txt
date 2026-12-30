@@ -1,4 +1,4 @@
-// Primary History Doc
+// Primary History Doc, added for localisation
 
 
 HistoryData
@@ -9,3 +9,4 @@ HistoryData
 		"Name"		"Historie"
 	}
 }
+
