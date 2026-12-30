@@ -46,10 +46,10 @@ def phrases(data):
 def quotes(text):
     """Conversations hold several voices, marked » in the sources. The game breaks subtitles after each sentence,
     so every voice begins with a dash. A plain " could end the subtitle."""
+    if '\n' in text: return text                         # the radio: timed by hand, line by line - nothing in it is changed
     if '»' in text:
-        first, *turns = [t.strip(' "\r\n') for t in text.replace('«', '').split('»')]
-        gap = '\r\n' if '\r\n' in text else '\n' if '\n' in text else ' '
-        text = gap * text.startswith(('\r', '\n')) + gap.join([first] * bool(first) + [f'- {t}' for t in turns if t])
+        first, *turns = [t.strip(' "') for t in text.replace('«', '').split('»')]
+        text = ' '.join([first] * bool(first) + [f'- {t}' for t in turns if t])
     return text.replace('"', "'")
 
 def raw(text):
