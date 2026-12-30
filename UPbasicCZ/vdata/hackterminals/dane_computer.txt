@@ -155,7 +155,7 @@ Možná je na palubě sabotér. Vypadá to, že někdo otevřel kontejner, ve kt
 			"name"		"10.19.04"
 			"description"	"Kapitánův deník: 19. října 2004"
 			"runtext"	"Na horní i dolní palubě jsme našli krev a podle všeho jsou nezvěstní další tři členové posádky. Muži začínají panikařit. Turka jsem našel ve své kajutě, schouleného do klubka, jak mumlal cosi nesrozumitelného. Poručík Stygian a náš radiotechnik jsou mezi pohřešovanými.
-Jeden námořník s sebou má krátkovlnou vysílačku, ale všechny pokusy zavolat pomoc vyšly naprázdno."
+Jeden námořník s sebou má krátkovlnnou vysílačku, ale všechny pokusy zavolat pomoc vyšly naprázdno."
 		}
 
 		Function

@@ -57,7 +57,7 @@ TerminalDefinition
 		{
 			"name"		"vypnout"
 			"description"	"Vypnout poplašnou sirénu"
-			"runtext"	"Poplašná siréna vypnouta."
+			"runtext"	"Poplašná siréna vypnuta."
 			"trigger"	"3"
 		}
 	}

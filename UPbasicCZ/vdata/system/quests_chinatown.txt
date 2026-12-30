@@ -220,7 +220,7 @@ QuestTable
 		CompletionState	// added by wesp
 		{
 			"ID"		"8" //  Hengeyokai death
-			"Description"	"Ten chlápek byl huževnatej! Musel to být démon hengeyokaie v lidské podobě. Radši o tom řekni Yukie."
+			"Description"	"Ten chlápek byl houževnatej! Musel to být démon hengeyokaie v lidské podobě. Radši o tom řekni Yukie."
 			"Type"		"incomplete"
 		}
 

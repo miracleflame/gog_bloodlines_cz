@@ -18,7 +18,7 @@ SignData
 
 	TextBlock
 	{
-		"Text"		"Debile. Jenny je našla zapadlý dole v gauči a odnesla je do ztrát a nálezů. Nenechávej ty svoje blbý klíče povalovat po celým muzeu nebo příště budu chtít nálezný.
+		"Text"		"Debile. Jenny je našla zapadlý dole v gauči a odnesla je do ztrát a nálezů. Nenechávej ty svoje blbý klíče povalovat po celým muzeu nebo příště budu chtít nálezné.
 -JJ"
 		"Font"		"Vamp_Handwriting1"
 		"XPos"		"103"

@@ -88,7 +88,7 @@ LoadingTips
 			"StoryState"	"-2"
 			"Size"		"Small"
 			"Text"		"Tvůj úkryt:
-		Princ Lacroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."	// changed by wesp
+		Princ LaCroix pro tebe vyčlenil jeden z bezpečných bytů patřících Kamarille. V něm najdeš některé důležité věci, jako počítač a svou e-mailovou schránku. Tento byt je tvá základna."	// changed by wesp
 		}
 
 		// StoryState -1, before SM proper
@@ -144,7 +144,7 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Large"
-			"Text"		"Sabbat má svoje kořeny prý až ve stejnojmenné středověké sektě smrti. Nyní je to vampírská frakce, která je obávaná snad všemi našinci, kteří do ní nepatří. Sabbat je nestvůrný a násilnický spolek, který již dávno zavrhnul zbytky lidského uvažování a morálky. Místo toho se jeho členové vyžívají ve své vampírské existenci. Sabbatu se také říka Černá ruka a jeho hlavními cíly je svrhnout všechny tradice, zlikvidovat Kamarillu a podrobit si lidstvo jako rasu."
+			"Text"		"Sabbat má svoje kořeny prý až ve stejnojmenné středověké sektě smrti. Nyní je to vampírská frakce, která je obávaná snad všemi našinci, kteří do ní nepatří. Sabbat je nestvůrný a násilnický spolek, který již dávno zavrhnul zbytky lidského uvažování a morálky. Místo toho se jeho členové vyžívají ve své vampírské existenci. Sabbatu se také říká Černá ruka a jeho hlavními cíli je svrhnout všechny tradice, zlikvidovat Kamarillu a podrobit si lidstvo jako rasu."
 		}
 
 		Tip
@@ -229,7 +229,7 @@ LoadingTips
 			"Type"		"World"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Každý našinec, který chce zapadnout do společnosti smrtelníků, musí dodržovat její zákony. Zločiny jako je ublížení na zdraví, loupež nebo vražda jsou tvrdě stíhany policejními složkami."	// changed by wesp
+			"Text"		"Každý našinec, který chce zapadnout do společnosti smrtelníků, musí dodržovat její zákony. Zločiny jako je ublížení na zdraví, loupež nebo vražda jsou tvrdě stíhány policejními složkami."	// changed by wesp
 		}
 
 //		//Game tips
@@ -583,7 +583,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě kanali
 			"Type"		"World"
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Antedeluvian:
+			"Text"		"Antediluvian:
 			Příslušník obávané Třetí generace, jeden z nejstarších našinců, co kdy existovali."
 		}
 
@@ -616,7 +616,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě kanali
 			"Type"		"World"
 			"StoryState"	"10"
 			"Size"		"Large"
-			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
+			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým úsilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
 		Tip
@@ -642,7 +642,7 @@ Jakmile se nějaká nová oblast zpřístupní, objeví se na této mapě kanali
 			"StoryState"	"10"
 			"Size"		"Large"
 			"Text"		"Kaitifové:
-			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou povážováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
+			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou považováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
 		}
 
 		Tip
@@ -828,7 +828,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"Game"	// added by wesp
 			"StoryState"	"10"
 			"Size"		"Small"
-			"Text"		"Elektronická pošta, která ti přisla, je dostupná z počítače ve tvém úkrytu. Vracej se tam čas od času."
+			"Text"		"Elektronická pošta, která ti přišla, je dostupná z počítače ve tvém úkrytu. Vracej se tam čas od času."
 		}
 
 /////////////////////////
@@ -883,7 +883,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"15"
 			"Size"		"Small"
-			"Text"		"Antedeluvian:
+			"Text"		"Antediluvian:
 			Příslušník obávané Třetí generace, jeden z nejstarších našinců, co kdy existovali."
 		}
 
@@ -916,7 +916,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"15"
 			"Size"		"Large"
-			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
+			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým úsilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
 		Tip
@@ -942,7 +942,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"15"
 			"Size"		"Large"
 			"Text"		"Kaitifové:
-			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou povážováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
+			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou považováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
 		}
 
 		Tip
@@ -1166,7 +1166,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"20"
 			"Size"		"Small"
-			"Text"		"Antedeluvian:
+			"Text"		"Antediluvian:
 			Příslušník obávané Třetí generace, jeden z nejstarších našinců, co kdy existovali."
 		}
 
@@ -1199,7 +1199,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"20"
 			"Size"		"Large"
-			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
+			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým úsilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
 		Tip
@@ -1225,7 +1225,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"20"
 			"Size"		"Large"
 			"Text"		"Kaitifové:
-			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou povážováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
+			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou považováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
 		}
 
 		Tip
@@ -1440,7 +1440,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"25"
 			"Size"		"Small"
-			"Text"		"Antedeluvian:
+			"Text"		"Antediluvian:
 			Příslušník obávané Třetí generace, jeden z nejstarších našinců, co kdy existovali."
 		}
 
@@ -1473,7 +1473,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"25"
 			"Size"		"Large"
-			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
+			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým úsilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
 		Tip
@@ -1499,7 +1499,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"25"
 			"Size"		"Large"
 			"Text"		"Kaitifové:
-			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou povážováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
+			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou považováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
 		}
 
 		Tip
@@ -1551,7 +1551,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"25"
 			"Size"		"Large"
 			"Text"		"Kulty Gehenny:
-			Kulty Gehenny existují buď, aby se připravily, anebo zabránily příchodu konce světa. Ze strachu z kulminace Džyhádu a návratu Antedeluvianů se kulty buď připravují na službu prastarým vampírům (a doufají, že tak odvrátí svou vlastní záhubu, až konec přijde) nebo se snaží nalézt, kde těla Antedeluvianů přebývají (aby mohly preventivně zasáhnout a odvrátit tak samotný příchod Gehenny)."
+			Kulty Gehenny existují buď, aby se připravily, anebo zabránily příchodu konce světa. Ze strachu z kulminace Džyhádu a návratu Antediluvianů se kulty buď připravují na službu prastarým vampírům (a doufají, že tak odvrátí svou vlastní záhubu, až konec přijde) nebo se snaží nalézt, kde těla Antediluvianů přebývají (aby mohly preventivně zasáhnout a odvrátit tak samotný příchod Gehenny)."
 		}
 
 		//Game Tips
@@ -1731,7 +1731,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"30"
 			"Size"		"Small"
-			"Text"		"Antedeluvian:
+			"Text"		"Antediluvian:
 			Příslušník obávané Třetí generace, jeden z nejstarších našinců, co kdy existovali."
 		}
 
@@ -1764,7 +1764,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"30"
 			"Size"		"Large"
-			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým usilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
+			"Text"		"Anarchové jsou vampíři, kteří odmítají tradice podle Kaina a diktát starších, kteří se je snaží vynucovat. Starší ale paradoxně, i když s nechutí, přikládají Anarchům určité postavení, díky jejich schopnosti získat si moc i přes odpor starších. Anarchové si také získávají respekt svým úsilím a nadšením pro svou věc, což je něco, čeho většina starších, zatížených svým věkem a nespokojeností, není schopna. Ovšem i přesto jsou Anarchové obecně vnímáni jako hyeny, co živoří z toho, co starším proklouzne mezi prsty."
 		}
 
 		Tip
@@ -1790,7 +1790,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"30"
 			"Size"		"Large"
 			"Text"		"Kaitifové:
-			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou povážováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
+			Kaitifové jsou vampíři nepatřící do žádného klanu, kterými opovrhují snad všichni našinci. Vampíři se mohou ocitnout mimo klan, pokud nikdy nepoznají svého stvořitele (a tím pádem nemají povědomí o rodokmenu) nebo pokud jsou z tak slabé generace, že u nich nejsou znaky žádného klanu patrné. Téměř všichni jsou považováni za bastardy a sirotky, i když některým se může podařit vybudovat si pozici mezi Anarchy."
 		}
 
 		Tip
@@ -1842,7 +1842,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"StoryState"	"30"
 			"Size"		"Large"
 			"Text"		"Kulty Gehenny:
-			Kulty Gehenny exitují buď, aby se připravily, anebo zabránily příchodu konce světa. Ze strachu z kulminace Džyhádu a návratu Antedeluvianů se kulty buď připravují na službu prastarým vampírům (a doufají, že tak odvrátí svou vlastní záhubu, až konec přijde) nebo se snaží nalézt, kde těla Antedeluvianů přebývají (aby mohly preventivně zasáhnout a odvrátit tak samotný příchod Gehenny)."
+			Kulty Gehenny existují buď, aby se připravily, anebo zabránily příchodu konce světa. Ze strachu z kulminace Džyhádu a návratu Antediluvianů se kulty buď připravují na službu prastarým vampírům (a doufají, že tak odvrátí svou vlastní záhubu, až konec přijde) nebo se snaží nalézt, kde těla Antediluvianů přebývají (aby mohly preventivně zasáhnout a odvrátit tak samotný příchod Gehenny)."
 		}
 
 		//Game Tips
@@ -2015,7 +2015,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"35"
 			"Size"		"Small"
-			"Text"		"Antedeluviani:
+			"Text"		"Antediluviani:
 			Tito prastaří vampíři, pokud vůbec existují, jsou bezpochyby nejmocnější bytosti na světě. Patří do Třetí generace, což znamená, že jsou vzdáleni jen dvě generace od prvního vampíra vůbec, Kaina."
 		}
 
@@ -2024,7 +2024,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"35"
 			"Size"		"Large"
-			"Text"		"Podle kusých dochovaných informací oplývají Antedeluviani božskými schopnostmi. Podle vampírské legendy existovalo 13 Antedeluvianů, i když někteří byli údajně zničeni. Jejich nekončící zápas o moc, Džyhád, se dotýká všech našinců, a neskutečný propletenec manipulací a lstí, který tito prastaří vampíři osnují, je prakticky nepostižitelný."
+			"Text"		"Podle kusých dochovaných informací oplývají Antediluviani božskými schopnostmi. Podle vampírské legendy existovalo 13 Antediluvianů, i když někteří byli údajně zničeni. Jejich nekončící zápas o moc, Džyhád, se dotýká všech našinců, a neskutečný propletenec manipulací a lstí, který tito prastaří vampíři osnují, je prakticky nepostižitelný."
 		}
 
 		Tip
@@ -2074,7 +2074,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"35"
 			"Size"		"Small"
-			"Text"		"Kamarilla oficiálně nepřipouští existenci Antedeluvianů a Kaina. Podle ní tito vampíři, pokud vůbec kdy existovali, již dávno zakusili konečnou smrt a ti, kteří se k nim upínají, jsou veřejně zesměšňováni."
+			"Text"		"Kamarilla oficiálně nepřipouští existenci Antediluvianů a Kaina. Podle ní tito vampíři, pokud vůbec kdy existovali, již dávno zakusili konečnou smrt a ti, kteří se k nim upínají, jsou veřejně zesměšňováni."
 		}
 
 		Tip
@@ -2082,7 +2082,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"35"
 			"Size"		"Large"
-			"Text"		"Na rozdíl od Kamarilly, Sabbat existenci Antedeluvianů připouští, ale současně se vztekle staví proti nim. Podle propagandy Sabbatu Antedeluviani ovládají celý svět a této jejich zhoubné nadvládě se brání. Kamarillu vnímají jako loutku pod taktovkou prastarých a jejím členům vzdorují jak politicky, tak fyzicky."
+			"Text"		"Na rozdíl od Kamarilly, Sabbat existenci Antediluvianů připouští, ale současně se vztekle staví proti nim. Podle propagandy Sabbatu Antediluviani ovládají celý svět a této jejich zhoubné nadvládě se brání. Kamarillu vnímají jako loutku pod taktovkou prastarých a jejím členům vzdorují jak politicky, tak fyzicky."
 		}
 
 		Tip
@@ -2107,7 +2107,7 @@ Pokud budeš střídat typy útoků na blízko, protivník bude vyveden z rovnov
 			"Type"		"World"
 			"StoryState"	"35"
 			"Size"		"Large"
-			"Text"		"Už tisíce let Tzimiscové zkoumají a zdokonalují své vědění o podstatě vampiryzmu, přičemž křiví svá těla i mysli do neskutečných forem. Pokud to uznají za užitečné, nutné nebo prostě zábavné, dělají totéž i se svými oběťmi. A zatímco mladí zloduši se dají popsat jako nemilosrdní a sadističtí, ti starší již jednoduše nedokážou porozumět konceptům utrpení a slitování."
+			"Text"		"Už tisíce let Tzimiscové zkoumají a zdokonalují své vědění o podstatě vampirizmu, přičemž křiví svá těla i mysli do neskutečných forem. Pokud to uznají za užitečné, nutné nebo prostě zábavné, dělají totéž i se svými oběťmi. A zatímco mladí zloduši se dají popsat jako nemilosrdní a sadističtí, ti starší již jednoduše nedokážou porozumět konceptům utrpení a slitování."
 		}
 
 		Tip
@@ -2172,7 +2172,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"40"
 			"Size"		"Small"
-			"Text"		"Antedeluviani:
+			"Text"		"Antediluviani:
 			Tito prastaří vampíři, pokud vůbec existují, jsou bezpochyby nejmocnější bytosti na světě. Patří do Třetí generace, což znamená, že jsou vzdáleni jen dvě generace od prvního vampíra vůbec, Kaina."
 		}
 
@@ -2181,7 +2181,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"40"
 			"Size"		"Large"
-			"Text"		"Podle kusých dochovaných informací oplývají Antedeluviani božskými schopnostmi. Podle vampírské legendy existovalo 13 Antedeluvianů, i když někteří byli údajně zničeni. Jejich nekončící zápas o moc, Džyhád, se dotýká všech našinců, a neskutečný propletenec manipulací a lstí, který tito prastaří vampíři osnují, je prakticky nepostižitelný."
+			"Text"		"Podle kusých dochovaných informací oplývají Antediluviani božskými schopnostmi. Podle vampírské legendy existovalo 13 Antediluvianů, i když někteří byli údajně zničeni. Jejich nekončící zápas o moc, Džyhád, se dotýká všech našinců, a neskutečný propletenec manipulací a lstí, který tito prastaří vampíři osnují, je prakticky nepostižitelný."
 		}
 
 		Tip
@@ -2231,7 +2231,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"40"
 			"Size"		"Small"
-			"Text"		"Kamarilla oficiálně nepřipouští existenci Antedeluvianů a Kaina. Podle ní tito vampíři, pokud vůbec kdy existovali, již dávno zakusili konečnou smrt a ti, kteří se k nim upínají, jsou veřejně zesměšňováni."
+			"Text"		"Kamarilla oficiálně nepřipouští existenci Antediluvianů a Kaina. Podle ní tito vampíři, pokud vůbec kdy existovali, již dávno zakusili konečnou smrt a ti, kteří se k nim upínají, jsou veřejně zesměšňováni."
 		}
 
 		Tip
@@ -2239,7 +2239,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"40"
 			"Size"		"Large"
-			"Text"		"Na rozdíl od Kamarilly, Sabbat existenci Antedeluvianů připouští, ale současně se vztekle staví proti nim. Podle propagandy Sabbatu Antedeluviani ovládají celý svět a této jejich zhoubné nadvládě se brání. Kamarillu vnímají jako loutku pod taktovkou prastarých a jejím členům vzdorují jak politicky, tak fyzicky."
+			"Text"		"Na rozdíl od Kamarilly, Sabbat existenci Antediluvianů připouští, ale současně se vztekle staví proti nim. Podle propagandy Sabbatu Antediluviani ovládají celý svět a této jejich zhoubné nadvládě se brání. Kamarillu vnímají jako loutku pod taktovkou prastarých a jejím členům vzdorují jak politicky, tak fyzicky."
 		}
 
 		Tip
@@ -2264,7 +2264,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"40"
 			"Size"		"Large"
-			"Text"		"Už tisíce let Tzimiscové zkoumají a zdokonalují své vědění o podstatě vampiryzmu, přičemž křiví svá těla i mysli do neskutečných forem. Pokud to uznají za užitečné, nutné nebo prostě zábavné, dělají totéž i se svými oběťmi. A zatímco mladí zloduši se dají popsat jako nemilosrdní a sadističtí, ti starší již jednoduše nedokážou porozumět konceptům utrpení a slitování."
+			"Text"		"Už tisíce let Tzimiscové zkoumají a zdokonalují své vědění o podstatě vampirizmu, přičemž křiví svá těla i mysli do neskutečných forem. Pokud to uznají za užitečné, nutné nebo prostě zábavné, dělají totéž i se svými oběťmi. A zatímco mladí zloduši se dají popsat jako nemilosrdní a sadističtí, ti starší již jednoduše nedokážou porozumět konceptům utrpení a slitování."
 		}
 
 		Tip
@@ -2322,7 +2322,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"45"
 			"Size"		"Small"
 			"Text"		"Klan Lasombra:
-			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snažší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snazší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
 		}
 
 		Tip
@@ -2390,7 +2390,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"45"
 			"Size"		"Large"
 			"Text"		"Štvanice:
-			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nejčastěji říká štvanice."
 		}
 
 /////////////////////////
@@ -2413,7 +2413,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"50"
 			"Size"		"Small"
 			"Text"		"Klan Lasombra:
-			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snažší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snazší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
 		}
 
 		Tip
@@ -2481,7 +2481,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"50"
 			"Size"		"Large"
 			"Text"		"Štvanice:
-			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nejčastěji říká štvanice."
 		}
 
 /////////////////////////
@@ -2495,7 +2495,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"55"
 			"Size"		"Large"
 			"Text"		"Štvanice:
-			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nejčastěji říká štvanice."
 		}
 
 		Tip
@@ -2503,7 +2503,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"55"
 			"Size"		"Large"
-			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako směčka vzteklých vlků."	// changed by wesp
+			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako smečka vzteklých vlků."	// changed by wesp
 		}
 
 		Tip
@@ -2542,7 +2542,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"60"
 			"Size"		"Large"
 			"Text"		"Štvanice:
-			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nějčastěji říká štvanice."
+			Pravidlo je jednoduché - ti, kteří poruší zákon jsou zabiti. Vampír, který se prohřeší proti Maškarádě a obrátí proti sobě hněv starších je pronásledován a nakonec zlikvidován. Od všech, ke kterým se zpráva donese, se očekává, že se do honu zapojí. Tomuto postupu se nejčastěji říká štvanice."
 		}
 
 		Tip
@@ -2550,7 +2550,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"60"
 			"Size"		"Large"
-			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako směčka vzteklých vlků." // changed by wesp
+			"Text"		"Naprosto zfanatizovaní vampíři Sabbatu kvůli své sektě klidně skočí do ohně, na své nepřátele se vrhají v celých houfech a trhají je na kusy jako smečka vzteklých vlků." // changed by wesp
 		}
 
 		Tip
@@ -2647,7 +2647,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"Type"		"World"
 			"StoryState"	"75"
 			"Size"		"Large"
-			"Text"		"Ve středověku, kdy byla inkvizice na vrcholu moci a věděla o vampírském drancování, se jí málem podařilo vyhladit po staletí existující společnost našinců. O kolik snažší by to bylo nyní, kdy je lidí přes šest miliard a disponují napalmem, zápalnými střelami a jadernými zbraněmi?"
+			"Text"		"Ve středověku, kdy byla inkvizice na vrcholu moci a věděla o vampírském drancování, se jí málem podařilo vyhladit po staletí existující společnost našinců. O kolik snazší by to bylo nyní, kdy je lidí přes šest miliard a disponují napalmem, zápalnými střelami a jadernými zbraněmi?"
 		}
 
 ////////////////

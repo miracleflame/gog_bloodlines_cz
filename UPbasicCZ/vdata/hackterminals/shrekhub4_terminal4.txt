@@ -42,7 +42,7 @@ TerminalDefinition
 		{
 			"name"		"text3"
 			"description"	"Objevování ducha"
-			"runtext"	"Jak se Larry mohl dostat nadě mě, prostě nepochopím. Nejen, že umí mluvit jen o málo líp než náš drahý přítel Shinto, ale ještě musím trpět to jeho příšerné programování a úděsné bezpečnostní návyky. Jako heslo k bankovnímu trezoru používá svoje příjmení pozpátku. Království za baseballku. Jsem vyčerpán."
+			"runtext"	"Jak se Larry mohl dostat nade mě, prostě nepochopím. Nejen, že umí mluvit jen o málo líp než náš drahý přítel Shinto, ale ještě musím trpět to jeho příšerné programování a úděsné bezpečnostní návyky. Jako heslo k bankovnímu trezoru používá svoje příjmení pozpátku. Království za baseballku. Jsem vyčerpán."
 
 
 		}

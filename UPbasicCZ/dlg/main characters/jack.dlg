@@ -17,7 +17,7 @@
 {	101	}{	Heh. To mě nepřekvapuje. Asi jsi měl moc práce, jak tě komandoval každej vampír aspoň o týden starší než ty, co?	}{	Heh. To mě nepřekvapuje. Asi jsi měla moc práce, jak tě komandoval každej vampír aspoň o týden starší než ty, co?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Jo, dá se to tak říct.	}{	Jo, dá se to tak říct.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Správně jako rudý déšť...	}
 {	103	}{	Tak zlý to zase nebylo.	}{	Tak zlý to zase nebylo.	}{	106	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už mě potkaly horší cesty...	}
-{	106	}{	No, jestli ti takový zacházení vyhovyje, budeš pro Kamarillu velký přínos. Milujou poseroutky.[laugh]	}{	No, jestli ti takový zacházení vyhovyje, budeš pro Kamarillu velký přínos. Milujou poseroutky.[laugh]	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	106	}{	No, jestli ti takový zacházení vyhovuje, budeš pro Kamarillu velký přínos. Milujou poseroutky.[laugh]	}{	No, jestli ti takový zacházení vyhovuje, budeš pro Kamarillu velký přínos. Milujou poseroutky.[laugh]	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	107	}{	Jen říkám, že jsem dělal, co bylo potřeba. Ne, že se mi to líbilo.	}{	Jen říkám, že jsem dělala, co bylo potřeba. Ne, že se mi to líbilo.	}{	141	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Byla to ošklivá služba, ale přesto služba...	}
 {	108	}{	Nejsem žádná poseroutka.	}{	Nejsem žádná poseroutka.	}{	139	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsem zbabělá číča...	}
 {	109	}{	No tak si kecej...	}{	No tak si kecej...	}{	139	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Tvá slova jsou prázdná jako má hlava...	}
@@ -186,7 +186,7 @@
 {	499	}{	Bohužel...	}{	Bohužel...	}{	436	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Bohužel mě k šaškovi stále váže povinnost...	}
 {	500	}{	Jo.	}{	Jo.	}{	436	}{	}{	}{	}{	}{	}{	}{	}{	}{	LaCroix poroučí a já poslouchám...	}
 {	501	}{	Tak co jsi zjistil?	}{	Tak co jsi zjistila?	}{	#	}{	}{	G.Jack_Danedone = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	502	}{	Byl to masakr. Ať v tom sakrofágu bylo cokoliv, všechny to zabilo.	}{	Byl to masakr. Ať v tom sakrofágu bylo cokoliv, všechny to zabilo.	}{	531	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Masakr! Z talismanu vylezla smrt!	}
+{	502	}{	Byl to masakr. Ať v tom sarkofágu bylo cokoliv, všechny to zabilo.	}{	Byl to masakr. Ať v tom sarkofágu bylo cokoliv, všechny to zabilo.	}{	531	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Masakr! Z talismanu vylezla smrt!	}
 {	503	}{	Nic.	}{	Nic.	}{	511	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Vím míň než nic...	}
 {	511	}{	Ale nedělej fóry. Vysyp to.	}{	Ale nedělej fóry. Vysyp to.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	512	}{	Tak jo. Všichni na té lodi byli buď zmasakrováni nebo zmizeli.	}{	Tak jo. Všichni na té lodi byli buď zmasakrováni nebo zmizeli.	}{	531	}{	}{	}{	}{	}{	}{	}{	}{	}{	Masakr! Z talismanu vylezla smrt!	}
@@ -323,7 +323,7 @@
 {	789	}{	Na to vem jed, že mladý vzdělaný našinec jako ty nasazený do řad Kamarilly toho může pro Anarchy udělat spoustu. Je to na tobě. No není to krása, když má vampír na výběr? Hlavně nikde neztrať svou nemrtvou tvář.	}{	Na to vem jed, že mladá vzdělaná našinka jako ty nasazená do řad Kamarilly toho může pro Anarchy udělat spoustu. Je to na tobě. No není to krása, když má vampír na výběr? Hlavně nikde neztrať svou nemrtvou tvář.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	790	}{	(Auto-Link)	}{	(Auto-Link)	}{	791	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	791	}{	Hraj tu hru dál, kluku. Hlavně měj otevřený oči, rozumíš? Tak můžeš pomoct každýmu.	}{	Hraj tu hru dál, děvče. Hlavně měj otevřený oči, rozumíš? Tak můžeš pomoct každýmu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	792	}{	Kdybych tak už dřív poznal, kam to všechno směřuje.	}{	Kdybych tak už dřív poznala, kam to všechno směřuje.	}{	631	}{	G.Jack_Outbound == 1 and G.Story_State == 15 and G.Jack_Sunrise == 0	}{	G.Jack_Outbound = 0	}{	}{	}{	}{	}{	}{	}{	Osud předemnou skrývá své plány...	}
+{	792	}{	Kdybych tak už dřív poznal, kam to všechno směřuje.	}{	Kdybych tak už dřív poznala, kam to všechno směřuje.	}{	631	}{	G.Jack_Outbound == 1 and G.Story_State == 15 and G.Jack_Sunrise == 0	}{	G.Jack_Outbound = 0	}{	}{	}{	}{	}{	}{	}{	Osud přede mnou skrývá své plány...	}
 {	793	}{	Proč se Nines schovává? Copak ho Anarchové nekryjou?	}{	Proč se Nines schovává? Copak ho Anarchové nekryjou?	}{	841	}{	G.Jack_Outbound == 2	}{	G.Jack_Faction = G.Jack_Faction + 1; G.Jack_Outbound = 0	}{	}{	}{	}{	}{	}{	}{	Anarchové neochrání bojovného prince Ninese?	}
 {	794	}{	Můžu pro Ninese něco udělat?	}{	Můžu pro Ninese něco udělat?	}{	846	}{	G.Jack_Outbound == 3	}{	G.Jack_Faction = G.Jack_Faction + 1; G.Jack_Outbound = 0	}{	}{	}{	}{	}{	}{	}{	Mohu pomoci Anarchům?	}
 {	795	}{	Pokusím se. Ještě bych se na něco zeptal...	}{	Pokusím se. Ještě bych se na něco zeptala...	}{	1333	}{	G.Jack_Outbound == 1 or G.Jack_Outbound == 4	}{	G.Jack_Outbound = 0	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
@@ -455,7 +455,7 @@
 {	1051	}{	Tak kde teď je?	}{	Tak kde teď je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1052	}{	Má ho LaCroix.	}{	Má ho LaCroix.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má svou kořist.	}
 {	1053	}{	Nevím.	}{	Nevím.	}{	1061	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Vím méně než nic...	}
-{	1061	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho Licka jako já, koukej honem změnit strategii.	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho Licka jako já, koukej honem změnit strategii.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1061	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho našince jako já, koukej honem změnit strategii.	}{	Netahej mě za nos. Jestli si myslíš, že převezeš starýho našince jako já, koukej honem změnit strategii.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1062	}{	Tak když to víš, proč se ptáš?	}{	Tak když to víš, proč se ptáš?	}{	1066	}{	}{	G.Jack_Faction = G.Jack_Faction - 3	}{	}{	}{	}{	}{	}{	}{	Tvá nevědomost je průhledná, démona...	}
 {	1063	}{	Princ ho má.	}{	Princ ho má.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má v moci ten děsivý talisman.	}
 {	1066	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Jack_Bitch = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -538,7 +538,7 @@
 {	1333	}{	Jasná věc. Tak spusť.	}{	Jasná věc. Tak spusť.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1334	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
 {	1336	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozraď příběh Anarchů!	}
-{	1337	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
+{	1337	}{	Pověz mi o Sabbatu.	}{	Pověz mi o Sabbatu.	}{	1741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
 {	1338	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
 {	1339	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1345	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -607,7 +607,7 @@
 {	1489	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1363	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1490	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
 {	1491	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1501	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou pratří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou pratří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1501	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou patří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou patří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1502	}{	Jak teda poznáš, kdo je špatnej?	}{	Jak teda poznáš, kdo je špatnej?	}{	1511	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak rozeznáš dobro od zla?	}
 {	1503	}{	A co třeba já? Taky jsem součást problému nebo jak?	}{	A co třeba já? Taky jsem součást problému nebo jak?	}{	1521	}{	}{	}{	}{	}{	}{	}{	}{	}{	Též jsem částí v tom ožehavém problému?	}
 {	1510	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}

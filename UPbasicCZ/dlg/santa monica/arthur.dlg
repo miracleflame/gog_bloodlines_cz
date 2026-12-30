@@ -196,7 +196,7 @@
 {	442	}{	Aha, takže říkal jste nad zastavárnou, že?	}{	Aha, takže říkal jste nad zastavárnou, že?	}{	341	}{	G.Arthur_Muddy < 3	}{	}{	}{	}{	}{	}{	}{	}{	Odeberu se na místo zastavených věcí.	}
 {	443	}{	Ještě bych se zeptal na něco ve městě...	}{	Ještě bych se zeptal na něco ve městě...	}{	91	}{	G.Arthur_Muddy == 3	}{	}{	}{	}{	}{	}{	}{	}{	Povězte mi o dámě a jejích místech...	}
 {	450	}{	Díky. Ještě se uvidíme.	}{	Díky. Ještě se uvidíme.	}{	0	}{	G.Arthur_Muddy == 3	}{	}{	}{	}{	}{	}{	}{	}{	Musím se odebrat na odchod.	}
-{	451	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to seriový vrah.	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to seriový vrah.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	451	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to sériový vrah.	}{	Jo. Prý někoho zavraždili na promenádě stejným způsobem jako onehdy v Long Beach. Příšerný. Roztrhaní na kusy. Prý je to sériový vrah.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Máte z toho strach?	}{	Máte z toho strach?	}{	461	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	A přepadl vás strach, tlustý pane?	}
 {	453	}{	Dělají s tím policajti něco?	}{	Dělají s tím policajti něco?	}{	461	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co s tím dělají koblihožrouti?	}
 {	454	}{	Můžu se zeptat na něco jiného?	}{	Můžu se zeptat na něco jiného?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Z hlavy mi lezou další otázky...	}
@@ -296,7 +296,7 @@
 {	672	}{	To si nemůžete najít někoho jinýho?	}{	To si nemůžete najít někoho jinýho?	}{	681	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná bude třeba najít jiného s mosaznými koulemi.	}
 {	673	}{	Tak ho vyhoďte.	}{	Tak ho vyhoďte.	}{	681	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ať tedy meč padne na lovce nelovce.	}
 {	674	}{	Možná bych ho mohl najít já.	}{	Možná bych ho mohla najít já.	}{	681	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Možná mohu najít lovce nelovce.	}
-{	675	}{	Možná byste mohl najmout toho lovce odměn před Carsonem?	}{	Možná byste mohl najmout toho lovce odměn před Carsonem?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná potřebujete najít ty mozasné koule, které jste měl před Carsonem.	}
+{	675	}{	Možná byste mohl najmout toho lovce odměn před Carsonem?	}{	Možná byste mohl najmout toho lovce odměn před Carsonem?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná potřebujete najít ty mosazné koule, které jste měl před Carsonem.	}
 {	681	}{	Ještě se mi nechce mu dávat vale. Známe se už dlouho. I s jeho otcem. Ale poslyšte, já musím tvrdnout tady, co kdybyste se po něm podíval vy? Jako rychlovka. Zaplatím za váš čas.	}{	Ještě se mi nechce mu dávat vale. Známe se už dlouho. I s jeho otcem. Ale poslyšte, já musím tvrdnout tady, co kdybyste se po něm podívala vy? Jako rychlovka. Zaplatím za váš čas.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Arthur_Knox = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	682	}{	No asi by to šlo, ale doufám, že to bude stát za to.	}{	Myslím, že bych mohla.	}{	691	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Půjdu vyhrabat lovce nelovce.	}
 {	683	}{	Ale jistě. Kde mám začít hledat?	}{	Ale jistě. Kde mám začít hledat?	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	S radostí půjdu lovit lovce nelovce.	}

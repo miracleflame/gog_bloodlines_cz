@@ -25,8 +25,8 @@ MapNames
 	"ch_shrekhub"			"Čínská čtvrť (Schrecknet)"					// changed by wesp
 	"ch_temple_1"			"Čínská čtvrť (Chrám, exteriér)"				// changed by wesp
 	"ch_temple_2"			"Čínská čtvrť (Chrám, interiér)"				// changed by wesp
-	"ch_temple_3"			"Čínská čtvrť (Chrám, suteren)"				// changed by wesp
-	"ch_temple_4"			"Čínská čtvrť (Chrám, svatyne)"				// changed by wesp
+	"ch_temple_3"			"Čínská čtvrť (Chrám, suterén)"				// changed by wesp
+	"ch_temple_4"			"Čínská čtvrť (Chrám, svatyně)"				// changed by wesp
 	"ch_tsengs_1"			"Čínská čtvrť (U Tsenga)"						// changed by wesp
 	"ch_zhaos_1"			"Čínská čtvrť (U Zhaa)"				// changed by wesp
 	"e3_chinese_1"			"E3 (asijská)"								// unused

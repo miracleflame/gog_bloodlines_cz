@@ -48,7 +48,7 @@ V Hollywoodu je hřbitov a je v něm plno herců a hereček, jejichž nejen kari
 		"subject"	"Miluju strasidelny LA"
 		"sender"	"Fanda McGee"
 		//poor spelling intentional to fit the character of the letter
-		"body"		"Strasidelny LA je nejlepci serial!  Urcite se pudu podivat na vsecky mista co vysilate!!1  Hej! mely by jste podivat do holetu, kse sem bydlel v palm springs, prisaham, ze tam strasilo. duch porad poustel kohoutky!  Treba mel OKP na umyvani ruk LOL!!!"
+		"body"		"Strasidelny LA je nejlepci serial!  Urcite se pudu podivat na vsecky mista co vysilate!!1  Hej! mely byste podivat do holetu, kse sem bydlel v palm springs, prisaham, ze tam strasilo. duch porad poustel kohoutky!  Treba mel OKP na umyvani ruk LOL!!!"
 	}
 
 	Email

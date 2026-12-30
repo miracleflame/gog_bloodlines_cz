@@ -179,7 +179,7 @@
 {	411	}{	Lu Fang muž slova. Zabijáci mají kodex cti. Žádné kontrakty nebo blbí právníci a soudci, jen slovo. Lu Fang sežene peníze. Donese sem. Máte Lu Fangovo slovo.	}{	Lu Fang muž slova. Zabijáci mají kodex cti. Žádné kontrakty nebo blbí právníci a soudci, jen slovo. Lu Fang sežene peníze. Donese sem. Máte Lu Fangovo slovo.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	Dobře, tady máte.	}{	Dobře, tady máte.	}{	431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zde tedy máte, starý vlku...	}
 {	413	}{	Je mi líto. Potřebuju peníze předem.	}{	Je mi líto. Potřebuju peníze předem.	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejprve zlato, dědulo...	}
-{	421	}{	No tak přijděte, až změníte názor. Vidíte? Lu Fang ani se neštve. Čekám mnoho let na tato peníze. Každopádně dokážu čekat víc než vy!	}{	No tak přijděte, až změníte názor. Vidíte? Lu Fang ani se neštve. Čekám mnoho let na tato peníze. Každopádně dokážu čekat víc než vy!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	421	}{	No tak přijďte, až změníte názor. Vidíte? Lu Fang ani se neštve. Čekám mnoho let na tato peníze. Každopádně dokážu čekat víc než vy!	}{	No tak přijďte, až změníte názor. Vidíte? Lu Fang ani se neštve. Čekám mnoho let na tato peníze. Každopádně dokážu čekat víc než vy!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	422	}{	Dobře, dobře. Tady je ten klíč.	}{	Dobře, dobře. Tady je ten klíč.	}{	431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zde tedy máte klíč, starý vlku...	}
 {	431	}{	Dva klíče spolu. Jsou těžké, pod tíhou všech těch dolarů! Lu Fang sežene nové játro, neprůstřelné játro, se zlatou iniciálou! Zastavte za Lu Fangem zítra zde, bude váš podíl.	}{	Dva klíče spolu. Jsou těžké, pod tíhou všech těch dolarů! Lu Fang sežene nové játro, neprůstřelné játro, se zlatou iniciálou! Zastavte za Lu Fangem zítra zde, bude váš podíl.	}{	#	}{	}{	G.Lu_Done = 2; pc.SetQuest("Hitman",6); pc.RemoveItem("item_k_hitman_ji_key")	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	Paráda. Zatím nashle.	}{	Paráda. Zatím nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zítra se svezeme na tomto draku. Sbohem.	}
@@ -197,9 +197,9 @@
 {	462	}{	Tak nashle.	}{	Tak nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín již dopadá někam jinam. Sbohem.	}
 {	471	}{	[singing drunkenly]Zase spolu a je to dobrej pocit. Zase spolu a Lu Fang rozumí...	}{	[singing drunkenly]Zase spolu a je to dobrej pocit. Zase spolu a Lu Fang rozumí...	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	472	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	481	}{	Dobrý večer. Hmm... Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápáte.	}{	Dobrý večer. Hmm... Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápáte.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	481	}{	Dobrý večer. Hmm... Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápete.	}{	Dobrý večer. Hmm... Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápete.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	482	}{	Není problém.	}{	Není problém.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemáme problém.	}
-{	491	}{	[dumbfounded]Lu Fang není nejvíc opitý v baru. Ale vy, vy máte praštěnej kukuč! Lu Fang pozná přaštěný, když uvidí. Tak na vás, střelenej chlapíku![takes a drink]	}{	[dumbfounded]Lu Fang není nejvíc opitý v baru. Ale vy, vy máte praštěnej kukuč! Lu Fang pozná přaštěný, když uvidí. Tak na vás, střelená děvčico![takes a drink]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	491	}{	[dumbfounded]Lu Fang není nejvíc opitý v baru. Ale vy, vy máte praštěnej kukuč! Lu Fang pozná praštěný, když uvidí. Tak na vás, střelenej chlapíku![takes a drink]	}{	[dumbfounded]Lu Fang není nejvíc opitý v baru. Ale vy, vy máte praštěnej kukuč! Lu Fang pozná praštěný, když uvidí. Tak na vás, střelená děvčico![takes a drink]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	492	}{	Starý vlk máchá svá zranění v ohnivé vodě...	}{	Starý vlk máchá svá zranění v ohnivé vodě...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	501	}{	[drunken, chinese accent]Hej, ošklivče. Něco vám povím, pojďte blíž, ať je slyšet- [gags a little on the smell]ne, tak blízko ne. Páchnete tak zle, jak vypadáte. Ale ještě něco povím. Ty děcka. Děcka neví nic.	}{	[drunken, chinese accent]Hej, ošklivko. Něco vám povím, pojďte blíž, ať je slyšet- [gags a little on the smell]ne, tak blízko ne. Páchnete tak zle, jak vypadáte. Ale ještě něco povím. Ty děcka. Děcka neví nic.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	Proč to říkáte?	}{	Proč to říkáte?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -209,7 +209,7 @@
 {	512	}{	Jo, jasně. Co jste to breptal předtím? Něco o děckách?	}{	Jo, jasně. Co jste to breptal předtím? Něco o děckách?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	521	}{	Ještě něco? Vy moc nedávat pozor, že? Jít udělat ta věc, ano?	}{	Ještě něco? Vy moc nedávat pozor, že? Jít udělat ta věc, ano?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	Myslím, že mám váš klíč.	}{	Myslím, že mám váš klíč.	}{	401	}{	pc.HasItem("item_k_hitman_ji_key")	}{	}{	}{	}{	}{	}{	}{	}{	Dle mě mám váš klíč od pokladu.	}
-{	523	}{	Nezájem.	}{	Nezájem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nikoho to tu netrápi.	}
+{	523	}{	Nezájem.	}{	Nezájem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nikoho to tu netrápí.	}
 {	531	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	541	}{	Á! Zdravím, příteli!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	Zdravím.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

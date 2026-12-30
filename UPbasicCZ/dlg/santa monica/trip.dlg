@@ -4,7 +4,7 @@
 {	4	}{	Slyšel jsem, že tady seženu zbraně.	}{	Slyšela jsem, že tady seženu zbraně.	}{	21	}{	G.Trip_Know > 0 and G.Trip_Know < 4	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkaly, že vedeš hromové hole s mým jménem na nich.	}	
 {	5	}{	Máš tu moc pěkný krám.	}{	Máš tu moc pěkný krám.	}{	191	}{	G.Trip_Flatter == 0	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Takový nádherný obchod s nepotřebným zbožím.	}
 {	6	}{	Co se dá v tomhle městě dělat?	}{	Co se dá v tomhle městě dělat?	}{	211	}{	G.Trip_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	Volají mne zábavné věci, ale nevím odkud.	}	
-{	7	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}	
+{	7	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}	
 {	8	}{	Něco bych nakoupil.	}{	Něco bych nakoupila.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za tvé zboží?	}		
 {	9	}{	Prodáváš zbraně?	}{	Prodáváš zbraně?	}{	51	}{	G.Trip_Know == 0 and G.Trip_Guns == 0	}{	}{	}{	}{	}{	}{	}{	}{	Prodáváš hromové hole?	}	
 {	10	}{	Jen se rohlížím, díky.	}{	Jen se rohlížím, díky.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám tu někde svůj mozek...	}	
@@ -52,7 +52,7 @@
 {	68	}{	Ale zbraně mě milují.	}{	Ale zbraně mě milují.	}{	81	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}	
 {	69	}{	Když mi ukážeš svoje zbraně, já ti ukážu moje...	}{	Když mi ukážeš svoje zbraně, já ti ukážu moje...	}{	71	}{	Seduction 3 & (not IsMale(pc) and not IsClan(pc,"Nosferatu") and IsClan(pc,"Malkavian"))	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	70	}{	No dobře, jen se ptám. Tak se tu jen rozhlídnu.	}{	No dobře, jen se ptám. Tak se tu jen rozhlídnu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak já omrknu ty hračičky kolem.	}		
-{	71	}{	Ty vážně nevypadáš jako kriminálník nebo fízl v převleku.	}{	[Blushing, flattered]No, nevypadáš nakonec jako nějaká kriminálnice.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	71	}{	Ty vážně nevypadáš jako kriminálník nebo fízl v převleku.	}{	[Blushing, flattered]No, nevypadáš nakonec jako nějaká kriminálnička.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	72	}{	Mně se dá věřit.	}{	Mně se dá věřit.	}{	81	}{	Dominate 1 & IsClan(pc,"Ventrue")	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Kromě placky zatracených žádnou nemám.	}
 {	73	}{	Mně se dá věřit.	}{	Mně se dá věřit.	}{	81	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	G.Trip_Trust = G.Trip_Trust + 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	Kromě placky zatracených žádnou nemám.	}
 {	74	}{	Ano, já jsem typ k pohledání.	}{	Ano, já jsem typ k pohledání.	}{	81	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}	
@@ -96,21 +96,21 @@
 {	154	}{	Chtěl jsem se zeptat na nějaké zbraně.	}{	Chtěl jsem se zeptat na nějaké zbraně.	}{	161	}{	G.Trip_Know == 0 and G.Trip_Trust < 5 and G.Trip_Guns == 1 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Věděl bys, kde sehnat hromové hole?	}	
 {	155	}{	Tripe, fakt potřebuju zbraně. Neznáš aspoň někoho, kdo prodává?	}{	Tripe, fakt potřebuju zbraně. Neznáš aspoň někoho, kdo prodává?	}{	171	}{	G.Trip_Name == 1 and G.Trip_Know == 0 and G.Trip_Trust > 3 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Tripe, Tripe, můžeš prozradit, kde najít hromové hole?	}	
 {	156	}{	Máš tu moc pěkný krám.	}{	Máš tu moc pěkný krám.	}{	191	}{	G.Trip_Flatter == 0 and G.Story_State < 100	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Takový nádherný obchod s nepotřebným zbožím.	}
-{	157	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Name == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}	
+{	157	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Name == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8 and G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}	
 {	158	}{	Něco bych chtěl koupit.	}{	Něco bych chtěla koupit.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za tvé zboží?	}		
 {	159	}{	Takže Trip ti říkají. Děláš do drog?	}{	Takže Trip ti říkají. Děláš do drog?	}{	121	}{	G.Patch_Plus == 1 and G.Trip_Discount == 0 and G.Trip_Name == 1 and G.Trip_Guns > 0	}{	}{	}{	}{	}{	}{	}{	}{	Takže se jmenuješ Trip a jedeš v drogách?	}	
 {	160	}{	Jen se dívám, dík.	}{	Jen se dívám, dík.	}{	0	}{	G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Já tu vůbec nejsem.	}	
-{	161	}{	Tak hele, neznám tě. Podle toho, co vím, bys klidně mohl být ten seriový vrah.	}{	Tak hele, neznám tě. Podle toho, co vím, bys klidně mohla být ten seriový vrah.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	161	}{	Tak hele, neznám tě. Podle toho, co vím, bys klidně mohl být ten sériový vrah.	}{	Tak hele, neznám tě. Podle toho, co vím, bys klidně mohla být ten sériový vrah.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	162	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	163	}{	Seriový vrah?	}{	Seriový vrah?	}{	221	}{	G.Trip_Killer == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	164	}{	No dobře, dobře. Pojďme radši obchodovat.	}{	No dobře, dobře. Pojďme radši obchodovat.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme raději vyměňovat věci.	}	
 {	165	}{	To je fuk. Jak se vlastně jmenuješ?	}{	To je fuk. Jak se vlastně jmenuješ?	}{	181	}{	G.Trip_Name == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jaké je tvé jméno, obchodníče se smrtí?	}		
 {	166	}{	Myslíš, že se schoval do stínu?	}{	Myslíš, že se schoval do stínu?	}{	561	}{	G.Trip_Killer == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	168	}{	Říkal jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	Říkal jsem si, že se zeptám, když už jsem tu. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám pouze pravdu a hromové hole. Sbohem.	}		
-{	171	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten seriový vrah, tak to se ale fakticky naseru.	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten seriový vrah, tak to se ale fakticky naseru.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_Guns = 3; TripStoryState()	}{	}{	}{	}{	}{	}{	}{	}	
+{	171	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten sériový vrah, tak to se ale fakticky naseru.	}{	[sighs]No dobře věřím ti, ale jestli se ukáže, že jsi ten sériový vrah, tak to se ale fakticky naseru.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_Guns = 3; TripStoryState()	}{	}{	}{	}{	}{	}{	}{	}	
 {	172	}{	Seriový vrah?	}{	Seriový vrah?	}{	221	}{	G.Trip_Killer == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	173	}{	Myslíš, že se schoval do stínu?	}{	Myslíš, že se schoval do stínu?	}{	561	}{	G.Trip_Killer == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}		
-{	177	}{	Čestné slovo, že nejsem ten seriový vrah.	}{	Čestné slovo, že nejsem ten seriový vrah.	}{	81	}{	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Můj stín je jiný, než ten jeho.	}	
+{	177	}{	Čestné slovo, že nejsem ten sériový vrah.	}{	Čestné slovo, že nejsem ten sériový vrah.	}{	81	}{	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Můj stín je jiný, než ten jeho.	}	
 {	178	}{	Veděl jsem, že si dáš říct. Tak ukaž, co máš.	}{	Veděl jsem, že si dáš říct. Tak ukaž, co máš.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ukaž mi ti práskací hole!	}		
 {	181	}{	Říkají mi Trip. Tenhle obchod je můj.	}{	Říkají mi Trip. Tenhle obchod je můj.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_Name = 1	}{	}{	}{	}{	}{	}{	}{	}	
 {	182	}{	Trip. Jseš dobrej chlap, Tripe. Ukaž, jaký prodáváš zbraně.	}{	Trip. Jseš dobrej chlap, Tripe. Ukaž, jaký prodáváš zbraně.	}{	321	}{	G.Trip_Guns == 3	}{	}{	}{	}{	}{	}{	}{	}{	Tripe, ty jseš obchodník mezi zloději. Ukaž hromové hole.	}	
@@ -136,8 +136,8 @@
 {	206	}{	Takže Trip ti říkají. Děláš do drog?	}{	Takže Trip ti říkají. Děláš do drog?	}{	121	}{	G.Patch_Plus == 1 and G.Trip_Discount == 0 and G.Trip_Name == 1 and G.Trip_Guns > 0	}{	}{	}{	}{	}{	}{	}{	}{	Takže Trip je tvé jméno a drogy jsou tvá hra?	}	
 {	208	}{	Zajímavé. Promluvíme si jindy.	}{	Zajímavé. Promluvíme si jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já tady nejsem.	}		
 {	211	}{	To kdybych věděl. Santa Monika je mrtvá. Nechápu, proč jsem kdokoliv nový leze.	}{	To kdybych věděl. Santa Monika je mrtvá. Nechápu, proč jsem kdokoliv nový leze.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Trip_SM = 1	}{	}{	}{	}{	}{	}{	}{	}	
-{	212	}{	A s tím seriovým vrahem v ulicích to bude ještě horší.	}{	A s tím seriovým vrahem v ulicích to bude ještě horší.	}{	231	}{	G.Know_Murder == 1	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	A s tím seriovým vrahem v ulicích to bude ještě horší.	}
-{	213	}{	Bojíš se toho seriového vraha?	}{	Bojíš se toho seriového vraha?	}{	231	}{	G.Know_Murder == 1	}{	}{	}{	}{	}{	}{	}{	}{	Bojíš se toho seriového vraha?	}	
+{	212	}{	A s tím sériovým vrahem v ulicích to bude ještě horší.	}{	A s tím sériovým vrahem v ulicích to bude ještě horší.	}{	231	}{	G.Know_Murder == 1	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	A s tím sériovým vrahem v ulicích to bude ještě horší.	}
+{	213	}{	Bojíš se toho sériového vraha?	}{	Bojíš se toho sériového vraha?	}{	231	}{	G.Know_Murder == 1	}{	}{	}{	}{	}{	}{	}{	}{	Bojíš se toho sériového vraha?	}	
 {	214	}{	Aha. Něco bych si koupil.	}{	Aha. Něco bych si koupila.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za tvé zboží?	}		
 {	215	}{	Ah. Tak jak se jmenuješ?	}{	Ah. Tak jak se jmenuješ?	}{	181	}{	G.Trip_Name == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vím. Jaké je tvé pravé jméno, obchodníku se smrtí?	}	
 {	216	}{	Takže Trip ti říkají. Děláš do drog?	}{	Takže Trip ti říkají. Děláš do drog?	}{	121	}{	G.Patch_Plus == 1 and G.Trip_Discount == 0 and G.Trip_Name == 1 and G.Trip_Guns > 0	}{	}{	}{	}{	}{	}{	}{	}{	Takže Trip je tvé jméno a drogy jsou tvá hra?	}	
@@ -167,7 +167,7 @@
 {	254	}{	Je to docela depresivní. Kam ten svět spěje?	}{	Je to docela depresivní. Kam ten svět spěje?	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé mysli jsou plné obav.	}		
 {	261	}{	To ti povím, furt se dějou nějaký šílenosti, a lidi si na ně v podstatě zvykli. Prostě se nestarat a jít si po svých. Ale tohle... Z těchle vražd jde mráz po zádech.	}{	To ti povím, furt se dějou nějaký šílenosti, a lidi si na ně v podstatě zvykli. Prostě se nestarat a jít si po svých. Ale tohle... Z těchle vražd jde mráz po zádech.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
 {	262	}{	To je fakt, dej na sebe pozor.	}{	To je fakt, dej na sebe pozor.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Obrň se, Tripe.	}		
-{	263	}{	No když to říkáš. Co máš na skladě?	}{	No když to říkáš. Co máš na skladě?	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0, G.Trip_Drugs); preBarter("Trip")	}{	}{	}{	}{	}{	}{	}{	Skryj se ve svém stínu, Tripe. Anyní obchodování.	}	
+{	263	}{	No když to říkáš. Co máš na skladě?	}{	No když to říkáš. Co máš na skladě?	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0, G.Trip_Drugs); preBarter("Trip")	}{	}{	}{	}{	}{	}{	}{	Skryj se ve svém stínu, Tripe. A teď ke zboží.	}	
 {	264	}{	Buď opatrný. Co máš dnes na prodej?	}{	Buď opatrný. Co máš dnes na prodej?	}{	311	}{	G.Extra_Lines == 1 and G.Trip_Name == 1 	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Opatruj se, obchodníku se smrtí. Pojďme si vyměnit víc než historky...	}
 {	268	}{	Dík za info.	}{	Dík za info.	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tento Trip mě mnohému naučil.	}		
 {	271	}{	Potřebuješ teda něco konkrétního nebo...?	}{	Potřebuješ teda něco konkrétního nebo...?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}		
@@ -220,7 +220,7 @@
 {	492	}{	Zájem mám. Ale slyšel jsem, že tě ta licence nikdy nebrala.	}{	Zájem mám. Ale slyšela jsem, že tě ta licence nikdy nebrala.	}{	321	}{	G.Trip_Know > 0 and G.Trip_Know < 4	}{	G.Trip_Know = 4	}{	}{	}{	}{	}{	}{	}{	Prodej smrti pro tebe není cizí...	}
 {	493	}{	Bezva. Tak ukaž.	}{	Bezva. Tak ukaž.	}{	321	}{	G.Trip_Know == 0	}{	G.Trip_Know = 4	}{	}{	}{	}{	}{	}{	}{	Tak vytahej hromové hole, Tripe.	}
 {	494	}{	To je výborný. Ten obchod se mi líbí.	}{	To je výborný. Ten obchod se mi líbí.	}{	181	}{	G.Trip_Name == 0 and G.Trip_Flatter == 0	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Jaké je tvé pravé jméno, obchodníče se smrtí?	}
-{	495	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	G.Trip_Know = 4	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}
+{	495	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	G.Trip_Know = 4	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}
 {	496	}{	A přinesl jsem něco z kliniky. Tady máš!	}{	A přinesla jsem něco z kliniky. Tady máš!	}{	301	}{	G.Trip_Discount > 0 and pc.HasItem("item_g_drugs_drug_box")	}{	}{	}{	}{	}{	}{	}{	}{	A mám pro tebe dárkové balení z léčebny!	}
 {	497	}{	Takže Trip ti říkají. Děláš do drog?	}{	Takže Trip ti říkají. Děláš do drog?	}{	121	}{	G.Patch_Plus == 1 and G.Trip_Discount == 0 and G.Trip_Name == 1 and G.Trip_Guns > 0	}{	}{	}{	}{	}{	}{	}{	}{	Takže se jmenuješ Trip a jedeš v drogách?	}
 {	498	}{	Budu si to pamatovat. Zatím se měj.	}{	Budu si to pamatovat. Zatím se měj.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem někde jinde.	}		
@@ -235,7 +235,7 @@
 {	552	}{	Dámu u moře vidím poprvé.	}{	Dámu u moře vidím poprvé.	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	553	}{	Můžeš mi povědět o dámě a jejích místech?	}{	Můžeš mi povědět o dámě a jejích místech?	}{	211	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	554	}{	Já a dáma jsme staří známí. Překvapuje mě, že my dva nejsme.	}{	Já a dáma jsme staří známí. Překvapuje mě, že my dva nejsme.	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
-{	561	}{	Asi jo. Mluvím o tom seriovém vrahovi. Někdo tu běhá po ulicích a trhá lidi na kusy.	}{	Asi jo. Mluvím o tom seriovém vrahovi. Někdo tu běhá po ulicích a trhá lidi na kusy.	}{	#	}{	}{	G.Know_Murder = 1; G.Trip_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}		
+{	561	}{	Asi jo. Mluvím o tom sériovém vrahovi. Někdo tu běhá po ulicích a trhá lidi na kusy.	}{	Asi jo. Mluvím o tom sériovém vrahovi. Někdo tu běhá po ulicích a trhá lidi na kusy.	}{	#	}{	}{	G.Know_Murder = 1; G.Trip_Killer = 1	}{	}{	}{	}{	}{	}{	}{	}		
 {	562	}{	Musíš se navléct do brnění.	}{	Musíš se navléct do brnění.	}{	231	}{	G.Extra_Lines == 1	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	}	
 {	563	}{	Umíráš strachy, obchodníče?	}{	Umíráš strachy, obchodníče?	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	564	}{	Mám sice mnoho myslí, ale žádná z nich to neprovedla.	}{	Mám sice mnoho myslí, ale žádná z nich to neprovedla.	}{	81	}{	G.Trip_Guns == 3	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	}	
@@ -250,7 +250,7 @@
 {	594	}{	Slyšel jsem, že tady seženu zbraně.	}{	Slyšela jsem, že tady seženu zbraně.	}{	21	}{	G.Trip_Know > 0 and G.Trip_Know < 4 and G.Trip_Guns < 3	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkaly, že vedeš hromové hole s mým jménem na nich.	}
 {	595	}{	Máš tu moc pěkný krám.	}{	Máš tu moc pěkný krám.	}{	191	}{	G.Trip_Flatter == 0	}{	G.Trip_Trust = G.Trip_Trust + 1	}{	}{	}{	}{	}{	}{	}{	Takový nádherný obchod s nepotřebným zbožím.	}	
 {	596	}{	Co se dá v tomhle městě dělat?	}{	Co se dá v tomhle městě dělat?	}{	211	}{	G.Trip_SM == 0	}{	}{	}{	}{	}{	}{	}{	}{	Můžeš mi povědět o dámě a jejích místech?	}
-{	597	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom seriovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}
+{	597	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	Zajímalo by mě, jestli jsi neslyšel něco o tom sériovém vrahovi.	}{	231	}{	G.Know_Murder == 1 and G.Trip_Killer == 0 and pc.GetQuestState("Serial") < 8	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsi něco o tom skrytém zabijákovi?	}
 {	598	}{	Něco bych nakoupil.	}{	Něco bych nakoupila.	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za tvé zboží?	}
 {	599	}{	Něco pro tebe z té kliniky mám.	}{	Něco pro tebe z té kliniky mám.	}{	301	}{	G.Trip_Discount > 0 and pc.HasItem("item_g_drugs_drug_box")	}{	G.Trip_Discount = 3	}{	}{	}{	}{	}{	}{	}{	Mám balíček s překvapením z léčebného domu!	}
 {	600	}{	Takže Trip ti říkají. Děláš do drog?	}{	Takže Trip ti říkají. Děláš do drog?	}{	121	}{	G.Patch_Plus == 1 and G.Trip_Discount == 0 and G.Trip_Name == 1 and G.Trip_Guns > 0	}{	}{	}{	}{	}{	}{	}{	}{	Takže se jmenuješ Trip a jedeš v drogách?	}

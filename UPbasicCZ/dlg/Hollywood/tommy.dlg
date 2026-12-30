@@ -23,7 +23,7 @@
 {	55	}{	Nechte si poradit, já se v jídle vyznám.	}{	Nechte si poradit, já se v jídle vyznám.	}{	41	}{	}{	G.Tommy_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	Poněvadž to říkám.	}
 {	61	}{	Cože?	}{	Cože?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	No přeci červi, máte je na talíři.	}{	No přeci červi, máte je na talíři.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	71	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomho městě ani neškrtne!	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomho městě ani neškrtne!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Tommy_Review = 1; pc.SetQuest("Tommy",2)	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomhle městě ani neškrtne!	}{	[Sounds like he's about to throw up]Tohle si sakramentsky odskáčou! Jakože se Tommy Flayton jmenuju, tento podnik už si v tomhle městě ani neškrtne!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Tommy_Review = 1; pc.SetQuest("Tommy",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	Také si myslím.	}{	Také si myslím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hi hi hi...	}
 {	75	}{	Přesně to říkám.	}{	Přesně to říkám.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chi chi chi...	}
@@ -57,7 +57,7 @@
 {	123	}{	Podívejte, kolik je hodin. Zítra brzy ráno mám schůzku. Snad jindy.	}{	Podívejte, kolik je hodin. Zítra brzy ráno mám schůzku. Snad jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem tam! Tedy pryč.	}
 {	124	}{	Napijeme se spolu hned teď.	}{	Napijeme se spolu hned teď.	}{	0	}{	G.Patch_Plus == 1	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Netřeba odcházet pro lahodný mok.	}
 {	131	}{	Hej, číšníku! Já jsem chtěl Cabernet Sauvignon, ne Merlot! Příště snad přinesete sycené vymačkané hrozny, ugh.	}{	Hej, číšníčko! Já jsem chtěl Cabernet Sauvignon, ne Merlot! Příště snad přinesete sycené vymačkané hrozny, ugh.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	134	}{	Nepatrím k obsluze, ale práve s vámi jsem chtel mluvit.	}{	Nepatrím k obsluze, ale práve s vámi jsem chtela mluvit.	}{	81	}{	G.Tommy_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vy. Já. Promluvíme.	}
+{	134	}{	Nepatrím k obsluze, ale právě s vámi jsem chtěl mluvit.	}{	Nepatrím k obsluze, ale právě s vámi jsem chtěla mluvit.	}{	81	}{	G.Tommy_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vy. Já. Promluvíme.	}
 {	135	}{	Kdo jste?	}{	Kdo jste?	}{	31	}{	G.Tommy_Know == 0	}{	}{	}{	}{	}{	}{	}{	}{	Nejste mi znám. Mel byste být?	}
 {	140	}{	Omluvte mě.	}{	Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem pryč.	}
 {	141	}{	Dejte mi pokoj, otrapo.	}{	Dejte mi pokoj, otrapo.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

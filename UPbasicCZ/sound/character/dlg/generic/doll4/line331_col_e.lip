@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzákem by mohly stačit."
+"Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit."
 }
 WORDS
 {
@@ -132,7 +132,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 90 "Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzákem by mohly stačit." 0.064 4.320
+PHRASE char 96 "Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit." 0.064 4.320
 }
 }
 OPTIONS

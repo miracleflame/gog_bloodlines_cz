@@ -22,7 +22,7 @@
 {	42	}{	Už jsou pryč. Pustím vás, ale prosím, zodpovězte mi několik otázek.	}{	Už jsou pryč. Pustím vás, ale prosím, zodpovězte mi několik otázek.	}{	61	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Už to nejsou lidi, jen maso. Po naší rozmluvě můžete jít se mnou.	}
 {	43	}{	Jen banda potrhlých milicionářů. Dejte mi informace, co chci, a pustím vás.	}{	Jen banda potrhlých milicionářů. Dejte mi informace, co chci, a pustím vás.	}{	61	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Další otázky? Já zde nepracuji! Ale pustím vás, když řeknete, co chci slyšet.	}
 {	44	}{	Starým lidem se kosti hojí pomalu a nikdy se úplně neuzdraví.	}{	Starým lidem se kosti hojí pomalu a nikdy se úplně neuzdraví.	}{	51	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Je pravda, že vás mohu zbavit toho stařeckého pachu, když vám uříznu nos?	}
-{	51	}{	Jsem starý člověk! Jak mi můžete takto vyhrožovat? Nemáte žádné svědomí? Pustťe mě ven... Mám ženu a děti, chci je zase vidět. Pomozte mi.	}{	Jsem starý člověk! Jak mi můžete takto vyhrožovat? Nemáte žádné svědomí? Pustťe mě ven... Mám ženu a děti, chci je zase vidět. Pomozte mi.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	Jsem starý člověk! Jak mi můžete takto vyhrožovat? Nemáte žádné svědomí? Pusťte mě ven... Mám ženu a děti, chci je zase vidět. Pomozte mi.	}{	Jsem starý člověk! Jak mi můžete takto vyhrožovat? Nemáte žádné svědomí? Pusťte mě ven... Mám ženu a děti, chci je zase vidět. Pomozte mi.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Dejte mi informace, které potřebuji a nebude důvod vám ubližovat.	}{	Dejte mi informace, které potřebuji a nebude důvod vám ubližovat.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte se mnou a nechám si to mučení na nějaký nudný den.	}
 {	53	}{	Špatná odpověď, doktore.	}{	Špatná odpověď, doktore.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Někdo vám, myslím, brzo zlomí prsty!	}
 {	61	}{	Dobře... cokoliv, jen mě dostaňte z těch jeskyní pryč od těch šílenců. Myslím, že tady brzy chytím zápal plic.	}{	Dobře... cokoliv, jen mě dostaňte z těch jeskyní pryč od těch šílenců. Myslím, že tady brzy chytím zápal plic.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -156,7 +156,7 @@
 {	451	}{	Ale na tom jsme se nedomluvili! Nenechávejte mě tu! POMOC! VRAŤTE SE!	}{	Ale na tom jsme se nedomluvili! Nenechávejte mě tu! POMOC! VRAŤTE SE!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	461	}{	Děkuji vám, to je milé. Nevím, jak je možné, že tu jste, ale nikdy vám to nezapomenu.	}{	Děkuji vám, to je milé. Nevím, jak je možné, že tu jste, ale nikdy vám to nezapomenu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	462	}{	Žadný problém.	}{	Žadný problém.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není, nebo vlastne je zač!	}
+{	462	}{	Žádný problém.	}{	Žádný problém.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není, nebo vlastně je zač!	}
 {	463	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	471	}{	Pomoc! Pomoc! Slyší mě někdo?	}{	Pomoc! Pomoc! Slyší mě někdo?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	481	}{	Nemáte právo mě tu takhle držet! Žádám, abyste mě pustili!	}{	Nemáte právo mě tu takhle držet! Žádám, abyste mě pustili!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

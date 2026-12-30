@@ -51,7 +51,7 @@
 {	57	}{	Už jsem zkusil spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	Už jsem zkusila spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	321	}{	Seduction -3 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Intoxikuješ mě více než bílý prášek v tabletce...	}
 {	58	}{	Už jsem zkusil spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	Už jsem zkusila spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	331	}{	Seduction -3 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Intoxikuješ mě více než bílý prášek v tabletce...	}
 {	59	}{	Už jsem zkusil spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	Už jsem zkusila spoustu drog, ale sotva se na tebe podívám, frčím víc než kdy jindy.	}{	341	}{	Seduction -3 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Intoxikuješ mě více než bílý prášek v tabletce...	}
-{	60	}{	Omlutve mě.	}{	Omlutve mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
+{	60	}{	Omluvte mě.	}{	Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	61	}{	Ahoj.	}{	Ahoj.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Nejste ta herečka? Jak že se jmenuje...	}{	Nejste ta herečka? Jak že se jmenuje...	}{	151	}{	Seduction 3 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vy jistě vystupujete na stříbrném plátně. A jmenujete se...	}
 {	63	}{	Nejste ta herečka? Jak že se jmenuje...	}{	Nejste ta herečka? Jak že se jmenuje...	}{	181	}{	Seduction 3 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vy jistě vystupujete na stříbrném plátně. A jmenujete se...	}

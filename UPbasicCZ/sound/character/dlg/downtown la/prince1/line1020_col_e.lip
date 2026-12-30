@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Kdyby mě pan Rodrigues nechal domluvit."
+"Kdyby mě pan Rodriguez nechal domluvit."
 }
 WORDS
 {
@@ -57,7 +57,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 41 "Kdyby mě pan Rodrigues nechal domluvit." 0.128 2.688
+PHRASE char 41 "Kdyby mě pan Rodriguez nechal domluvit." 0.128 2.688
 }
 }
 OPTIONS

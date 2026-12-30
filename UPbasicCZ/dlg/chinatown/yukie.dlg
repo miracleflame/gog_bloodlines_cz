@@ -38,7 +38,7 @@
 {	91	}{	I jiní démoni říkali... Umírali hladoví, ne?	}{	I jiní démoni říkali... Umírali hladoví, ne?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Yukie_Eat = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	To nebude třeba... Kdo jsi?	}{	To nebude třeba... Kdo jsi?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ztratila ses? Japonsko je tamtudy.	}
 {	93	}{	Teda na lovce jseš v pohodě... Asi tě nechám naživu.	}{	Teda na lovce jseš v pohodě... Asi tě nechám naživu.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Legrační. Dobrá, nesním tě.	}
-{	101	}{	Kuie-jiny nelovím...	}{	Kuie-jiny nelovím...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	Kuei-jiny nelovím...	}{	Kuei-jiny nelovím...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-Link)	}{	(Auto-Link)	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Pospíchej do nemocnice... Tvé srdce netluče.	}{	Pospíchej do nemocnice... Tvé srdce netluče.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	No dobře... Co děláš v L.A.?	}{	No dobře... Co děláš v L.A.?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsi na stopě... něčemu skrytému v mé hlavě.	}
@@ -168,7 +168,7 @@
 {	433	}{	Poteče tady spousta krve, měla bys zmizet.	}{	Poteče tady spousta krve, měla bys zmizet.	}{	451	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na zdech bude krev. Ovšem ne pro tebe.	}
 {	434	}{	Ne... To tady děláš?	}{	Ne... To tady děláš?	}{	441	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ha ha ha... Ještě jsi tu?	}
 {	441	}{	Já, nani, sledovala chrám. Myslím, že Hengeyokai zabil mého pána pro přízračné lidi... Je tam více zla.	}{	Já, nani, sledovala chrám. Myslím, že Hengeyokai zabil mého pána pro přízračné lidi... Je tam více zla.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	442	}{	Chystám se Kuei-Jiny pozabíjet. Přidáš se?	}{	Chystám se Kuei-Jiny pozabíjet. Přidáš se?	}{	461	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak. Spojíme tedy své síly?	}
+{	442	}{	Chystám se Kuei-jiny pozabíjet. Přidáš se?	}{	Chystám se Kuei-jiny pozabíjet. Přidáš se?	}{	461	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak. Spojíme tedy své síly?	}
 {	443	}{	Dobrá, zůstaň tady a hlídej, že mně nikdo nesleduje.	}{	Dobrá, zůstaň tady a hlídej, že mně nikdo nesleduje.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sedni. Zůstaň. Hodná holka!	}
 {	451	}{	Pokud budeš bojovat přízračné lidi, budu bojovat s tebou.	}{	Pokud budeš bojovat přízračné lidi, budu bojovat s tebou.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Jestli chceš, tak pojď se mnou.	}{	Jestli chceš, tak pojď se mnou.	}{	0	}{	}{	G.Yukie_Follow = 1	}{	}{	}{	}{	}{	}{	}{	Jak je libo. Opakuj mé pohyby.	}

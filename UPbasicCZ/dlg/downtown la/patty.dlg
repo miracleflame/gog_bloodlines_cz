@@ -19,7 +19,7 @@
 {	35	}{	To jméno už jsem možná slyšel.	}{	To jméno už jsem možná slyšela.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ta jména zní povědomě.	}
 {	41	}{	Že by? Má obrovskou moc. Nejspíš se pohybuje úplně v jiných kruzích, než abys ho znal. Ale možná znáš někoho, kdo pro něj dělá.	}{	Že by? Má obrovskou moc. Nejspíš se pohybuje úplně v jiných kruzích, než abys ho znala. Ale možná znáš někoho, kdo pro něj dělá.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	No dobře. Teď už ale musím jít.	}{	No dobře. Teď už ale musím jít.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tento rozhovor už skončil před lety.	}
-{	43	}{	Uřčitě je to jen další obyčejnej manekýn. Sbohem.	}{	Uřčitě je to jen další obyčejnej manekýn. Sbohem.	}{	51	}{	IsClan(pc,"Ventrue") or IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	Určitě je to jen další obyčejnej manekýn. Sbohem.	}{	Určitě je to jen další obyčejnej manekýn. Sbohem.	}{	51	}{	IsClan(pc,"Ventrue") or IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	Zmizni.	}{	Zmizni.	}{	51	}{	not IsClan(pc,"Ventrue") and not IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	Jdi daleko pryč.	}
 {	45	}{	No bylo to kouzelné. Měj se.	}{	No bylo to kouzelné. Měj se.	}{	51	}{	IsClan(pc,"Ventrue") or IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	[growing desperate]Ještě nechoď. Fakticky ho potřebuju najít. [serious]Fakticky. Možná by ses mohl poptat...	}{	[growing desperate]Ještě nechoď. Fakticky ho potřebuju najít. [serious]Fakticky. Možná by ses mohla poptat...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

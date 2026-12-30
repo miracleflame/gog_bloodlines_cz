@@ -614,7 +614,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"				"Jednatelka"
-			"Description"			"Tvé zastupování bylo velmi vyhledávané. A taky řádně zaplacené. Umělas hrát stejně tvrdě jako kluci, protože v tomhle městě se bez mozasných koulí neobejdeš a ať mě omyjou, jestli ty tvoje nebyly největší. Bylas velký hráč. Hrozba. Tví konkurenti nezvládali být potupeni od holky, tak tě zaprodali nemrtvýmu predátorovi. Pfff. Typický. Tohle město je plný nenávisti.
+			"Description"			"Tvé zastupování bylo velmi vyhledávané. A taky řádně zaplacené. Umělas hrát stejně tvrdě jako kluci, protože v tomhle městě se bez mosazných koulí neobejdeš a ať mě omyjou, jestli ty tvoje nebyly největší. Bylas velký hráč. Hrozba. Tví konkurenti nezvládali být potupeni od holky, tak tě zaprodali nemrtvýmu predátorovi. Pfff. Typický. Tohle město je plný nenávisti.
 			Změní důležitost dovedností tvé postavy na pořadí Vlohy, Znalosti, Schopnosti."
 			"ShortDescription"		"Změněné výchozí priority u dovedností postavy."
 			"ShortPenaltyDescription"	""
@@ -1031,7 +1031,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Ošidná síla"
-			"Description"			"Ve smrtelném životě tě lidé znali jako pěkné nemehlo, ale uchvácení ti dodalo napřirozené zásoby fyzické síly.
+			"Description"			"Ve smrtelném životě tě lidé znali jako pěkné nemehlo, ale uchvácení ti dodalo nadpřirozené zásoby fyzické síly.
 			Svou Obratnost a Vnímavost nemůžeš zvýšit nad úroveň tři, ale Hlas krve trvá déle.
 			Výhody: O 50% delší trvání Hlasu krve.
 			Postih: Obratnost a Vnímavost nejvýše na úrovni 3."	// changed by wesp
@@ -1173,7 +1173,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		{
 			"Name"		"Horský Gangrel"
 			"Description"			"Jako potomek kočovných vampírských bojovníků máš za sebou mnoho extrémních zkoušek odolnosti.
-			Začínáš s jedním bodem navíc ve Vytrvalosti a v disciplíně Síla vůle. Ovšem tvá krev pochází zdaleka a tvá duše není tolik s přízněná s místní faunou, proto zvyšování Zvířeckosti stojí více bodů.
+			Začínáš s jedním bodem navíc ve Vytrvalosti a v disciplíně Síla vůle. Ovšem tvá krev pochází zdaleka a tvá duše není tolik spřízněná s místní faunou, proto zvyšování Zvířeckosti stojí více bodů.
 			Výhody: +1 do Vytrvalosti a Síly vůle.
 			Postih: Dražší zvyšování Zvířeckosti."	// changed by wesp
 			"ShortDescription"		"Výhody: +1 do Vytrvalosti a Síly vůle."
@@ -1252,7 +1252,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Strašák"
-			"Description"			"Sledování lidí je vážně úžasná podívaná. Každý chtěl být někdy mouchou na zdi, ale tebe ta myšlenka zcela pohlcovala. A jaké štěstí, tví noferatští předkové měli také silné sklony ke šmírování.
+			"Description"			"Sledování lidí je vážně úžasná podívaná. Každý chtěl být někdy mouchou na zdi, ale tebe ta myšlenka zcela pohlcovala. A jaké štěstí, tví nosferatští předkové měli také silné sklony ke šmírování.
 			Pocházíš z dlouhé linie nadaných uchyláků a dokážeš udržet Mizení dvojnásobně dlouho. Toto zaujetí ovšem tvou krevní linii také oslabilo - Potenci nemůžeš zvyšovat nad úroveň tři.
 			Výhody: Mizení trvá o 30% déle.
 			Postih: Potenci nelze zvyšovat nad úroveň 3."	// changed by wesp
@@ -1460,9 +1460,9 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 			"Name"		"Domina"
 			"Description"			"Vždycky jsi byla přesvědčivá, ale jako vampírce už ti neodolá prakticky nikdo.
 			Začínáš s jedním bodem ve Lstivosti a účinky Dominance jsou silnější a trvají déle. Jako někdo, kdo je zvyklý, že jí ostatní slouží, musíš vynaložit více bodů zkušenosti na zvyšování Schopností.
-			Výhody: +1 do Lstivosti, 2x trváni Dominance s Poškozením 140%.
+			Výhody: +1 do Lstivosti, 2x trvání Dominance s Poškozením 140%.
 			Postih: Dražší zvyšování Schopností."
-			"ShortDescription"		"Výhody: +1 do Lstivosti, 2x trváni Dominance s Poškozením 140%."
+			"ShortDescription"		"Výhody: +1 do Lstivosti, 2x trvání Dominance s Poškozením 140%."
 			"ShortPenaltyDescription"	"Postih: Dražší zvyšování Schopností."
 		}
 		General
@@ -1604,7 +1604,7 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Vzdělanec"
-			"Description"	"Dostalo se ti privilegia vynikajícího vzdělání. Získáváš bonus do různych schopností, ale také máš mírnou povahu a slabou vůli. Nemůžeš zvýšit Dominanci ani Donucování nad tři body.
+			"Description"	"Dostalo se ti privilegia vynikajícího vzdělání. Získáváš bonus do různých schopností, ale také máš mírnou povahu a slabou vůli. Nemůžeš zvýšit Dominanci ani Donucování nad tři body.
 			Výhody: Bonus do všech Znalosti.
 			Postih: Dominance a Donucování nejvýše na úrovni 3."	// changed by wesp
 			"ShortDescription"		"Výhody: Bonus do všech Znalosti."
@@ -1627,9 +1627,9 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 			"Name"		"Sklony k magii"
 			"Description"	"Vždy tě fascinovaly čarodějnické iluze a už jako dítěti se ti dařily různé triky. Teď je tvé nadšení umocněno poznáním, že magie je skutečná a proto snadněji zlepšuješ Divotvorství. Na druhou stranu je pro tebe těžší poznávat jiné věci.
 			Výhody: Zlepšování Divotvorství stojí méně.
-			Postih: Získáváš méně skušeností."	// changed by wesp
+			Postih: Získáváš méně zkušeností."	// changed by wesp
 			"ShortDescription"		"Výhody: Zlepšování Divotvorství stojí méně bodů."
-			"ShortPenaltyDescription"	"Postih: Získáváš méně skušeností."
+			"ShortPenaltyDescription"	"Postih: Získáváš méně zkušeností."
 		}
 
 		General

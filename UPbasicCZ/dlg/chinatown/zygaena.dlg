@@ -52,7 +52,7 @@
 {	112	}{	Někdo známý ho hledá...	}{	Někdo známý ho hledá...	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má fanynku...	}
 {	113	}{	Už mu na světě nezbývá moc času.	}{	Už mu na světě nezbývá moc času.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všichni jednou zemřeme, já to musím vědět...	}
 {	114	}{	To se vás netýká.	}{	To se vás netýká.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Něco vím a nepovím.	}
-{	121	}{	V tom případě vám nehomu pomoci. Prosím, odejděte.	}{	V tom případě vám nehomu pomoci. Prosím, odejděte.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	V tom případě vám nemohu pomoci. Prosím, odejděte.	}{	V tom případě vám nemohu pomoci. Prosím, odejděte.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Dobře, někdo známý ho hledá...	}{	Dobře, někdo známý ho hledá...	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má fanynku...	}
 {	123	}{	Fajn, je z něj ohrožený druh.	}{	Fajn, je z něj ohrožený druh.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všichni jednou zemřeme, já to musím vědět...	}
 {	124	}{	Poslouchej, ty šmejde, nechtěj mě fakt nasrat. Vyklop, co víš!	}{	Poslouchej, ty šmejde, nechtěj mě fakt nasrat. Vyklop, co víš!	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte nebo já promluvím na vašem pohřbu...	}

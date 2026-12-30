@@ -30,13 +30,13 @@
 {	33	}{	Kdokoliv s tebou nezachází jako s královnou, za to nestojí.	}{	A napadlo tě někdy, že nepotřebuješ kluka?	}{	181	}{	Seduction 8 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Jako šašek a královna? Tobě netřeba šašků.	}
 {	34	}{	Kdokoliv s tebou nezachází jako s královnou, za to nestojí.	}{	A napadlo tě někdy, že nepotřebuješ kluka?	}{	211	}{	Seduction 8 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Jako šašek a královna? Tobě netřeba šašků.	}
 {	35	}{	Kdokoliv s tebou nezachází jako s královnou, za to nestojí.	}{	A napadlo tě někdy, že nepotřebuješ kluka?	}{	241	}{	Seduction 8 & OneOfSet(4,4)	}{	}{	}{	}{	}{	}{	}{	}{	Jako šašek a královna? Tobě netřeba šašků.	}
-{	39	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	40	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	41	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	42	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	43	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	44	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	45	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
+{	39	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	40	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	41	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	42	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	43	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	44	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
+{	45	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak poškozené.	}
 {	46	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	47	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	48	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -192,9 +192,9 @@
 {	302	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Jo, ale já jsem SKUTEČNÁ žena. Myslím, že chceš Internet, tam je uvidíš nahý.	}{	Jo, ale já jsem SKUTEČNÁ žena. Myslím, že chceš Internet, tam je uvidíš nahý.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	321	}{	Odmítla bych tě slušně, ale řekla bych, že odpoknutí je pro tebe normální věc.	}{	Odmítla bych tě slušně, ale řekla bych, že odpoknutí je pro tebe normální věc.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	321	}{	Odmítla bych tě slušně, ale řekla bych, na odmítnutí už si asi zvykáš.	}{	Odmítla bych tě slušně, ale řekla bych, na odmítnutí už si asi zvykáš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	322	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	331	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzákem by mohly stačit.	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzákem by mohly stačit.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	331	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit.	}{	Fajn, jen si vezmu nějakou ochranu. Myslím, že dvě plechovky se slzným plynem by mohly stačit.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Můžeš se postavit někam dál? Nechci, aby si pohlední chlapi mysleli, že patříme k sobě.	}{	Můžeš se postavit někam dál? Nechci, aby si pohlední chlapi mysleli, že patříme k sobě.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

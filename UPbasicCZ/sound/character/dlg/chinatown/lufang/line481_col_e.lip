@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Dobrý večer. Hmm. Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápáte."
+"Dobrý večer. Hmm. Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápete."
 }
 WORDS
 {
@@ -125,7 +125,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 106 "Dobrý večer. Hmm. Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápáte." 0.032 7.872
+PHRASE char 106 "Dobrý večer. Hmm. Lu Fang mrzí, že vy přijít o obchod, jak zabít starého muže. Ale to obchod, pochápete." 0.032 7.872
 }
 }
 OPTIONS

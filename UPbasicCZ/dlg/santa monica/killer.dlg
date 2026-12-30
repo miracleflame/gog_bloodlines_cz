@@ -52,7 +52,7 @@
 {	94	}{	Předal jsi vládu nad sebou Bestii.	}{	Předal jsi vládu nad sebou Bestii.	}{	111	}{	Humanity 4	}{	}{	}{	}{	}{	}{	}{	}{	Odevzdal ses své temnější straně...	}
 {	95	}{	To vypadá, žes ochutnal, jaká je ta Bestie v tobě.	}{	To vypadá, žes ochutnal, jaká je ta Bestie v tobě.	}{	111	}{	Humanity -4	}{	}{	}{	}{	}{	}{	}{	}{	Zahřálo tě zabíjení? Chutnala Bestii krev?	}
 {	96	}{	Dostal jsi je. Je po všem. Teď bys měl jít dál.	}{	Dostal jsi je. Je po všem. Teď bys měl jít dál.	}{	101	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Dluh byl splacen. Nyní zvol jinou cestu.	}
-{	97	}{	Takže, teď z tebe bude poslušný vampír nebo tě budu muset utratit?	}{	Takže, teď z tebe bude poslušný vampír nebo tě budu muset utratit?	}{	101	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Pokud se nedvrátíš od temnoty, pošlu tě do propasti...	}
+{	97	}{	Takže, teď z tebe bude poslušný vampír nebo tě budu muset utratit?	}{	Takže, teď z tebe bude poslušný vampír nebo tě budu muset utratit?	}{	101	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Pokud se neodvrátíš od temnoty, pošlu tě do propasti...	}
 {	101	}{	Já nevím. Zmasakrování těch hajzlů bylo poprvé, co jsem cokoliv cítil od doby, kdy jsem přišel o rodinu. Určitě se najde dost takových, jejichž zločiny nebyly nikdy potrestány...	}{	Já nevím. Zmasakrování těch hajzlů bylo poprvé, co jsem cokoliv cítil od doby, kdy jsem přišel o rodinu. Určitě se najde dost takových, jejichž zločiny nebyly nikdy potrestány...	}{	#	}{	}{	G.Sam_Revenge = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Mluví z tebe Bestie. Ovládá tě.	}{	Mluví z tebe Bestie. Ovládá tě.	}{	111	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Bestie si v tobě razí cestu hlouběji...	}
 {	103	}{	Bestie se tě zmocňuje...	}{	Bestie se tě zmocňuje...	}{	111	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Jsi ztlučený a zakrvácený od své Bestie...	}
@@ -97,7 +97,7 @@
 {	156	}{	Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru.	}{	Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru.	}{	0	}{	Humanity 5 & G.Patch_Plus == 1	}{	G.Killer_Nines = 1; G.Killer_Freed = 1; pc.SetQuest("Serial",9)	}{	}{	}{	}{	}{	}{	}{	Báječné. Nyní běž a promluv s devátým v Poslední rundě v centru.	}
 {	161	}{	[rote politeness, put out]Mohu vám s něčím pomoci?	}{	[rote politeness, put out]Mohu vám s něčím pomoci?	}{	#	}{	}{	Whisper("Threat")	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Uh... Dnes je venku docela chladno...	}{	Uh... Dnes je venku docela chladno...	}{	171	}{	pc.wits < 3	}{	}{	}{	}{	}{	}{	}{	}{	Noc je chládná jako uzrálá mrtvola...	}
-{	163	}{	Život by byl mnohem snažší, kdybys mohl, příteli.	}{	Život by byl mnohem snažší, kdybys mohl, příteli.	}{	171	}{	pc.wits > 2	}{	}{	}{	}{	}{	}{	}{	}{	Třeba s odhalením tajemství života. Můžete?	}
+{	163	}{	Život by byl mnohem snazší, kdybys mohl, příteli.	}{	Život by byl mnohem snazší, kdybys mohl, příteli.	}{	171	}{	pc.wits > 2	}{	}{	}{	}{	}{	}{	}{	}{	Třeba s odhalením tajemství života. Můžete?	}
 {	164	}{	Jak se vám vede?	}{	Jak se vám vede?	}{	181	}{	pc.CalcFeat("inspection") < 3 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Jakpak to ubýhá?	}
 {	165	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	181	}{	pc.CalcFeat("inspection") > 2 or IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Těžké břímě leží na vašich ramenou...	}
 {	166	}{	... Líbí se vám v Santa Monice?	}{	... Líbí se vám v Santa Monice?	}{	171	}{	pc.intelligence < 3	}{	}{	}{	}{	}{	}{	}{	}{	Zamlouvá se vám dáma u moře?	}

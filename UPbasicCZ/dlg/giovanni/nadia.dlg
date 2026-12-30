@@ -1,6 +1,6 @@
 {	1	}{	Zdravím. Myslím, že se neznáme.	}{	Zdravím. Myslím, že se neznáme.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Viktor Rosselini.	}{	Maria Rosselini.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	3	}{	Na mé pozvánce je napsáno Viktor Rosselini.	}{	Na mé pozvánce je napsáno Maria Rosselini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	Viktor Rossellini.	}{	Maria Rossellini.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Maria Rossellini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	To ne.	}{	To ne.	}{	81	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	Ale známe. Když jsme byli děcka, tak sis jednou nadělala do kalhot.	}{	Ale známe. Když jsme byli děcka, tak sis jednou nadělala do kalhot.	}{	101	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	6	}{	No a? Chcete tím říct, že jsem se sem vetřel?	}{	No a? Chcete tím říct, že jsem se sem vetřela?	}{	111	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -11,12 +11,12 @@
 {	13	}{	Překrásná, já vím.	}{	Překrásná, já vím.	}{	561	}{	F_Seduction 8 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	Perla v této žluklé ústřici.	}{	Perla v této žluklé ústřici.	}{	61	}{	M_Seduction 8 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	15	}{	Perla v této žluklé ústřici.	}{	Perla v této žluklé ústřici.	}{	561	}{	F_Seduction 8 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	16	}{	Já jsem Viktor Rosselini. Kdo jste vy?	}{	Já jsem Maria Rosselini. Kdo jste vy?	}{	21	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	17	}{	Má pozvánka říká Viktor Rosselini.	}{	Má pozvánka říká Maria Rosselini.	}{	571	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	16	}{	Já jsem Viktor Rossellini. Kdo jste vy?	}{	Já jsem Maria Rossellini. Kdo jste vy?	}{	21	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	17	}{	Má pozvánka říká Viktor Rossellini.	}{	Má pozvánka říká Maria Rossellini.	}{	571	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	18	}{	Zaostalá?	}{	Zaostalá?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	19	}{	No nic...	}{	No nic...	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	20	}{	Um... Já jsem... pryč.	}{	Um... Já jsem... pryč.	}{	0	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	21	}{	Nadia Milliner. Moc ráda vás poznávám, Viktore. Patříte k chicagským Rosseliniům?	}{	Nadia Milliner. Moc ráda vás poznávám, Mario. Patříte k chicagským Rosseliniům?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Nadia Milliner. Moc ráda vás poznávám, Viktore. Patříte k chicagským Rosselliniům?	}{	Nadia Milliner. Moc ráda vás poznávám, Mario. Patříte k chicagským Rosselliniům?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Přesně tak.	}{	Přesně tak.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bomba město.	}
 {	23	}{	Nejsem.	}{	Nejsem.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Střední amerika a já, to je jako lodní šroub a kapustňák.	}
 {	31	}{	Tak to musíte pozdravovat tetičku Francis, až se tam vrátíte. Bydlela jsem u ní, když jsem tam byla. Byla na mě moc hodná.	}{	Tak to musíte pozdravovat tetičku Francis, až se tam vrátíte. Bydlela jsem u ní, když jsem tam byla. Byla na mě moc hodná.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -37,23 +37,23 @@
 {	71	}{	[Attractive guy has just burned her, hurt her feelings, she's embarassed]Proboha... Omluvte mě.	}{	[Attractive guy has just burned her, hurt her feelings, she's embarassed]Proboha... Omluvte mě.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Nadia_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	gio2_nadiaLeave()	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Um... A vy jste?	}{	Um... A vy jste?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	Viktor Rosselini. Těší mě.	}{	Maria Rosselini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	83	}{	Na mé pozvánce je napsáno Viktor Rosselini.	}{	Na mé pozvánce je napsáno Maria Rosselini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	82	}{	Viktor Rossellini. Těší mě.	}{	Maria Rossellini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	83	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Maria Rossellini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	Viktor Rose-sel-lini.	}{	Viktor Rose-sel-lini.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	Viktor Rossi.	}{	Viktor Rossi.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	To ano, jsem...	}{	To ano, jsem...	}{	111	}{	Persuasion -5 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	87	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pluji zpět do večírku.	}
-{	91	}{	Myslíte Rosselini?	}{	Myslíte Rosselini?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	Myslíte Rossellini?	}{	Myslíte Rossellini?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Snad znám své jméno...	}{	Snad znám své jméno...	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	Co je vám do toho?	}{	Co je vám do toho?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	Ano. Omluvte mě.	}{	Ano. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	[Embarrassed]Já... To si... nepamatuju.	}{	[Embarrassed]Já... To si... nepamatuju.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Jo, jasně, poseroutko. Pořád si hraješ na čokoládovou továrnu?	}{	Jo, jasně, poseroutko. Pořád si hraješ na čokoládovou továrnu?	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	103	}{	Jenom si trochu utahuju...	}{	Jenom si trochu utahuju...	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	104	}{	Ty si mě nepamatuješ? Já jsem Viktor Rosselini, tvůj bratranec! Z východu!	}{	Ty si mě nepamatuješ? Já jsem Maria Rosselini, tvoje sestřenice! Z východu!	}{	121	}{	Persuasion 5 & (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	111	}{	Zrovna jsem si vzpoměla na něco, co budu muset udělat. Omluvte mě.	}{	Zrovna jsem si vzpoměla na něco, co budu muset udělat. Omluvte mě.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Nadia_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	104	}{	Ty si mě nepamatuješ? Já jsem Viktor Rossellini, tvůj bratranec! Z východu!	}{	Ty si mě nepamatuješ? Já jsem Maria Rossellini, tvoje sestřenice! Z východu!	}{	121	}{	Persuasion 5 & (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	Zrovna jsem si vzpomněla na něco, co budu muset udělat. Omluvte mě.	}{	Zrovna jsem si vzpomněla na něco, co budu muset udělat. Omluvte mě.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Nadia_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	gio2_nadiaLeave()	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Uh... Jo, bratranec Viktor. Já jsem Nadia, nevím, jestli si pamatujete. Bydlím tady u Giovanniů, dokud nedodělám svou diplomovou práci. Sami velice rozšířili mé znalosti...	}{	Uh... Jo, setřenice Maria. Já jsem Nadia, nevím, jestli si pamatujete. Bydlím tady u Giovanniů, dokud nedodělám svou diplomovou práci. Sami velice rozšířili mé znalosti...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Uh... Jo, bratranec Viktor. Já jsem Nadia, nevím, jestli si pamatujete. Bydlím tady u Giovanniů, dokud nedodělám svou diplomovou práci. Sami velice rozšířili mé znalosti...	}{	Uh... Jo, sestřenice Maria. Já jsem Nadia, nevím, jestli si pamatujete. Bydlím tady u Giovanniů, dokud nedodělám svou diplomovou práci. Sami velice rozšířili mé znalosti...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Čím třeba?	}{	Čím třeba?	}{	171	}{	G.Nadia_Secret == 0 and G.ZombiesDead == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	Poslyšte, Nadio, víte něco o sarkofágu?	}{	211	}{	G.Story_State < 60	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	124	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -68,11 +68,11 @@
 {	141	}{	[Sighs, lovestruck]Hm...	}{	[Sighs, lovestruck]Hm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Jste kvůli mně nesvá?	}{	Jste kvůli mně nesvá?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Plaším vás?	}
 {	143	}{	Měla byste pózovat nahá. Vidíte, nemáte tu prázdný pokoj?	}{	Měla byste pózovat nahá. Vidíte, nemáte tu prázdný pokoj?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci z vás nadělat fotky jazykem.	}
-{	144	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že na tomto večírku jsou mrtvoly. Pojďme někam, kde živěji.	}
+{	144	}{	Tahle sešlost je nějaká... mrtvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	Tahle sešlost je nějaká... mrtvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že na tomto večírku jsou mrtvoly. Pojďme někam, kde živěji.	}
 {	145	}{	Co kdybychom si našli místo, kde nás nikdo neuslyší... však víte.	}{	Co kdybychom si našli místo, kde nás nikdo neuslyší... však víte.	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bude to těžké se všema těma očima, pojďme někam, kde se budeme moci odhalit.	}
 {	151	}{	Ale vůbec ne...	}{	Ale vůbec ne...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Tak co kdybychom si našli místo, kde nás nikdo neuslyší... však víte.	}{	Tak co kdybychom si našli místo, kde nás nikdo neuslyší... však víte.	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bude to těžké se všema těma očima, pojďme někam, kde se budeme moci odhalit.	}
-{	153	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	Tahle sešlost je nějaká... mtrvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	161	}{	pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že na tomto večírku jsou mrtvoly. Pojďme někam, kde živěji.	}
+{	153	}{	Tahle sešlost je nějaká... mrtvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	Tahle sešlost je nějaká... mrtvá. Nevěděla byste o místě, kde bychom si mohli promluvit?	}{	161	}{	pc.IsMale()	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že na tomto večírku jsou mrtvoly. Pojďme někam, kde živěji.	}
 {	154	}{	Nejsem zase takový exhibicionista. Nemáte tu pokoj, kde bychom to mohli roztočit?	}{	Nejsem zase taková exhibicionistka. Nemáte tu pokoj, kde bychom to mohli roztočit?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Máte zde své speciální místo? Chci vidět vaše speciální místo.	}
 {	155	}{	Ale s takovým tělem byste měla pózovat nahá. Vidíte to, nemáte tu prázdný pokoj?	}{	Ale s takovým tělem byste měla pózovat nahá. Vidíte to, nemáte tu prázdný pokoj?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je váš pokoj blízko? Chci vás obdivovat v soukromí a přítmí.	}
 {	161	}{	Vím o skvělém místě, kam si můžeme jít... popovídat. Tam nás nikdo nikdy nenajde. Pojďte se mnou.	}{	Vím o skvělém místě, kam si můžeme jít... popovídat. Tam nás nikdo nikdy nenajde. Pojďte se mnou.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Nadia_Seduce = 1; G.gio_2_nadia_pt = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -140,7 +140,7 @@
 {	331	}{	Co? Ale já myslela...	}{	Co? Ale já myslela...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	Odejděte.	}{	Odejděte.	}{	261	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	333	}{	Ale já jsem mrtvola. Tady dole mohou být jen mrtvé věci.	}{	Ale já jsem mrtvola. Tady dole mohou být jen mrtvé věci.	}{	581	}{	Dementation 3	}{	}{	}{	}{	}{	}{	}{	}{	Ale já jsem mrtvola. Tady dole mohou být jen mrtvé věci.	}
-{	334	}{	Vypadněte odsud. Hned teď.	}{	Vypadněte odsud. Hned teď.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Projděte těmi dveřmi, jako by jste viděla samu smrt.	}
+{	334	}{	Vypadněte odsud. Hned teď.	}{	Vypadněte odsud. Hned teď.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Projděte těmi dveřmi, jako byste viděla samu smrt.	}
 {	335	}{	Jestli víte, co je pro vás dobré, tak odejdete.	}{	Jestli víte, co je pro vás dobré, tak odejdete.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžu vám ukázat něco horšího než nakládačku.	}
 {	341	}{	[Morose, sad]Připravují tady mrtvoly. Je tu zima a mrtvo... smrt tu doslova visí ve vzduchu, je mi z toho tak...	}{	[Morose, sad]Připravují tady mrtvoly. Je tu zima a mrtvo... smrt tu doslova visí ve vzduchu, je mi z toho tak...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	O co jde, Nadio?	}{	O co jde, Nadio?	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}
@@ -159,7 +159,7 @@
 {	391	}{	Co se děje? Oni jdou po nás! Pane bože, musíme zmizet!	}{	Co se děje? Oni jdou po nás! Pane bože, musíme zmizet!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	392	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	401	}{	Nevím, co se to tam stalo, ale znám cestu dál. No věříte tomu všemu? Je to jako z hororu. Tady to je. Odsud už budeme v bezpečí. Pojďte.	}{	Nevím, co se to tam stalo, ale znám cestu dál. No věříte tomu všemu? Je to jako z hororu. Tady to je. Odsud už budeme v bezpečí. Pojďte.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě musím dobeěhnout sebe.	}
+{	402	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě musím doběhnout sebe.	}
 {	411	}{	No tak.	}{	No tak.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	421	}{	Sem.	}{	Sem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -188,8 +188,8 @@
 {	541	}{	[Get hurt sound]]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	551	}{	[Dies]UhAAaahhh... uh... ahhhh.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	561	}{	[girl flirted with her, not interested]Um... Díky.	}{	[girl flirted with her, not interested]Um... Díky.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	562	}{	Viktor Rosselini. Těší mě.	}{	Maria Rosselini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	563	}{	Na mé pozvánce je napsáno Viktor Rosselini.	}{	Na mé pozvánce je napsáno Maria Rosselini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	562	}{	Viktor Rossellini. Těší mě.	}{	Maria Rossellini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	563	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Maria Rossellini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	564	}{	Viktor Rose-seili-ny.	}{	Maria Rose-seili-ny.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	565	}{	To ano, jsem...	}{	To ano, jsem...	}{	111	}{	Persuasion -5 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	566	}{	Dobře se bavte. Omluvte mě.	}{	Dobře se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zapluji zpět do večírku.	}

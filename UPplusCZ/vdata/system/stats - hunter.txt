@@ -210,7 +210,7 @@ StatData
 		{
 			"Name"		"Vzhled"
 			"InternalName"	"Appearance"
-			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je neodmyslitený pro Svádění."
+			"HelpText"		"Vzhled určuje fyzickou přitažlivost tvé postavy. Je neodmyslitelný pro Svádění."
 			"HelpText2"		""
 
 			"ShownInFeedback"	"1"

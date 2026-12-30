@@ -1,5 +1,5 @@
 {	1	}{	He? Co chcete?	}{	He? Co chcete?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji vedět o té nákaze, co sužuje nebydlící...	}
+{	2	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji vědět o té nákaze, co sužuje nebydlící...	}
 {	3	}{	Nic, jen jdu kolem.	}{	Nic, jen jdu kolem.	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	11	}{	Vážně? No, určitě by mně bylo mnohem víc do řeči, kdybyste mi dal pár babek, chápete? Co takhle dvacku na promazání mých starých hlasivek?	}{	Vážně? No, určitě by mně bylo mnohem víc do řeči, kdybyste mi dala pár babek, chápete? Co takhle dvacku na promazání mých starých hlasivek?	}{	#	}{	}{	G.TinCanBill_Heard_M = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -13,7 +13,7 @@
 {	20	}{	Ani náhodou.	}{	Ani náhodou.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemám lupeny na tvé drmolení...	}
 {	21	}{	No dobrá... Vlastně skoro nic nevím, ale Bill Plechovka vykládal jakýsi střelený historky, jak onemocněl. O jakýsi příšeře nebo co...	}{	No dobrá... Vlastně skoro nic nevím, ale Bill Plechovka vykládal jakýsi střelený historky, jak onemocněl. O jakýsi příšeře nebo co...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	A kde najdu toho Billa Plechovku?	}{	A kde najdu toho Billa Plechovku?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kde najdu toho plechového muže?	}
-{	31	}{	Normálně bývá ve svý uliččce, co je naproti od místního lokálu.	}{	Normálně bývá ve svý uliččce, co je naproti od místního lokálu.	}{	#	}{	}{	G.TinCanBill_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	31	}{	Normálně bývá ve svý uličce, co je naproti od místního lokálu.	}{	Normálně bývá ve svý uličce, co je naproti od místního lokálu.	}{	#	}{	}{	G.TinCanBill_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Díky.	}{	Díky.	}{	0	}{	pc.GetQuestState("Plague") == 9 and pc.GetQuestState("AllPlague") != 11	}{	pc.SetQuest("AllPlague",10); ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
 {	33	}{	Díky.	}{	Díky.	}{	0	}{	not (pc.GetQuestState("Plague") == 9 or pc.GetQuestState("Plague") == 6)	}{	pc.SetQuest("Plague",5); ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
 {	34	}{	Díky.	}{	Díky.	}{	0	}{	pc.GetQuestState("Plague") == 6 or pc.GetQuestState("AllPlague") == 11	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
@@ -39,7 +39,7 @@
 {	67	}{	Ještě někomu o tom řekneš a je po tobě, staříku.	}{	Ještě někomu o tom řekneš a je po tobě, staříku.	}{	0	}{	pc.GetQuestState("Plague") == 6 or pc.GetQuestState("AllPlague") == 11	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	Nemám vám co říct.	}{	Nemám vám co říct.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	}
-{	76	}{	P-prosím, nehcte mě na pokoji!	}{	P-prosím, nehcte mě na pokoji!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	76	}{	P-prosím, nechte mě na pokoji!	}{	P-prosím, nechte mě na pokoji!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	77	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Máte nějaký lupeny?	}{	Máte nějaký lupeny?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

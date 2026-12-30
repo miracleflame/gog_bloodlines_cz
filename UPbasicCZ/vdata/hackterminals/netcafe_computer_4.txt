@@ -128,7 +128,7 @@ Producent filmů jako jsou Den Guye Fawkese, Jeden výbuch za druhým nebo Bosto
 			"name"		"Revolta, Jim"
 			"description"	"Jim Revolta"
 			"runtext"	"Jim Revolta
-Jeho záznam byl odstraněn z databáze na žádost solicitologické církve."	// changed by wesp
+Jeho záznam byl odstraněn z databáze na žádost scientologické církve."	// changed by wesp
 		}
 
 		Function

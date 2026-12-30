@@ -8,7 +8,7 @@
 {	14	}{	Řekněte mi, kde ho najdu a já už to z něj vytluču.	}{	Řekněte mi, kde ho najdu a já už to z něj vytluču.	}{	21	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	Johnny je v Glazuře, to je jeho klub. Budete potřebovat vstupní kód - ten je 725. Bude se to tam hemžit Tongy. Johnnyho kancelář je nahoře.	}{	Johnny je v Glazuře, to je jeho klub. Budete potřebovat vstupní kód - ten je 725. Bude se to tam hemžit Tongy. Johnnyho kancelář je nahoře.	}{	#	}{	}{	G.Glaze_Password = 1; pc.SetQuest("Gangster",2); pc.SetQuest("Johnny",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Díky, proč mi vlastně pomáháte?	}{	Díky, proč mi vlastně pomáháte?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše laskavost je mi záhadou...	}
-{	23	}{	Docela jste mi usnadnil "život"...	}{	Docela jste mi usnadnil "život"...	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano, mnoho těl v ceště za pravdou...	}
+{	23	}{	Docela jste mi usnadnil "život"...	}{	Docela jste mi usnadnil "život"...	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano, mnoho těl v cestě za pravdou...	}
 {	24	}{	No a co, dvacet nebo třicet Tongů... Asi se mi to bude líbit.	}{	No a co, dvacet nebo třicet Tongů... Asi se mi to bude líbit.	}{	31	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	Umím dodržet slovo a také jsem měl u Wong Hoa dluh. Tím, že jsem jej splatil, jsem z Tongů udělal své nepřátele, i když jsem k nim dříve patřil.	}{	Umím dodržet slovo a také jsem měl u Wong Hoa dluh. Tím, že jsem jej splatil, jsem z Tongů udělal své nepřátele, i když jsem k nim dříve patřil.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Co teď budete dělat?	}{	Co teď budete dělat?	}{	41	}{	}{	tongEntrance()	}{	}{	}{	}{	}{	}{	}{	Moment, už jsou tady...	}

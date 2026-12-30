@@ -14,7 +14,7 @@ SignData
 	{
 		"Text"		"Pamatuj, není dobrý nápad vysát ze své oběti všechnu krev.
 Pokud takto zabiješ nevinného, přijdeš o část svého lidství. Čím nižší lidství, tím blíže k bestii v tvém nitru.
-Pokud tvé lidství příliš klesne, začneš nad sebou ztrácet kontrolu. Tomuto stavu se říka záchvat běsu a může vyústit v porušení Maškarády, pokud budou v blízkosti smrtelníci."
+Pokud tvé lidství příliš klesne, začneš nad sebou ztrácet kontrolu. Tomuto stavu se říká záchvat běsu a může vyústit v porušení Maškarády, pokud budou v blízkosti smrtelníci."
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix
 		"YPos"		"310"	//182, ws-fix

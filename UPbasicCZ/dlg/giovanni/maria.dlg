@@ -22,7 +22,7 @@
 {	54	}{	Myslíte svého brzy-zesnulého manžela?	}{	Myslíte svého brzy-zesnulého manžela?	}{	0	}{	}{	gio1_panicVictorMaria()	}{	}{	}{	}{	}{	}{	}{	... dokud vás smrt nerozdělí... Hádejte, co teď zařídím?	}
 {	55	}{	Kašlu na vás.	}{	Kašlu na vás.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	56	}{	Ješte to podržte, opilko.	}{	Ješte to podržte, opilko.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To hovoří kořalka. S nápoji se bavit nechci.	}
-{	61	}{	Skutekně? To je parádní rodina, do které se narodit nebo vdát nebo oboje. A máte na sobě pozvánku?	}{	Skutekně? To je parádní rodina, do které se narodit nebo vdát nebo oboje. A máte na sobě pozvánku?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	Skutečně? To je parádní rodina, do které se narodit nebo vdát nebo oboje. A máte na sobě pozvánku?	}{	Skutečně? To je parádní rodina, do které se narodit nebo vdát nebo oboje. A máte na sobě pozvánku?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Ne.	}{	Ne.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šance je malá.	}
 {	63	}{	Mám. Uvidíme se vevnitř.	}{	Mám. Uvidíme se vevnitř.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Připíchnutá ke mně. Budeme závodit ke vchodu.	}
 {	71	}{	Ále, to neva. Určitě tě tam pustí. Prostě řekni, že... prostě řekni... prostě, že se ztratila. Já pořád něco ztrácím.	}{	Ále, to neva. Určitě tě tam pustí. Prostě řekni, že... prostě řekni... prostě, že se ztratila. Já pořád něco ztrácím.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -44,7 +44,7 @@
 {	141	}{	He?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	171	}{	Maria... Maria Rosselini.	}{	Maria... Maria Rosselini.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	171	}{	Maria... Maria Rossellini.	}{	Maria... Maria Rossellini.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Snad se tam uvidíme, Mario.	}{	Snad se tam uvidíme, Mario.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme ve slepé uličce. Nebo vevnitř. Pá pá.	}
 {	181	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	G.Maria_Dominate = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Udělejte ze mě sebe a já to zastavím.	}{	Udělejte ze mě sebe a já to zastavím.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

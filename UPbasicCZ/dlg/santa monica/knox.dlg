@@ -163,7 +163,7 @@
 {	333	}{	Bezva. Na něco bych se zeptal.	}{	Bezva. Na něco bych se zeptala.	}{	541	}{	G.Knox_Questions == 1 and G.Mercurio_Quest == 2 and G.Knox_Knowledge < 5	}{	}{	}{	}{	}{	}{	}{	}{	Mohu vytáhnout odpovědi z tvé zlatošedé hmoty?	}
 {	334	}{	Mizím odsud, Knoxi. Měj se.	}{	Mizím odsud, Knoxi. Měj se.	}{	0	}{	G.Knox_Questions == 1 and G.Mercurio_Quest == 2	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	341	}{	Ále. Si představ, že honím nějakýho hňupa, co zdrhnul bez kauce kvůli obvinění z nějaké směšně malé krádeže a najednou se objeví vampírský problém. Co mám dělat, poslat vampíra do prdele, protože musím dostat Frantu Vokurku?	}{	Ále. Si představ, že honím nějakýho hňupa, co zdrhnul bez kauce kvůli obvinění z nějaké směšně malé krádeže a najednou se objeví vampírský problém. Co mám dělat, poslat vampíra do prdele, protože musím dostat Frantu Vokurku?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	342	}{	Tak se postarej, aby na tebe Arthur zapomněl. Na něco bych se ješte zeptal.	}{	Tak se postarej, aby na tebe Arthur zapomněl. Na něco bych se ješte zeptala.	}{	541	}{	G.Knox_Ghoul > 0	}{	}{	}{	}{	}{	}{	}{	}{	Postarej se, aby na tebe tlouštík zapomněl. Mohu vytáhnout odpovědi z tvé zlatošedé hmoty?	}
+{	342	}{	Tak se postarej, aby na tebe Arthur zapomněl. Na něco bych se ještě zeptal.	}{	Tak se postarej, aby na tebe Arthur zapomněl. Na něco bych se ještě zeptala.	}{	541	}{	G.Knox_Ghoul > 0	}{	}{	}{	}{	}{	}{	}{	}{	Postarej se, aby na tebe tlouštík zapomněl. Mohu vytáhnout odpovědi z tvé zlatošedé hmoty?	}
 {	343	}{	Tak se postarej, aby na tebe Arthur zapomněl. Takže teď jsi vampír?	}{	Tak se postarej, aby na tebe Arthur zapomněl. Takže teď jsi vampír?	}{	111	}{	G.Knox_Ghoul == 0	}{	}{	}{	}{	}{	}{	}{	}{	Postarej se, aby na tebe tlouštík zapomněl. Také jsi tedy dítě noci?	}
 {	351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	361	}{	Čau. Co je?	}{	Čau. Co je?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -207,7 +207,7 @@
 {	442	}{	Fajn. Postarám se o něj.	}{	Fajn. Postarám se o něj.	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	V tom případku má ruka provede ten skutek.	}
 {	443	}{	Já ti nevím. Proč bych ti měl teď pomáhat?	}{	Já ti nevím. Proč bych ti teď měla pomáhat?	}{	451	}{	}{	}{	}{	}{	}{	}{	}{	}{	Laskavosti jsou pro spřátelence, ne pro spřádače lží.	}
 {	444	}{	Kašlu na to.	}{	Kašlu na to.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lovím větší kořist, ghúlíku.	}
-{	451	}{	Teď vážně. Fakticky, ta stvůra je tady a to je blbá zpráva pro nás pro všechny. Podle Betrama se jich sem každým dnem může nahrnout celá armáda, jestli jim nedáme najevo, že to myslíme vážně.	}{	Teď vážně. Fakticky, ta stvůra je tady a to je blbá zpráva pro nás pro všechny. Podle Betrama se jich sem každým dnem může nahrnout celá armáda, jestli jim nedáme najevo, že to myslíme vážně.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	451	}{	Teď vážně. Fakticky, ta stvůra je tady a to je blbá zpráva pro nás pro všechny. Podle Bertrama se jich sem každým dnem může nahrnout celá armáda, jestli jim nedáme najevo, že to myslíme vážně.	}{	Teď vážně. Fakticky, ta stvůra je tady a to je blbá zpráva pro nás pro všechny. Podle Bertrama se jich sem každým dnem může nahrnout celá armáda, jestli jim nedáme najevo, že to myslíme vážně.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Fajn. Postarám se o něj.	}{	Fajn. Postarám se o něj.	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	V tom případku má ruka provede ten skutek.	}
 {	453	}{	Kašlu na to.	}{	Kašlu na to.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lovím větší kořist, ghúlíku.	}
 {	461	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -301,7 +301,7 @@
 {	681	}{	Nijak zvlášť. Proto tu na něj čekám...	}{	Nijak zvlášť. Proto tu na něj čekám...	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Knox_Mission = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	682	}{	Proč mě neřekneš, kdo to je?	}{	Proč mě neřekneš, kdo to je?	}{	671	}{	G.Knox_Master == 1 and G.Knox_Bertram == 0	}{	}{	}{	}{	}{	}{	}{	}{	Kdo je ten Ošklivák?	}
 {	683	}{	Kdo je tvůj pán?	}{	Kdo je tvůj pán?	}{	151	}{	G.Knox_Master == 0 and G.Knox_Bertram == 0	}{	}{	}{	}{	}{	}{	}{	}{	Kdo je ten Ošklivák?	}
-{	691	}{	Hej, chlape, jen protože jsem jen ghúl a ty jseš prímovní vampír, se mnou nemusíš zacházet jako s odpadem.	}{	Hej, holka, jen protože jsem jen ghúl a ty jseš prímovní vampírka, se mnou nemusíš zacházet jako s odpadem.	}{	#	}{	npc.SetDisposition("Sad",1)	}{	G.Knox_Pissed = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	691	}{	Hej, chlape, jen protože jsem jen ghúl a ty jseš nějakej super vampír, se mnou nemusíš zacházet jako s odpadem.	}{	Hej, holka, jen protože jsem jen ghúl a ty jseš nějakej super vampírka, se mnou nemusíš zacházet jako s odpadem.	}{	#	}{	npc.SetDisposition("Sad",1)	}{	G.Knox_Pissed = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	692	}{	Omlouvám se. Co je to ghúl?	}{	Omlouvám se. Co je to ghúl?	}{	131	}{	G.Knox_Ghoul < 2	}{	G.Knox_Pissed = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	693	}{	Jasně že musím. Ghúlové jsou podřadní.	}{	Jasně že musím. Ghúlové jsou podřadní.	}{	701	}{	G.Knox_Ghoul == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	694	}{	Omlouvám se. Co tady děláš?	}{	Omlouvám se. Co tady děláš?	}{	651	}{	G.Knox_Ghoul == 2 and G.Knox_Mission == 0	}{	G.Knox_Pissed = 0	}{	}{	}{	}{	}{	}{	}{	}

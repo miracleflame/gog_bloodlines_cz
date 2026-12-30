@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Proč se vlastně chodím? Nesnáším, když jsem tu sama. Myslím, že jsem práve mluvila s mrtvolou. Bože Nadio, musíš si najít přátele."
+"Proč se vlastně chodím? Nesnáším, když jsem tu sama. Myslím, že jsem právě mluvila s mrtvolou. Bože Nadio, musíš si najít přátele."
 }
 WORDS
 {
@@ -208,7 +208,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 132 "Proč se vlastně chodím? Nesnáším, když jsem tu sama. Myslím, že jsem práve mluvila s mrtvolou. Bože Nadio, musíš si najít přátele." 0.000 11.952
+PHRASE char 132 "Proč se vlastně chodím? Nesnáším, když jsem tu sama. Myslím, že jsem právě mluvila s mrtvolou. Bože Nadio, musíš si najít přátele." 0.000 11.952
 }
 }
 OPTIONS

@@ -1386,7 +1386,7 @@ CharCreateWizard
 		Popup // restored by wesp
 		{
 			// Unarmed vs Armed vs Ranged #6
-			"Text"		"Jsi v nonstop zástavárně, sháníš něco na osobní ochranu, ale nemáš moc peněz. Budou stačit jen na jednu věc. Kterou zvolíš?"
+			"Text"		"Jsi v nonstop zastavárně, sháníš něco na osobní ochranu, ale nemáš moc peněz. Budou stačit jen na jednu věc. Kterou zvolíš?"
 
 			"InternalName"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 

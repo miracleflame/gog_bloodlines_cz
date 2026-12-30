@@ -2,7 +2,7 @@
  
 WeaponData
 {
-	"printname"	"Tigří pařáty"	// changed by wesp
+	"printname"	"Tygří pařáty"	// changed by wesp
 	"description"	"Tohle jsou brutálně vyhlížející kovové drápy s dřevěnou rukojetí. Navíc způsobují spalující zranění."	// changed by wesp
 
 	"viewmodel"	"models/weapons/w_null.mdl"

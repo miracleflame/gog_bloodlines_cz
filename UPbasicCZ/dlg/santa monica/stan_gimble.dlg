@@ -5,7 +5,7 @@
 {	12	}{	To tedy nevím. Co to mělo být za schůzku?	}{	To tedy nevím. Co to mělo být za schůzku?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nahlašte, co to mělo být za rande!	}
 {	13	}{	Ne. Vlastně ho sám hledám...	}{	Ne. Vlastně ho sama hledám...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já též hledám nezvěstného McGee...	}
 {	21	}{	Skutečně? To je ale náhodička? A proč ho hledáte?	}{	Skutečně? To je ale náhodička? A proč ho hledáte?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Jsem lovec odměn. Před několia měsíci utekl z kauce...	}{	Jsem lovec odměn. Před několia měsíci utekl z kauce...	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lovím odměny a on je má kořist...	}
+{	22	}{	Jsem lovec odměn. Před několika měsíci utekl z kauce...	}{	Jsem lovec odměn. Před několika měsíci utekl z kauce...	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lovím odměny a on je má kořist...	}
 {	23	}{	Je to můj starý kamarád.	}{	Je to můj starý kamarád.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je přítelem jedné z mých osobností...	}
 {	24	}{	Jsem od policie. Je to součást vyšetřování.	}{	Jsem od policie. Je to součást vyšetřování.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem koblihožrout, prošetřuji tajemství.	}
 {	25	}{	Do toho vám nic není.	}{	Do toho vám nic není.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	To já jsem vlastník toho důvodu...	}
@@ -64,7 +64,7 @@
 {	182	}{	Aha. Říká vám něco jméno Carson?	}{	Aha. Říká vám něco jméno Carson?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Carson se rovněž neukázal?	}
 {	191	}{	Carson? Ne. To mi nic neříká. Ale počkejte... Vzpomněl jsem si, že mám nějaké informace o panu McGee ve svém archivu. Chcete, abych je zkusil vydolovat?	}{	Carson? Ne. To mi nic neříká. Ale počkejte... Vzpomněl jsem si, že mám nějaké informace o panu McGee ve svém archivu. Chcete, abych je zkusil vydolovat?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	Jo, to by bylo bezvadný. Děkuju předem...	}{	Jo, to by bylo bezvadný. Děkuju předem...	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Běžte dolovat poklad, údový pane!	}
-{	193	}{	Teď ne, díky. Mimochodem, slyšel jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	Teď ne, díky. Mimochodem, slyšela jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	255	}{	Persuasion 5 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Ne ne ne. Ale santamonická márnice má dnes údy a části těl zdarma!	}
+{	193	}{	Teď ne, díky. Mimochodem, slyšel jsem, že místní márnice dnes ponouká mrtvoly na vědecké výzkumy protéz.	}{	Teď ne, díky. Mimochodem, slyšela jsem, že místní márnice dnes ponouká mrtvoly na vědecké výzkumy protéz.	}{	255	}{	Persuasion 5 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Ne ne ne. Ale santamonická márnice má dnes údy a části těl zdarma!	}
 {	201	}{	To nestojí za řeč. Jen tu momentík počkejte a já budu hned zpátky.	}{	To nestojí za řeč. Jen tu momentík počkejte a já budu hned zpátky.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	Díky. Počkám...	}{	Díky. Počkám...	}{	251	}{	G.Gimble_Vandal == 0	}{	}{	}{	}{	}{	}{	}{	}{	Momentík je kouskem věčnosti. Počkám.	}
 {	203	}{	Počkám tady.	}{	Počkám tady	}{	0	}{	G.Gimble_Vandal == 1	}{	}{	}{	}{	}{	}{	}{	}{	Momentík je kouskem věčnosti. Počkám.	}

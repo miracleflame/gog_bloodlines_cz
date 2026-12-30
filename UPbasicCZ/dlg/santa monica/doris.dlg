@@ -34,7 +34,7 @@
 {	113	}{	Neviděla jste tu nějaké holky...? Takové bledé.	}{	Neviděla jste tu nějaké holky...? Takové bledé.	}{	131	}{	G.Doris_Albino == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hrají si tu bledé dívky?	}
 {	114	}{	Slyšela jste někdy termín mdlá krev?	}{	Slyšela jste někdy termín mdlá krev?	}{	141	}{	G.Doris_Blood == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mdlá krev - poznáváte ta slova?	}
 {	115	}{	Nepamatujete se na takový párek, co tu býval před pár měsíci? Surfař a pěkná holka.	}{	Nepamatujete se na takový párek, co tu býval před pár měsíci? Surfař a pěkná holka.	}{	151	}{	G.Doris_Surfer == 0	}{	}{	}{	}{	}{	}{	}{	}{	Dítě příbojů a jeho kráska, viděla jste ty dva?	}
-{	116	}{	Zkuste si vzpomenout, kde jste slyšela pojem mldá krev.	}{	Zkuste si vzpomenout, kde jste slyšela pojem mldá krev.	}{	161	}{	G.Doris_Blood == 1	}{	}{	}{	}{	}{	}{	}{	}{	Odkud vstoupila slova 'mdlá krev' do vaší hlavy?	}
+{	116	}{	Zkuste si vzpomenout, kde jste slyšela pojem mdlá krev.	}{	Zkuste si vzpomenout, kde jste slyšela pojem mdlá krev.	}{	161	}{	G.Doris_Blood == 1	}{	}{	}{	}{	}{	}{	}{	}{	Odkud vstoupila slova 'mdlá krev' do vaší hlavy?	}
 {	121	}{	Ne, ne, to jsem nikdy neviděla.	}{	Ne, ne, to jsem nikdy neviděla.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Doris_Vamp = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Zkuste si vzpomenout, kde jste to slyšela.	}{	Zkuste si vzpomenout, kde jste to slyšela.	}{	161	}{	G.Doris_Blood == 1	}{	}{	}{	}{	}{	}{	}{	}{	Odkud vstoupila slova 'mdlá krev' do vaší hlavy?	}
 {	123	}{	Neviděla jste tu nějaké holky...? Takové bledé.	}{	Neviděla jste tu nějaké holky...? Takové bledé.	}{	131	}{	G.Doris_Albino == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hrají si tu bledé dívky?	}

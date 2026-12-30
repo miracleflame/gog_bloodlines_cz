@@ -3,13 +3,13 @@
 {	3	}{	Můžeme na tom pracovat.	}{	Můžeme na tom pracovat.	}{	181	}{	Seduction 6 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Spíše to chci změnit	}
 {	4	}{	Můžeme na tom pracovat.	}{	Můžeme na tom pracovat.	}{	211	}{	Seduction 6 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Spíše to chci změnit	}
 {	5	}{	Můžeme na tom pracovat.	}{	Můžeme na tom pracovat.	}{	241	}{	Seduction 6 & OneOfSet(4,4)	}{	}{	}{	}{	}{	}{	}{	}{	Spíše to chci změnit	}
-{	9	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	10	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	11	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	12	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	13	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	14	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	15	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
+{	9	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	10	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	11	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	12	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	13	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	14	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
+{	15	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépe prozkoumají, možná řeknu ano.	}
 {	16	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	17	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	18	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}

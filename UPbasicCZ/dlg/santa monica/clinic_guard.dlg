@@ -61,7 +61,7 @@
 {	162	}{	Nechte mě dělat mou práci.	}{	Nechte mě dělat mou práci.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dělejte, co děláte a já budu dělat, co dělám.	}
 {	163	}{	Hlavní procesorový ovladač se musí seřídit, jinak shoří!	}{	Hlavní procesorový ovladač se musí seřídit, jinak shoří!	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hlavní mozek se musí seřídit, jinak zemře!	}
 {	164	}{	Jestli to nespravím, budu muset dojít zítra.	}{	Jestli to nespravím, budu muset dojít zítra.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud si nepromluvím s počítači teď, budu se muset vrátit.	}
-{	165	}{	Vážně? A nemohl byste v mém případě udělat výjimku?	}{	Vážně? A nemohl byste v mém případě udělat výjimku?	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pochybujete o mé vyjímečnosti pro tuto úlohu?	}
+{	165	}{	Vážně? A nemohl byste v mém případě udělat výjimku?	}{	Vážně? A nemohl byste v mém případě udělat výjimku?	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pochybujete o mé výjimečnosti pro tuto úlohu?	}
 {	171	}{	Je mi líto, ale tam nesmíte.	}{	Je mi líto, ale tam nesmíte.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Poslyšte, já tam nechci nic ukrást nebo tak něco.	}{	Poslyšte, já tam nechci nic ukrást nebo tak něco.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Neseberu nic, co nebudu potřebovat.	}
 {	173	}{	Ale stejně mě tam pustíte, že?	}{	Ale stejně mě tam pustíte, že?	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ale stejně mě tam pustíte, že?	}

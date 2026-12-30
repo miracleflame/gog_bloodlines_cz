@@ -31,7 +31,7 @@
 {	61	}{	Poslyš, mám konexe. Vynahradím ti to... Kurva, zmrtvěla mi noha, sakra! V podstatě mě držíš za koule - udělám cokoliv, co bude v mé moci!	}{	Poslyš, mám konexe. Vynahradím ti to... Kurva, zmrtvěla mi noha, sakra! V podstatě mě držíš za koule - udělám cokoliv, co bude v mé moci!	}{	#	}{	npc.SetDisposition("lay", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	No tak jo. Kde najdu ten Astrolit?	}{	No tak jo. Kde najdu ten Astrolit?	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Toť poctivá cena. Kde je to bouchátko?	}
 {	63	}{	Nic neslibuju. Potřebuju ten Astrolit, kde je?	}{	Nic neslibuju. Potřebuju ten Astrolit, kde je?	}{	761	}{	}{	G.Mercurio_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	Není jasné, jak se má mysl rozhodne. Co to bouchátko?	}
-{	64	}{	To nebude stačit. Chci vedět, kde je ten Astrolit!	}{	To nebude stačit. Chci vedět, kde je ten Astrolit!	}{	881	}{	}{	G.Mercurio_Bad = 3	}{	}{	}{	}{	}{	}{	}{	Mé uši jsou hluché k tvým nářkům. Chci to bouchátko!	}
+{	64	}{	To nebude stačit. Chci vědět, kde je ten Astrolit!	}{	To nebude stačit. Chci vědět, kde je ten Astrolit!	}{	881	}{	}{	G.Mercurio_Bad = 3	}{	}{	}{	}{	}{	}{	}{	Mé uši jsou hluché k tvým nářkům. Chci to bouchátko!	}
 {	71	}{	Šel jsem... Co je tohle za hrbol? To je žebro? Kurva drát, mě snad čouhá ven žebro? Jsem mimo, musíš se podívat ty!	}{	Šel jsem... Co je tohle za hrbol? To je žebro? Kurva drát, mě snad čouhá ven žebro? Jsem mimo, musíš se podívat ty!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Přestaň držkovat a vyklop, kdo ti to udělal, nebo tě dorazím!	}{	Přestaň držkovat a vyklop, kdo ti to udělal, nebo tě dorazím!	}{	841	}{	}{	G.Mercurio_Bad = 1	}{	}{	}{	}{	}{	}{	}{	Odhal, kdo jsou ti neschopní útočníci, nebo to za ně dodělám.	}
 {	73	}{	Jen rozbitá láhev. A teď už mluv, kdo to udělal?	}{	Jen rozbitá láhev. A teď už mluv, kdo to udělal?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hypokratés není mezi mými předky. Kdo tě rozbil, Merkure?	}
@@ -200,22 +200,22 @@
 {	415	}{	Taktickou atomovku.	}{	Taktickou atomovku.	}{	451	}{	G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	Taktickou atomovku.	}
 {	421	}{	Nic lehkýho, dokonce ani tady. Vojenská odstřelovačka ráže 50 udělá z chlapa spoustu malých na docela slušnou vzdálenost. Rozvědka je z toho na nohách. Ovšem můžu sehnat pušku ze zásahovky. Dej mi trochu času.	}{	Nic lehkýho, dokonce ani tady. Vojenská odstřelovačka ráže 50 udělá z chlapa spoustu malých na docela slušnou vzdálenost. Rozvědka je z toho na nohách. Ovšem můžu sehnat pušku ze zásahovky. Dej mi trochu času.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	422	}{	Sháním nějakou jinou zbraň.	}{	Sháním nějakou jinou zbraň.	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji jinou hromovou hůl...	}
-{	423	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožícko...	}
+{	423	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	424	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	425	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl už je někde jinde.	}
 {	431	}{	To, co hledáš, se jmenuje Spazz-15. Mám na ně spojku, ale nějakou dobu už jsem ho neviděl. Asi je v Mexiku. Jakmile se ukáže, pár jich vezmu. Taky se podívám po Dračím dechu. Dobrej kvér. Plive fosforový náboje. Zastav se za pár dní.	}{	To, co hledáš, se jmenuje Spazz-15. Mám na ně spojku, ale nějakou dobu už jsem ho neviděl. Asi je v Mexiku. Jakmile se ukáže, pár jich vezmu. Taky se podívám po Dračím dechu. Dobrej kvér. Plive fosforový náboje. Zastav se za pár dní.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	Sháním nějakou jinou zbraň.	}{	Sháním nějakou jinou zbraň.	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji jinou hromovou hůl...	}
-{	433	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožícko...	}
+{	433	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	434	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	435	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl už je někde jinde.	}
 {	441	}{	Ty po mě chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	Ty po mě chce spousta lidí. Můžou za to filmy. Každej si myslí, jaká je s nima prdel, dokud tím nesejmou svýho kámoše. Blbě se shání. Měl jsem spojku ve Vegas, ale když jsem tam byl naposledy, musel jsem se prostřílet k hranicím sám.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	442	}{	Sháním nějakou jinou zbraň.	}{	Sháním nějakou jinou zbraň.	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji jinou hromovou hůl...	}
-{	443	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožícko...	}
+{	443	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	444	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	445	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl už je někde jinde.	}
 {	451	}{	Jen šílenec by chtěl takovej arzenál. Proto je mají ve Washingtonu.	}{	Jen šílenec by chtěl takovej arzenál. Proto je mají ve Washingtonu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Sháním nějakou jinou zbraň.	}{	Sháním nějakou jinou zbraň.	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji jinou hromovou hůl...	}
-{	453	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožícko...	}
+{	453	}{	Tak ukaž, co prodáváš.	}{	Tak ukaž, co prodáváš.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Ukaž to ghúlské zbožíčko...	}
 {	454	}{	Chtěl bych se spíš na něco zeptat.	}{	Chtěla bych se spíš na něco zeptat.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	455	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	Vrátím se, až budeš něco mít. Dík a sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl už je někde jinde.	}
 {	461	}{	Tohle momentálně mám.	}{	Tohle momentálně mám.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -248,7 +248,7 @@
 {	507	}{	Gary.	}{	Gary.	}{	581	}{	G.Story_State > 45 and G.Story_State < 100 and G.Mercurio_Gary == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Gary.	}
 {	508	}{	Kdysi krásný červ v noře...	}{	Kdysi krásný červ v noře...	}{	791	}{	G.Story_State > 45 and G.Story_State < 100 and G.Mercurio_Gary == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	509	}{	Izák.	}{	Izák.	}{	591	}{	G.Story_State >= 35 and G.Story_State < 90 and G.Mercurio_Nines == 1 and G.Mercurio_Isaac == 0	}{	}{	}{	}{	}{	}{	}{	}{	Zmučený artista.	}
-{	510	}{	Kuei-Jin.	}{	Kuei-Jin.	}{	601	}{	G.Story_State >= 45 and G.Story_State < 100 and G.Mercurio_Sabbat == 1 and G.Mercurio_Kuei == 0	}{	}{	}{	}{	}{	}{	}{	}{	Noční můry z východu...	}
+{	510	}{	Kuei-jin.	}{	Kuei-jin.	}{	601	}{	G.Story_State >= 45 and G.Story_State < 100 and G.Mercurio_Sabbat == 1 and G.Mercurio_Kuei == 0	}{	}{	}{	}{	}{	}{	}{	}{	Noční můry z východu...	}
 {	511	}{	Troika Games.	}{	Troika Games.	}{	611	}{	G.Story_State >= 100	}{	}{	}{	}{	}{	}{	}{	}{	Troika Games.	}
 {	520	}{	To je pro teď všechno. Dík, Mercurio.	}{	To je pro teď všechno. Dík, Mercurio.	}{	0	}{	G.Story_State < 100	}{	}{	}{	}{	}{	}{	}{	}{	To je pro teď všechno. Dík, Mercurio.	}
 {	521	}{	Rád tě zase vidím. Co si dáš dneska?	}{	Rád tě zase vidím. Co si dáš dneska?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -261,37 +261,37 @@
 {	542	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	543	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	544	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	545	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	545	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	551	}{	Typičtí krvežízniví zlosyni, jako z filmů. Před pár lety jsem dělal jednomu týpkovi bodyguarda. Já, ještě dva ghúlové a několik vampírů jako ty.  Sabbati na nás vlítli, pěkně nás zaskočily. Vyvázli jsme jen dva, z toho jeden starší.	}{	Typičtí krvežízniví zlosyni, jako z filmů. Před pár lety jsem dělal jednomu týpkovi bodyguarda. Já, ještě dva ghúlové a několik vampírů jako ty.  Sabbati na nás vlítli, pěkně nás zaskočily. Vyvázli jsme jen dva, z toho jeden starší.	}{	#	}{	}{	G.Mercurio_Sabbat = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	552	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	553	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	554	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	555	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	555	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	561	}{	Nines? Nikdy jsem ho neviděl, ale slýchám o něm už roky. Chová se jako hulvát, ale Anarchové dokážou být zákeřní jako vzteklí psi, když na to dojde. Je jich plný město. Ale s Kamarillou to nemají moc dobrý, tak si na ně dávej pozor.	}{	Nines? Nikdy jsem ho neviděl, ale slýchám o něm už roky. Chová se jako hulvát, ale Anarchové dokážou být zákeřní jako vzteklí psi, když na to dojde. Je jich plný město. Ale s Kamarillou to nemají moc dobrý, tak si na ně dávej pozor.	}{	#	}{	}{	G.Mercurio_Nines = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	563	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	564	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	565	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	565	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	571	}{	Velkej, tichej, kamennej bijec. Nikdy jsem ho neviděl v akci, ale leccos jsem slyšel. On je prý ten poslední, koho uvidíš, když si to rozhážeš s LaCroixem. Prý bojuje jako ďábel. Zrovna takovým nemám potřebu dívat se do očí, chápeš, ne?	}{	Velkej, tichej, kamennej bijec. Nikdy jsem ho neviděl v akci, ale leccos jsem slyšel. On je prý ten poslední, koho uvidíš, když si to rozhážeš s LaCroixem. Prý bojuje jako ďábel. Zrovna takovým nemám potřebu dívat se do očí, chápeš, ne?	}{	#	}{	}{	G.Mercurio_Sheriff = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	572	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	573	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	574	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	575	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	575	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	581	}{	Gary? Promiň, to jméno mi nic neříká.	}{	Gary? Promiň, to jméno mi nic neříká.	}{	#	}{	}{	G.Mercurio_Gary = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	582	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	583	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	584	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	585	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	585	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	591	}{	Izák je v pohodě zákazník. Ze staré školy, žádnej debilní namyšlenec. Takových jako on už moc není. Ale svoje nepřátelství ke Kamarille dává dost najevo. Škoda. Takovej chlap by mohl být hodně užitečnej.	}{	Izák je v pohodě zákazník. Ze staré školy, žádnej debilní namyšlenec. Takových jako on už moc není. Ale svoje nepřátelství ke Kamarille dává dost najevo. Škoda. Takovej chlap by mohl být hodně užitečnej.	}{	#	}{	}{	G.Mercurio_Isaac = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	592	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	593	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	594	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	595	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
-{	601	}{	Tak Kuei-Jin. Něco jako vy, ale jiní. Když přišla Kamarilla do města, Anarchové s nima zrovna dobojovali. Něco ti poradím, nelez do čínské čtvrti, dokud tam naši nezřídí základnu.	}{	Tak Kuei-Jin. Něco jako vy, ale jiní. Když přišla Kamarilla do města, Anarchové s nima zrovna dobojovali. Něco ti poradím, nelez do čínské čtvrti, dokud tam naši nezřídí základnu.	}{	#	}{	}{	G.Mercurio_Kuei = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	595	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	601	}{	Tak Kuei-jin. Něco jako vy, ale jiní. Když přišla Kamarilla do města, Anarchové s nima zrovna dobojovali. Něco ti poradím, nelez do čínské čtvrti, dokud tam naši nezřídí základnu.	}{	Tak Kuei-jin. Něco jako vy, ale jiní. Když přišla Kamarilla do města, Anarchové s nima zrovna dobojovali. Něco ti poradím, nelez do čínské čtvrti, dokud tam naši nezřídí základnu.	}{	#	}{	}{	G.Mercurio_Kuei = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	602	}{	Chtěl bych se zeptat na někoho jiného.	}{	Chtěla bych se zeptat na někoho jiného.	}{	501	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci se optat na něčí obrázek.	}
 {	603	}{	Chtěl bych se zeptat na něco jiného.	}{	Chtěla bych se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	604	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
-{	605	}{	Dík za in info, Mercurio.	}{	Dík za in info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
+{	605	}{	Dík za to info, Mercurio.	}{	Dík za to info, Mercurio.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tu nejsem.	}
 {	611	}{	RPG vývojáři, nejsou z L.A., ale z Irvinu, víc na jihu. Tim Cain, Leonard Boyarsky a Jason Anderson jsou hlavní hráči. Makají na tajném projektu, moc toho neprosáklo. Kamarilla se bojí, že toho vědí až příliš.	}{	RPG vývojáři, nejsou z L.A., ale z Irvinu, víc na jihu. Tim Cain, Leonard Boyarsky a Jason Anderson jsou hlavní hráči. Makají na tajném projektu, moc toho neprosáklo. Kamarilla se bojí, že toho vědí až příliš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	614	}{	Potřebuju výzbroj.	}{	Potřebuju výzbroj.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Potřebuji hračky na bouchání...	}
 {	621	}{	Byl jsem se nechat v centru vyspravit. Když jsem byl v nejvyšších patrech té věže, slyšel jsem LaCroixe řvát přes celou chodbu. Je z toho sarkofágu dost mimo. Jsem rád, že v něm nejsem...	}{	Byl jsem se nechat v centru vyspravit. Když jsem byl v nejvyšších patrech té věže, slyšel jsem LaCroixe řvát přes celou chodbu. Je z toho sarkofágu dost mimo. Jsem rád, že v něm nejsem...	}{	#	}{	}{	G.Mercurio_Fix = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -351,7 +351,7 @@
 {	723	}{	Chci se zeptat na něco jiného.	}{	Chci se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	724	}{	Potřeboval bych něco nakoupit.	}{	Potřebovala bych něco nakoupit.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Vyměňme si vic než jen slova...	}
 {	725	}{	Jako vždycky, dík za info, Mercurio. Čau.	}{	Jako vždycky, dík za info, Mercurio. Čau.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvá slova doléhají do míst, kde už nejsem.	}
-{	731	}{	Do čínské čtvrti nechodím. Nikdo se odtamtud nevrací. Nějak se tam rojí Kuei-Jini. Nevidím do toho a ani nepotřebuju. Držet se dál je má nejlepší rada.	}{	Do čínské čtvrti nechodím. Nikdo se odtamtud nevrací. Nějak se tam rojí Kuei-Jini. Nevidím do toho a ani nepotřebuju. Držet se dál je má nejlepší rada.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	731	}{	Do čínské čtvrti nechodím. Nikdo se odtamtud nevrací. Nějak se tam rojí Kuei-jini. Nevidím do toho a ani nepotřebuju. Držet se dál je má nejlepší rada.	}{	Do čínské čtvrti nechodím. Nikdo se odtamtud nevrací. Nějak se tam rojí Kuei-jini. Nevidím do toho a ani nepotřebuju. Držet se dál je má nejlepší rada.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	Chtěl jsem se zeptat na jiné místo.	}{	Chtěla jsem se zeptat na jiné místo.	}{	321	}{	}{	}{	}{	}{	}{	}{	}{	}{	Popiš mi další lokace...	}
 {	733	}{	Chci se zeptat na něco jiného.	}{	Chci se zeptat na něco jiného.	}{	491	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji odpovědi ze záhybů tvého mozku...	}
 {	734	}{	Potřeboval bych něco nakoupit.	}{	Potřebovala bych něco nakoupit.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0); preBarter("Mercurio")	}{	}{	}{	}{	}{	}{	}{	Vyměňme si vic než jen slova...	}

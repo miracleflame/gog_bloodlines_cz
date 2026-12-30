@@ -26,7 +26,7 @@ SignData
 
 	TextBlock
 	{
-		"Text"		"Jakmile začneš páčit zámek, objeví se tento obdelník. Ukazuje, jak dlouho páčení potrvá.
+		"Text"		"Jakmile začneš páčit zámek, objeví se tento obdélník. Ukazuje, jak dlouho páčení potrvá.
 Pokud počet bodů tvého Páčení dosáhne nebo přesáhne hranici obtížnosti zámku, podaří se ti zámek vypáčit."
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix

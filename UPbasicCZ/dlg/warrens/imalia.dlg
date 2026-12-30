@@ -63,7 +63,7 @@
 {	147	}{	Fajn, udělám to.	}{	Fajn, udělám to.	}{	141	}{	not pc.HasItem("item_g_wireless_camera_1")	}{	pc.GiveItem("item_k_tawni_apartment_key"); pc.GiveItem("item_g_wireless_camera_1"); pc.GiveAmmo("item_g_wireless_camera_1",2)	}{	}{	}{	}{	}{	}{	}{	Provedu ten skutek.	}
 {	148	}{	Fajn, udělám to.	}{	Fajn, udělám to.	}{	141	}{	pc.HasItem("item_g_wireless_camera_1")	}{	pc.GiveItem("item_k_tawni_apartment_key"); pc.GiveAmmo("item_g_wireless_camera_1",3)	}{	}{	}{	}{	}{	}{	}{	Provedu ten skutek.	}
 {	149	}{	Rozmyslím si to... Můžu se na něco zeptat?	}{	Rozmyslím si to... Můžu se na něco zeptat?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
-{	150	}{	No já nevím. Kdyžtak se stavím. Zatím.	}{	No já nevím. Kdyžtak se stavím. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem raději nekdě jinde.	}
+{	150	}{	No já nevím. Kdyžtak se stavím. Zatím.	}{	No já nevím. Kdyžtak se stavím. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem raději někde jinde.	}
 {	151	}{	Čau.	}{	Čau.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Jak se vede, Imalio? Máš minutku?	}{	Jak se vede, Imalio? Máš minutku?	}{	161	}{	G.Imalia_Pissed < 2 and (pc.GetQuestState("Guy") < 1 or pc.GetQuestState("Guy") == 3)	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
 {	153	}{	Čau! Máš se?	}{	Čau! Máš se?	}{	371	}{	pc.GetQuestState("Guy") == 1 and not pc.HasItem("item_g_guy_magazine")	}{	}{	}{	}{	}{	}{	}{	}{	Zdravím, Kleopatro.	}
@@ -73,7 +73,7 @@
 {	161	}{	Jasně. Proč ne.	}{	Jasně. Proč ne.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Proč vlastně tak nenávidíš Tawni?	}{	Proč vlastně tak nenávidíš Tawni?	}{	171	}{	G.Imalia_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Proč ta hrozná nenávist pro Tawni?	}
 {	163	}{	Co žes to chtěla udělat Tawni?	}{	Co žes to chtěla udělat Tawni?	}{	121	}{	G.Imalia_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pověz znova o té hanebné intrice...	}
-{	164	}{	Ještě se mi nepodařilo naistalovat u Tawni ty kamery.	}{	Ještě se mi nepodařilo naistalovat u Tawni ty kamery.	}{	181	}{	G.Imalia_Quest == 2	}{	}{	}{	}{	}{	}{	}{	}{	Ještě musím zasadit tvé obrázkovače...	}
+{	164	}{	Ještě se mi nepodařilo nainstalovat u Tawni ty kamery.	}{	Ještě se mi nepodařilo nainstalovat u Tawni ty kamery.	}{	181	}{	G.Imalia_Quest == 2	}{	}{	}{	}{	}{	}{	}{	}{	Ještě musím zasadit tvé obrázkovače...	}
 {	165	}{	Řekni, jak ses sem vlastně dostala?	}{	Řekni, jak ses sem vlastně dostala?	}{	201	}{	G.Imalia_Story == 0	}{	G.Imalia_Story = 1	}{	}{	}{	}{	}{	}{	}{	Jak tě dostihl náš prokletý stav?	}
 {	166	}{	Hledám Garyho. Víš, kde je?	}{	Hledám Garyho. Víš, kde je?	}{	191	}{	G.Story_State < 45	}{	}{	}{	}{	}{	}{	}{	}{	Sháním Garyho, pána krypty.	}
 {	167	}{	Odcházím.	}{	Odcházím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}

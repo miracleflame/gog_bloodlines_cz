@@ -76,7 +76,7 @@
 {	114	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	117	}{	Už musím běžet.	}{	Už musím běžet.	}{	491	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	118	}{	Už musím běžet.	}{	Už musím běžet.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
-{	119	}{	Mně přijde, že tento rozhovor trvá věky. Nashle.	}{	Mně přijde, že tento rozhovor trvá věky. Nashle.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše vlažné řeci jsou věčnost. Sbohem...	}
+{	119	}{	Mně přijde, že tento rozhovor trvá věky. Nashle.	}{	Mně přijde, že tento rozhovor trvá věky. Nashle.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše vlažné řeči jsou věčnost. Sbohem...	}
 {	121	}{	Právě naopak. Je to pro nás další příležitost najít své místo ve vesmíru, šance povznést naši existenci. Nejsme zatracení a zatížení nějakým prastarým hříchem, jak je tomu v legendě o vašem biblickém praotci.	}{	Právě naopak. Je to pro nás další příležitost najít své místo ve vesmíru, šance povznést naši existenci. Nejsme zatracení a zatížení nějakým prastarým hříchem, jak je tomu v legendě o vašem biblickém praotci.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Když už mluvíme o legendách, slyšela jste o Ankarském sarkofágu?	}{	Když už mluvíme o legendách, slyšela jste o Ankarském sarkofágu?	}{	351	}{	G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Slyšely vaše uši o Ankarském sarkofágu?	}
 {	123	}{	To je legrace. Vy tomu doopravdy věříte?	}{	To je legrace. Vy tomu doopravdy věříte?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vy vážně těm zmateným blábolům věříte?	}
@@ -213,12 +213,12 @@
 {	303	}{	Vy se před nimi nemusíte skrývat?	}{	Vy se před nimi nemusíte skrývat?	}{	161	}{	G.Ming_Humandone == 0 and G.Ming_Human == 1	}{	}{	}{	}{	}{	}{	}{	}{	Skrývají se Kuei-jinové pod závoj tajemství?	}
 {	304	}{	Děláte kněžku lidem i nemrtvým, kteří se na nich pasou?	}{	Děláte kněžku lidem i nemrtvým, kteří se na nich pasou?	}{	171	}{	G.Ming_Humandone == 0 and G.Ming_Human == 2	}{	}{	}{	}{	}{	}{	}{	}{	Vedete smrtelné i mystické duše?	}
 {	305	}{	Proč vlastně sloužíte těm, na kterých se pasete?	}{	Proč vlastně sloužíte těm, na kterých se pasete?	}{	181	}{	G.Ming_Humandone == 0 and G.Ming_Human == 3	}{	}{	}{	}{	}{	}{	}{	}{	Proč vést duše, jež jsou vám potravou?	}
-{	306	}{	Není to těžké zůstat před nimi v tajnosti?	}{	Není to těžké zůstat před nimi v tajnosti?	}{	201	}{	G.Ming_Humandone == 0 and G.Ming_Human == 4	}{	}{	}{	}{	}{	}{	}{	}{	Jak se skýváte před smrtelným stádem?	}
+{	306	}{	Není to těžké zůstat před nimi v tajnosti?	}{	Není to těžké zůstat před nimi v tajnosti?	}{	201	}{	G.Ming_Humandone == 0 and G.Ming_Human == 4	}{	}{	}{	}{	}{	}{	}{	}{	Jak se skrýváte před smrtelným stádem?	}
 {	307	}{	Musíte se před nimi taky schovávat?	}{	Musíte se před nimi taky schovávat?	}{	161	}{	G.Ming_Humandone == 1	}{	}{	}{	}{	}{	}{	}{	}{	Kryjí se Kuei-jinové pod rouškou tajemství?	}
 {	308	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	309	}{	Tak já už půjdu.	}{	Tak já už půjdu.	}{	491	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	310	}{	Tak já už půjdu.	}{	Tak já už půjdu.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
-{	311	}{	O té ankarské relikvii? Co s ní je?	}{	O té ankarské relikvii? Co s ní je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	311	}{	O té Ankarské relikvii? Co s ní je?	}{	O té Ankarské relikvii? Co s ní je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	Víte o ní něco?	}{	Víte o ní něco?	}{	351	}{	G.Ming_Sarcophagus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Víte něco o tom hrozném talismanu?	}
 {	313	}{	Myslíte, že nějak souvisí s Gehennou?	}{	Myslíte, že nějak souvisí s Gehennou?	}{	361	}{	G.Ming_Sarcophagus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Tajemství v kameni, temný otec a temný úsvit Gehenny!	}
 {	314	}{	Víte, kdo jej má?	}{	Víte, kdo jej má?	}{	391	}{	G.Ming_Sarcophagus == 2	}{	}{	}{	}{	}{	}{	}{	}{	Kdo vlastní toto temné tajemství?	}
@@ -316,20 +316,20 @@
 {	501	}{	Vítám tě zpět, našinče. Hledáš zde poučení?	}{	Vítám tě zpět, našinko. Hledáš zde poučení?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	Znáte muže se stříbrnými vlasy?	}{	Znáte muže se stříbrnými vlasy?	}{	601	}{	G.Silver_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hledám muže s kadeřemi ze stříbra...	}
 {	503	}{	Zjistil jsem o tom vašem malém projektu se Syndikátem Fu.	}{	Zjistila jsem o tom vašem malém projektu se Syndikátem Fu.	}{	751	}{	G.Silver_Know == 2	}{	}{	}{	}{	}{	}{	}{	}{	Váš zrůdný komplot s Fu je zmařen!	}
-{	504	}{	Slyšela jste o Ankarském sakrofágu?	}{	Slyšela jste o Ankarském sakrofágu?	}{	351	}{	G.Ming_Sarcophagus == 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Neviděly vaše uši ankarský sarkofág?	}
-{	505	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	311	}{	G.Ming_Sarcophagus > 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte se mnou o tom hrozném ankarském talismanu!	}
+{	504	}{	Slyšela jste o Ankarském sarkofágu?	}{	Slyšela jste o Ankarském sarkofágu?	}{	351	}{	G.Ming_Sarcophagus == 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Neviděly vaše uši Ankarský sarkofág?	}
+{	505	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	Zopakujte mi, co víte o tom sarkofágu...	}{	311	}{	G.Ming_Sarcophagus > 0 and G.Ming_Bros == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte se mnou o tom hrozném Ankarském talismanu!	}
 {	506	}{	Znáte pana Wong Ho?	}{	Znáte pana Wong Ho?	}{	511	}{	G.Tong_Known == 1	}{	}{	}{	}{	}{	}{	}{	}{	Poučila jste také pana Wong Ho?	}
 {	509	}{	Chtěl bych se na něco zeptat...	}{	Chtěla bych se na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	510	}{	Teď zrovna ne. Nashle.	}{	Teď zrovna ne. Nashle.	}{	0	}{	G.Silver_Know == 0 or G.Ming_Ziggy == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vůbec tady nejsem.	}
 {	511	}{	Wong Ho, ano, znám ho dobře.	}{	Wong Ho, ano, znám ho dobře.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	512	}{	Můžete mi o něm znovu povědět?	}{	Můžete mi o něm znovu povědět?	}{	441	}{	pc.GetQuestState("Barabus") < 3	}{	}{	}{	}{	}{	}{	}{	}{	Upleťte mi příbeh o panu Wong Ho...	}
+{	512	}{	Můžete mi o něm znovu povědět?	}{	Můžete mi o něm znovu povědět?	}{	441	}{	pc.GetQuestState("Barabus") < 3	}{	}{	}{	}{	}{	}{	}{	}{	Upleťte mi příběh o panu Wong Ho...	}
 {	513	}{	Mluvil o vás jen v dobrém.	}{	Mluvil o vás jen v dobrém.	}{	521	}{	G.Ming_Highly == 0 and G.Wong_ZQ > 0	}{	}{	}{	}{	}{	}{	}{	}{	Jste bohyní pro jeho slepé oči...	}
 {	514	}{	Jeho dcera byla unesena. Chce po mně, abych ji našel.	}{	Jeho dcera byla unesena. Chce po mně, abych ji našla.	}{	561	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vzali mu poklad a já ho teď hledám...	}
 {	515	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	520	}{	To je jedno. Sbohem.	}{	To je jedno. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}
 {	521	}{	Nabízím spirituální pomoc každému, kdo hledá.	}{	Nabízím spirituální pomoc každému, kdo hledá.	}{	#	}{	}{	G.Ming_Kindred = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	522	}{	A to vám dobře slouží, že?	}{	A to vám dobře slouží, že?	}{	531	}{	pc.CalcFeat("inspection") >= 4 or pc.wits > 3	}{	}{	}{	}{	}{	}{	}{	}{	Vaše vedení vede nebezpečnou stezkou...	}
-{	523	}{	Jeho dcera byla unešena. Chce po mě abych jí našel.	}{	Jeho dcera byla unešena. Chce po mě abych jí našla.	}{	561	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vzali mu poklad a já ho teď hledám...	}
+{	523	}{	Jeho dcera byla unesena. Chce po mě abych jí našel.	}{	Jeho dcera byla unesena. Chce po mě abych jí našla.	}{	561	}{	G.WongHo_Kiki == 1 and G.Kiki_Rescued == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vzali mu poklad a já ho teď hledám...	}
 {	524	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	530	}{	Žádné nehledám. Mějte se.	}{	Žádné nehledám. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}
 {	531	}{	Co se děje, má své opodstatnění. Všechno zapadá do plánu, který nás všechny přesahuje. To už by ti mělo být známo, vampíre.	}{	Co se děje, má své opodstatnění. Všechno zapadá do plánu, který nás všechny přesahuje. To už by ti mělo být známo, vampírko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -342,7 +342,7 @@
 {	563	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	570	}{	Pokusím se. Sbohem.	}{	Pokusím se. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}
 {	571	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	581	}{	Tongové vydírají mnoho místních odbchodů, aby se dostali do jejich prostor. Prohledej zadní ulicky. Přeji ti hodně štěstí.	}{	Tongové vydírají mnoho místních odbchodů, aby se dostali do jejich prostor. Prohledej zadní ulicky. Přeji ti hodně štěstí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	581	}{	Tongové vydírají mnoho místních obchodů, aby se dostali do jejich prostor. Prohledej zadní ulicky. Přeji ti hodně štěstí.	}{	Tongové vydírají mnoho místních obchodů, aby se dostali do jejich prostor. Prohledej zadní ulicky. Přeji ti hodně štěstí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	582	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}
 {	583	}{	Mějte se.	}{	Mějte se.	}{	491	}{	npc.times_talked == 1 and G.Ming_Pissed < 3	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}
 {	584	}{	Mějte se.	}{	Mějte se.	}{	0	}{	npc.times_talked > 1 and G.Ming_Pissed < 3	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}
@@ -357,7 +357,7 @@
 {	620	}{	Ani ne. Nashle.	}{	Ani ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	621	}{	To je nanejvýš nešťastný vývoj událostí.	}{	To je nanejvýš nešťastný vývoj událostí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	Říkali něco o spojenectví mezi Kuei-jiny a LaCroixem.	}{	Říkali něco o spojenectví mezi Kuei-jiny a LaCroixem.	}{	631	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hovořili o tajném spojení s LaCroixem...	}
-{	631	}{	Mohu tě ujistit, že mí agenti, bratři Changové, nemají žádné diplomatické pravomoce.	}{	Mohu tě ujistit, že mí agenti, bratři Changové, nemají žádné diplomatické pravomoce.	}{	#	}{	}{	G.Ming_Bros = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	631	}{	Mohu tě ujistit, že mí agenti, bratři Changové, nemají žádné diplomatické pravomoci.	}{	Mohu tě ujistit, že mí agenti, bratři Changové, nemají žádné diplomatické pravomoci.	}{	#	}{	}{	G.Ming_Bros = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	632	}{	Ale vy ano. Takže paktujete se s LaCroixem nebo ne?	}{	Ale vy ano. Takže paktujete se s LaCroixem nebo ne?	}{	641	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak spojila jste se s šaškem, démonko?	}
 {	633	}{	To není odpověď.	}{	To není odpověď.	}{	641	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vaše slova neobsahují kouska odpovědi...	}
 {	640	}{	Když myslíte... Už musím jít.	}{	Když myslíte... Už musím jít.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}

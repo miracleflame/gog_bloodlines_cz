@@ -43,7 +43,7 @@ Ayako"
 	{
 		"subject"	"Re: Ahoj Hitomi"
 		"sender"	"Ayako33@Jfone.ne.jp"
-		"body"		"Tento víkend jedu na horký pramen, kde naše rodina se spojila. Těsím se velmi. Když my dítě, pamatoval Yukie, co naše kamarádka? Taky se ptát na věci v Amerika. Máš se velmi dobře? Poslat velice obrázci ke mě!
+		"body"		"Tento víkend jedu na horký pramen, kde naše rodina se spojila. Těším se velmi. Když my dítě, pamatoval Yukie, co naše kamarádka? Taky se ptát na věci v Amerika. Máš se velmi dobře? Poslat velice obrázci ke mě!
 Ayako"
 	}
 }

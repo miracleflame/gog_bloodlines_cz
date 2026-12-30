@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Rozhodl jsem se nechat toto dítě naživu.  Bude poučeno o zvyklostech našeho rodu a dostane stejná práva.  Ať nikdo netvrdí, že jsem lhostejný k závazkum a potřebám naší komunity.  Děkuji vám všem, že jste dnes přišli a doufám, že význam dnešního procesu nebude ztracen. Dobrý večer."
+"Rozhodl jsem se nechat toto dítě naživu.  Bude poučeno o zvyklostech našeho rodu a dostane stejná práva.  Ať nikdo netvrdí, že jsem lhostejný k závazkům a potřebám naší komunity.  Děkuji vám všem, že jste dnes přišli a doufám, že význam dnešního procesu nebude ztracen. Dobrý večer."
 }
 WORDS
 {
@@ -393,7 +393,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 284 "Rozhodl jsem se nechat toto dítě naživu.  Bude poučeno o zvyklostech našeho rodu a dostane stejná práva.  Ať nikdo netvrdí, že jsem lhostejný k závazkum a potřebám naší komunity.  Děkuji vám všem, že jste dnes přišli a doufám, že význam dnešního procesu nebude ztracen. Dobrý večer." 0.032 21.952
+PHRASE char 284 "Rozhodl jsem se nechat toto dítě naživu.  Bude poučeno o zvyklostech našeho rodu a dostane stejná práva.  Ať nikdo netvrdí, že jsem lhostejný k závazkům a potřebám naší komunity.  Děkuji vám všem, že jste dnes přišli a doufám, že význam dnešního procesu nebude ztracen. Dobrý večer." 0.032 21.952
 }
 }
 OPTIONS

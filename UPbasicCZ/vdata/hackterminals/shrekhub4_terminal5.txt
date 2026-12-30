@@ -24,7 +24,7 @@ TerminalDefinition
 			"description"	"dostupná spojení"	
 			"runtext"	"uzel schrecknet aktivován:
 
-Paráda... ale radši sebou hoď a zmiz odtamtud, zelenáči. tik-tak... Potřebuješ pomoc? Najdi kancl roba neslera... Jsem v jeho počítači a uvidíme, čo můžu pro tebe udělat... jinak je to na tobě. Díky. A dej na sebe bacha.
+Paráda... ale radši sebou hoď a zmiz odtamtud, zelenáči. tik-tak... Potřebuješ pomoc? Najdi kancl roba neslera... Jsem v jeho počítači a uvidíme, co můžu pro tebe udělat... jinak je to na tobě. Díky. A dej na sebe bacha.
 >m1tn1ck<" // changed by wesp
 			"runscript"	"mitSetQuestNine()"
 			"trigger"	"0"

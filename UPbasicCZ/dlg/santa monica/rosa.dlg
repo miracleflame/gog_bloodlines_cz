@@ -9,7 +9,7 @@
 {	23	}{	Mám toho dost. Sbohem.	}{	Mám toho dost. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde...	}
 {	31	}{	Omlouvám se, někdy vidím... Ale nic, toho si nevšímej.	}{	Omlouvám se, někdy vidím... Ale nic, toho si nevšímej.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Rosa_Fortune = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Máš dar. Prosím, je to důležité. Můžeš mi říct něco dalšího?	}{	Máš dar. Prosím, je to důležité. Můžeš mi říct něco dalšího?	}{	41	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	Vidíš jasně věci, které jsou mi skryty v barevném oparu...	}
-{	33	}{	Ale no tak. Povídej dál.	}{	Ale no tak. Povídej dál.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Náhledni znovu. Třeba můžeme sdílet tu temnou vizi...	}
+{	33	}{	Ale no tak. Povídej dál.	}{	Ale no tak. Povídej dál.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nahlédni znovu. Třeba můžeme sdílet tu temnou vizi...	}
 {	34	}{	Bezvadný. Taky mám dar vykládat naprostý pitomosti. Sbohem.	}{	Bezvadný. Taky mám dar vykládat naprostý pitomosti. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde úplně jinde.	}
 {	41	}{	Jedna ruka ovládá figurky ve hře. Vítězovi zůstane pěšec.	}{	Jedna ruka ovládá figurky ve hře. Vítězovi zůstane pěšec.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Nemohla bys být konkrétnější?	}{	Nemohla bys být konkrétnější?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano. Pěšec ukončí hru.	}

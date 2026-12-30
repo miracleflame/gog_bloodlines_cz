@@ -36,7 +36,7 @@
 {	84	}{	Jen mi to ztěžuješ. Přestaň s tím.	}{	Jen mi to ztěžuješ. Přestaň s tím.	}{	91	}{	Humanity -8	}{	}{	}{	}{	}{	}{	}{	}{	Z toho bulení se mi chce propíchnout ti zornice.	}
 {	85	}{	Jak jsi sakra přežil až do teďka? Každopádně teď jsi skončil.	}{	Jak jsi sakra přežil až do teďka? Každopádně teď jsi skončil.	}{	131	}{	Humanity -8	}{	}{	}{	}{	}{	}{	}{	}{	Mé smilování je stejně mrtvé jako Julius.	}
 {	91	}{	Mů-mů-mů-můžeš m-mě ne-ne-nechat j-j-jít! P-p-p-přísah-ám, ž-že odjedu z L-los A-a-angeles, P-p-řísahám!	}{	Mů-mů-mů-můžeš m-mě ne-ne-nechat j-j-jít! P-p-p-přísah-ám, ž-že odjedu z L-los A-a-angeles, P-p-řísahám!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Ale to by ses pak už nikdy - nikdy - nesměl vrátit.	}{	Ale to by ses pak už nikdy - nikdy - nesměl vrátit.	}{	101	}{	Humanity 8	}{	}{	}{	}{	}{	}{	}{	}{	A pak už tvůj stím nikdy nesmí dopadnout na město temných andělů.	}
+{	92	}{	Ale to by ses pak už nikdy - nikdy - nesměl vrátit.	}{	Ale to by ses pak už nikdy - nikdy - nesměl vrátit.	}{	101	}{	Humanity 8	}{	}{	}{	}{	}{	}{	}{	}{	A pak už tvůj stín nikdy nesmí dopadnout na město temných andělů.	}
 {	93	}{	Já ti nevím. Naštval bych tím dost lidí. Co z toho kouká pro mě?	}{	Já ti nevím. Naštvala bych tím dost lidí. Co z toho kouká pro mě?	}{	121	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Co mi za svůj neživot dáš za pěkné dary?	}
 {	94	}{	To vážně nejde, Juliusi. Promiň.	}{	To vážně nejde, Juliusi. Promiň.	}{	131	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Jediná možnost je pro mě sloužit slepé dámě.	}
 {	95	}{	To si piš, že odjedeš z L.A. Ovšem v pytlíku na kafe.	}{	To si piš, že odjedeš z L.A. Ovšem v pytlíku na kafe.	}{	131	}{	Humanity -8	}{	}{	}{	}{	}{	}{	}{	}{	Z tvých zbytků se bude vařit káva.	}

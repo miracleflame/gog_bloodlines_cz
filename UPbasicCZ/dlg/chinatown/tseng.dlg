@@ -33,22 +33,22 @@
 {	82	}{	To je jedno, radši se podívám na ty zbraně.	}{	To je jedno, radši se podívám na ty zbraně.	}{	0	}{	G.Guns_Tseng == 1 and G.Tseng_Guns == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Tseng")	}{	}{	}{	}{	}{	}{	}{	Dávejte...	}
 {	83	}{	To je jedno, radši se podívám na ty zbraně.	}{	To je jedno, radši se podívám na ty zbraně.	}{	0	}{	G.Guns_Tseng == 0 and G.Tseng_Guns == 1	}{	tsengsShowGuns(); npc.StartBarter(G.Story_State, 0); preBarter("Tseng")	}{	}{	}{	}{	}{	}{	}{	Dávejte...	}
 {	84	}{	Znáte se s Wong Ho?	}{	Znáte se s Wong Ho?	}{	91	}{	G.Tseng_Wong < 2 and G.Ming_Wongho == 1	}{	}{	}{	}{	}{	}{	}{	}{	Rudý Drak má v sobě Wong Ho. Víte to?	}
-{	85	}{	Hledám nězvěstnou osobu, jmenuje se Barabus. Víte něco?	}{	Hledám nězvěstnou osobu, jmenuje se Barabus. Víte něco?	}{	111	}{	G.Tseng_Barabus == 0 and G.Story_State < 55	}{	}{	}{	}{	}{	}{	}{	}{	Víte o Barabusovi, přiznejte se!	}
+{	85	}{	Hledám nezvěstnou osobu, jmenuje se Barabus. Víte něco?	}{	Hledám nezvěstnou osobu, jmenuje se Barabus. Víte něco?	}{	111	}{	G.Tseng_Barabus == 0 and G.Story_State < 55	}{	}{	}{	}{	}{	}{	}{	}{	Víte o Barabusovi, přiznejte se!	}
 {	86	}{	Říká vám něco slovo 'hengeyokai'?	}{	Říká vám něco slovo 'hengeyokai'?	}{	121	}{	G.Yukie_Quest == 1 and G.Tseng_Henge == 0	}{	}{	}{	}{	}{	}{	}{	}{	Hengeyokai! Řekl jste to někdy?	}
 {	89	}{	Už budu muset jít. Nashle.	}{	Už budu muset jít. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	A s tím mizím...	}
 {	91	}{	Ano!	}{	Ano!	}{	#	}{	npc.SetDisposition("BehindBack", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Víte něco užitečného?	}{	Víte něco užitečného?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proneste o něm větu.	}
 {	93	}{	Dobrej chlapík, že?	}{	Dobrej chlapík, že?	}{	91	}{	G.Tseng_Wong == 0	}{	G.Tseng_Wong = 1	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	94	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
+{	94	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další odpověď.	}
 {	95	}{	Moc jste mi pomohl, sbohem.	}{	Moc jste mi pomohl, sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	A s tím mizím...	}
 {	101	}{	[Said furtively]Když půjdete do jeho restaurace... v úterý... po šesté... A když pěkně poprosíte... udělají vám do kotlíku horký sojový sýr. Lahůdka.	}{	[Said furtively]Když půjdete do jeho restaurace... v úterý... po šesté... A když pěkně poprosíte... udělají vám do kotlíku horký sojový sýr. Lahůdka.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Tseng_Wong = 2	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
+{	102	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další odpověď.	}
 {	103	}{	Moc jste mi pomohl, sbohem.	}{	Moc jste mi pomohl, sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	A s tím mizím...	}
 {	111	}{	Ne, nevím! Možná zajděte za Wong Ho v Rudém drakovi... On zná mnoho lidí!	}{	Ne, nevím! Možná zajděte za Wong Ho v Rudém drakovi... On zná mnoho lidí!	}{	#	}{	npc.SetDisposition("BehindBack", 1)	}{	G.Tseng_Barabus = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	112	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
+{	112	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další odpověď.	}
 {	113	}{	Díky a nashle.	}{	Díky a nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	A s tím mizím...	}
 {	121	}{	To je nějaká bylinka? Pravděpodobně jsem mimo.	}{	To je nějaká bylinka? Pravděpodobně jsem mimo.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	G.Tseng_Henge = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	122	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
+{	122	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další odpověď.	}
 {	123	}{	Evidentně se ptám špatného člověka. Tak nashle.	}{	Evidentně se ptám špatného člověka. Tak nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	A s tím mizím...	}
 {	131	}{	Vítejte zpět!	}{	Vítejte zpět!	}{	#	}{	npc.SetDisposition("BehindBack", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Vy jste byl v armádě?	}{	Vy jste byl v armádě?	}{	31	}{	G.Tseng_Guns == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -57,7 +57,7 @@
 {	135	}{	Ukažte zásoby.	}{	Ukažte zásoby.	}{	0	}{	G.Guns_Tseng == 1 and G.Tseng_Guns == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Tseng")	}{	}{	}{	}{	}{	}{	}{	Dávejte...	}
 {	136	}{	Potřebuju lék. Zřejmě něco těžké ráže.	}{	Potřebuju lék. Zřejmě něco těžké ráže.	}{	0	}{	G.Guns_Tseng == 0 and G.Tseng_Guns == 1	}{	tsengsShowGuns(); npc.StartBarter(G.Story_State, 0); preBarter("Tseng")	}{	}{	}{	}{	}{	}{	}{	}
 {	137	}{	Ukažte zásoby.	}{	Ukažte zásoby.	}{	0	}{	G.Guns_Tseng == 0 and G.Tseng_Guns == 1	}{	tsengsShowGuns(); npc.StartBarter(G.Story_State, 0); preBarter("Tseng")	}{	}{	}{	}{	}{	}{	}{	Dávejte...	}
-{	138	}{	Mám dotaz.	}{	Mám dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další opdověď.	}
+{	138	}{	Mám dotaz.	}{	Mám dotaz.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci nakoupit další odpověď.	}
 {	139	}{	Dneska nic nepotřebuju. Mějte se.	}{	Dneska nic nepotřebuju. Mějte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když nakoupím nové zbraně, ty staré budou závidět. Jsem na jiném místě.	}
 {	141	}{	[Softer, concerned]Vy jste z imigračního?	}{	[Softer, concerned]Vy jste z imigračního?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	To si nemyslím...	}{	To si nemyslím...	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ehm, to si nemyslím.	}

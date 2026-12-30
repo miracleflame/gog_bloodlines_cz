@@ -10,7 +10,7 @@ WeaponData
 	"anim_prefix"	" "
 
 	"printname"	"Zlatý prsten"
-	"description"	"Tohle vypadá na prvotřídní prsten. Dobrá práce, dinousauři z North Brea Tech!"
+	"description"	"Tohle vypadá na prvotřídní prsten. Dobrá práce, dinosauři z North Brea Tech!"
 
 	"bucket"		"1"
 	"bucket_position"	"2"

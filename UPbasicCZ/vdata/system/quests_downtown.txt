@@ -468,7 +468,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"5" // Patty 91 San Diego, added by wesp
-			"Description"	"Přesvědčil(a) jsi Patty, aby opustila město. Oznam to Skeltrovi."
+			"Description"	"Přesvědčil(a) jsi Patty, aby opustila město. Oznam to Skelterovi."
 			"Type"		"incomplete"
 			"AwardXP"	"Junky02"
 		}
@@ -476,7 +476,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"6" // added by wesp
-			"Description"	"Přesvědčil(a) jsi Patty, aby opustila město a pak ji zabil(a). Oznam to Skeltrovi."
+			"Description"	"Přesvědčil(a) jsi Patty, aby opustila město a pak ji zabil(a). Oznam to Skelterovi."
 			"Type"		"incomplete"
 		}
 
@@ -490,7 +490,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"8" // added by wesp
-			"Description"	"Podařilo se ti vytočit Skeltra takovým způsobem, že už s tebou nepromluví."
+			"Description"	"Podařilo se ti vytočit Skeltera takovým způsobem, že už s tebou nepromluví."
 			"Type"		"failure"
 		}
 
@@ -518,7 +518,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"3" // Milligan 71,91, 111, 151 / killing Milligan, changed by wesp
-			"Description"	"Problém s Milliganem jsi pro Pishu vyřesil(a). Vrať se do opuštěné nemocnice a řekni jí to."
+			"Description"	"Problém s Milliganem jsi pro Pishu vyřešil(a). Vrať se do opuštěné nemocnice a řekni jí to."
 			"Type"		"incomplete"
 			"AwardXP"	"Necro01"
 		}
@@ -975,7 +975,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"1" // Prince 2 501
-			"Description"	"Prince tě vyzval k zabití vůdce Sabbatu (a ostatně všech, které na cestě k němu potkáš). Jejich útočistě je ve vyhořelém hotelu Hallobrook v centru Los Angeles."
+			"Description"	"Prince tě vyzval k zabití vůdce Sabbatu (a ostatně všech, které na cestě k němu potkáš). Jejich útočiště je ve vyhořelém hotelu Hallowbrook v centru Los Angeles."
 			"Type"		"incomplete"
 		}
 
@@ -1090,7 +1090,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Beckett tě požádal, aby jsi zjistil(a), co Sabbati dělaj ve veřejné knihovně LA. Nejdřív se musíš setkat s jeho přitelem v obchodě s kuřivem v Santa Monice."
+			"Description"	"Beckett tě požádal, aby jsi zjistil(a), co Sabbati dělaj ve veřejné knihovně LA. Nejdřív se musíš setkat s jeho přítelem v obchodě s kuřivem v Santa Monice."
 			"Type"		"incomplete"
 		}
 

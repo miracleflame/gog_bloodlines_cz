@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Policie potvrdila, že nyní vyšetřuje zmizení posádky Elizabeth Dane jako případy vraždy. Existují důkazy, podle kterých byla posádka nebo někteří její členové zabiti, zatím ovšem nebyla zveřejněna žádná jména. Ukázalo se, že jeden kus nákladu na Elizabeth Dane je ankarský sarkofág, který byl objeven na nalezišti v Turecku. Sarkofág byl na cestě do losangeleského přírodopisného muzea k podrobnému prozkoumání a následnému vystavení. Úřady předpokládají, že muzeu sarkofág předají během několika dní."
+"Policie potvrdila, že nyní vyšetřuje zmizení posádky Elizabeth Dane jako případy vraždy. Existují důkazy, podle kterých byla posádka nebo někteří její členové zabiti, zatím ovšem nebyla zveřejněna žádná jména. Ukázalo se, že jeden kus nákladu na Elizabeth Dane je Ankarský sarkofág, který byl objeven na nalezišti v Turecku. Sarkofág byl na cestě do losangeleského přírodopisného muzea k podrobnému prozkoumání a následnému vystavení. Úřady předpokládají, že muzeu sarkofág předají během několika dní."
 }
 WORDS
 {
@@ -669,7 +669,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 503 "Policie potvrdila, že nyní vyšetřuje zmizení posádky Elizabeth Dane jako případy vraždy. Existují důkazy, podle kterých byla posádka nebo někteří její členové zabiti, zatím ovšem nebyla zveřejněna žádná jména. Ukázalo se, že jeden kus nákladu na Elizabeth Dane je ankarský sarkofág, který byl objeven na nalezišti v Turecku. Sarkofág byl na cestě do losangeleského přírodopisného muzea k podrobnému prozkoumání a následnému vystavení. Úřady předpokládají, že muzeu sarkofág předají během několika dní." 0.048 27.728
+PHRASE char 503 "Policie potvrdila, že nyní vyšetřuje zmizení posádky Elizabeth Dane jako případy vraždy. Existují důkazy, podle kterých byla posádka nebo někteří její členové zabiti, zatím ovšem nebyla zveřejněna žádná jména. Ukázalo se, že jeden kus nákladu na Elizabeth Dane je Ankarský sarkofág, který byl objeven na nalezišti v Turecku. Sarkofág byl na cestě do losangeleského přírodopisného muzea k podrobnému prozkoumání a následnému vystavení. Úřady předpokládají, že muzeu sarkofág předají během několika dní." 0.048 27.728
 }
 }
 OPTIONS

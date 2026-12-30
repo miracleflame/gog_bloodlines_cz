@@ -262,7 +262,7 @@ Poznámky: Neřekl bych, že to auto, co zastavil, je jeho."	// changed by wesp
 			"description"	"Roddy Silvers"
 			"runtext"	"Roddy Silvers
 Jistina zapsána 30.5.01 -- Násilí na zvířatech.  Případ #832221.  Výše kauce: 17,000$.  Předmět kauce: Zástava - lovecká puška.  
-Poznámky: Jen protože je nějaké zvíže vzácné, se nemusíš vloupat do zoo a sníst ho, než nadobro vymře."	// changed by wesp
+Poznámky: Jen protože je nějaké zvíře vzácné, se nemusíš vloupat do zoo a sníst ho, než nadobro vymře."	// changed by wesp
 		}
 
 		Function

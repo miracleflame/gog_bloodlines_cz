@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Víte, nevím, co se stalo, ale pan LaCroix říkal, že vás nemám poustět nahoru za žádných okolností. Říkal, že vás mám eskortovat z budovy, takže se obávám, že budete muset odejít."
+"Víte, nevím, co se stalo, ale pan LaCroix říkal, že vás nemám pouštět nahoru za žádných okolností. Říkal, že vás mám eskortovat z budovy, takže se obávám, že budete muset odejít."
 }
 WORDS
 {
@@ -241,7 +241,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 180 "Víte, nevím, co se stalo, ale pan LaCroix říkal, že vás nemám poustět nahoru za žádných okolností. Říkal, že vás mám eskortovat z budovy, takže se obávám, že budete muset odejít." 0.471 11.378
+PHRASE char 180 "Víte, nevím, co se stalo, ale pan LaCroix říkal, že vás nemám pouštět nahoru za žádných okolností. Říkal, že vás mám eskortovat z budovy, takže se obávám, že budete muset odejít." 0.471 11.378
 }
 }
 OPTIONS

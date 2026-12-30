@@ -8,7 +8,7 @@
 {	8	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	9	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	10	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	11	}{	[Affirmitaive Grunt]...	}{	[Affirmitaive Grunt]...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Barry_Move = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	11	}{	[Affirmative Grunt]...	}{	[Affirmative Grunt]...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Barry_Move = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -154,7 +154,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 	{
 	"subject"	"Recenze Tommyho Flaytona"
 	"sender"	"LaCroix"
-	"body"	"Nedávno jsem četl ůmrtní oznámení pana Flaytona v novinách SUN, a musím říci, že jsem velice nespokojen s jeho nečekaným odchodem. Jasně jsi vspomínám, že jsem tě žádal o smrtící recenzi, ne o mrtvého recenzenta. Jsi pro mě zklamáním, novici. Zjevně ti nelze svěřit ani ty nejjednodušší úkoly. -SL"
+	"body"	"Nedávno jsem četl úmrtní oznámení pana Flaytona v novinách SUN, a musím říci, že jsem velice nespokojen s jeho nečekaným odchodem. Jasně jsi vzpomínám, že jsem tě žádal o smrtící recenzi, ne o mrtvého recenzenta. Jsi pro mě zklamáním, novici. Zjevně ti nelze svěřit ani ty nejjednodušší úkoly. -SL"
 	"dependency"	"G.Tommy_Review == 2 and G.Patch_Plus == 1"
 	"runscript"	"G.Prince_Reaction = G.Prince_Reaction -1"
 	}
@@ -189,7 +189,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 	{
 		"subject"	"Druhý síťový uzel"
 		"sender"	"m1tn1ck@DOD.vtm"
-		"body"		"Další terminál je v suterénu divadla Nocturne v centru (viz další mejl). NIKDO TĚ TAM NESMÍ UVIDĚT. Nenech se chytit a nikoho nesmíš zabít. Budeš muset naistalovat bezdrátovou kamerku (instrukce pošlu).  Jakmile bude na místě, přihlaš se do složky 'Bezpecnost' (heslo 'hnata') a spusť 'schrecknet'."
+		"body"		"Další terminál je v suterénu divadla Nocturne v centru (viz další mejl). NIKDO TĚ TAM NESMÍ UVIDĚT. Nenech se chytit a nikoho nesmíš zabít. Budeš muset nainstalovat bezdrátovou kamerku (instrukce pošlu).  Jakmile bude na místě, přihlaš se do složky 'Bezpecnost' (heslo 'hnata') a spusť 'schrecknet'."
 		"dependency"	"G.Shubs_Act == 1"
 		"runscript"	"G.Shubs_Email = 2; mitSetQuestFour(); putStuffInMailBox()"
 	}
@@ -243,7 +243,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 	{
 		"subject"	"Knihovna"
 		"sender"	"beckett@legend.vtm"
-		"body"	"Zdravím tě, mládě. LaCroix tě chválil pro výjimečné schopnosti, proto doufám, že mi budeš moci asistovat. Můj kolega Gangrel jménem Scott, který pro mě dělal ve veřejné knihovně výzkum ohledně toho nechvalně známého sarkofágu, si tam všimnul někoho z Lasombry! Jelikož jsem momentálně zaneprázdněn, sejdi se s ním prosím místo mě v santamonickém obchodě s kuřivem a zjisti podrobnosti. Přitomnost Sabbatu je ostatně vždy problém a nechceme přece, aby se naše vzácné znalosti dostaly do nesprávných rukou, není-liž pravda?
+		"body"	"Zdravím tě, mládě. LaCroix tě chválil pro výjimečné schopnosti, proto doufám, že mi budeš moci asistovat. Můj kolega Gangrel jménem Scott, který pro mě dělal ve veřejné knihovně výzkum ohledně toho nechvalně známého sarkofágu, si tam všimnul někoho z Lasombry! Jelikož jsem momentálně zaneprázdněn, sejdi se s ním prosím místo mě v santamonickém obchodě s kuřivem a zjisti podrobnosti. Přítomnost Sabbatu je ostatně vždy problém a nechceme přece, aby se naše vzácné znalosti dostaly do nesprávných rukou, není-liž pravda?
 		--Beckett"
 		"dependency"	"G.Library_Ready >= 1 and G.Patch_Plus == 1"
 		"runscript"	"librarySetQuest()"
@@ -285,7 +285,7 @@ Bertram"
 		"subject"	"Děkuji"
 		"sender"	"VV@Vesuvius.vtm"
 		"body"		"Drahý našinče,
-znovu chci poděkovat za všechny tvé služby. Musíš vědět, že jsem to myslela vážně, když jsem říkala, že tě zbožnuji. Díky tobě mám pocit, že svět není až tak temný a beznadějný. Doufám, že se znovu uvidíme v mém klubu. A v mých snech.
+znovu chci poděkovat za všechny tvé služby. Musíš vědět, že jsem to myslela vážně, když jsem říkala, že tě zbožňuji. Díky tobě mám pocit, že svět není až tak temný a beznadějný. Doufám, že se znovu uvidíme v mém klubu. A v mých snech.
 S láskou,
 VV"
 		"dependency"	"G.Velvet_Email == 1 and G.Story_State >= 45"
@@ -453,7 +453,7 @@ Myslíš, že mi můj zevnějšek bude bránit, aby mě lidé brali jako básní
 	{
 		"subject"	"O té noci"
 		"sender"	"Romero@DeadHead.vtm"
-		"body"		"Čau, jen bych ti chtěl napsat, že to, co se mezi námi stalo, bylo vážně vyjímečné. Jseš super holka, vážně, ale každý z nás je z jiného světa. Neříkám, že bych se chtěl bránit, kdyby byla vhodná chvilka, ale zároveň si myslím, že bysme se měli chovat jako profesionálové. V hloubi duše doufám, že pochopíš, že to tak bude nejlepší.
+		"body"		"Čau, jen bych ti chtěl napsat, že to, co se mezi námi stalo, bylo vážně výjimečné. Jseš super holka, vážně, ale každý z nás je z jiného světa. Neříkám, že bych se chtěl bránit, kdyby byla vhodná chvilka, ale zároveň si myslím, že bysme se měli chovat jako profesionálové. V hloubi duše doufám, že pochopíš, že to tak bude nejlepší.
 Zůstaň krásná,
 Romero"
 		"dependency"	"G.Romero_Boink >= 1 and G.Story_State >=70"

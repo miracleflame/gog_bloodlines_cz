@@ -38,7 +38,7 @@
 {	101	}{	Copak potřebuješ?	}{	Copak potřebuješ?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Mluvil jsem s tvým ghúlem, Knoxem.	}{	Mluvila jsem s tvým ghúlem, Knoxem.	}{	701	}{	G.Knox_Bertram > 0 and G.Bertram_Knox == 0	}{	G.Bertram_Knox = 1	}{	}{	}{	}{	}{	}{	}{	Znám se s tvým malým zlatým ghúlem.	}
 {	103	}{	Co bylo mezi tebou a Terezou?	}{	Co bylo mezi tebou a Terezou?	}{	41	}{	G.Bertram_Feud == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	104	}{	Slyšels něco o tom seriovém vrahovi?	}{	Slyšels něco o tom seriovém vrahovi?	}{	681	}{	pc.GetQuestState("Serial") > 0 and pc.GetQuestState("Serial") < 8 and G.Bertram_Serial == 0	}{	G.Bertram_Serial = 1	}{	}{	}{	}{	}{	}{	}{	Viděl jsi zabijáka skrytého ve stínu?	}
+{	104	}{	Slyšels něco o tom sériovém vrahovi?	}{	Slyšels něco o tom sériovém vrahovi?	}{	681	}{	pc.GetQuestState("Serial") > 0 and pc.GetQuestState("Serial") < 8 and G.Bertram_Serial == 0	}{	G.Bertram_Serial = 1	}{	}{	}{	}{	}{	}{	}{	Viděl jsi zabijáka skrytého ve stínu?	}
 {	105	}{	Co ta válka s Janusovou dcerou?	}{	Co ta válka s Janusovou dcerou?	}{	861	}{	G.Bertram_Feud == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	106	}{	Jen jsem ti chtěl říct, že LaCroix je pryč.	}{	Jen jsem ti chtěla říct, že LaCroix je pryč.	}{	781	}{	G.Credits_Running == 1	}{	}{	}{	}{	}{	}{	}{	}{	Přináším zprávu, že šaškoprinc padl.	}
 {	107	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	G.Bertram_Ready == 2 and G.Bertram_Goodjob == 1	}{	}{	}{	}{	}{	}{	}{	}{	Chci najít odpovědi v tvé překypující mozkovně...	}
@@ -91,7 +91,7 @@
 {	195	}{	Víš něco o Kuei-jinech?	}{	Víš něco o Kuei-jinech?	}{	491	}{	G.Gary_Quest > 0 and G.Story_State < 90	}{	}{	}{	}{	}{	}{	}{	}{	Odkryj závoj z východního děsu Kuei-jinu!	}
 {	200	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	201	}{	Je to banda nespokojenců. Dostali se nahoru tím, že vyburcovali lůzu, co kolem sebe mají. Jako by to bylo nějaký umění. Nic se nerodí rychleji než pohrdání a o tom všichni Brujahové[BROO-ha] jsou. Závist a pohrdání.	}{	Je to banda nespokojenců. Dostali se nahoru tím, že vyburcovali lůzu, co kolem sebe mají. Jako by to bylo nějaký umění. Nic se nerodí rychleji než pohrdání a o tom všichni Brujahové[BROO-ha] jsou. Závist a pohrdání.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	202	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé pohrdáníhodné prdele?	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé pohrdáníhodné prdele?	}{	211	}{	IsClan(pc,"Brujah")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	202	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé opovrženíhodné prdele?	}{	A nebude tvá hlava závidět, když tě teď nakopnu do tvé opovrženíhodné prdele?	}{	211	}{	IsClan(pc,"Brujah")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	Zeptal bych se na jiný klan...	}{	Zeptala bych se na jiný klan...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrhni světlo na jiný klan...	}
 {	204	}{	Chci se něco dovědět o sektách.	}{	Chci se něco dovědět o sektách.	}{	451	}{	G.Bertram_Sects == 0	}{	G.Bertram_Sects = 1	}{	}{	}{	}{	}{	}{	}{	Můžeš otevřít mé oči, pokud jde o sekty?	}
 {	205	}{	Chtěl bych se dozvědět víc o sektách.	}{	Chtěla bych se dozvědět víc o sektách.	}{	191	}{	G.Bertram_Sects == 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevřeš mi oči ohledně sekt?	}
@@ -308,7 +308,7 @@
 {	659	}{	Tak já půjdu, Bertrame. Měj se.	}{	Tak já půjdu, Bertrame. Měj se.	}{	0	}{	G.Story_State >= 10	}{	}{	}{	}{	}{	}{	}{	}{	Nikdo není tak šeredný jako ty. Sbohem.	}
 {	660	}{	Tak já půjdu, Bertrame. Měj se.	}{	Tak já půjdu, Bertrame. Měj se.	}{	661	}{	G.Story_State < 10	}{	}{	}{	}{	}{	}{	}{	}{	Nikdo není tak šeredný jako ty. Sbohem.	}
 {	661	}{	Radši se vrať zpátky do centra. Princ LaCroix bude chtít slyšet každý detail tvého úspěchu.	}{	Radši se vrať zpátky do centra. Princ LaCroix bude chtít slyšet každý detail tvého úspěchu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	662	}{	Jsem na ceste.	}{	Jsem na ceste.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Žlutá ponorka čeká.	}
+{	662	}{	Jsem na cestě.	}{	Jsem na cestě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Žlutá ponorka čeká.	}
 {	671	}{	To je LaCroixova pravá ruka. Kromě něj ho nikdo v podstatě nezná. Nikdo ani neví, jak se ten chlápek jmenuje. Ale koluje o něm plno drbů. LaCroix ho prý našel někde v Africe před víc než sto lety. Evidentně to mezi nima klape.	}{	To je LaCroixova pravá ruka. Kromě něj ho nikdo v podstatě nezná. Nikdo ani neví, jak se ten chlápek jmenuje. Ale koluje o něm plno drbů. LaCroix ho prý našel někde v Africe před víc než sto lety. Evidentně to mezi nima klape.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	672	}{	Chci se zeptat na někoho jiného...	}{	Chci se zeptat na někoho jiného...	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	673	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

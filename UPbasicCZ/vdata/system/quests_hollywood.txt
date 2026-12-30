@@ -112,7 +112,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"4" //	Isaac 521
-			"Description"	"Izák chce, aby ses 'postaral(a)' o chrliče, co se zabydlel ve starém asijském divadle. Také jsi viděl(a) knihu o chrličích v tremerské lóži v centru. Možná by stálo za to navštívit tamního regenta, Maxmilliana Strausse."
+			"Description"	"Izák chce, aby ses 'postaral(a)' o chrliče, co se zabydlel ve starém asijském divadle. Také jsi viděl(a) knihu o chrličích v tremerské lóži v centru. Možná by stálo za to navštívit tamního regenta, Maximiliana Strausse."
 			"Type"		"incomplete"
 		}
 
@@ -126,7 +126,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"6" // added by wesp
-			"Description"	"Zničil(a) jsi chrliče po tom, cos ho přesvedčil(a), aby spojil síly s Izákem. Takové plýtvání! Bež mu to říct."
+			"Description"	"Zničil(a) jsi chrliče po tom, cos ho přesvědčil(a), aby spojil síly s Izákem. Takové plýtvání! Bež mu to říct."
 			"Type"		"incomplete"
 		}
 
@@ -140,7 +140,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"8" // added by wesp
-			"Description"	"Vyřídil(a) jsi Izákovi, že problém s chrličem je vyřešen. Není zapotřebí teď řikat regentovi, že jsi ho zradil(a)."
+			"Description"	"Vyřídil(a) jsi Izákovi, že problém s chrličem je vyřešen. Není zapotřebí teď říkat regentovi, že jsi ho zradil(a)."
 			"Type"		"success"
 		}
 
@@ -366,7 +366,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"2" // Tommy 71, 91, 101, changed by wesp
-			"Description"	"Podařilo se ti přemluvit Tommyho Flaytona, aby napsal na restauraci Cavoletti negativní recenzi. Měl(a) by sis skontrolovat e-maily."
+			"Description"	"Podařilo se ti přemluvit Tommyho Flaytona, aby napsal na restauraci Cavoletti negativní recenzi. Měl(a) by sis zkontrolovat e-maily."
 			//changed by dan_upright 29/11/04
 			"Type"		"incomplete"
 			//changes end
@@ -405,7 +405,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"2" // plant cameras
-			"Description"	"Podařilo se ti naistalovat kamery v Tawnině bytě. Teď se připoj do jejího počítače s heslem 'kleopatra' a kamery spusť."
+			"Description"	"Podařilo se ti nainstalovat kamery v Tawnině bytě. Teď se připoj do jejího počítače s heslem 'kleopatra' a kamery spusť."
 			"Type"		"incomplete"
 		}
 

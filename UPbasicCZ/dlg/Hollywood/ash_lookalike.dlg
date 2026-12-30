@@ -31,12 +31,12 @@
 {	62	}{	Chci, abys je dal skutečnýmu Ashovi.	}{	Chci, abys je dal skutečnýmu Ashovi.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Musíš se stát Ashem a on tebou.	}
 {	63	}{	Buď si je sundáš sám nebo ti je sundám já.	}{	Buď si je sundáš sám nebo ti je sundám já.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Stáhnu z tebe kůži, hade.	}
 {	71	}{	A co budu mít pak na sobě?	}{	A co budu mít pak na sobě?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	72	}{	Vídíš tamtoho chlápka? Dostaneš jeho hadry.	}{	Vídíš tamtoho chlápka? Dostaneš jeho hadry.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Stane se z tebe Ash a již nebudeš náhradník.	}
+{	72	}{	Vidíš tamtoho chlápka? Dostaneš jeho hadry.	}{	Vidíš tamtoho chlápka? Dostaneš jeho hadry.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Stane se z tebe Ash a již nebudeš náhradník.	}
 {	73	}{	Budeš mít na sobě pořádnej monokl, jestli budeš dál držkovat.	}{	Budeš mít na sobě pořádnej monokl, jestli budeš dál držkovat.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jizvy mé netrpělivosti, když neuděláš, co chci.	}
 {	81	}{	To je šílený... to je, to je... Já věděl, že jsem měl jít dneska do Glazury. [Scared]Tak jo. Co mám udělat?	}{	To je šílený... to je, to je... Já věděl, že jsem měl jít dneska do Glazury. [Scared]Tak jo. Co mám udělat?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	G.Ash_Switch = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Běž počkat na záchody. Pak si vyměníš šaty s chlápkem, co vypadá jako ty.	}{	Běž počkat na záchody. Pak si vyměníš šaty s chlápkem, co vypadá jako ty.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vstup na toalety a staň se tím, kdo je tvé dvojče.	}
 {	91	}{	Smůla, panenko. Autogramy nedávám.	}{	Smůla, panenko. Autogramy nedávám.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	A nepozveš mě na panáka? Nakonec je to tvůj bar.	}{	A nepozveš mě na panáka? Nakonec je to tvůj bar.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak mě zalij dovozovým pitím, ať vídím, že se staráš.	}
+{	92	}{	A nepozveš mě na panáka? Nakonec je to tvůj bar.	}{	A nepozveš mě na panáka? Nakonec je to tvůj bar.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak mě zalij dovozovým pitím, ať vidím, že se staráš.	}
 {	93	}{	Ashi, jsem vážně tvá velká fanynka.	}{	Ashi, jsem vážně tvá velká fanynka.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem tvá velká, velká, velká, velká, velká fanynka.	}
 {	94	}{	Řekni tu hlášku ze Záporné nuly. Tu fakt miluju. Víš, kterou myslím...	}{	Řekni tu hlášku ze Záporné nuly. Tu fakt miluju. Víš, kterou myslím...	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci, abys řekl ta slova jako na stříbrném plátně... Prosím.	}
 {	95	}{	Komu říkáš panenko, já jsem chlap.	}{	Komu říkáš panenko, já jsem chlap.	}{	31	}{	}{	G.Ash_Switch = 4	}{	}{	}{	}{	}{	}{	}{	Panenka? Měl by sis zahrát na doktory a vyšetřit mě. To by bylo překvápko.	}

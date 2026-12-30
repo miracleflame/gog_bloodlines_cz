@@ -63,7 +63,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Šípy do kuše"
-		"ammodescription"	"Moderní šípy do kuše s fosforovym hrotem."	// changed by Wesp
+		"ammodescription"	"Moderní šípy do kuše s fosforovým hrotem."	// changed by Wesp
 
 		"Size"			"1"	// changed by Wesp
 		"Default_Size"		"1"

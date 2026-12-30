@@ -12,7 +12,7 @@ SignData
 
 	TextBlock
 	{
-		"Text"		"Jakmile začneš sát, uvidíš tento obdelník.
+		"Text"		"Jakmile začneš sát, uvidíš tento obdélník.
 Ten představuje množství krve tvé oběti.
 Musíš přestat pít dřív, než vysaješ všechnu krev, jinak svou oběť zabiješ.
 Pít přestaneš stejnou klávesou."

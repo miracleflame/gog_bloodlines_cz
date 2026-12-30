@@ -14,7 +14,7 @@ SignData	// added by wesp
 	{
 		"Text"		"                       Varování!
 Zdá se, že se na tomto systému nepodařilo zkompilovat jeden důležitý skript v Pythonu!
-Zřejmě hraješ v prostředí Linux Wine bez spustění loader.exe.
+Zřejmě hraješ v prostředí Linux Wine bez spuštění loader.exe.
 Najdeš ho pojmenovaný jako VtM Bloodlines Game Mod Loader mezi uživatelskými programy v úvodním menu."
 		"Font"		"ParagraphText"
 		"XPos"		"324"

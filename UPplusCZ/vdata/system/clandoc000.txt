@@ -835,7 +835,7 @@ Výhody: Každý zisk Lidskosti se násobí dvěma a její zvyšování je levn�
 		{
 			"TemplateName"			"Player_Tremere"
 			"Name"				"Tremere "			// changed by wesp
-			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvími má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
 Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."
@@ -2650,7 +2650,7 @@ Výhody: Každý zisk Lidskosti se násobí dvěma a její zvyšování je levn�
 		{
 			"TemplateName"			"mp-tremere"	// changed by wesp
 			"Name"				"Tremere"
-			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvými má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
+			"Description"			"Kouzelníci magie krve zrození při rituálech spojených s vampírským kanibalstvím. Pro ostatní jsou nejméně důvěryhodným klanem. Rituál, kterým se změnili z živých mágů na nemrtvé netvory, je připravil o jejich schopnosti. Jako náhradu si vytvořili Divotvorství, mocnou magii krve, kterou žárlivě střeží jako oko v hlavě. Nikdo jiný z velké Rodiny tuto schopnost nemá. Honba za temnými tajemstvími má u Tremerů přednost před čímkoliv jiným, což je oslabilo. Atributy Kondice nelze zvyšovat nad úroveň 4."	// changed by wesp
 			"ShortDescription"		"
 Výhody: Divotvorství. Schopnost využívat Dominanci v rozhovoru."	// changed by wesp
 			"ShortPenaltyDescription"	"Nevýhody: Žádný atribut kondice nemůže mít více než 4 body."

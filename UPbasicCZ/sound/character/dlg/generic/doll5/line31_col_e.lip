@@ -1,7 +1,7 @@
 VERSION 1.2
 PLAINTEXT
 {
-"Jsem šílený, nechci vědet, co ti udělám!"
+"Jsem šílený, nechci vědět, co ti udělám!"
 }
 WORDS
 {
@@ -81,7 +81,7 @@ CLOSECAPTION
 {
 english
 {
-PHRASE char 42 "Jsem šílený, nechci vědet, co ti udělám!" 0.080 2.960
+PHRASE char 42 "Jsem šílený, nechci vědět, co ti udělám!" 0.080 2.960
 }
 }
 OPTIONS

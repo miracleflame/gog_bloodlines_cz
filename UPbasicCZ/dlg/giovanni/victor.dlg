@@ -19,7 +19,7 @@
 {	45	}{	Dobrou noc.	}{	Dobrou noc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsem zde.	}
 {	51	}{	Zmizte odsud. Na škole jsem závodně boxoval, tak pozor na nějaké zbrklosti.	}{	Zmizte odsud. Na škole jsem závodně boxoval, tak pozor na nějaké zbrklosti.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Victor_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Teď jste to posral.... Aaaarrrrr!	}{	Teď jste to posral.... Aaaarrrrr!	}{	0	}{	Humanity -3	}{	gio1_panicVictorMaria(); pc.FrenzyTrigger()	}{	}{	}{	}{	}{	}{	}{	Já už nejsem já... Blíží se to... ARGH!!!	}
-{	53	}{	Doufám, že tu pozvánku máte v lebce, protože teď vám rozmlátím hlavu.	}{	Doufám, že tu pozvánku máte v lebce, protože teď vám rozmlátím hlavu.	}{	0	}{	}{	gio1_panicVictorMaria()	}{	}{	}{	}{	}{	}{	}{	Doufám, že tu pozvánku máte v lebce, protže teď vám rozmlátím hlavu.	}
+{	53	}{	Doufám, že tu pozvánku máte v lebce, protože teď vám rozmlátím hlavu.	}{	Doufám, že tu pozvánku máte v lebce, protože teď vám rozmlátím hlavu.	}{	0	}{	}{	gio1_panicVictorMaria()	}{	}{	}{	}{	}{	}{	}{	Doufám, že tu pozvánku máte v lebce, protože teď vám rozmlátím hlavu.	}
 {	54	}{	Začít potíže? Pane, já sám jsem potíž.	}{	Začít potíže? Pane, já sama jsem potíž.	}{	0	}{	}{	gio1_panicVictorMaria()	}{	}{	}{	}{	}{	}{	}{	Potíže začaly, než jste vůbec promluvil. Takhle chutná vztek!	}
 {	55	}{	... Tak já půjdu.	}{	... Tak já půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nebuďme zbrklí na zbrklost... Jsem pryč.	}
 {	61	}{	Tak to se možná uvidíme vevnitř. Máte s sebou pozvánku, že?	}{	Tak to se možná uvidíme vevnitř. Máte s sebou pozvánku, že?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -47,7 +47,7 @@
 {	152	}{	Pospěšte si, myslím, že bude zvracet.	}{	Pospěšte si, myslím, že bude zvracet.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Rychle, než poztrácí svůj vnitřek.	}
 {	161	}{	Budu si to pamatovat, ale očekávají nás vevnitř. Omluvte mě.	}{	Budu si to pamatovat, ale očekávají nás vevnitř. Omluvte mě.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Victor_Bother = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	171	}{	Viktor... Viktor Rosselini.	}{	Viktor... Viktor Rosselini.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	171	}{	Viktor... Viktor Rossellini.	}{	Viktor... Viktor Rossellini.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Snad se uvidíme vevnitř, Viktore.	}{	Snad se uvidíme vevnitř, Viktore.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme v temné uličče. Nebo vevnitř. Odcházím.	}
 {	181	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	G.Victor_Dominate = 1; G.Victor_Know = 1; pc.GiveItem("item_g_giovanni_invitation_victor")	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Děkuju, já.	}{	Děkuju, já.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

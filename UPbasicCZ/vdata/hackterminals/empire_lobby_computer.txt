@@ -1,6 +1,6 @@
 TerminalDefinition
 {
-	"screen saver"		"Dobrodružtví Monakla!"		// Bounces around on the screen when the terminal is not being used. 
+	"screen saver"		"Dobrodružství Monakla!"		// Bounces around on the screen when the terminal is not being used. 
 	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
 	LogonScreen	// displayed when the user first logs on
@@ -76,7 +76,7 @@ TerminalDefinition
 		{
 			"name"		"Buffalo"
 			"description"	"Zavřeno"
-			"runtext"	"Apartmán Buffalo (šešté podlaží) je UZAVŘEN kvůli kriminálnímu vyšetřování."
+			"runtext"	"Apartmán Buffalo (šesté podlaží) je UZAVŘEN kvůli kriminálnímu vyšetřování."
 			"dependency"		"G.Venus_Boris == 2 and G.PP == 1"
 		}
 

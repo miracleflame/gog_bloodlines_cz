@@ -20,7 +20,7 @@
 {	36	}{	Teď zrovna nic. Zatím nashle...	}{	Teď zrovna nic. Zatím nashle...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	41	}{	[scared]No dobře. Promiňte. Nechci dělat potíže, pane. Co byste potřeboval?	}{	[scared]No dobře. Promiňte. Nechci dělat potíže, slečno. Co byste potřebovala?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Flynn_Bitch = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	To je lepší. Když mě teď budeš obskakovat, měl bych vědět, jak se jmenuješ...	}{	To je lepší. Když mě teď budeš obskakovat, měla bych vědět, jak se jmenuješ...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	51	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontatku furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontatku furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontaktu furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	[snickering]Neříkej... Tohle je Hollywood. S takovýma typama jako ty jsem v kontaktu furt. Takže ještě pár takových keců a má držka nebude tvůj jedinej problém...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Tak jo, promiň. Hele, chci se na něco zeptat...	}{	Tak jo, promiň. Hele, chci se na něco zeptat...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	Tak se ukaž, vepřová hlavo.	}{	Tak se ukaž, vepřová hlavo.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	Tady to stojí za hovno. Mizím odsud...	}{	Tady to stojí za hovno. Mizím odsud...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -28,7 +28,7 @@
 {	62	}{	Řekni mi něco o tomhle podniku.	}{	Řekni mi něco o tomhle podniku.	}{	71	}{	G.Flynn_Filth == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o Hříšném kýblu.	}
 {	63	}{	Řekni mi něco o Hollywoodu...	}{	Řekni mi něco o Hollywoodu...	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz příběh celuloidového města!	}
 {	64	}{	Říká ti něco Zrzavá labuť?	}{	Říká ti něco Zrzavá labuť?	}{	241	}{	G.PC_KnowsDMP == 0 and G.Ginger_Swan == 1 and pc.GetQuestState("Courier") < 5	}{	}{	}{	}{	}{	}{	}{	}{	Hledám Zrzavou labuť!	}
-{	65	}{	Říká ti něco Posmrtná maska?	}{	Říká ti něco Posmrtná maska?	}{	91	}{	G.Isaac_Quest == 1 and G.Flynn_HeardDMP == 0 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Masku smtri?	}
+{	65	}{	Říká ti něco Posmrtná maska?	}{	Říká ti něco Posmrtná maska?	}{	91	}{	G.Isaac_Quest == 1 and G.Flynn_HeardDMP == 0 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Masku smrti?	}
 {	66	}{	Zopakuj mi, co víš o Masce smrti...	}{	Zopakuj mi, co víš o Masce smrti...	}{	121	}{	G.Flynn_HeardDMP == 1 and G.Flynn_Tapeknows == 0 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o Masce smrti!	}
 {	67	}{	Flynne, musím najít Masku smrti!	}{	Flynne, musím najít Masku smrti!	}{	171	}{	G.Flynn_Tapeknows == 1 and G.Flynn_Message == 0	}{	}{	}{	}{	}{	}{	}{	}{	Musím odseknou Masku smrti, zvrhlý princi!	}
 {	68	}{	Sháním konkrétní číslo časáku Guy...	}{	Sháním konkrétní číslo časáku Guy...	}{	401	}{	G.Imalia_Guymag == 1 and G.Flynn_Guymag == 0 and G.Flynn_Sticky == 0	}{	G.Flynn_Guymag = 1	}{	}{	}{	}{	}{	}{	}{	Hledám jistý magazín Guy!	}
@@ -52,7 +52,7 @@
 {	103	}{	Možná. Takže radši začni zpívat, mizero.	}{	Možná. Takže radši začni zpívat, mizero.	}{	171	}{	}{	G.Flynn_Cop = 1	}{	}{	}{	}{	}{	}{	}{	V kapse placka a v břiše kobliha. Mluv!	}
 {	106	}{	Tohle je nuda. Měj se.	}{	Tohle je nuda. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemůžeš na mě mluvit, jelikož jsem pryč.	}
 {	111	}{	[snickers, incredulous]Tys o nich četl v časáku? Ale hovno. Vypadám snad, že mě má máma vymáčkla na svět včera? O PM jsi v žádným posraným časáku nečet.	}{	[snickers, incredulous]Tys o nich četla v časáku? Ale hovno. Vypadám snad, že mě má máma vymáčkla na svět včera? O PM jsi v žádným posraným časáku nečetla.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	112	}{	No dobře, kecám. Jen sháním informace.	}{	No dobře, kecám. Jen sháním informace.	}{	101	}{	Persuasion -6	}{	}{	}{	}{	}{	}{	}{	}{	Vidíš na mých rtech skrny od lži. Mám otázky bez odpovědi...	}
+{	112	}{	No dobře, kecám. Jen sháním informace.	}{	No dobře, kecám. Jen sháním informace.	}{	101	}{	Persuasion -6	}{	}{	}{	}{	}{	}{	}{	}{	Vidíš na mých rtech skvrny od lži. Mám otázky bez odpovědi...	}
 {	113	}{	Byl to plátek z podsvětí. Nejspíš ho neznáš.	}{	Byl to plátek z podsvětí. Nejspíš ho neznáš.	}{	121	}{	Persuasion 6	}{	}{	}{	}{	}{	}{	}{	}{	Jeho jméno je tak tajné, že ho nemohu vyslovit...	}
 {	114	}{	Jestli se mnou budeš mluvit takhle, budu zítra číst tvůj nekrolog. Zatím.	}{	Jestli se mnou budeš mluvit takhle, budu zítra číst tvůj nekrolog. Zatím.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	115	}{	No nic, jdu pryč.	}{	No nic, jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}

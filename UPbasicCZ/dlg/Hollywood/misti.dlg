@@ -10,7 +10,7 @@
 {	15	}{	Tolik? I pro mě? No tak, zlato, 40 stačí, ne?	}{	Tolik? I pro mě? No tak, zlato, 40 stačí, ne?	}{	41	}{	Seduction 6 & (pc.CurrentMoney() >= 40 and IsClan (pc,"Toreador"))	}{	pc.MoneyRemove( 40 ); G.Misti_Regular = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	16	}{	Víš, nemám zrovna na rozhazování...	}{	Víš, nemám zrovna na rozhazování...	}{	71	}{	}{	G.Misti_Regular = 1	}{	}{	}{	}{	}{	}{	}{	Má kapsa je prázdná jako má hlava...	}
 {	20	}{	Zapomeň. Jdu pryč.	}{	Zapomeň. Jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
-{	21	}{	Nazdárek. Ráda tě zase vídím, zlatíčko. Nepobavíme se trochu? Jen my dva?	}{	Nazdárek. Ráda tě zase vídím, zlatíčko. Nepobavíme se trochu? Jen my dva?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Nazdárek. Ráda tě zase vidím, zlatíčko. Nepobavíme se trochu? Jen my dva?	}{	Nazdárek. Ráda tě zase vidím, zlatíčko. Nepobavíme se trochu? Jen my dva?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	No jasně...	}{	No jasně...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud to zahrnuje všechny tvé partie...	}
 {	23	}{	Promiň, Misti. Snad jindy.	}{	Promiň, Misti. Snad jindy.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemám čas na tvůj ďábelský tanec. Sbohem...	}
 {	24	}{	To zrovna. Až na tom budu tak špatně, radši skočím z mostu.	}{	To zrovna. Až na tom budu tak špatně, radši skočím z mostu.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	To půjdu raději trsat s hovniválem...	}
@@ -47,7 +47,7 @@
 {	150	}{	Toho by bylo... Ale nemám zrovna čas. Měj se.	}{	Toho by bylo... Ale nemám zrovna čas. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Teď na to není čas, malá ďáblice. Sbohem.	}
 {	151	}{	V.V. tě poslala? Jasně. Už za tebe zaplatila. Prý ti mám udělat, co budeš chtít. Tak půdem dozadu?	}{	V.V. tě poslala? Jasně. Už za tebe zaplatila. Prý ti mám udělat, co budeš chtít. Tak půdem dozadu?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	To zní jako dobrý nápad...	}{	To zní jako dobrý nápad...	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano, chci být vzadu.	}
-{	161	}{	Jo, jasně, cokoliv budeš chít, bejby. Pojď za mnou dozadu do soukromýho pokoje a tam poznáme trochu blíž...	}{	Jo, jasně, cokoliv budeš chít, bejby. Pojď za mnou dozadu do soukromýho pokoje a tam poznáme trochu blíž...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	Jo, jasně, cokoliv budeš chtít, bejby. Pojď za mnou dozadu do soukromýho pokoje a tam poznáme trochu blíž...	}{	Jo, jasně, cokoliv budeš chtít, bejby. Pojď za mnou dozadu do soukromýho pokoje a tam poznáme trochu blíž...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Budu jako tvé malé Pompeje...	}{	Budu jako tvé malé Pompeje...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -344,7 +344,7 @@
 {	845	}{	Jo, já vím.	}{	Jo, já vím.	}{	0	}{	G.Heather_Indoors == 1	}{	}{	}{	}{	}{	}{	}{	}{	Je mi známo.	}
 {	851	}{	Já... Něco pro tebe mám... Tady, mělo by ti to být dobře. Doufám, že ti to udělá radost. Měla jsem pocit, že bys to mohl chtít nosit.	}{	Já... Něco pro tebe mám... Tady, mělo by ti to být dobře. Doufám, že ti to udělá radost. Měla jsem pocit, že bys to mohla chtít nosit.	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	G.Heather_Armor = 1; pc.GiveItem("item_a_body_armor")	}{	}{	}{	}{	}{	}{	}{	Mám tu pro tebe novou kůži. Myslím, že ti padne.	}
 {	852	}{	To je úžasné. Díky, Heather. Moc si toho cením.	}{	To je úžasné. Díky, Heather. Moc si toho cením.	}{	861	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Znáš mě moc dobře, mazlíku.	}
-{	853	}{	Já veděl, že nakonec k něčemu budeš.	}{	Já veděl, že nakonec k něčemu budeš.	}{	861	}{	}{	}{	}{	}{	}{	}{	}{	}{	Začínáš poznávat, kde je tvé místo.	}
+{	853	}{	Já věděl, že nakonec k něčemu budeš.	}{	Já věděl, že nakonec k něčemu budeš.	}{	861	}{	}{	}{	}{	}{	}{	}{	}{	}{	Začínáš poznávat, kde je tvé místo.	}
 {	854	}{	No jo no. Je to všechno?	}{	No jo no. Je to všechno?	}{	871	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všechno?	}
 {	861	}{	Až to na sobě budeš mít, mysli na mě.	}{	Až to na sobě budeš mít, mysli na mě.	}{	#	}{	npc.SetDisposition("Flirt",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	862	}{	Budu. Ale než odejdu, myslíš, že--	}{	Budu. Ale než odejdu, myslíš, že--	}{	881	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pořád na tebe myslím. Ještě něco, než se odeberu--	}
@@ -383,7 +383,7 @@
 {	984	}{	Tady máš.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	985	}{	Jasně.	}{	Jasně.	}{	#	}{	}{	G.Heather_Clothes = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	986	}{	Až se vrátím, doufám, že mě příjemně překvapíš.	}{	Až se vrátím, doufám, že mě příjemně překvapíš.	}{	0	}{	G.Heather_Outfit == 0 or G.Heather_Outfit == 1	}{	G.Heather_Outfit = 2	}{	}{	}{	}{	}{	}{	}{	Roztoč svou kuklu, malá housenko. Přístě chci vidět motýla.	}
-{	987	}{	Mám to rád temné a gotické.	}{	Mám to ráda temné a gotické.	}{	0	}{	G.Heather_Outfit == 0 or G.Heather_Outfit == 2	}{	G.Heather_Outfit = 1	}{	}{	}{	}{	}{	}{	}{	Líbi se mi, když šaty padnou k temnotě mé duše.	}
+{	987	}{	Mám to rád temné a gotické.	}{	Mám to ráda temné a gotické.	}{	0	}{	G.Heather_Outfit == 0 or G.Heather_Outfit == 2	}{	G.Heather_Outfit = 1	}{	}{	}{	}{	}{	}{	}{	Líbí se mi, když šaty padnou k temnotě mé duše.	}
 {	988	}{	Koukej to stihnout, než se zase vrátím.	}{	Koukej to stihnout, než se zase vrátím.	}{	0	}{	G.Heather_Outfit == 1 or G.Heather_Outfit == 2	}{	G.Heather_Outfit = 0	}{	}{	}{	}{	}{	}{	}{	Má mysl tě chce takovou, jaká jsi byla při prvním setkání.	}
 {	989	}{	I když... nech to plavat.	}{	I když... nech to plavat.	}{	0	}{	}{	G.Heather_Clothes = 0	}{	}{	}{	}{	}{	}{	}{	Zanedbej mou mysl...	}
 {	991	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

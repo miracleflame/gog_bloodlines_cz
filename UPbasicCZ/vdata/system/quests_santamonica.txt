@@ -208,7 +208,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"10" // line 261 of Knox's dialog
-			"Description"	"Knoxe pronásleduje jakýsi asijský vampír. Chce se ho zbavit a požádal tě o pomoc. Dal ti nalezený řidičák, který podle Kilpatrikova Zamřížovávače patří Virgilovi Crumbovi - ten zrovna leží v márnici santamonické polikliniky."
+			"Description"	"Knoxe pronásleduje jakýsi asijský vampír. Chce se ho zbavit a požádal tě o pomoc. Dal ti nalezený řidičák, který podle Kilpatrickova Zamřížovávače patří Virgilovi Crumbovi - ten zrovna leží v márnici santamonické polikliniky."
 			"Type"		"incomplete"
 		}
 		//changes end
@@ -372,7 +372,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"3" // "mailing" blood
-			"Description"	"Vlkodlačí krev byla odeslána princi. Měl(a) by sis skontrolovat e-maily."	// changed by wesp
+			"Description"	"Vlkodlačí krev byla odeslána princi. Měl(a) by sis zkontrolovat e-maily."	// changed by wesp
 			"Type"		"incomplete"
 		}
 
@@ -504,7 +504,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"4" // seeing abandoned body, haven't talked to bum, 1 and 2 not set
-			"Description"	"Podařilo se ti najít ostatky těla oběti brutální vraždy, podle všeho práce seriového vraha, o kterém jsi už slyšel(a) dříve."
+			"Description"	"Podařilo se ti najít ostatky těla oběti brutální vraždy, podle všeho práce sériového vraha, o kterém jsi už slyšel(a) dříve."
 			"Type"		"incomplete"
 		}
 
@@ -532,7 +532,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"8" // Killed Killer
-			"Description"	"Zabil(a) jsi seriového vraha, takže jeho krutovláda skončila. A ještě k tomu jsi ochránil(a) Maškarádu."
+			"Description"	"Zabil(a) jsi sériového vraha, takže jeho krutovláda skončila. A ještě k tomu jsi ochránil(a) Maškarádu."
 			"Type"		"success"
 			"AwardXP"	"Killer03"
 		}
@@ -540,7 +540,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"9" // Killer dialog lines 152/153
-			"Description"	"Podařilo se ti přemluvit seriového vraha, aby se vzdal svého tažení za pomstou, když už zabil všechny, co byli zapleteni do smrti jeho rodiny."
+			"Description"	"Podařilo se ti přemluvit sériového vraha, aby se vzdal svého tažení za pomstou, když už zabil všechny, co byli zapleteni do smrti jeho rodiny."
 			"Type"		"success"
 			"AwardXP"	"Killer01"
 		}
@@ -548,7 +548,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"10" // Killer
-			"Description"	"Nechal(a) jsi seriového vraha jít, takže jeho další řádění může beze všeho pokračovat. Skutečně moudré rozhodnutí."
+			"Description"	"Nechal(a) jsi sériového vraha jít, takže jeho další řádění může beze všeho pokračovat. Skutečně moudré rozhodnutí."
 			"Type"		"failure"
 		}
 
@@ -589,7 +589,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"4" // Saw Killer at Luckee Star
-			"Description"	"Konečně se ti podařilo najít Mika Muddyho, ale žádné peníze za něj nebudou, protože se stal další obětí seriového vraha."
+			"Description"	"Konečně se ti podařilo najít Mika Muddyho, ale žádné peníze za něj nebudou, protože se stal další obětí sériového vraha."
 			"Type"		"success"
 			"AwardXP"	"Muddy01"
 		}
@@ -728,14 +728,14 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"7" // added by wesp
-			"Description"	"Nyní je většina toho skladu na dně Pacifiku a několik kousků úhledně zapadlo až do trávníků v Pasadeně. Teď zajeď do centra za princem LaCroixem do mrakodrapu Venture oznámit ůspěch."
+			"Description"	"Nyní je většina toho skladu na dně Pacifiku a několik kousků úhledně zapadlo až do trávníků v Pasadeně. Teď zajeď do centra za princem LaCroixem do mrakodrapu Venture oznámit úspěch."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"8" // added by wesp
-			"Description"	"Podařilo se ti najít Bertrama Tunga. Tvůj další ůkol je vyhodit do vzduchu ten sklad. A pokud to půjde, nastraž Astrolit tak, aby o tobě nikdo nevědel."
+			"Description"	"Podařilo se ti najít Bertrama Tunga. Tvůj další úkol je vyhodit do vzduchu ten sklad. A pokud to půjde, nastraž Astrolit tak, aby o tobě nikdo nevědel."
 			"Type"		"incomplete"
 			"AwardXP"	"Explosive02"
 		}
@@ -946,7 +946,7 @@ QuestTable
 	Quest
 	{
 		"Title"		"Ming"
-		"DisplayName"	"Ming Musi zemřít!"
+		"DisplayName"	"Ming musí zemřít!"
 
 		CompletionState
 		{
@@ -1016,7 +1016,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"1" // Regent's Invitation, changed by wesp
-			"Description"	"Maxmilian Strauss, regent klanu Tremere, tě pozval na návštěvu do svého domu v centru Los Angeles. Ale musíš ho nejprve najít. Na jeho pozvánce byla tato podivná říkanka:
+			"Description"	"Maximilian Strauss, regent klanu Tremere, tě pozval na návštěvu do svého domu v centru Los Angeles. Ale musíš ho nejprve najít. Na jeho pozvánce byla tato podivná říkanka:
 Naše krev je temná kletba
 Tento verš však toho nedbá
 Tolik síly vidím v té mladé tváři
@@ -1027,7 +1027,7 @@ Přijď tam, kde tajemné slunce září."
 		CompletionState
 		{
 			"ID"		"2" // Regent
-			"Description"	"Podařilo se ti najít Maximilliana Strausse, regenta klanu Tremere."
+			"Description"	"Podařilo se ti najít Maximiliana Strausse, regenta klanu Tremere."
 			"Type"		"success"
 			"AwardXP"	"Strauss01"
 		}
@@ -1127,7 +1127,7 @@ Přijď tam, kde tajemné slunce září."
 		CompletionState
 		{
 			"ID"		"4"
-			"Description"	"Pro rychlý prachy jsi zneužil(a) jtýpka s mdlou krví."
+			"Description"	"Pro rychlý prachy jsi zneužil(a) týpka s mdlou krví."
 			"Type"		"success"
 			"AwardXP"	"Copper01"
 		}
@@ -1149,7 +1149,7 @@ Přijď tam, kde tajemné slunce září."
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"Objevil(a) jsi v klinice sejf s lékmi. Seber krabičku s drogami Tripovi."
+			"Description"	"Objevil(a) jsi v klinice sejf s léky. Seber krabičku s drogami Tripovi."
 			"Type"		"incomplete"
 		}
 

@@ -62,7 +62,7 @@ NewspaperData	// changed by wesp & psycho-a
 
 	TextBlock	// Text line 3
 	{
-		"Text"				"   AUTA, KTERÉ HAVAROVALO V HOLYWOODSKÝCH KOPCÍCH!!!"
+		"Text"				"   AUTA, KTERÉ HAVAROVALO V HOLLYWOODSKÝCH KOPCÍCH!!!"
 		"Font"				"Newsprint"
 		"XPos"				"233"
 		"YPos"				"300"	// 330

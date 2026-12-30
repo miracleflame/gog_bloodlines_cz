@@ -18,7 +18,7 @@
 {	25	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	[impatiently]No a? Tak ven s tím, než ti Dema[DEE-muh] vystřelí mozek na tapety.	}{	[impatiently]No a? Tak ven s tím, než ti Dema[DEE-muh] vystřelí mozek na tapety.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Posílá mě Venuše.	}{	Posílá mě Venuše.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	33	}{	Bylo by to snažší, kdyby nade mnou nepostával.	}{	Bylo by to snažší, kdyby nade mnou nepostával.	}{	121	}{	}{	G.Boris_Dema = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	33	}{	Bylo by to snazší, kdyby nade mnou nepostával.	}{	Bylo by to snazší, kdyby nade mnou nepostával.	}{	121	}{	}{	G.Boris_Dema = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	34	}{	Jde o citlivý návrh. Možná by mohl počkat venku.	}{	Jde o citlivý návrh. Možná by mohl počkat venku.	}{	121	}{	}{	G.Boris_Dema = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	35	}{	Posílá mě Venuše. Už ti nehodlá nic platit.	}{	Posílá mě Venuše. Už ti nehodlá nic platit.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	[impatiently]No? Tak ven s tím. Nemám na to celou zatracenou noc.	}{	[impatiently]No? Tak ven s tím. Nemám na to celou zatracenou noc.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

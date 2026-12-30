@@ -198,7 +198,7 @@
 {	398	}{	Chci se na něco zeptat.	}{	Chci se na něco zeptat.	}{	591	}{	}{	G.Skelter_Questions = 1	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
 {	399	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	405	}{	Nic. Sbohem.	}{	Nic. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem někde jinde.	}
-{	406	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svodobnýho státu, kterej urvou. Jo, znám je.	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svodobnýho státu, kterej urvou. Jo, znám je.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	406	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svobodnýho státu, kterej urvou. Jo, znám je.	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svobodnýho státu, kterej urvou. Jo, znám je.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	407	}{	Jací jsou ve srovnání s náma?	}{	Jací jsou ve srovnání s náma?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou Kuei-jinové a našinci příbuzní?	}
 {	408	}{	Můžou se s vampírama rovnat?	}{	Můžou se s vampírama rovnat?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou pro nás soupeřem v boji?	}
 {	409	}{	Vy prostě válčíte s každým, co?	}{	Vy prostě válčíte s každým, co?	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vedete válku na všech frontách, pomotaný Skeltere.	}
@@ -280,7 +280,7 @@
 {	582	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	591	}{	Jo?	}{	Jo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	592	}{	Vůbec nechápu ty kecy o našincích.	}{	Vůbec nechápu ty kecy o našincích.	}{	31	}{	G.Skelter_Insight == 0 and G.Skelter_Setup == 0	}{	G.Skelter_Insight = 1	}{	}{	}{	}{	}{	}{	}{	Hledám moudrost ohledně své dravé povahy!	}
-{	593	}{	Můžeš mi zopakovat svou teroii o krvi našinců?	}{	Můžeš mi zopakovat svou teroii o krvi našinců?	}{	31	}{	G.Skelter_Blood == 1 and G.Skelter_Setup == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi znovu o naší krvavé kletbě...	}
+{	593	}{	Můžeš mi zopakovat svou teorii o krvi našinců?	}{	Můžeš mi zopakovat svou teorii o krvi našinců?	}{	31	}{	G.Skelter_Blood == 1 and G.Skelter_Setup == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi znovu o naší krvavé kletbě...	}
 {	595	}{	Co máš vlastně proti Kamarille?	}{	Co máš vlastně proti Kamarille?	}{	101	}{	G.Skelter_Cam == 0 and G.Story_State < 60	}{	}{	}{	}{	}{	}{	}{	}{	Proč proklínáš Kamarillu?	}
 {	596	}{	Co si myslíš o tom Ankarským sarkofágu?	}{	Co si myslíš o tom Ankarským sarkofágu?	}{	431	}{	G.Story_State >= 60	}{	}{	}{	}{	}{	}{	}{	}{	Promluv o Ankarském sarkofágu!	}
 {	597	}{	Připomeň mi Gehennu...	}{	Připomeň mi Gehennu...	}{	441	}{	G.Bertram_Gehenna == 1 and G.Ming_Met == 0	}{	}{	}{	}{	}{	}{	}{	}{	Promluvme o dni temného otce!	}

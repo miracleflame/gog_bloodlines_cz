@@ -26,8 +26,8 @@ SignData
 
 	TextBlock
 	{
-		"Text"		"Potence je vampírská napřirozená síla.
-Jedná se o pasivní diciplínu. Po aktivaci se v pravém dolním rohu obrazovky spustí časomíra.
+		"Text"		"Potence je vampírská nadpřirozená síla.
+Jedná se o pasivní disciplínu. Po aktivaci se v pravém dolním rohu obrazovky spustí časomíra.
 Používáním Potence nelze porušit Maškarádu."
 		"Font"		"ParagraphText"
 		"XPos"		"836"	//324, ws-fix

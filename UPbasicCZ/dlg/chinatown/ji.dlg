@@ -66,7 +66,7 @@
 {	155	}{	Hned jsem zpátky.	}{	Hned jsem zpátky.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bude to, jako by mé já vůbec neodešlo.	}
 {	156	}{	Zabíjení starochů je jako střílet ryby v sudu. Sranda. Zatím.	}{	Zabíjení starochů je jako střílet ryby v sudu. Sranda. Zatím.	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Zabíjení starochů je jako střílet ryby v sudu. Sranda. Zatím.	}
 {	161	}{	Co je problém? On špatný, zabil moc lidí! A myslím, že je taky komunista!	}{	Co je problém? On špatný, zabil moc lidí! A myslím, že je taky komunista!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	162	}{	No dobře. Udělám to.	}{	No dobře. Udělám to.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak se můj názot změnil.	}
+{	162	}{	No dobře. Udělám to.	}{	No dobře. Udělám to.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tak se můj názor změnil.	}
 {	163	}{	To je špatné. Už to po mně nikdy nechtějte.	}{	To je špatné. Už to po mně nikdy nechtějte.	}{	0	}{	}{	G.Ji_Refuse = 1	}{	}{	}{	}{	}{	}{	}{	Mé já není tak popletené, aby nepoznalo zlo. Už to nechtějte.	}
 {	171	}{	Lu je velká násoska. Všechen čas a peníze a utratí na zdokonalování umění ožrat hubu v salonku Rudého draka. Asi ho ucítíte dřív než uvidíte, páchne jako lasice.	}{	Lu je velká násoska. Všechen čas a peníze a utratí na zdokonalování umění ožrat hubu v salonku Rudého draka. Asi ho ucítíte dřív než uvidíte, páchne jako lasice.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Aha.	}{	Aha.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám mít nozdry na stopkách, rozumím.	}

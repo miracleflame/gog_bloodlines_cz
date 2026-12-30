@@ -90,7 +90,7 @@
 {	211	}{	Potřebuji, abyste byl sazeč smůly. Víte, co to je?	}{	Potřebuji, abyste byla sazečkou smůly. Víte, co to je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Ne, tak mi to řekněte...	}{	Ne, tak mi to řekněte...	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Musím se usmívat, jen to slyším...	}
 {	213	}{	Špatný překlad?	}{	Špatný překlad?	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chyták?	}
-{	221	}{	Zakazník si koupil smolný talisman a chce jej doručit svému nepřiteli. Potřebuji, abyste toto umístil do skříňky jednoho klienta v masážním salónu Lotosový květ, aby tam smůla mohla začít klíčit.	}{	Zakazník si koupil smolný talisman a chce jej doručit svému nepřiteli. Potřebuji, abyste toto umístila do skříňky jednoho klienta v masážním salónu Lotosový květ, aby tam smůla mohla začít klíčit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	221	}{	Zákazník si koupil smolný talisman a chce jej doručit svému nepřiteli. Potřebuji, abyste toto umístil do skříňky jednoho klienta v masážním salónu Lotosový květ, aby tam smůla mohla začít klíčit.	}{	Zákazník si koupil smolný talisman a chce jej doručit svému nepřiteli. Potřebuji, abyste toto umístila do skříňky jednoho klienta v masážním salónu Lotosový květ, aby tam smůla mohla začít klíčit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	222	}{	To je celý? Hračka.	}{	To je celý? Hračka.	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sázet semínka neštěstí? Jistě.	}
 {	223	}{	To těžko stojí za můj čas, ale nakonec proč ne...	}{	To těžko stojí za můj čas, ale nakonec proč ne...	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Čas umím jenom zabíjet...	}
 {	224	}{	Nemám zájem. Nashle.	}{	Nemám zájem. Nashle.	}{	0	}{	}{	G.Ox_Job = 2	}{	}{	}{	}{	}{	}{	}{	Jímá mě velkolepost. Musím slavnostně odkráčet.	}

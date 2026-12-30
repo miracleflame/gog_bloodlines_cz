@@ -46,7 +46,7 @@
 {	121	}{	Já nejsem vrah. Nechtěla jsem to udělat. Nejsem zrůda.	}{	Já nejsem vrah. Nechtěla jsem to udělat. Nejsem zrůda.	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Jseš ta krásná neduživá květina?	}{	Jseš ta krásná neduživá květina?	}{	101	}{	IsClan(pc,"Malkavian") and not IsDead("E")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	To se stává. Kdo vlastně jsi?	}{	To se stává. Kdo vlastně jsi?	}{	91	}{	not IsClan(pc,"Malkavian") and not IsDead("E")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	124	}{	Ne, ale jseš zbabělec. Zmiz odsud, je mi z tebe zle.	}{	Ne, ale jseš zbabělec. Zmiz odsud, je mi z tebe zle.	}{	0	}{	IsDead("E")	}{	}{	}{	}{	}{	}{	}{	}{	Zkažená květino, odvadni odsud, nebo tě utrhnu.	}
+{	124	}{	Ne, ale jseš zbabělec. Zmiz odsud, je mi z tebe zle.	}{	Ne, ale jseš zbabělec. Zmiz odsud, je mi z tebe zle.	}{	0	}{	IsDead("E")	}{	}{	}{	}{	}{	}{	}{	}{	Zkažená květino, uvadni, než tě utrhnu.	}
 {	131	}{	Klidně běž dovnitř, já ti bránit nebudu.	}{	Klidně běž dovnitř, já ti bránit nebudu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Možná jindy. Sbohem.	}{	Možná jindy. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až se znovu setkáme. Sbohem.	}
 {	141	}{	Ani na to nemysli.	}{	Ani na to nemysli.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

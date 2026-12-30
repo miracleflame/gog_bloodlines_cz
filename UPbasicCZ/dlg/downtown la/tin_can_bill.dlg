@@ -22,7 +22,7 @@
 {	32	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	[scared]Jasně, jasně, když to podáte takhle, tak to já vám řeknu, co chcete vědět. [cough, cough]Není důvod dráždit hada bosou nohou...	}{	[scared]Jasně, jasně, když to podáte takhle, tak to já vám řeknu, co chcete vědět. [cough, cough]Není důvod dráždit hada bosou nohou...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	51	}{	[cough, cough]A to vám povídám, nebudete to starýmu Billovi věřit, páč už jsem to vykládal všem kámošům a taky policajtům a vůbec a všici na mě jen, že ze mě mluví chlast a konec...	}{	[cough, cough]A to vám povídám, nebudete to starýmu Billovi věřit, páč už jsem to vykládal všem kámošům a taky policajtům a vůbec a všici na mě jen, že ze mě mluví chlast a konec...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	[cough, cough]A to vám povídám, nebudete to starýmu Billovi věřit, páč už jsem to vykládal všem kámošům a taky policajtům a vůbec a všichni na mě jen, že ze mě mluví chlast a konec...	}{	[cough, cough]A to vám povídám, nebudete to starýmu Billovi věřit, páč už jsem to vykládal všem kámošům a taky policajtům a vůbec a všichni na mě jen, že ze mě mluví chlast a konec...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	To je dobrý. Budu ti věřit, Bille...	}{	To je dobrý. Budu ti věřit, Bille...	}{	61	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Tvá slova jistě na sobě nesou pravdu...	}
 {	53	}{	No podle toho smradu, co z tebe jde, se jim ani nedivím...	}{	No podle toho smradu, co z tebe jde, se jim ani nedivím...	}{	61	}{	Humanity -6	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj pach je silnější než tvá slova...	}
 {	61	}{	[he lowers his voice, almost whispering]Byla to zrůda, doopravdy! Tvář celou zkřivenou a hnusnou a zuby delší než prsty. A ty oči... žlutý jako chcánky a plný nenávisti. Takový oči jsem nikdy neviděl. Furt z nich mám noční můry...	}{	[he lowers his voice, almost whispering]Byla to zrůda, doopravdy! Tvář celou zkřivenou a hnusnou a zuby delší než prsty. A ty oči... žlutý jako chcánky a plný nenávisti. Takový oči jsem nikdy neviděl. Furt z nich mám noční můry...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,10 +58,10 @@
 {	151	}{	[cough, cough, cough, cough]Kanály... zrovna ten za rohem... hrozné místo... bože...[cough, cough, cough, cough, cough] Srdce, nemůžu dýchat...	}{	[cough, cough, cough, cough]Kanály... zrovna ten za rohem... hrozné místo... bože...[cough, cough, cough, cough, cough] Srdce, nemůžu dýchat...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Vydrž, Bille! Seženu pomoc!	}{	Vydrž, Bille! Seženu pomoc!	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") == 0	}{	pc.SetQuest("Plague",6)	}{	}{	}{	}{	}{	}{	}{	}
 {	153	}{	Měl by ses zklidnit.	}{	Měl by ses zklidnit.	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") == 0	}{	pc.SetQuest("Plague",6)	}{	}{	}{	}{	}{	}{	}{	}
-{	154	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") == 0	}{	pc.SetQuest("Plague",6)	}{	}{	}{	}{	}{	}{	}{	}
+{	154	}{	Hehe. To vypadá na dost hnusnej kašel, staříku...	}{	Hehe. To vypadá na dost hnusnej kašel, staříku...	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") == 0	}{	pc.SetQuest("Plague",6)	}{	}{	}{	}{	}{	}{	}{	}
 {	155	}{	Vydrž, Bille! Seženu pomoc!	}{	Vydrž, Bille! Seženu pomoc!	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
 {	156	}{	Měl by ses zklidnit.	}{	Měl by ses zklidnit.	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
-{	157	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
+{	157	}{	Hehe. To vypadá na dost hnusnej kašel, staříku...	}{	Hehe. To vypadá na dost hnusnej kašel, staříku...	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	(Starting Condition)	}{	}{	121	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
