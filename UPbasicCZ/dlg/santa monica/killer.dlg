@@ -1,5 +1,7 @@
-{	1	}{	[message left on an answering machine]Mr. Milton. You know who this is and I do hope you realize that we're still on for tonight. Meet me at the agreed upon location, across from the bar by the underpass. Bring your associate Mr. Durbin as it is a two-man job that I am proposing. With any luck the two of you are already on your way and I shall see you soon. Goodbye.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	[If pc kills him, pc gains a masquerade point]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	[message left on an answering machine]Mr. Milton. You know who this is, and I do hope you realize that we're still on for tonight. Meet me at the agreed upon location, across from the bar by the underpass. Bring your associate, Mr. Durbin, as it is a two-man job that I am proposing. With any luck, the two of you are already on your way and I shall see you soon. Goodbye.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	NE! Nepřibližuj se, vampíre. Zmiz kurva odsud! S tebou nemám co do činění!	}{	NE! Nepřibližuj se, vampírko. Zmiz kurva odsud! S tebou nemám co do činění!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Copak, copak? Bojíme se férového boje?	}{	Copak, copak? Bojíme se férového boje?	}{	21	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Nasaď svůj hněv proti zdatnějšímu protivníkovi...	}
 {	13	}{	To je možné, ale já mám co do činění s tebou.	}{	To je možné, ale já mám co do činění s tebou.	}{	21	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Hádej se či ne, smrt tě nemine...	}
@@ -76,25 +78,28 @@
 {	127	}{	Nejsi žádný soudce, ale i tak se setkáš se svým popravčím.	}{	Nejsi žádný soudce, ale i tak se setkáš se svým popravčím.	}{	0	}{	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Já tedy obrátím svou zbraň proti tobě!	}
 {	131	}{	Nikomu se zodpovídat nebudu a ty mě nikdy nedostaneš živého, vampíre. Nikoho nenechám, aby mi ještě něco vzal. Nikoho! Buď se tady rozejdeme a nebo jeden z nás zemře.	}{	Nikomu se zodpovídat nebudu a ty mě nikdy nedostaneš živého, vampírko. Nikoho nenechám, aby mi ještě něco vzal. Nikoho! Buď se tady rozejdeme a nebo jeden z nás zemře.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	Myslíš si, že by tvá rodina ocenila to, co teď předvádíš?	}{	Myslíš si, že by tvá rodina ocenila to, co teď předvádíš?	}{	151	}{	Persuasion 7	}{	}{	}{	}{	}{	}{	}{	}{	Pochválili by tě tví mrtví milovaní za tvé činy?	}
-{	133	}{	Hlavně si pamatuj, žes mě k tomu přinutil...	}{	Hlavně si pamatuj, žes mě k tomu přinutil...	}{	0	}{	Humanity 5	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Spravedlnost volá po tvé smrti a já poslechnu...	}
-{	134	}{	Zavři klapačku a chcípni.	}{	Zavři klapačku a chcípni.	}{	0	}{	Humanity -5	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Plýtváš slovy, vrahu! Zemři!	}
-{	135	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	0	}{	Humanity 5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",10)	}{	}{	}{	}{	}{	}{	}{	Zanechám tu tebe i tvou Bestii...	}
-{	136	}{	Ztrať se mi z očí.	}{	Ztrať se mi z očí.	}{	0	}{	Humanity -5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",10)	}{	}{	}{	}{	}{	}{	}{	Odejdi a už nikdy nevrhej stín na mou cestu...	}
+{	133	}{	Hlavně si pamatuj, žes mě k tomu přinutil...	}{	Hlavně si pamatuj, žes mě k tomu přinutil...	}{	0	}{	Humanity 5 & G.Patch_Plus == 0	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Spravedlnost volá po tvé smrti a já poslechnu...	}
+{	134	}{	Zavři klapačku a chcípni.	}{	Zavři klapačku a chcípni.	}{	0	}{	Humanity -5 & G.Patch_Plus == 0	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Plýtváš slovy, vrahu! Zemři!	}
+{	135	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	0	}{	Humanity 5 & G.Patch_Plus == 1	}{	G.Killer_Hostile = 1; FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	Zanechám tu tebe i tvou Bestii...	}
+{	136	}{	Ztrať se mi z očí.	}{	Ztrať se mi z očí.	}{	0	}{	Humanity -5 & G.Patch_Plus == 1	}{	G.Killer_Hostile = 1; FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	Odejdi a už nikdy nevrhej stín na mou cestu...	}
+{	137	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	Už tu s tebou nebudu ztrácet čas. A nediv se, až se jednou probudíš napíchnutej na kolík.	}{	0	}{	Humanity 5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",10)	}{	}{	}{	}{	}{	}{	}{	Zanechám tu tebe i tvou Bestii...	}
+{	138	}{	Ztrať se mi z očí.	}{	Ztrať se mi z očí.	}{	0	}{	Humanity -5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",10)	}{	}{	}{	}{	}{	}{	}{	Odejdi a už nikdy nevrhej stín na mou cestu...	}
 {	141	}{	Mám snad být loajální k jákémusi klanu, o kterém nic nevím jen proto, že jsem přežil útok? Nechali mě tam chcípnout! Jen díky prozřetelnosti jsem teď tím, čím jsem. Dělám jen to, k čemu jsem byl určen.	}{	Mám snad být loajální k jákémusi klanu, o kterém nic nevím jen proto, že jsem přežil útok? Nechali mě tam chcípnout! Jen díky prozřetelnosti jsem teď tím, čím jsem. Dělám jen to, k čemu jsem byl určen.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Ta role oběti ti vážně svědčí.	}{	Ta role oběti ti vážně svědčí.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nosíš lítost jako pohodlné tričko.	}
 {	143	}{	Není na tobě, aby sis vybíral, co se ti líbí nebo nelíbí na vampíří existenci.	}{	Není na tobě, aby sis vybíral, co se ti líbí nebo nelíbí na vampíří existenci.	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Naše nátura není dvojsečná zbraň.	}
-{	150	}{	Jseš ostuda našinců. Chcípni, kaitife!	}{	Jseš ostuda našinců. Chcípni, kaitife!	}{	0	}{	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Zemři, bezklanný!	}
+{	149	}{	You're dangerous. Die now!	}{	You're dangerous. Die now!	}{	0	}{	G.Bertram_Caitiff == 0	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Die, dangerous one!	}
+{	150	}{	Jseš ostuda našinců. Chcípni, kaitife!	}{	Jseš ostuda našinců. Chcípni, kaitife!	}{	0	}{	G.Bertram_Caitiff == 1	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Zemři, bezklanný!	}
 {	151	}{	[anguished, breaking down]Ne... Bože, ne! Ne! Musí to skončit. Takhle nemůžu existovat. Máš pravdu. Bože, máš pravdu! Už to nikdy neudělám, přísahám. Odpusť mi.	}{	[anguished, breaking down]Ne... Bože, ne! Ne! Musí to skončit. Takhle nemůžu existovat. Máš pravdu. Bože, máš pravdu! Už to nikdy neudělám, přísahám. Odpusť mi.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Dobře. Jdi. A pamatuj na svůj slib.	}{	Dobře. Jdi. A pamatuj na svůj slib.	}{	0	}{	Humanity 5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",9)	}{	}{	}{	}{	}{	}{	}{	Odejdi a už nikdy nevrhej stín na mou cestu...	}
 {	153	}{	Tak se ztrať. A ber to tak, žes měl kliku.	}{	Tak se ztrať. A ber to tak, žes měl kliku.	}{	0	}{	Humanity -5	}{	G.Killer_Freed = 1; pc.SetQuest("Serial",9)	}{	}{	}{	}{	}{	}{	}{	Štěstí se usmálo na tvou vražednou mrtvolu. Nechám tě.	}
 {	154	}{	Pozdě. Nyní ve smrti potkáš svou rodinu.	}{	Pozdě. Nyní ve smrti potkáš svou rodinu.	}{	0	}{	Humanity 5	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Brzy se setkáš se svými drahými zesnulými...	}
 {	155	}{	To by nešlo. Chcípni, posero.	}{	To by nešlo. Chcípni, posero.	}{	0	}{	Humanity -5	}{	G.Killer_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Kostky již byly vrženy. Smrt čeká!	}
-{	156 }{ Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru. }{ Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru. }{ 0 }{ Humanity 5 & G.Patch_Plus == 1 }{ G.Killer_Nines = 1; G.Killer_Freed = 1; pc.SetQuest("Serial",9) }{ }{ }{ }{ }{ }{ }{ Báječné. Nyní běž a promluv s devátým v Poslední rundě v centru. }
+{	156	}{	Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru.	}{	Fajn. V tom případě bys měl dát řeč s lidmi v Poslední rundě v centru.	}{	0	}{	Humanity 5 & G.Patch_Plus == 1	}{	G.Killer_Nines = 1; G.Killer_Freed = 1; pc.SetQuest("Serial",9)	}{	}{	}{	}{	}{	}{	}{	Báječné. Nyní běž a promluv s devátým v Poslední rundě v centru.	}
 {	161	}{	[rote politeness, put out]Mohu vám s něčím pomoci?	}{	[rote politeness, put out]Mohu vám s něčím pomoci?	}{	#	}{	}{	Whisper("Threat")	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Uh... Dnes je venku docela chladno...	}{	Uh... Dnes je venku docela chladno...	}{	171	}{	pc.wits < 3	}{	}{	}{	}{	}{	}{	}{	}{	Noc je chládná jako uzrálá mrtvola...	}
 {	163	}{	Život by byl mnohem snažší, kdybys mohl, příteli.	}{	Život by byl mnohem snažší, kdybys mohl, příteli.	}{	171	}{	pc.wits > 2	}{	}{	}{	}{	}{	}{	}{	}{	Třeba s odhalením tajemství života. Můžete?	}
-{	164	}{	Jak se vám vede?	}{	Jak se vám vede?	}{	181	}{	pc.perception < 3	}{	}{	}{	}{	}{	}{	}{	}{	Jakpak to ubýhá?	}
-{	165	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	181	}{	pc.perception > 2	}{	}{	}{	}{	}{	}{	}{	}{	Těžké břímě leží na vašich ramenou...	}
+{	164	}{	Jak se vám vede?	}{	Jak se vám vede?	}{	181	}{	pc.CalcFeat("inspection") < 3 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Jakpak to ubýhá?	}
+{	165	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	Zdáte se mi ustaraný. Co vás tíží?	}{	181	}{	pc.CalcFeat("inspection") > 2 or IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Těžké břímě leží na vašich ramenou...	}
 {	166	}{	... Líbí se vám v Santa Monice?	}{	... Líbí se vám v Santa Monice?	}{	171	}{	pc.intelligence < 3	}{	}{	}{	}{	}{	}{	}{	}{	Zamlouvá se vám dáma u moře?	}
 {	167	}{	Nic nejíte. Čekáte na někoho?	}{	Nic nejíte. Čekáte na někoho?	}{	181	}{	pc.intelligence > 2	}{	}{	}{	}{	}{	}{	}{	}{	Nedopřáváte sobě jídlo. Čekáte na něčí příchod?	}
 {	168	}{	Ne. S ničím.	}{	Ne. S ničím.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
@@ -105,13 +110,14 @@
 {	175	}{	Nechám vás o samotě.	}{	Nechám vás o samotě.	}{	191	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	Nechápu, co je vám do toho.	}{	Nechápu, co je vám do toho.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Tak pardon, nebudu obtěžovat.	}{	Tak pardon, nebudu obtěžovat.	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Temné a těžké břímě...	}
-{	183	}{	Jak chcete. Nashle.	}{	Jak chcete. Nashle.	}{	191	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
+{	183	}{	Jak chcete. Nashle.	}{	Jak chcete. Nashle.	}{	201	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	191	}{	Sbohem.	}{	Sbohem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	193	}{	...	}{	...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	194	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	201	}{	Nech mě prosím být.	}{	Nech mě prosím být.	}{	#	}{	}{	G.Killer_Freed = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	Nech mě prosím být.	}{	Nech mě prosím být.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	211	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	(Starting Condition)	}{	}{	161	}{	G.Story_State < 5 and npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	214	}{	(Starting Condition)	}{	}{	193	}{	G.Killer_Lucky == 0 and npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	215	}{	(Starting Condition)	}{	}{	11	}{	G.Killer_Lucky == 1 and G.Killer_Freed == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

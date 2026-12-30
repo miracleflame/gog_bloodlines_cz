@@ -76,7 +76,7 @@
 {	212	}{	Co? Poté co co?	}{	Co? Poté co co?	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dodejte více slov...	}
 {	221	}{	Omlouvám se, již jsem prozradil příliš mnoho...	}{	Omlouvám se, již jsem prozradil příliš mnoho...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	222	}{	No tak, mně můžeš věřit, Wong Ho.	}{	No tak, mně můžeš věřit, Wong Ho.	}{	231	}{	Persuasion 7	}{	}{	}{	}{	}{	}{	}{	}{	Do mé prasklé duše vložte důvěru...	}
-{	223	}{	Mluvte!	}{	Mluvte!	}{	231	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	223	}{	Mluvte!	}{	Mluvte!	}{	231	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	224	}{	Ven s tím nebo bude zle.	}{	Ven s tím nebo bude zle.	}{	231	}{	Intimidate 7	}{	}{	}{	}{	}{	}{	}{	}{	Vylijte svou mysl nebo si ji otevřu...	}
 {	225	}{	Dobrá. Potřebuji informace.	}{	Dobrá. Potřebuji informace.	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ponořme se do mého dilematu.	}
 {	231	}{	[hesitating]Zdá se totiž, že se všechno změnilo těsně po příjezdu Ming-Xiao a znovuotevření Chrámu zlatých ctností. To bylo před třemi lety. Nechci tím nijak naznačovat, že ona má něco společného s novým nástupem Tongů. Spíše se zdá, že obě události se časově překrývají.	}{	[hesitating]Zdá se totiž, že se všechno změnilo těsně po příjezdu Ming-Xiao a znovuotevření Chrámu zlatých ctností. To bylo před třemi lety. Nechci tím nijak naznačovat, že ona má něco společného s novým nástupem Tongů. Spíše se zdá, že obě události se časově překrývají.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -97,8 +97,8 @@
 {	274	}{	Je to noční tvor, je bledý a uzavřený...	}{	Je to noční tvor, je bledý a uzavřený...	}{	281	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	275	}{	Má celkem vážné problémy s pokožkou.	}{	Má celkem vážné problémy s pokožkou.	}{	281	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	281	}{	Aha. Myslím, že já sám vám ho najít nemohu, ale znám někoho, kdo může.	}{	Aha. Myslím, že já sám vám ho najít nemohu, ale znám někoho, kdo může.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	282	}{	Bezva. O koho se jedná?	}{	Bezva. O koho se jedná?	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kdo je ten někdo?	}
-{	283	}{	Fakt? Koho?	}{	Fakt? Koho?	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé já čeká na vyslovení jeho jména...	}
+{	282	}{	Bezva. O koho se jedná?	}{	Bezva. O koho se jedná?	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	283	}{	Fakt? Koho?	}{	Fakt? Koho?	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	291	}{	Jmenuje se Zhao. To on mi volal a prozradil, kde drží Kiki. Má mnoho konexí. Patří mu v čínské čtvrti sklad zboží z dovozu a na vývoz. Zajděte za ním. Zavolám mu, aby vás očekával.	}{	Jmenuje se Zhao. To on mi volal a prozradil, kde drží Kiki. Má mnoho konexí. Patří mu v čínské čtvrti sklad zboží z dovozu a na vývoz. Zajděte za ním. Zavolám mu, aby vás očekával.	}{	#	}{	}{	G.WongHo_Info = 1; pc.SetQuest("Gangster",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	Ještě bych se zeptal na něco z čínské čtvrti...	}{	Ještě bych se zeptala na něco z čínské čtvrti...	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nakreslete mi obrázek čínské čtvrti...	}
 {	293	}{	Díky, Wong Ho. Cením si toho.	}{	Díky, Wong Ho. Cením si toho.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Musím se exportovat. Sbohem.	}
@@ -127,7 +127,7 @@
 {	335	}{	Už mě to filozofování nebaví. Nashle, staříku.	}{	Už mě to filozofování nebaví. Nashle, staříku.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemám času na filtrování vaší filozofie. Sbohem.	}
 {	341	}{	Nic. Nepřísluší mi o tom hovořit.	}{	Nic. Nepřísluší mi o tom hovořit.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	Prosím, jsme přece přátelé, ne? Mně to můžete svěřit.	}{	Prosím, jsme přece přátelé, ne? Mně to můžete svěřit.	}{	351	}{	Persuasion 7	}{	}{	}{	}{	}{	}{	}{	}{	Někomu potrhlému jako já se klidně můžete svěřit...	}
-{	343	}{	Prozraďte to tajemství!	}{	Prozraďte to tajemství!	}{	351	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	343	}{	Prozraďte to tajemství!	}{	Prozraďte to tajemství!	}{	351	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	344	}{	Nebude vám příslušet ani chodit, jestli to nevyklopíte.	}{	Nebude vám příslušet ani chodit, jestli to nevyklopíte.	}{	351	}{	Intimidate 7	}{	}{	}{	}{	}{	}{	}{	}{	Mluvte, jinak bude váš pankreas na několika místech současně...	}
 {	345	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji něco vybrat z vašeho mozku...	}
 {	346	}{	Jak chcete. Nashle.	}{	Jak chcete. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín bude dopadat někam jinam...	}
@@ -180,7 +180,7 @@
 {	464	}{	Možná tam zajdu na sklenku. Nashle, Wong Ho.	}{	Možná tam zajdu na sklenku. Nashle, Wong Ho.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa...	}
 {	471	}{	Zbraně? Ne! I kdybych něco takového věděl, neřekl bych vám, kam jít. Máme tu dost problému i bez nabádání lidí, kde nakupovat zbraně. Je mi líto.	}{	Zbraně? Ne! I kdybych něco takového věděl, neřekl bych vám, kam jít. Máme tu dost problému i bez nabádání lidí, kde nakupovat zbraně. Je mi líto.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	472	}{	Věřte mi, jen se tomu místu chci vyhnout...	}{	Věřte mi, jen se tomu místu chci vyhnout...	}{	481	}{	Persuasion 7	}{	}{	}{	}{	}{	}{	}{	}{	Chci to znát, jen aby tam mé já nezabloudilo...	}
-{	473	}{	Kdo prodává zbraně?	}{	Kdo prodává zbraně?	}{	481	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	473	}{	Kdo prodává zbraně?	}{	Kdo prodává zbraně?	}{	481	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	474	}{	Tak hele. Buď mi to řeknete nebo se sem s jednou vrátím, až to zjistím sám.	}{	Tak hele. Buď mi to řeknete nebo se sem s jednou vrátím, až to zjistím sama.	}{	481	}{	Intimidate 7	}{	}{	}{	}{	}{	}{	}{	}{	Odhalte hromové hole, sic z vás udělám krvavý flek...	}
 {	475	}{	Fajn. Ještě bych se zeptal na něco z čínské čtvrti...	}{	Fajn. Ještě bych se zeptala na něco z čínské čtvrti...	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nakreslete mi obrázek čínské čtvrti...	}
 {	476	}{	Tak nashle.	}{	Tak nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj mozek odešel. Mé tělo také.	}
@@ -249,6 +249,7 @@
 {	642	}{	Ukraden dětmi, co slouží neznámému stínu...	}{	Ukraden dětmi, co slouží neznámému stínu...	}{	651	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	651	}{	Opět máte pravdu. Unesli ji Tongové, místní pouliční gang. Nevím, kdo to nařídil, ale chci to vědět. Kdo jste, cizinče? Zdá se, že vídíte věci jakoby skrze oči bohů...	}{	Opět máte pravdu. Unesli ji Tongové, místní pouliční gang. Nevím, kdo to nařídil, ale chci to vědět. Kdo jste, cizinko? Zdá se, že vídíte věci jakoby skrze oči bohů...	}{	#	}{	}{	G.Tong_Known = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	652	}{	Bohové se často šatí jako démoni. Přicházím od Ming-Xiao, královny zrcadel...	}{	Bohové se často šatí jako démoni. Přicházím od Ming-Xiao, královny zrcadel...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	661	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	671	}{	It is good to see you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	672	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	673	}{	Why are you here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

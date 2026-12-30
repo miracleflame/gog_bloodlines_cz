@@ -14,7 +14,7 @@
 {	33	}{	Dobrou noc.	}{	Dobrou noc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsem zde.	}
 {	41	}{	Jistě. Kdo jste?	}{	Jistě. Kdo jste?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Dejte mi svou pozvánku.	}{	Dejte mi svou pozvánku.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dávejte!	}
-{	43	}{	Dejte mi svou pozvánku.	}{	Dejte mi svou pozvánku.	}{	81	}{	Dominate 3	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	Dejte mi svou pozvánku.	}{	Dejte mi svou pozvánku.	}{	81	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	Já jsem vy. Nepoznáváte se?	}{	Já jsem vy. Nepoznáváte se?	}{	181	}{	Dementation 3	}{	}{	}{	}{	}{	}{	}{	}{	Já jsem vy. Nepoznáváte se?	}
 {	45	}{	Dobrou noc.	}{	Dobrou noc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsem zde.	}
 {	51	}{	Zmizte odsud. Na škole jsem závodně boxoval, tak pozor na nějaké zbrklosti.	}{	Zmizte odsud. Na škole jsem závodně boxoval, tak pozor na nějaké zbrklosti.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Victor_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -33,7 +33,7 @@
 {	83	}{	Přeji dobrý večer.	}{	Přeji dobrý večer.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	Promiňte, zdá se, že jsem ztratil svou pozvánku, můžete se mi po ní podívat?	}{	Promiňte, zdá se, že jsem ztratil svou pozvánku, můžete se mi po ní podívat?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	Now is not the time to bring this up, dear.  We're just going to go inside and act like there's absolutely nothing wrong.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	Now is not the time to bring this up, dear. We're just going to go inside and act like there's absolutely nothing wrong.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	For all they know, we're the happiest couple in the place - just keep it under two glasses of wine.  Do you think you could do that, Maria?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	[Scream in fear]Ááá! Pomoc!!	}{	[Scream in fear]Ááá! Pomoc!!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	gio1_victorMariaFlee()	}{	}{	}{	}{	}{	}{	}{	}
@@ -50,7 +50,7 @@
 {	171	}{	Viktor... Viktor Rosselini.	}{	Viktor... Viktor Rosselini.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Snad se uvidíme vevnitř, Viktore.	}{	Snad se uvidíme vevnitř, Viktore.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme v temné uličče. Nebo vevnitř. Odcházím.	}
 {	181	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	Tady jsem! Vypadáš ostře, starý brachu. Ty hodiny na rotopedu jsou vážně poznat. Jo a já, budeš potřebovat tohle, aby tě pustili dovnitř.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	G.Victor_Dominate = 1; G.Victor_Know = 1; pc.GiveItem("item_g_giovanni_invitation_victor")	}{	}{	}{	}{	}{	}{	}{	}
-{	182	}{	Děkuju, já.	}{	Děkuju, já.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Děkuju, já.	}
+{	182	}{	Děkuju, já.	}{	Děkuju, já.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	191	}{	C'mon Maria, we're going home.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	194	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	195	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,6 +58,12 @@
 {	197	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	198	}{	I can't help you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	199	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	200	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	202	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	203	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	204	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	205	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	(Starting Condition)	}{	}{	161	}{	G.Victor_Bother == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	(Starting Condition)	}{	}{	51	}{	G.Victor_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	214	}{	(Starting Condition)	}{	}{	91	}{	G.Victor_Dominate == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -30,12 +30,13 @@
 {	45	}{	Budoucnost od Ji Wen Ja 10x lepší než budoucnost od voodoo kněžky!	}{	Budoucnost od Ji Wen Ja 10x lepší než budoucnost od voodoo kněžky!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	46	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	Chcete osud zadarmo, dobrá, tak tady. V budoucnosti dostanete práci, zřejmě to bude smažení hranolků. Vrátíte se sem s penězma na karbanátek a zaplatíte si opravdové čtení. Přestaňte mě zdržovat!	}{	Chcete osud zadarmo, dobrá, tak tady. V budoucnosti dostanete práci, zřejmě to bude smažení hranolků. Vrátíte se sem s penězma na karbanátek a zaplatíte si opravdové čtení. Přestaňte mě zdržovat!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	Sorry.	}{	Sorry.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	What time?	}
 {	61	}{	Podívejme, kdo přišel! To je bouchač z čínské čtvrti! Nechcete vyložit osud, superhrdino? Nebo nemáte zájem vydělat si peníze?	}{	Podívejme, kdo přišel! To je bouchačka z čínské čtvrti! Nechcete vyložit osud, slečno superhrdinko? Nebo nemáte zájem vydělat si peníze?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Ji_Badass = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Peníze?	}{	Peníze?	}{	71	}{	G.Lu_Ji == 0	}{	}{	}{	}{	}{	}{	}{	}{	Všemocný dolar?	}
 {	63	}{	Vy jste Ji Wen Ja?	}{	Vy jste Ji Wen Ja?	}{	301	}{	G.Lu_Ji >= 1 and G.Ji_Lu < 6	}{	}{	}{	}{	}{	}{	}{	}{	Ží Ven Žá?	}
 {	64	}{	Vyložte mi osud.	}{	Vyložte mi osud.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci poznat svůj osud.	}
-{	66	}{	Čtení budoucnosti je pitomost.	}{	Čtení budoucnosti je pitomost.	}{	11	}{	G.Lu_Ji == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	65	}{	Čtení budoucnosti je pitomost.	}{	Čtení budoucnosti je pitomost.	}{	11	}{	G.Lu_Ji == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	66	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	67	}{	Nemám zájem. Nashle.	}{	Nemám zájem. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Papír nade mnou nemá moc... Tedy už nemá.	}
 {	71	}{	Ano, velké, velké peníze za snadnou prácičku. Stačí jen nechat jednu osobu zmizet. Ale ne nějakým kouzlem, chápete?	}{	Ano, velké, velké peníze za snadnou prácičku. Stačí jen nechat jednu osobu zmizet. Ale ne nějakým kouzlem, chápete?	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Chcete někoho zabít?	}{	Chcete někoho zabít?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	ADŽARV!	}
@@ -119,7 +120,7 @@
 {	274	}{	To zrovna. Žádný prachy, žádnej klíč.	}{	To zrovna. Žádný prachy, žádnej klíč.	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ruka pustí klíč, až druhá ruka pustí své bohatství.	}
 {	281	}{	Nebojte! Ji Wen Ja nebude podvádět. Vrátím se sem i s penězi. Možná koupím nový oblek na Luův pohřeb, HA, HA!	}{	Nebojte! Ji Wen Ja nebude podvádět. Vrátím se sem i s penězi. Možná koupím nový oblek na Luův pohřeb, HA, HA!	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Ji_Key = 1; pc.SetQuest("Hitman",5); pc.RemoveItem("item_k_hitman_lu_key")	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	Tak zatím.	}{	Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	... Ha... ha ha... AAH HA HA HA HA... Raději nezapomeňte.	}
-{	283	}{	Radši nic nezkoušejte, jinak to nebude hezký. Nashle.	}{	Radši nic nezkoušejte, jinak to nebude hezký. Nashle.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	283	}{	Radši nic nezkoušejte, jinak to nebude hezký. Nashle.	}{	Radši nic nezkoušejte, jinak to nebude hezký. Nashle.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	You'd better have the money, or else! Goodbye.	}
 {	291	}{	Žádnej klíč, žádný prachy. Myslíte, že jsem zazobanec? Proč bych asi chtěl ten klíč od Lua? Myslíte, že věštec milionář? Věřte Ji Wen Ja. Dejte klíč, po čase budu mít peníze.	}{	Žádnej klíč, žádný prachy. Myslíte, že jsem zazobanec? Proč bych asi chtěl ten klíč od Lua? Myslíte, že věštec milionář? Věřte Ji Wen Ja. Dejte klíč, po čase budu mít peníze.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	No prosím, ale běda, jak něco zkusíte.	}{	No prosím, ale běda, jak něco zkusíte.	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Fangův klíč. Objevím se posléze.	}
 {	293	}{	Protože v opačným případě jseš jasná mrtvola. Tumáš.	}{	Protože v opačným případě jseš jasná mrtvola. Tumáš.	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud s klíčem utečete, odemknete si cestu do záhrobí.	}
@@ -188,8 +189,9 @@
 {	505	}{	Forget you! I give fortune to someone else!	}{	Forget you! I give fortune to someone else!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	506	}{	[Singing]Lu je tuhej, Lu je tuhej, Lu je tuhej, Lu je tuhej, už není opičí ožrala, Lu je tuhej.	}{	[Singing]Lu je tuhej, Lu je tuhej, Lu je tuhej, Lu je tuhej, už není opičí ožrala, Lu je tuhej.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	507	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	508	}{	[Drunk and singing]	}{	[Drunk and singing]	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	509	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	508	}{	[Drunk and singing]Da da de doy eh doy, I will going to kill Lu, then I said I love Lu, everything better between Ji and Lu, everything fine.	}{	[Drunk and singing]Da da de doy eh doy, I will going to kill Lu, then I said I love Lu, everything better between Ji and Lu, everything fine.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	509	}{	Can I still get a fortune, Ji?	}{	Can I still get a fortune, Ji?	}{	548	}{	}{	}{	}{	}{	}{	}{	}{	}{	I am still anxious about my fate.	}
+{	510	}{	Have fun.	}{	Have fun.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Celebrations...	}
 {	518	}{	Jasně, jo, všechno povím...	}{	Jasně, jo, všechno povím...	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	519	}{	(Auto-Link)	}{	(Auto-Link)	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	528	}{	[Malk]Jo, tomu nerozumím. Má angličtina trochu rozbitá, ale možná myslím, že vaše hlava také trochu rozbitá...	}{	[Malk]Jo, tomu nerozumím. Má angličtina trochu rozbitá, ale možná myslím, že vaše hlava také trochu rozbitá...	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -208,7 +210,8 @@
 {	557	}{	Smůla, nemám zájem.	}{	Smůla, nemám zájem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já už to vím... A nechci to vědět.	}
 {	558	}{	Zde budka na budoucnost, ne na informace.	}{	Zde budka na budoucnost, ne na informace.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	559	}{	Tak mi teda vyložte.	}{	Tak mi teda vyložte.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký je tedy můj osud?	}
-{	560	}{	Jste Ji Wen Ja?	}{	Jste Ji Wen Ja?	}{	301	}{	G.Lu_Ji >= 1 and G.Ji_Lu < 6	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	560	}{	Jste Ji Wen Ja?	}{	Jste Ji Wen Ja?	}{	301	}{	G.Lu_Ji >= 1 and G.Ji_Lu < 6	}{	}{	}{	}{	}{	}{	}{	}{	Gee When Jaw?	}
+{	561	}{	Didn't you say something about earning money?	}{	Didn't you say something about earning money?	}{	71	}{	G.Patch_Plus == 1 and G.Ji_Lu == 0	}{	}{	}{	}{	}{	}{	}{	}{	He talked about glorious dollars, he did.	}
 {	564	}{	Nemám zájem. Sbohem.	}{	Nemám zájem. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já už to vím... A nechci to vědět.	}
 {	568	}{	Hej, ošklivče! Chcete vyložit budoucnost? Dáte mi pět dolar a já vám dám tajné čínské osvícení. Jenom hlupák nechce znát budoucnost!	}{	Hej, ošklivko! Chcete vyložit budoucnost? Dáte mi pět dolar a já vám dám tajné čínské osvícení. Jenom hlupák nechce znát budoucnost!	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	569	}{	Jasně, tak mluvte...	}{	Jasně, tak mluvte...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -1,6 +1,6 @@
-{	1	}{	Čert  to vem!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	Čert  to vem!	}{	Čert  to vem!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Tomu nerozumím.	}{	Tomu nerozumím.	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano. Cože co?	}
-{	3	}{	Rozumíš, co říkám?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	Rozumíš, co říkám?	}{	Rozumíš, co říkám?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	Hlasy to někdy vysvětlí.	}{	Hlasy to někdy vysvětlí.	}{	211	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy to někdy vysvětlí.	}
 {	5	}{	Pojď!	}{	Pojď!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	6	}{	Cože?	}{	Cože?	}{	1	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jdu.	}
@@ -31,20 +31,22 @@
 {	55	}{	Říkala, že už vás nechce nikdy vidět, ale ten klub chce pro sebe.	}{	Říkala, že už vás nechce nikdy vidět, ale ten klub chce pro sebe.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	56	}{	Ano. Chce ten klub. Předejte mi ty dokumenty, jinak uvidíte...	}{	Ano. Chce ten klub. Předejte mi ty dokumenty, jinak uvidíte...	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	61	}{	Blbé rozmazlené americké děcko. Tolik jsem jí dal a ona mi teď plivne do tváře?!	}{	Blbé rozmazlené americké děcko. Tolik jsem jí dal a ona mi teď plivne do tváře?!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	Ten dluh odvoláš. Protože chceš.	}{	Ten dluh odvoláš. Protože chceš.	}{	141	}{	Dominate 1 & (G.Dema_Go == 0 or G.Dema_Leave == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	63	}{	Ten dluh odvoláš. Protože chceš.	}{	Ten dluh odvoláš. Protože chceš.	}{	141	}{	Thaumaturgy 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
-{	64	}{	Odvolej ten dluh, pro mně.	}{	Odvolej ten dluh, pro mně.	}{	141	}{	Presence 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
-{	66	}{	Má za to, že už zaplatila víc než dost.	}{	Má za to, že už zaplatila víc než dost.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	62	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	63	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	64	}{	Odvolej ten dluh, pro mně.	}{	Odvolej ten dluh, pro mně.	}{	141	}{	Dominate 1 & (G.Dema_Go == 0 or G.Dema_Leave == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	65	}{	You will call off this debt. You want to.	}{	You will call off this debt. You want to.	}{	141	}{	Thaumaturgy 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	66	}{	Call off the debt. For me.	}{	Call off the debt. For me.	}{	141	}{	Presence 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	67	}{	Jenom chce to, co jí patří.	}{	Jenom chce to, co jí patří.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	68	}{	Odvolej ten dluh, jinak uvidíš.	}{	Odvolej ten dluh, jinak uvidíš.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	68	}{	Odvolej ten dluh, jinak uvidíš.	}{	Odvolej ten dluh, jinak uvidíš.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	69	}{	Call off the debt or else...	}{	Call off the debt or else...	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	A co. Ty jseš její poskok? Pracuješ pro tu malou blbou holku? Ty nejsi muž.	}{	A ty jseš její přítelkyně? Sedíš v domě, co platím, jíš čokoládu, co platím, a mluvíš, jak mě okrást o klub, co platím? Jsi stejná rozmazlená holka.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Hele, pozabíjel jsem tvý nohsledy. Myslím, že bys měl poslouchat, co říkám.	}{	Hele, pozabíjela jsem tvý nohsledy. Myslím, že bys měl poslouchat, co říkám.	}{	81	}{	G.Dead_Russians >= 5	}{	G.Boris_Guardsdead = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	73	}{	V pohodě jsem se dostal přes tvý stráže a nepochybuju, že tebe zmáknu taky, soudruhu.	}{	V pohodě jsem se dostala přes tvý stráže a nepochybuju, že tebe zmáknu taky, soudruhu.	}{	81	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	A co jsou potom tvoje stráže? Byl jsem dost dobrej, abych se přes ně dostal.	}{	A co jsou potom tvoje stráže? Dostala jsem se přes ně.	}{	81	}{	Persuasion 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	75	}{	Máš pravdu, jsem holka, ale zatím nejsem rozmazlená.	}{	81	}{	Seduction 4 & Not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	75	}{	You are right. I am a little girl, but I'm not spoiled... yet.	}{	You are right. I am a little girl, but I'm not spoiled... yet.	}{	81	}{	Seduction 4 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	76	}{	Já jsem mnohem víc muž, než ty kdy budeš!	}{	Vůbec nic o mě nevíš!	}{	101	}{	Intimidate -4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	77	}{	Dej sem ty dokumenty!	}{	Dej sem ty dokumenty!	}{	101	}{	Persuasion -5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	78	}{	Mysli si, co chceš.	}{		}{	101	}{	IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	78	}{	Mysli si, co chceš.	}{	}{	101	}{	IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	To je pravda. Hmmm.[formulating a proposition] Něco bych měl. Jak by se to dalo dohodnout? Možná bys radši něco udělal pro mě?	}{	To je pravda. Hmmm.[formulating a proposition] Něco bych měl. Jak by se to dalo dohodnout? Možná bys radši něco udělala pro mě?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	A možná bys mi mohl předat ty dokumenty a já tě za to nezabiju.	}{	A možná bys mi mohl předat ty dokumenty a já tě za to nezabiju.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Co máš na mysli?	}{	Co máš na mysli?	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -55,11 +57,13 @@
 {	93	}{	Ani náhodou.	}{	Ani náhodou.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Njet, soudruhu.	}
 {	94	}{	No dalo by se to zařídit, jo.	}{	No dalo by se to zařídit, jo.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zabít bohyni? Láska se stejně přeceňuje...	}
 {	101	}{	OK. Ode mě nic nedostaneš. Běž té čubce říct, že může začít balit. V tom klubu skončila. Padej odsud. Honem, běž!	}{	OK. Ode mě nic nedostaneš. Běž té čubce říct, že může začít balit. V tom klubu skončila. Padej odsud. Honem, běž!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	Ten dluh odvoláš. Protože chceš.	}{	Ten dluh odvoláš. Protože chceš.	}{	141	}{	Dominate 1 & (G.Dema_Go == 0 or G.Dema_Leave == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	103	}{	Ten dluh odvoláš. Protože chceš.	}{	Ten dluh odvoláš. Protože chceš.	}{	141	}{	Thaumaturgy 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
-{	104	}{	Odvolej ten dluh, pro mně.	}{	Odvolej ten dluh, pro mně.	}{	141	}{	Presence 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
-{	106	}{	Asi máš něco s ušima. Odvolej ten dluh. Okamžitě!	}{	Asi máš něco s ušima. Odvolej ten dluh. Okamžitě!	}{	0	}{	}{	G.Boris_Hostile = 2; npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Drž se daleko od chrámu bohyně!	}
-{	107	}{	Tak já tedy jdu.	}{	Tak já tedy jdu.	}{	0	}{	G.Dema_Leave == 0	}{	G.Boris_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Můj vzkaz dolehl do vašich uší. Můžu jít.	}
+{	102	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	103	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	104	}{	Odvolej ten dluh, pro mně.	}{	Odvolej ten dluh, pro mně.	}{	141	}{	Dominate 1 & (G.Dema_Go == 0 or G.Dema_Leave == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	105	}{	You will call off this debt. You want to.	}{	You will call off this debt. You want to.	}{	141	}{	Thaumaturgy 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	106	}{	Call off the debt. For me.	}{	Call off the debt. For me.	}{	141	}{	Presence 1 & ((G.Dema_Go == 0 or G.Dema_Leave == 1) and G.Patch_Plus == 1)	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	107	}{	Asi máš něco s ušima. Odvolej ten dluh. Okamžitě!	}{	Asi máš něco s ušima. Odvolej ten dluh. Okamžitě!	}{	0	}{	}{	G.Boris_Hostile = 2; npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Drž se daleko od chrámu bohyně!	}
+{	108	}{	Tak já tedy jdu.	}{	Tak já tedy jdu.	}{	0	}{	G.Dema_Leave == 0	}{	G.Boris_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	Můj vzkaz dolehl do vašich uší. Můžu jít.	}
 {	111	}{	Vidíš, je dobře, že víš, co je dobře. Je to fér. Prostě dostane, co zaslouží.	}{	Vidíš, je dobře, že víš, co je dobře. Je to fér. Prostě dostane, co zaslouží.	}{	#	}{	}{	G.Boris_Venus = 1; pc.SetQuest("Kill Venus",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Vrátím se.	}{	Vrátím se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až bude bohyně mrtvá u mých nohou, naše cesty se opět zkříží.	}
 {	121	}{	Chceš, aby Dema odešel? Proč bych ho měl posílat?	}{	Chceš, aby Dema odešel? Proč bych ho měl posílat?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -83,12 +87,12 @@
 {	170	}{	Je mi líto. Za těchto podmínek nemohu vyjednávat.	}{	Je mi líto. Za těchto podmínek nemohu vyjednávat.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	Takže? Je to hotovo?	}{	Takže? Je to hotovo?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Jo. Venuše už tě nebude otravovat.	}{	Jo. Venuše už tě nebude otravovat.	}{	181	}{	IsDead("Venus")	}{	}{	}{	}{	}{	}{	}{	}{	Tuto bohyni již nelze uctívat.	}
-{	173	}{	Ne. Ještě ne.	}{	Ne. Ještě ne.	}{	151	}{	not IsDead("Venus")	}{	G.Boris_Return = G.Boris_Return + 1	}{	}{	}{	}{	}{	}{	}{	Ne, stále přebývá ve svém chrámu.	}
+{	173	}{	Ne. Ještě ne.	}{	Ne. Ještě ne.	}{	151	}{	not IsDead("Venus")	}{	G.Boris_Return = G.Boris_Return + 0	}{	}{	}{	}{	}{	}{	}{	Ne, stále přebývá ve svém chrámu.	}
 {	174	}{	Rozmyslel jsem si to. Odvolej ten dluh.	}{	Rozmyslela jsem si to. Odvolej ten dluh.	}{	101	}{	not IsDead("Venus")	}{	G.Boris_Venus = 0	}{	}{	}{	}{	}{	}{	}{	Nezabiji bohyni. Odpusť její dluhy.	}
 {	181	}{	Rozmazlené děcko dostalo, co zasloužilo. Klub ne. Výtečně. Tady tvé peníze. Obchod ukončen.	}{	Rozmazlené děcko dostalo, co zasloužilo. Klub ne. Výtečně. Tady tvé peníze. Obchod ukončen.	}{	#	}{	}{	pc.MoneyAdd( 1000 ); pc.SetQuest("Kill Venus",3); pc.RemoveItem("item_k_empire_mafia_key")	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Díky.	}{	Díky.	}{	0	}{	}{	G.Boris_Venus = 3	}{	}{	}{	}{	}{	}{	}{	Říká se tomu krvavé peníze, ale přesto jsou zelené jako jiné platidlo. Mnohé díky.	}
 {	191	}{	Říkal jsem nevracet se, dokud nebude hotovo. Hraješ si se mnou a plýtváš můj čas. Nemám čas na hraní, americké děcko.	}{	Říkal jsem nevracet se, dokud nebude hotovo. Hraješ si se mnou a plýtváš můj čas. Nemám čas na hraní, americké děcko.	}{	#	}{	}{	pc.SetQuest("Kill Venus",5)	}{	}{	}{	}{	}{	}{	}{	}
-{	192	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5"); G.Boris_Hostile = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	192	}{	Then let's play!	}{	Then let's play!	}{	0	}{	}{	npc.SetRelationship("player D_HT 5"); G.Boris_Hostile = 2	}{	}{	}{	}{	}{	}{	}{	Games and fun!	}
 {	201	}{	Prosím, vyprovoď se ven.	}{	Prosím, vyprovoď se ven.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	211	}{	Maniaku! Kdo tě sem pustil? Demo, utrať toho vzteklýho psa!	}{	Maniaku! Kdo tě sem pustil? Demo, utrať toho vzteklýho psa!	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -99,7 +103,7 @@
 {	216	}{	Raději mám termín šílenec...	}{	Raději mám termín šílenec...	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	217	}{	Možná má být mé tělo někde jinde.	}{	Možná má být mé tělo někde jinde.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	221	}{	Sklapni! Magore! Demo, střílej!	}{	Sklapni! Magore! Demo, střílej!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	222	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	222	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5"); G.Boris_Hostile = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	231	}{	Za deset vteřin ti vystřelí do hlavy díru jako tenisák. Mluv, proč jseš tady?	}{	Za deset vteřin ti vystřelí do hlavy díru jako tenisák. Mluv, proč jseš tady?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	Bohyně, Venuše...	}{	Bohyně, Venuše...	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	233	}{	Tvůj pesík se to nesmí dovědět.	}{	Tvůj pesík se to nesmí dovědět.	}{	271	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -116,6 +120,7 @@
 {	273	}{	Venuše již nesdílí svou hojnost a nedovolí ti se k ní přiblížit.	}{	Venuše již nesdílí svou hojnost a nedovolí ti se k ní přiblížit.	}{	251	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	274	}{	Nenacházím slova... proto se spolehnu na poezii násilí.	}{	Nenacházím slova... proto se spolehnu na poezii násilí.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5"); G.Boris_Hostile = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	275	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	283	}{	(Starting Condition)	}{	}{	201	}{	G.Boris_Debt == 1 or G.Boris_Venus == 3 or G.Boris_Hostile == 1 or G.Boris_Dementated == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	284	}{	(Starting Condition)	}{	}{	191	}{	G.Boris_Return == 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	285	}{	(Starting Condition)	}{	}{	171	}{	G.Boris_Venus > 0	}{	}{	}{	}{	}{	}{	}{	}{	}

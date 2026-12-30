@@ -1,5 +1,15 @@
-{	3	}{	[gruff, loud, inimidating, no one messes with him, also humorous and gregarious, likes to stir things up and push people's buttons]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	[gruff, loud, intimidating, no one messes with him, also humorous and gregarious, likes to stir things up and push people's buttons]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	[whenever he says "the prince" he does so derisively]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	11	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	31	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	41	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	61	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	No to se podívejme, kdo se nám to vrátil vcelku. Jak bylo v Santa Monice, kluku?	}{	No to se podívejme, kdo se nám to vrátil vcelku. Jak bylo v Santa Monice, děvče?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Neměl jsem moc času na turistiku.	}{	Neměla jsem moc času na turistiku.	}{	101	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Moc pamětihodností mě nepotkalo...	}
 {	93	}{	Celkem v pohodě.	}{	Celkem v pohodě.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dáma byla smutná, ale krásná...	}
@@ -82,6 +92,11 @@
 {	254	}{	Mně připadá, že tady tomu LaCroix velí...	}{	Mně připadá, že tady tomu LaCroix velí...	}{	229	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šaškova slova jsou zákon a já je poslouchám...	}
 {	259	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	260	}{	Tak zatím.	}{	Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín již dopadá na jiná místa. Sbohem...	}
+{	261	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	271	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	291	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Jo, ale dal si pěkně na čas, co?[chuckle] Taky říkal, že jste ty Sabbaty nechali jít.	}{	Jo, ale dal si pěkně na čas, co?[chuckle] Taky říkal, že jste ty Sabbaty nechali jít.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	(Auto-Link)	}{	(Auto-Link)	}{	326	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	321	}{	Tak jsem slyšel, že jste si s Ninesem naběhli do Sabbatů. A to jste je nechali jít?	}{	Tak jsem slyšel, že jste si s Ninesem naběhli do Sabbatů. A to jste je nechali jít?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -93,7 +108,8 @@
 {	332	}{	Jak se na mě ti Sabbati dostali?	}{	Jak se na mě ti Sabbati dostali?	}{	341	}{	G.Jack_Extra == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jak Sabbati našli můj stín?	}
 {	333	}{	Je Nines vůdce Anarchů?	}{	Je Nines vůdce Anarchů?	}{	1661	}{	G.Jack_Anarchs == 1	}{	}{	}{	}{	}{	}{	}{	}{	Je Nines náčelníkem vašeho kmene?	}
 {	334	}{	Jo. A taky má možná svoje vlastní důvody, jako každej jinej...	}{	Jo. A taky má možná svoje vlastní důvody, jako každej jinej...	}{	1911	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	A možná jsem jen pěšákem ve hře vašeho pouličního prince...	}
-{	337	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
+{	337	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	339	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	340	}{	Tak zatím.	}{	Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín již dopadá na jiná místa. Sbohem...	}
 {	341	}{	Někdo jim musel dát tip. Teď mě napadla jedna možnost;[sarcastic] Přednesu ti ji a uvidíme, co ty na to. Co když princ dal vědět Sabbatům, že ten jejich sklad v luftě byla tvoje práce?	}{	Někdo jim musel dát tip. Teď mě napadla jedna možnost;[sarcastic] Přednesu ti ji a uvidíme, co ty na to. Co když princ dal vědět Sabbatům, že ten jejich sklad v luftě byla tvoje práce?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	Vážně si myslíš, že je to možný?	}{	Vážně si myslíš, že je to možný?	}{	351	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Je tohle ta hrozná pravda?	}
@@ -120,10 +136,12 @@
 {	384	}{	Už jsi slyšel o Elizabeth Dane?	}{	Už jsi slyšel o Elizabeth Dane?	}{	416	}{	G.Prince_Dane == 1 and G.Story_State < 15 and G.Jack_Ancient == 0	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Elizabeth Dane, krvavou loď?	}
 {	385	}{	Nechce mě zabít. Poslal mě na průzkum Elizabeth Dane.	}{	Nechce mě zabít. Poslal mě na průzkum Elizabeth Dane.	}{	498	}{	G.Story_State >= 15 and G.Jack_Ancient == 0 and G.Jack_Danedone == 0	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Šašek mě poslal na krvavou loď Elizabeth Dane...	}
 {	386	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	G.Jack_Henever == 1 and G.Jack_Faction > -1 and (G.Prince_Dane == 0 or G.Jack_Ancient == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
-{	387	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	391	}{	G.Jack_Henever == 1 and G.Jack_Faction < 0 and (G.Prince_Dane == 0 or G.Jack_Ancient == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
+{	387	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	391	}{	G.Jack_Henever == 1 and G.Jack_Faction < 0 and (G.Prince_Dane == 0 or G.Jack_Ancient == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	390	}{	Aha. Dík, Jacku.	}{	Aha. Dík, Jacku.	}{	0	}{	G.Jack_Henever == 1 and (G.Prince_Dane == 0 or G.Jack_Ancient ==1)	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
 {	391	}{	[unfriendly]Odpovídat na nějaký otázky se mi zrovna moc nechce.	}{	[unfriendly]Odpovídat na nějaký otázky se mi zrovna moc nechce.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	393	}{	OK. Tak já abych šel.	}{	OK. Tak já abych šla.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem někde jinde.	}
+{	394	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	401	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	411	}{	Nazdárek. Tak co je novýho?	}{	Nazdárek. Tak co je novýho?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	Princ mě posílá, abych prozkoumal Elizabeth Dane...	}{	Princ mě posílá, abych prozkoumala Elizabeth Dane...	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek mě posílá na krvavou loď Elizabeth Dane...	}
 {	413	}{	Už jsi slyšel o Elizabeth Dane?	}{	Už jsi slyšel o Elizabeth Dane?	}{	416	}{	G.Jack_Extra == 1	}{	}{	}{	}{	}{	}{	}{	}{	Znáš Elizabeth Dane, krvavou loď?	}
@@ -183,7 +201,7 @@
 {	532	}{	Myslíš, že to byl ten prapředek? Věříš těm legendám?	}{	Myslíš, že to byl ten prapředek? Věříš těm legendám?	}{	561	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ty rovněž vidíš stín?	}
 {	533	}{	Proč?	}{	Proč?	}{	541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč předeš tato slova?	}
 {	541	}{	Protože Kamarilla popírá existenci našich otců, popírá, že Kain byl první vampír, popírá všechny legendy. Strach a konec světa nejsou dobrý pro jejich byznys.	}{	Protože Kamarilla popírá existenci našich otců, popírá, že Kain byl první vampír, popírá všechny legendy. Strach a konec světa nejsou dobrý pro jejich byznys.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	542	}{	Aha.	}{	Aha.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Věru.	}
+{	542	}{	Aha.	}{	Aha.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	543	}{	Jo. To je mi jasný, jak by to těm šmejdům mohlo vadit...	}{	Jo. To je mi jasný, jak by to těm šmejdům mohlo vadit...	}{	561	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	A ty věříš těm děsivým duchařským povídačkám?	}
 {	544	}{	Tak ty toho osočování Kamarilly nenecháš?	}{	Tak ty toho osočování Kamarilly nenecháš?	}{	551	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Unavují mě tvé kletby na Kamarillu...	}
 {	551	}{	Je to prostě jejich oficiální postoj. Stejně ten strach v žaludku cítí; tuší, že to je pravda a že se blíží konec.	}{	Je to prostě jejich oficiální postoj. Stejně ten strach v žaludku cítí; tuší, že to je pravda a že se blíží konec.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -253,7 +271,7 @@
 {	660	}{	Měj se.	}{	Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	661	}{	Fajn, tak co tu teda chceš?	}{	Fajn, tak co tu teda chceš?	}{	#	}{	}{	G.Jack_Dodged = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	665	}{	Jdu pryč.	}{	Jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín už padá na jiná místa. Sbohem.	}
-{	666	}{	[grim]Neměls být někde jinde?	}{	[grim]Nemělas být někde jinde?	}{	#	}{	npc.SetDisposition("Angry", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	666	}{	[grim]Neměls být někde jinde?	}{	[grim]Nemělas být někde jinde?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	667	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	G.Jack_Faction >= 0 and G.Jack_Dodged == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	668	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	391	}{	G.Jack_Faction < 0 and G.Jack_Dodged == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	670	}{	Jo, měl. Tak se měj.	}{	Jo, měla. Tak se měj.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úplně pryč.	}
@@ -337,7 +355,7 @@
 {	843	}{	Můžu nějak pomoct?	}{	Můžu nějak pomoct?	}{	846	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Mohu prospět Anarchům?	}
 {	844	}{	To mě mrzí, Jacku. Musím už jít.	}{	To mě mrzí, Jacku. Musím už jít.	}{	0	}{	G.Story_State < 30	}{	}{	}{	}{	}{	}{	}{	}{	Už zde nejsem.	}
 {	845	}{	To mě mrzí, Jacku. Musím už jít.	}{	To mě mrzí, Jacku. Musím už jít.	}{	877	}{	G.Story_State >= 30	}{	}{	}{	}{	}{	}{	}{	}{	Už zde nejsem.	}
-{ 	846	}{ [chuckle]Jseš celej žhavej se zavděčit, co? Mně je to celkem šumafuk, ale ostatní odsud by určitě ocenili, kdyby ses do toho moc nemontoval, jasný? }{ [chuckle]Jseš celá žhavá se zavděčit, co? Mně je to celkem šumafuk, ale ostatní odsud by určitě ocenili, kdyby ses do toho moc nemontovala, jasný? }{ # }{ }{ }{ }{ }{ }{ }{ }{ }{ }
+{	846	}{	[chuckle]Jseš celej žhavej se zavděčit, co? Mně je to celkem šumafuk, ale ostatní odsud by určitě ocenili, kdyby ses do toho moc nemontoval, jasný?	}{	[chuckle]Jseš celá žhavá se zavděčit, co? Mně je to celkem šumafuk, ale ostatní odsud by určitě ocenili, kdyby ses do toho moc nemontovala, jasný?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	847	}{	V pohodě.	}{	V pohodě.	}{	877	}{	G.Story_State >= 30	}{	}{	}{	}{	}{	}{	}{	}{	Provedu, co bude třeba...	}
 {	850	}{	V pohodě.	}{	V pohodě.	}{	0	}{	G.Story_State < 30	}{	}{	}{	}{	}{	}{	}{	}{	Provedu, co bude třeba...	}
 {	851	}{	A kdybych to věděl, proč bych to měl říkat tobě?	}{	A kdybych to věděl, proč bych to měl říkat tobě?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -437,11 +455,11 @@
 {	1051	}{	Tak kde teď je?	}{	Tak kde teď je?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1052	}{	Má ho LaCroix.	}{	Má ho LaCroix.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má svou kořist.	}
 {	1053	}{	Nevím.	}{	Nevím.	}{	1061	}{	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Vím méně než nic...	}
-{	1061	}{	Kluku, když to neuděláš ty, najde se někdo jinej.	}{	Děvče, když to neuděláš ty, najde se někdo jinej.	}{	#	}{	npc.SetDisposition("Angry", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1061	}{	Kluku, když to neuděláš ty, najde se někdo jinej.	}{	Děvče, když to neuděláš ty, najde se někdo jinej.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1062	}{	Tak když to víš, proč se ptáš?	}{	Tak když to víš, proč se ptáš?	}{	1066	}{	}{	G.Jack_Faction = G.Jack_Faction - 3	}{	}{	}{	}{	}{	}{	}{	Tvá nevědomost je průhledná, démona...	}
 {	1063	}{	Princ ho má.	}{	Princ ho má.	}{	1071	}{	}{	}{	}{	}{	}{	}{	}{	}{	Šašek má v moci ten děsivý talisman.	}
 {	1066	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	Mazej zpátky za princem, než ti předvedu, co tady děláme z kamarillskýma sketama.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Jack_Bitch = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	1067	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	1067	}{	I will.	}{	I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'm running.	}
 {	1071	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	Taky jsem slyšel, že s LaCroixem jednal Beckett. Ten je ve všech těhle věcech skeptickej - tak jen doufám, že bude opatrnej a dá si na toho hada pozor.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1072	}{	Proč princovi pomáhá?	}{	Proč princovi pomáhá?	}{	1081	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč starý vlk pomáhá šaškovi?	}
 {	1073	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	On a princ chcou, abych našel toho archeologa, Johansena.	}{	1091	}{	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	On a šašek chcou najít sarkofágového vědce!	}
@@ -460,8 +478,9 @@
 {	1112	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	G.Jack_Faction >= 0	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1113	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	391	}{	G.Jack_Faction < 0	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1120	}{	Jo, to já taky. Měj se.	}{	Jo, to já taky. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úplně pryč.	}
+{	1121	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1196	}{	Hoď sebou a nastup! Za chvíli vyleze slunko! Musíme odsud zmizet!	}{	Hoď sebou a nastup! Za chvíli vyleze slunko! Musíme odsud zmizet!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1197	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	1197	}{	I'm coming.	}{	I'm coming.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Highway to hell, I come.	}
 {	1201	}{	Vstávej. Nedělej mrtvolu. Měl bys radši rychle vyskočit a otřepat se.	}{	Vstávej. Nedělej mrtvolu. Měla bys radši rychle vyskočit a otřepat se.	}{	#	}{	}{	G.Jack_Huntpc = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	1202	}{	Jacku? Co tady děláš?	}{	Jacku? Co tady děláš?	}{	1211	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč vrháš svůj stín v mém úkrytu?	}
 {	1203	}{	Cože? Co se stalo?	}{	Cože? Co se stalo?	}{	1221	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nemohu rozeznat pletivo této pavučiny...	}
@@ -507,31 +526,38 @@
 {	1319	}{	Dobrý. Tak mazej. Doufám, že se dostaneš aspoň ze Santa Moniky. Zajímalo by mě, jak se to s tebou vyvrbí.[sinister laugh]	}{	Dobrý. Tak mazej. Doufám, že se dostaneš aspoň ze Santa Moniky. Zajímalo by mě, jak se to s tebou vyvrbí.[sinister laugh]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1320	}{	Mě taky!	}{	Mě taky!	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ha ha ha.	}
 {	1323	}{	A kdybysme se už neviděli - rád jsem tě poznal, kluku. Pěkně jim to natři. Řekli si o to.	}{	A kdybysme se už neviděli - rád jsem tě poznal, děvče. Pěkně jim to natři. Řekli si o to.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1324	}{	Provedu.	}{	Provedu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přichází peklo.	}
+{	1324	}{	Provedu.	}{	Provedu.	}{	1329	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přichází peklo.	}
 {	1325	}{	Tak odchod.	}{	Tak odchod.	}{	#	}{	}{	G.Jack_Line = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	1326	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	1327	}{	Běž!	}{	Běž!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1328	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	1329	}{	Ztráta času.	}{	Ztráta času.	}{	#	}{	}{	G.Jack_EE = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	1330	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	1329	}{	Ztráta času.	}{	Ztráta času.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1330	}{	(Auto-Link)	}{	(Auto-Link)	}{	1327	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
+{	1331	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1332	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1333	}{	Jasná věc. Tak spusť.	}{	Jasná věc. Tak spusť.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1334	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
 {	1336	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozraď příběh Anarchů!	}
 {	1337	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
 {	1338	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
+{	1339	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1345	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1357	}{	Tak jdem na to.	}{	Tak jdem na to.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1358	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
-{	1359	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozraď příběh Anarchů!	}
-{	1360	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
-{	1361	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
+{	1359	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1360	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
+{	1361	}{	Tell me about the Sabbat.	}{	Tell me about the Sabbat.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tell me the secrets of the Sabbat!	}
+{	1362	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
 {	1363	}{	Tak co máš dalšího?	}{	Tak co máš dalšího?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1364	}{	Pověz mi o Kamarille.	}{	Pověz mi o Kamarille.	}{	1381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poraď mi s Kamarillou!	}
-{	1365	}{	Pověz mi o Anarších.	}{	Pověz mi o Anarších.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prozraď příběh Anarchů!	}
-{	1366	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
-{	1367	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
+{	1365	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1366	}{	Pověz mi o Sabattech.	}{	Pověz mi o Sabattech.	}{	1566	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni tajemství o Sabbatu!	}
+{	1367	}{	Tell me about the Sabbat.	}{	Tell me about the Sabbat.	}{	1386	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tell me the secrets of the Sabbat!	}
+{	1368	}{	Něco jinýho...	}{	Něco jinýho...	}{	1369	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poděl se o něco jiného...	}
 {	1369	}{	Tak co to bude?	}{	Tak co to bude?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1370	}{	Smrtelníci...	}{	Smrtelníci...	}{	1801	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o nešťastných smrtelnících...	}
-{	1371	}{	Kuei-jinové...	}{	Kuei-jinové...	}{	1851	}{	G.Ming_Met == 1	}{	}{	}{	}{	}{	}{	}{	}{	Odkryj životažrouty!	}
+{	1371	}{	Kuei-jinové...	}{	Kuei-jinové...	}{	1851	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Odkryj životažrouty!	}
 {	1379	}{	Obecný otázky už nemám. Snad jen jedna věc...	}{	Obecný otázky už nemám. Snad jen jedna věc...	}{	1011	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1380	}{	Tak já mizím.	}{	Tak já mizím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úplně pryč.	}
 {	1381	}{	[sarcastic]Mý oblíbený téma.	}{	[sarcastic]Mý oblíbený téma.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -539,7 +565,8 @@
 {	1383	}{	Řekni mi něco o princi LaCroixovi.	}{	Řekni mi něco o princi LaCroixovi.	}{	1451	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o šaškoprinci...	}
 {	1384	}{	Myslíš, že celá Kamarilla je špatná?	}{	Myslíš, že celá Kamarilla je špatná?	}{	1501	}{	G.Jack_Extra == 1	}{	}{	}{	}{	}{	}{	}{	}{	Je celá Kamarilla prohnilá?	}
 {	1386	}{	Už zase? Musí se všechno točit kolem těch zmrdů?	}{	Už zase? Musí se všechno točit kolem těch zmrdů?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1389	}{	Snad ne.	}{	Snad ne.	}{	1741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud ne, tak nemusí.	}
+{	1387	}{	Snad ne.	}{	Snad ne.	}{	1741	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud ne, tak nemusí.	}
+{	1389	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1391	}{	Nemysli si, že Kamarilla má na ty ideály monopol. Je to jasný? Nikdo se o ty kecy nehádá a pokud do tebe hrnou, že o tom celej ten boj je, tak to ti vážně vymývají mozek, slyšíš?	}{	Nemysli si, že Kamarilla má na ty ideály monopol. Je to jasný? Nikdo se o ty kecy nehádá a pokud do tebe hrnou, že o tom celej ten boj je, tak to ti vážně vymývají mozek, slyšíš?	}{	#	}{	G.Jack_Cama = G.Jack_Cama + 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1392	}{	Nepřekvapovalo by mě, kdyby to zkoušeli...	}{	Nepřekvapovalo by mě, kdyby to zkoušeli...	}{	1401	}{	G.Jack_Cama == 1	}{	G.Jack_Faction = G.Jack_Faction + 1	}{	}{	}{	}{	}{	}{	}{	Pravda má mnoho tváří...	}
 {	1393	}{	Nečekám, že to nějakej Anarch pochopí...	}{	Nečekám, že to nějakej Anarch pochopí...	}{	1401	}{	G.Jack_Cama == 1	}{	G.Jack_Faction = G.Jack_Faction - 1	}{	}{	}{	}{	}{	}{	}{	Jen oni vymývají?	}
@@ -548,6 +575,7 @@
 {	1402	}{	A kdo to celý vede?	}{	A kdo to celý vede?	}{	1421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Komu patří hlava hydry?	}
 {	1403	}{	LaCroix patří mezi ty šéfy?	}{	LaCroix patří mezi ty šéfy?	}{	1431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nosí šaškoprinc korunku?	}
 {	1404	}{	Nesouhlasím. Jejich ideály nejsou úplně špatné...	}{	Nesouhlasím. Jejich ideály nejsou úplně špatné...	}{	1441	}{	G.Jack_Badd == 0	}{	G.Jack_Faction = G.Jack_Faction - 1; G.Jack_Badd = 1	}{	}{	}{	}{	}{	}{	}{	Kodex Kamarilly vypadá košer.	}
+{	1411	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1421	}{	Sebranka vyschlých páprdů. Možná jsou doopravdy mocní, ale kdo ví? Mají naděláno, než aby vystrčili hlavu z těch svých skrýší, a proč by vlastně měli? Celej jejich systém je udělanej tak, aby nemuseli.	}{	Sebranka vyschlých páprdů. Možná jsou doopravdy mocní, ale kdo ví? Mají naděláno, než aby vystrčili hlavu z těch svých skrýší, a proč by vlastně měli? Celej jejich systém je udělanej tak, aby nemuseli.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1422	}{	A LaCroix patří do toho vnitřního kruhu?	}{	A LaCroix patří do toho vnitřního kruhu?	}{	1431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nosí šaškoprinc korunku?	}
 {	1423	}{	Jejich ideály nejsou úplně špatné...	}{	Jejich ideály nejsou úplně špatné...	}{	1441	}{	}{	}{	}{	}{	}{	}{	}{	}{	Kodex Kamarilly vypadá košer.	}
@@ -578,6 +606,7 @@
 {	1482	}{	A máš teda problém s celou Kamarillou nebo jen s jejím vedením?	}{	A máš teda problém s celou Kamarillou nebo jen s jejím vedením?	}{	1501	}{	G.Jack_Extra == 1	}{	}{	}{	}{	}{	}{	}{	}{	Proklínáš celou hydru nebo jen její hlavy?	}
 {	1489	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1363	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1490	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1491	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1501	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou pratří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	Neříkám, že máme jít upálit tu Malkavianku[Mal-CAVE-ee-uhn], co bydlí pod tím rozbitým hotelem jen proto, že náhodou pratří ke Kamarille. Říkám, že by se ten bordel měl spravit odshora dolů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1502	}{	Jak teda poznáš, kdo je špatnej?	}{	Jak teda poznáš, kdo je špatnej?	}{	1511	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak rozeznáš dobro od zla?	}
 {	1503	}{	A co třeba já? Taky jsem součást problému nebo jak?	}{	A co třeba já? Taky jsem součást problému nebo jak?	}{	1521	}{	}{	}{	}{	}{	}{	}{	}{	}{	Též jsem částí v tom ožehavém problému?	}
@@ -593,14 +622,18 @@
 {	1531	}{	Proto jseš teď tady a posloucháš. Jako ve škole, kluku.	}{	Proto jseš teď tady a posloucháš. Jako ve škole, děvče.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1532	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	1541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Anarchie své následovníky jen zřídka ochrání...	}
 {	1539	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
-{	1540	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1540	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1541	}{	Dávej si bacha, když tě chrání vlci.	}{	Dávej si bacha, když tě chrání vlci.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1549	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
-{	1550	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1550	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1551	}{	Být mrtvej ještě neznamená, že máš chodit s klapkama na očích.	}{	Být mrtvej ještě neznamená, že máš chodit s klapkama na očích.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1553	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	1541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Anarchie své následovníky jen zřídka ochrání...	}
-{	1554	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
-{	1555	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1552	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	Možná má Kamarilla pravdu. Na disciplíně není nic špatnýho...	}{	1541	}{	}{	}{	}{	}{	}{	}{	}{	}{	Anarchie své následovníky jen zřídka ochrání...	}
+{	1553	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1554	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1555	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1559	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
+{	1560	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1561	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1566	}{	To jsme my, aspoň se to říká. Co tě zajímá?	}{	To jsme my, aspoň se to říká. Co tě zajímá?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1567	}{	Jak dlouho už Anarchové existujou?	}{	Jak dlouho už Anarchové existujou?	}{	1571	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak dlouho už bouříte proti systémům?	}
 {	1568	}{	Kdo je váš vůdce? Nines?	}{	Kdo je váš vůdce? Nines?	}{	1661	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je Nines náčelníkem vašeho kmene?	}
@@ -609,15 +642,18 @@
 {	1572	}{	Je dobré vyznat se v historii.	}{	Je dobré vyznat se v historii.	}{	1601	}{	}{	}{	}{	}{	}{	}{	}{	}{	Moc tkví ve znalosti minulosti.	}
 {	1573	}{	Tak co mi teda povíš?	}{	Tak co mi teda povíš?	}{	1601	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1574	}{	Ne, asi nejsme.	}{	Ne, asi nejsme.	}{	1601	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pokud nejsi můj učitel...	}
+{	1581	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1601	}{	Nejsem žádnej učenec, ale byl jsem u toho. Viděl a udělal jsem toho víc, než se většině vampírů kdy podaří. Nemyslím si, že to někdy budeme mít lehký, ale za některý věci stojí za to bojovat.	}{	Nejsem žádnej učenec, ale byl jsem u toho. Viděl a udělal jsem toho víc, než se většině vampírů kdy podaří. Nemyslím si, že to někdy budeme mít lehký, ale za některý věci stojí za to bojovat.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1602	}{	Ale jak můžete vyhrát?	}{	Ale jak můžete vyhrát?	}{	1621	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak lze ale vyhrát takovou gordickou hru?	}
 {	1603	}{	Možná. Nines to vidí stejně?	}{	Možná. Nines to vidí stejně?	}{	1651	}{	}{	}{	}{	}{	}{	}{	}{	}{	I já můžu nést takový prapor...	}
 {	1604	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1610	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1611	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1621	}{	Bojuj tvrději než ten druhej zmrd. Pokaždý, když někomu urvu čelist a zabodnu mu ji do oka, si uvědomím, že buduju lepší budoucnost.[laughs]	}{	Bojuj tvrději než ten druhej zmrd. Pokaždý, když někomu urvu čelist a zabodnu mu ji do oka, si uvědomím, že buduju lepší budoucnost.[laughs]	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1622	}{	Nines to vidí stejně?	}{	Nines to vidí stejně?	}{	1651	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sdílí s tebou Nines tyto hrozné vize?	}
 {	1623	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1630	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1631	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1651	}{	To si piš.	}{	To si piš.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1652	}{	A on tady tomu velí?	}{	A on tady tomu velí?	}{	1661	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je Nines náčelníkem kmene Anarchů?	}
 {	1653	}{	Jak to, že tady tomu nevelíš ty?	}{	Jak to, že tady tomu nevelíš ty?	}{	1671	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná tobě patří korunka Anarchů!	}
@@ -633,6 +669,7 @@
 {	1674	}{	V jakým je Nines klanu?	}{	V jakým je Nines klanu?	}{	1711	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaká krev koluje v Ninesových žilách?	}
 {	1675	}{	Do jakýho klanu patříš ty?	}{	Do jakýho klanu patříš ty?	}{	1711	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaká krev koluje tobě v žilách?	}
 {	1676	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
+{	1681	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1701	}{	Moc blízce je neznám, ty z Ninesovi party.	}{	Moc blízce je neznám, ty z Ninesovi party.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1702	}{	Do jakýho klanu patříš ty?	}{	Do jakýho klanu patříš ty?	}{	1711	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaká krev koluje tobě v žilách?	}
 {	1703	}{	V jakým je Nines klanu?	}{	V jakým je Nines klanu?	}{	1711	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaká krev koluje v Ninesových žilách?	}
@@ -641,6 +678,8 @@
 {	1711	}{	Brujah. Skoro každej tady patří ke klanu Brujah.	}{	Brujah. Skoro každej tady patří ke klanu Brujah.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1712	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1720	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1721	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1731	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1741	}{	Sabbati jsou bezcenní. Jako umělý kozy na zombie. Ale je prdel je sledovat. Nejlíp s motorovkou v ruce.	}{	Sabbati jsou bezcenní. Jako umělý kozy na zombie. Ale je prdel je sledovat. Nejlíp s motorovkou v ruce.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1742	}{	Ale jsou proti Kamarille.	}{	Ale jsou proti Kamarille.	}{	1751	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ale také proklínají Kamarillu.	}
 {	1743	}{	V čem je s nima problém?	}{	V čem je s nima problém?	}{	1761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč vlastně nefungují?	}
@@ -655,6 +694,7 @@
 {	1771	}{	Tzimisce[zim-EATS-ee]? To snad ne. Z těhle zkurvysynů jde fakticky mráz po zádech. Na jednoho jsem narazil v Mexiku. Měl tam celou vesnici na experimentování. Něco takovýho neuvidíš ani ve filmech. Úchylný zvěrstvo.	}{	Tzimisce[zim-EATS-ee]? To snad ne. Z těhle zkurvysynů jde fakticky mráz po zádech. Na jednoho jsem narazil v Mexiku. Měl tam celou vesnici na experimentování. Něco takovýho neuvidíš ani ve filmech. Úchylný zvěrstvo.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1772	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1780	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1781	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1801	}{	Co je s nima?	}{	Co je s nima?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1802	}{	Co si o nich myslíš?	}{	Co si o nich myslíš?	}{	1811	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zabýváš se ovcemi?	}
 {	1804	}{	Nepřipletou se někdy do cesty?	}{	Nepřipletou se někdy do cesty?	}{	1821	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vanou ve větru vampírské bouře...	}
@@ -678,11 +718,13 @@
 {	1851	}{	Někteří mladší Anarchové je sledují s nefalšovanou planoucí nenávistí. Spousta z nich má první zkušenost z opravdovýho boje v ulicích právě z doby, kdy sem ti šikmoocí vetřelci vpadli a začali jim zabíjet kámoše.	}{	Někteří mladší Anarchové je sledují s nefalšovanou planoucí nenávistí. Spousta z nich má první zkušenost z opravdovýho boje v ulicích právě z doby, kdy sem ti šikmoocí vetřelci vpadli a začali jim zabíjet kámoše.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1852	}{	Fakt?	}{	Fakt?	}{	1871	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bojují ti démoni ďábelsky?	}
 {	1853	}{	To jsou tak tuzí?	}{	To jsou tak tuzí?	}{	1871	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1861	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1871	}{	Jo, kvůli nim přišli Anarchové o San Francisco. Jsou pěkně tuzí. Je těžký se na ně zaměřit. S našincema aspoň jeden ví, co může čekat, čeho jsou schopní. Kuei-jinové mají plno karet v rukávech.	}{	Jo, kvůli nim přišli Anarchové o San Francisco. Jsou pěkně tuzí. Je těžký se na ně zaměřit. S našincema aspoň jeden ví, co může čekat, čeho jsou schopní. Kuei-jinové mají plno karet v rukávech.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1872	}{	Jednu z nich jsem potkal. Nebyla tak špatná. Měla zajímavý názory.	}{	Jednu z nich jsem potkal. Nebyla tak špatná. Měla zajímavý názory.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znám jejich tajemnou vládkyni. Její slova probouzí zvědavost.	}
 {	1873	}{	Potkal jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	Potkal jsem se s jejich vůdkyní. Je to nafoukaná kráva.	}{	1891	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jejich démonská kněžka byla odporná...	}
 {	1874	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1880	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
+{	1881	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1891	}{	Hlavně si nenech nahrnout do hlavy ty jejich šrouby. Nejsou totiž vůbec pro tebe. Oni a my jsme dva různý druhy.	}{	Hlavně si nenech nahrnout do hlavy ty jejich šrouby. Nejsou totiž vůbec pro tebe. Oni a my jsme dva různý druhy.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1892	}{	Ještě mám další otázky.	}{	Ještě mám další otázky.	}{	1357	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1900	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa. Sbohem.	}
@@ -694,32 +736,33 @@
 {	1911	}{	Sám se rozhodni, komu budeš věřit, kluku.	}{	Sama se rozhodni, komu budeš věřit, děvče.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1912	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	1333	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve tvé šedé kůře?	}
 {	1913	}{	Nevěřím nikomu. Měj se.	}{	Nevěřím nikomu. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má důvěra je nedarovaný dar. Sbohem.	}
-{	1941	}{	(Starting Condition)	}{	}{	1196	}{	G.Story_State < 90 and pc.GetQuestState("Alliance") == 4	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1942	}{	(Starting Condition)	}{	}{	1201	}{	G.Story_State >= 90 and G.Jack_Huntpc == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1943	}{	(Starting Condition)	}{	}{	601	}{	G.Story_State >= 10 and G.Story_State < 25 and G.Jack_Back == 0 and G.Tut_Jack == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1944	}{	(Starting Condition)	}{	}{	873	}{	G.Story_State >= 90 and G.Jack_Huntpc == 1 and G.Jack_Line == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1945	}{	(Starting Condition)	}{	}{	1325	}{	G.Story_State >= 90 and G.Jack_Huntpc == 1 and G.Jack_Line == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1946	}{	(Starting Condition)	}{	}{	151	}{	G.Story_State >= 15 and G.Story_State < 25 and G.Jack_Back == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1947	}{	(Starting Condition)	}{	}{	91	}{	G.Story_State >= 10 and G.Story_State < 25 and G.Jack_Back == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1948	}{	(Starting Condition)	}{	}{	321	}{	G.Story_State < 25 and G.Jack_Back == 1 and G.Jack_Ninessabbat == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1949	}{	(Starting Condition)	}{	}{	411	}{	G.Story_State < 15 and G.Jack_Ancient == 0 and G.Jack_Ninessabbat == 1 and G.Prince_Dane == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1950	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State < 15	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1951	}{	(Starting Condition)	}{	}{	621	}{	G.Story_State == 15 and G.Jack_Ancient == 0 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1952	}{	(Starting Condition)	}{	}{	501	}{	G.Story_State == 15 and G.Jack_Ancient == 1 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1953	}{	(Starting Condition)	}{	}{	666	}{	G.Story_State < 20 and G.Jack_Danelie == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1954	}{	(Starting Condition)	}{	}{	611	}{	G.Story_State < 20	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1955	}{	(Starting Condition)	}{	}{	666	}{	G.Story_State < 25 and G.Jack_Dodged > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1956	}{	(Starting Condition)	}{	}{	681	}{	G.Story_State == 20 and G.Skelter_Saw == 0 and G.Jack_Sunrise == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1957	}{	(Starting Condition)	}{	}{	671	}{	G.Story_State < 25 and G.Skelter_Saw > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1958	}{	(Starting Condition)	}{	}{	685	}{	G.Story_State == 20 and G.Jack_Sunrise == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1959	}{	(Starting Condition)	}{	}{	871	}{	G.Story_State == 25 and G.Jack_Ninesgone > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1960	}{	(Starting Condition)	}{	}{	811	}{	G.Story_State >= 25 and G.Jack_Ninesgone == 0 and G.Jack_Faction >= -1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1961	}{	(Starting Condition)	}{	}{	801	}{	G.Story_State >= 25 and G.Jack_Ninesgone == 0 and G.Jack_Faction < -1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1962	}{	(Starting Condition)	}{	}{	881	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum == 0 and G.Jack_Faction < -1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1963	}{	(Starting Condition)	}{	}{	891	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum == 0 and G.Jack_Faction > -2	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1964	}{	(Starting Condition)	}{	}{	621	}{	G.Story_State >= 50 and G.Story_State < 65 and G.Jack_Ancient == 0 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1965	}{	(Starting Condition)	}{	}{	1021	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1966	}{	(Starting Condition)	}{	}{	1031	}{	G.Story_State >= 65 and G.Story_State < 80 and G.Jack_Giovanni == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1967	}{	(Starting Condition)	}{	}{	875	}{	G.Story_State >= 65 and G.Story_State < 80 and G.Jack_Bitch == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1968	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State >= 65 and G.Story_State < 80	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1969	}{	(Starting Condition)	}{	}{	11	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1921	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1940	}{	(Starting Condition)	}{	}{	1196	}{	G.Story_State < 90 and pc.GetQuestState("Alliance") == 4	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1941	}{	(Starting Condition)	}{	}{	1201	}{	G.Story_State >= 90 and G.Jack_Huntpc == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1942	}{	(Starting Condition)	}{	}{	601	}{	G.Story_State >= 10 and G.Story_State < 25 and G.Jack_Back == 0 and G.Tut_Jack == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1943	}{	(Starting Condition)	}{	}{	873	}{	G.Story_State >= 90 and G.Jack_Huntpc == 1 and G.Jack_Line == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1944	}{	(Starting Condition)	}{	}{	1325	}{	G.Story_State >= 90 and G.Jack_Huntpc == 1 and G.Jack_Line == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1945	}{	(Starting Condition)	}{	}{	151	}{	G.Story_State >= 15 and G.Story_State < 25 and G.Jack_Back == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1946	}{	(Starting Condition)	}{	}{	91	}{	G.Story_State >= 10 and G.Story_State < 25 and G.Jack_Back == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1947	}{	(Starting Condition)	}{	}{	321	}{	G.Story_State < 25 and G.Jack_Back == 1 and G.Jack_Ninessabbat == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1948	}{	(Starting Condition)	}{	}{	411	}{	G.Story_State < 15 and G.Jack_Ancient == 0 and G.Jack_Ninessabbat == 1 and G.Prince_Dane == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1949	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State < 15	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1950	}{	(Starting Condition)	}{	}{	621	}{	G.Story_State == 15 and G.Jack_Ancient == 0 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1951	}{	(Starting Condition)	}{	}{	501	}{	G.Story_State == 15 and G.Jack_Ancient == 1 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1952	}{	(Starting Condition)	}{	}{	666	}{	G.Story_State < 20 and G.Jack_Danelie == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1953	}{	(Starting Condition)	}{	}{	611	}{	G.Story_State < 20	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1954	}{	(Starting Condition)	}{	}{	666	}{	G.Story_State < 25 and G.Jack_Dodged > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1955	}{	(Starting Condition)	}{	}{	681	}{	G.Story_State == 20 and G.Skelter_Saw == 0 and G.Jack_Sunrise == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1956	}{	(Starting Condition)	}{	}{	671	}{	G.Story_State < 25 and G.Skelter_Saw > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1957	}{	(Starting Condition)	}{	}{	685	}{	G.Story_State == 20 and G.Jack_Sunrise == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1958	}{	(Starting Condition)	}{	}{	871	}{	G.Story_State == 25 and G.Jack_Ninesgone > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1959	}{	(Starting Condition)	}{	}{	811	}{	G.Story_State >= 25 and G.Jack_Ninesgone == 0 and G.Jack_Faction >= -1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1960	}{	(Starting Condition)	}{	}{	801	}{	G.Story_State >= 25 and G.Jack_Ninesgone == 0 and G.Jack_Faction < -1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1961	}{	(Starting Condition)	}{	}{	881	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum == 0 and G.Jack_Faction < -1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1962	}{	(Starting Condition)	}{	}{	891	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum == 0 and G.Jack_Faction > -2	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1963	}{	(Starting Condition)	}{	}{	621	}{	G.Story_State >= 50 and G.Story_State < 65 and G.Jack_Ancient == 0 and G.Jack_Danedone == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1964	}{	(Starting Condition)	}{	}{	1021	}{	G.Story_State >= 30 and G.Story_State < 65 and G.Jack_Museum > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1965	}{	(Starting Condition)	}{	}{	1031	}{	G.Story_State >= 65 and G.Story_State < 80 and G.Jack_Giovanni == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1966	}{	(Starting Condition)	}{	}{	875	}{	G.Story_State >= 65 and G.Story_State < 80 and G.Jack_Bitch == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1967	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State >= 65 and G.Story_State < 80	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1968	}{	(Starting Condition)	}{	}{	11	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

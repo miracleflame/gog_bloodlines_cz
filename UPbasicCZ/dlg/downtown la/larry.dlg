@@ -18,7 +18,7 @@
 {	42	}{	Tak ukaž zboží.	}{	Tak ukaž zboží.	}{	0	}{	G.Patch_Plus == 0	}{	npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry")	}{	}{	}{	}{	}{	}{	}{	}
 {	43	}{	Tak ukaž zboží.	}{	Tak ukaž zboží.	}{	0	}{	G.Patch_Plus == 1	}{	G.Larry_Buy = 1; npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry")	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	Malej moment, brácho... To chce trochu vychladnout. Řeknu ti, co tu mám. Potřebuješ šperk pro kočku? Vedu. Máš souseda s malým děckem? Mám tu nabušený sterea. Bydlíš v centru? Prodávám kvéry, ze kterých by se zbraňový asociaci zatočila tykev.	}{	Malej momentík, děvenko. Tlustej Larry všechno zařídí. Povím ti, co tu mám. Líbí se ti diamantový prstýnky? Vedu. Máš souseda s malým děckem? Mám tu nabušený sterea. Bydlíš v centru? Prodávám kvéry, ze kterých by se zbraňový asociaci zatočila tykev.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	Máš zbraně? Tak se předvěď.	}{	Máš zbraně? Tak se předvěď.	}{	0	}{	G.Patch_Plus == 0	}{	npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry"); preBarter("Larry")	}{	}{	}{	}{	}{	}{	}{	Takže máš zbraně pro mé chladné, mrtvé ruce. Ukaž.	}
+{	52	}{	Máš zbraně? Tak se předvěď.	}{	Máš zbraně? Tak se předvěď.	}{	0	}{	G.Patch_Plus == 0	}{	npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry")	}{	}{	}{	}{	}{	}{	}{	Takže máš zbraně pro mé chladné, mrtvé ruce. Ukaž.	}
 {	53	}{	Máš zbraně? Tak se předvěď.	}{	Máš zbraně? Tak se předvěď.	}{	0	}{	G.Patch_Plus == 1	}{	G.Larry_Buy = 1; npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry")	}{	}{	}{	}{	}{	}{	}{	Takže máš zbraně pro mé chladné, mrtvé ruce. Ukaž.	}
 {	54	}{	Hele, jdu pryč. Ještě jedno slovo a vyžereš si to.	}{	Hele, jdu pryč. Ještě jedno slovo a vyžereš si to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Směji se tvým rachejtlím a příborákům. Sbohem.	}
 {	61	}{	Řekni, brácho - podle toho arzenálu, kterým se ověšuješ... To nemáš jen na to, aby sousedi drželi svý pracky od tvýho bordelu, co?	}{	Řekni, supermanko - podle toho arzenálu, kterým se ověšuješ... To nemáš jen na to, aby sousedi drželi svý pracky od tvýho bordelu, co?	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Larry_Bought = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -84,14 +84,15 @@
 {	202	}{	To musím odřeknout. Přes den tady nebudu.	}{	Promiň, Larry, už mám jiný plány.	}{	221	}{	not IsClan(pc,"Malkavian") and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	Ne, dík.	}{	Abych koukala, jak do sebe rveš takovej kusanec masa? To půjdu radši do zoo...	}{	221	}{	not IsClan(pc,"Malkavian") and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	204	}{	To musím odřeknout. Přes den tady nebudu.	}{	Promiň, Larry, už mám jiný plány. Omluv mě.	}{	0	}{	not IsClan(pc,"Malkavian") and G.Venus_Quest >= 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	205	}{	Své dny mám vyhrazeny temným snům nemocných duší.	}{	Své dny mám vyhrazeny temným snům nemocných duší.	}{	291	}{	IsClan(pc,"Malkavian") and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	206	}{	Ne, dík.	}{	Abych koukala, jak do sebe rveš takovej kusanec masa? To půjdu radši do zoo. Měj se.	}{	0	}{	G.Venus_Quest >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Své dny mám vyhrazeny temným snům nemocných duší. Jsem pryč.	}
+{	205	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	206	}{	Své dny mám vyhrazeny temným snům nemocných duší.	}{	Své dny mám vyhrazeny temným snům nemocných duší.	}{	291	}{	IsClan(pc,"Malkavian") and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	207	}{	Ne, dík.	}{	Abych koukala, jak do sebe rveš takovej kusanec masa? To půjdu radši do zoo. Měj se.	}{	0	}{	G.Venus_Quest >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Své dny mám vyhrazeny temným snům nemocných duší. Jsem pryč.	}
 {	211	}{	Jo, jseš ohyzda, ale u mě to máš v poho.	}{	Jo, jseš ohyzda, ale u mě to máš v poho.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Larry_Quest = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Tak teda dík. Něco bych nakoupil.	}{	Tak teda dík. Něco bych nakoupila.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	No bezva. Nashle.	}{	No bezva. Nashle.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	221	}{	Hele, má kámoška ve Zpovědnici - menuje se Venuše Dare - shání někoho, kdo by uměl... Ale ať ti to vyklopí sama. Můžu jí brnknout a dát doporučení, jestli máš zájem.	}{	Stejně jsi na můj vkus trochu moc bledá. Hele, má kámoška ve Zpovědnici - menuje se Venuše Dare - shání někoho, kdo by uměl... Ale ať ti to vyklopí sama. Můžu jí brnknout a dát doporučení, jestli máš zájem.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Larry_Venus = 1; pc.SetQuest("Confession",1)	}{	}{	}{	}{	}{	}{	}{	}
-{	222	}{	Jo, zajdu tam. Ale nejdřív bych něco nakoupil.	}{	Jo, zajdu tam. Ale nejdřív bych něco nakoupila.	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano, ale nejprve potřebuji naplnit svůj nákupní košík.	}
-{	223	}{	Půjdu se podívat do té Zpovědnice. Nashle.	}{	Půjdu se podívat do té Zpovědnice. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	O ano, vydám se na pouť do chrámu té bohyně.	}
+{	221	}{	Hele, má kámoška ve Zpovědnici - menuje se Venuše Dare - shání někoho, kdo by uměl... Ale ať ti to vyklopí sama. Můžu jí brnknout a dát doporučení, jestli máš zájem.	}{	Stejně jsi na můj vkus trochu moc bledá. Hele, má kámoška ve Zpovědnici - menuje se Venuše Dare - shání někoho, kdo by uměl... Ale ať ti to vyklopí sama. Můžu jí brnknout a dát doporučení, jestli máš zájem.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Larry_Venus = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	222	}{	Jo, zajdu tam. Ale nejdřív bych něco nakoupil.	}{	Jo, zajdu tam. Ale nejdřív bych něco nakoupila.	}{	241	}{	not IsDead("Venus")	}{	pc.SetQuest("Confession",1)	}{	}{	}{	}{	}{	}{	}{	Ano, ale nejprve potřebuji naplnit svůj nákupní košík.	}
+{	223	}{	Půjdu se podívat do té Zpovědnice. Nashle.	}{	Půjdu se podívat do té Zpovědnice. Nashle.	}{	0	}{	not IsDead("Venus")	}{	pc.SetQuest("Confession",1)	}{	}{	}{	}{	}{	}{	}{	O ano, vydám se na pouť do chrámu té bohyně.	}
 {	224	}{	To nebude potřeba. Slyšel jsem, že už nežije.	}{	To nebude potřeba. Slyšela jsem, že už nežije.	}{	0	}{	IsDead("Venus")	}{	}{	}{	}{	}{	}{	}{	}{	Nemohu pracovat pro někoho, kdo je v pravdě mrtev.	}
 {	231	}{	Můj člověk. Tak co to bude?	}{	Má holčina. Však víš, že mám, co potřebuješ.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	Jsem na nákupech, Larry.	}{	Jsem na nákupech, Larry.	}{	0	}{	}{	npc.StartBarter(G.Story_State, 0, G.Larry_Special); preBarter("Larry"); G.Larry_Shop = G.Larry_Shop +1	}{	}{	}{	}{	}{	}{	}{	Můj nákupní vozík zeje prázdnotou.	}
@@ -121,11 +122,18 @@
 {	288	}{	Už tady s tebou nejsem.	}{	Už tady s tebou nejsem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	291	}{	Aha. No dobře.	}{	Aha. No dobře.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	(Auto-Link)	}{	(Auto-Link)	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	356	}{	I got watches, got jerseys, got stereos - this week only I got a galapagos tortoise-  man, I got what you need guaranteed!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	311	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	321	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	331	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	341	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	356	}{	I got watches, got jerseys, got stereos - this week only I got a Galapagos tortoise - man, I got what you need guaranteed!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	357	}{	I'm the man with the van supplying the Southland! If you want it, I got it, and if you need it, I can get it!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	358	}{	Yo, at Fat Larry's, everything must go! Especially this koala! And I know somebody needs some genuine celebrity loot! I got Alec Baldwin's sink - make me an offer!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	359	}{	I don't speak Chinese, but I got a crate with what I think is a genuine dinosaur skeleton. And if that ain't your thing, I got a dwarf saddle.	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	360	}{	Can't get tickets to your favorite band - yo, I got demos, got bootlegs, got their instruments, even got some housekeys!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	360	}{	Can't get tickets to your favorite band - yo, I got demos, got bootlegs, got their instruments, even got some house keys!	}{	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	(Starting Condition)	}{	}{	61	}{	G.Larry_Buy == 1 and G.Larry_Bought == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	363	}{	(Starting Condition)	}{	}{	231	}{	G.Larry_Quest == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	364	}{	(Starting Condition)	}{	}{	161	}{	IsClan(pc,"Nosferatu") and G.Larry_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

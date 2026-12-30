@@ -31,7 +31,7 @@
 {	53	}{	Tak tady máte.	}{	Tak tady máte.	}{	21	}{	not IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_victor") and not pc.HasItem("item_g_giovanni_invitation_maria")	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
 {	54	}{	Tak tady máte.	}{	Tak tady máte.	}{	11	}{	not IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_maria")	}{	G.Maria_Know = 1; pc.RemoveItem("item_g_giovanni_invitation_maria"); Relay_Open_Front_Door()	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
 {	55	}{	Tak tady máte.	}{	Tak tady máte.	}{	21	}{	IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_maria") and not pc.HasItem("item_g_giovanni_invitation_victor")	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
-{	56	}{	Já nepotřebuji pozvánku.	}{	Já nepotřebuji pozvánku.	}{	31	}{	Dominate 4 & IsClan(pc,"Ventrue") and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	56	}{	Já nepotřebuji pozvánku.	}{	Já nepotřebuji pozvánku.	}{	31	}{	Dominate 4 | (getattr(pc,"base_dominate") >= 4 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	57	}{	Má pozvánka... Myslel jsem, že tam byla. Sakra, musel jsem ji ztratit!	}{	Má pozvánka... Myslel jsem, že tam byla. Sakra, musela jsem ji ztratit!	}{	41	}{	Persuasion 9	}{	}{	}{	}{	}{	}{	}{	}{	Musela zůstat v mém druhém těle...	}
 {	58	}{	Nemyslíte, že byste mohl udělat malou výjimku? Pro mě?	}{	Nemyslíte, že byste mohl udělat malou výjimku? Pro mě?	}{	41	}{	Seduction 8 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Můžete mě vnést donvitř na těch širokých ramenou?	}
 {	59	}{	Buď mě pustíte vy nebo se pustím sám.	}{	Buď mě pustíte vy nebo se pustím sama.	}{	71	}{	Intimidate 5	}{	}{	}{	}{	}{	}{	}{	}{	Skolím klauna k zemi, pokud to bude potřeba.	}
@@ -52,7 +52,7 @@
 {	79	}{	Asi brzo zjistíte, že je nesprávná doba na dělání ramen.	}{	Asi brzo zjistíte, že je nesprávná doba na dělání ramen.	}{	91	}{	Humanity -3	}{	}{	}{	}{	}{	}{	}{	}{	Pokud mě nepustíte, svezu se tam na vaší klaunské mrtvole jako na saních!	}
 {	80	}{	Tak já tedy jdu.	}{	Tak já tedy jdu.	}{	0	}{	Humanity 3	}{	}{	}{	}{	}{	}{	}{	}{	Ve vašem zájmu odcházím.	}
 {	81	}{	Vy opustit pozemek nebo... Ublížím velmi mnoho.	}{	Vy opustit pozemek nebo... Ublížím velmi mnoho.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Luca_Leave = 3	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	Moment, mám tu pozvánku.	}{	Moment, mám tu pozvánku.	}{	11	}{	IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_victor")	}{	G.Victor_Know = 1; pc.RemoveItem("item_g_giovanni_invitation_victor")	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
+{	82	}{	Moment, mám tu pozvánku.	}{	Moment, mám tu pozvánku.	}{	11	}{	IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_victor")	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
 {	83	}{	Moment, mám tu pozvánku.	}{	Moment, mám tu pozvánku.	}{	21	}{	not IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_victor") and not pc.HasItem("item_g_giovanni_invitation_maria")	}{	G.Victor_Know = 1	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
 {	84	}{	Moment, mám tu pozvánku.	}{	Moment, mám tu pozvánku.	}{	11	}{	not IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_maria")	}{	G.Maria_Know = 1; pc.RemoveItem("item_g_giovanni_invitation_maria")	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
 {	85	}{	Moment, mám tu pozvánku.	}{	Moment, mám tu pozvánku.	}{	21	}{	IsMale(pc) and pc.HasItem("item_g_giovanni_invitation_maria") and not pc.HasItem("item_g_giovanni_invitation_victor")	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	Lístek mám, pusťte mě za zábavou.	}
@@ -67,6 +67,8 @@
 {	96	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	97	}{	Si.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	98	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	99	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	(Starting Condition)	}{	}{	11	}{	G.Luca_Enter == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	(Starting Condition)	}{	}{	91	}{	G.Luca_Leave == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	106	}{	(Starting Condition)	}{	}{	81	}{	G.Luca_Leave == 2	}{	}{	}{	}{	}{	}{	}{	}{	}

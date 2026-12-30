@@ -22,27 +22,29 @@
 {	61	}{	Co to je? Střelil jsem tě! Jseš mrtvola!	}{	Co to je? Střelil jsem tě! Jseš mrtvola!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	(Auto-Link)	}{	(Auto-Link)	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	Co se tu kurva děje? Kdo jsi?	}{	Co se tu kurva děje? Kdo jsi?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	72	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Where is this show taped? I want to meet the star.	}
+{	72	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Ne! Vyser si! Chcípni!	}{	Ne! Vyser si! Chcípni!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	<Sniffs heavily>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	<Snorts something>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	[Muttering to self]Yeah. . .that's the shit. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	[Muttering to self]Goddamn Zhao. . .Sell ME out. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	131	}{	[Muttering to self]It's my town. . .the world is mine. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	[Muttering to self]Goddamn Zhao.... Sell ME out.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	[Muttering to self]It's my town... the world is mine.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	<Dies>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Nic neříkej, Johnny. Střílej.	}{	Nic neříkej, Johnny. Střílej.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	(Auto-Link)	}{	(Auto-Link)	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	Střílej, uvidíš.	}{	Střílej, uvidíš.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	To je přesně ono, Johnny. Je to mrtvé. Je docela těžké zabít něco, co už je mrtvé. Ujišťuji tě, že to nemá vestu, kulka čistě prošla břichem...	}{	To je přesně ono, Johnny. Je to mrtvé. Je docela těžké zabít něco, co už je mrtvé. Ujišťuji tě, že to nemá vestu, kulka čistě prošla břichem...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	172	}{	Neposlouchej ho, Johnny. Mám na sobě vestu.	}{	Neposlouchej ho, Johnny. Mám na sobě vestu.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	172	}{	Neposlouchej ho, Johnny. Mám na sobě vestu.	}{	Neposlouchej ho, Johnny. Mám na sobě vestu.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	But this one wears protection!	}
 {	181	}{	Za běžných okolností by se kulka takové ráže odrazila a roztrhala tenké střevo, ale jak vidíš, vyletěla ze zad skoro s žádným krvácením. A důvodem je, že to má atrofované orgány.	}{	Za běžných okolností by se kulka takové ráže odrazila a roztrhala tenké střevo, ale jak vidíš, vyletěla ze zad skoro s žádným krvácením. A důvodem je, že to má atrofované orgány.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	183	}{	Kdo je ten na té obrazovce?	}{	Kdo je ten na té obrazovce?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	184	}{	Obávám se, že má pravdu. A teď, když to víš, tě musím zabít.	}{	Obávám se, že má pravdu. A teď, když to víš, tě musím zabít.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	183	}{	Kdo je ten na té obrazovce?	}{	Kdo je ten na té obrazovce?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Where is this show taped? I want to meet the star.	}
+{	184	}{	Obávám se, že má pravdu. A teď, když to víš, tě musím zabít.	}{	Obávám se, že má pravdu. A teď, když to víš, tě musím zabít.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Hmm... so I am.	}
 {	191	}{	Zlikviduj Johnnyho a pak probereme tu věc s tvým zmizelým kamarádem.	}{	Zlikviduj Johnnyho a pak probereme tu věc s tvým zmizelým kamarádem.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.SetQuest("Johnny",2)	}{	}{	}{	}{	}{	}{	}{	}
-{	192	}{	Řekni, kde je ten muž, Johnny?	}{	Řekni, kde je ten muž, Johnny?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	193	}{	Slyšels ho, Johnny. Musím tě sejmout.	}{	Slyšels ho, Johnny. Musím tě sejmout.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	192	}{	Řekni, kde je ten muž, Johnny?	}{	Řekni, kde je ten muž, Johnny?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Reveal the man to me, Johnny.	}
+{	193	}{	Slyšels ho, Johnny. Musím tě sejmout.	}{	Slyšels ho, Johnny. Musím tě sejmout.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	I am your executioner.	}
 {	194	}{	Tvá smrt...	}{	Tvá smrt...	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Smrt, smrt, smrt...	}
+{	201	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	211	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	(Starting Condition)	}{	}{	61	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	213	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

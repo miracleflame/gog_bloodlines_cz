@@ -99,9 +99,11 @@
 {	261	}{	Děláš si srandu? Miluju to tady. Teda... jasný, žádnou soutěž krásy už nevyhraju, ale před tím jsem stejně nevypadal o moc líp. Tady mám všechny nový hračky a k tomu ještě náhodou budu žít věčně. Podle mě celkem dobrej kšeft.	}{	Děláš si srandu? Miluju to tady. Teda... jasný, žádnou soutěž krásy už nevyhraju, ale před tím jsem stejně nevypadal o moc líp. Tady mám všechny nový hračky a k tomu ještě náhodou budu žít věčně. Podle mě celkem dobrej kšeft.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}	
 {	262	}{	Asi jo. Mám dotaz...	}{	Asi jo. Mám dotaz...	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji něco vylovit z tvé kebule...	}	
 {	263	}{	Dík za pokec, ale už musím padat.	}{	Dík za pokec, ale už musím padat.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}	
+{	265	}{	...	}{	...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	...	}
+{	266	}{	(Auto-Link)	}{	(Auto-Link)	}{	1	}{	}{	MitnickType()	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	271	}{	Hey. Good to see you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
-{	272	}{	What's up.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
-{	273	}{	Oh. It's you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
+{	272	}{	What's up?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
+{	273	}{	Oh, it's you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	274	}{	I got no interest in talkin' to you.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	275	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	276	}{	Nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
@@ -114,4 +116,6 @@
 {	283	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	284	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
 {	285	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}			
-{	292	}{	(Starting Condition)	}{	}{	211	}{	G.Mitnick_Talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	291	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	292	}{	(Starting Condition)	}{	}{	265	}{	G.Mitnick_Talked == 0	}{	}{	}{	}{	}{	}{	}{	}{	}		
+{	293	}{	(Starting Condition)	}{	}{	211	}{	G.Mitnick_Talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

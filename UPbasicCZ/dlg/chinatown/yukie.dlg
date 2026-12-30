@@ -1,7 +1,7 @@
 {	1	}{	[Looks down at the table, suspicious, anticipating an attack, but remains calm]Ayashi ne...?	}{	[Looks down at the table, suspicious, anticipating an attack, but remains calm]Ayashi ne...?	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Co?	}{	Co?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	He?	}
-{	3	}{	Cos to řekla?	}{	Cos to řekla?	}{	11	}{	G.Ming_Met == 1	}{	}{	}{	}{	}{	}{	}{	}{	Bla, bla, ble, ble?	}
-{	4	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	11	}{	G.Ming_Met == 1	}{	}{	}{	}{	}{	}{	}{	}{	Voníš Východem.	}
+{	3	}{	Cos to řekla?	}{	Cos to řekla?	}{	11	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Bla, bla, ble, ble?	}
+{	4	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	Hej, co tu taková malá holka dělá s takovým velkým mečem?	}{	11	}{	G.Ming_Met >= 1	}{	}{	}{	}{	}{	}{	}{	}{	Voníš Východem.	}
 {	5	}{	Už je ti osmnáct, že jo?	}{	Už je ti osmnáct, že jo?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	No nejsi ty zlatíčko?	}
 {	11	}{	Viděla jsem tě vcházet do chrámu... podezřelé... Vím, co jsi zač...	}{	Viděla jsem tě vcházet do chrámu... podezřelé... Vím, co jsi zač...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Že by pobožný člověk? To se dneska nesmí chodit do chrámu?	}{	Že by pobožný člověk? To se dneska nesmí chodit do chrámu?	}{	21	}{	Persuasion 6	}{	}{	}{	}{	}{	}{	}{	}{	Mé já se zbláznilo... do boha. Pobožné, ne podezřelé.	}
@@ -29,7 +29,7 @@
 {	63	}{	A já se bavím s obědem, taky musím být mimo.	}{	A já se bavím s obědem, taky musím být mimo.	}{	91	}{	Humanity -8 & G.Yukie_Eat == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ty jsi sladká...  Ale nebudu mít jistotu, dokud neochutnám.	}
 {	71	}{	To doufám...	}{	To doufám...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Co tady děláš?	}{	Co tady děláš?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč jsi na tomto místě?	}
-{	73	}{	I když kdybych jen ochutnal...	}{	I když kdybych jen ochutnala...	}{	91	}{	Humanity -8 & G.Yukie_Eat == 0	}{	}{	}{	}{	}{	}{	}{	}{	Možná jen dva zoubky navhlčíme a hned zase půjdeme...	}
+{	73	}{	I když kdybych jen ochutnal...	}{	I když kdybych jen ochutnala...	}{	91	}{	Humanity -8 & G.Yukie_Eat == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	O-gami Yukie[Yu-Ki-Ay] desu... Jsem shih, lovec démonů... Přišla jsem pro krev jednoho, co zabil mého pána... Nezasahuj, má pomsta zastihne i tebe, bude-li třeba...	}{	O-gami Yukie[Yu-Ki-Ay] desu... Jsem shih, lovec démonů... Přišla jsem pro krev jednoho, co zabil mého pána... Nezasahuj, má pomsta zastihne i tebe, bude-li třeba...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Yukie_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Jakého démona?	}{	Jakého démona?	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přišlas do správného města.	}
 {	83	}{	Já se s Kuei-jiny nekamarádím...	}{	Já se s Kuei-jiny nekamarádím...	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já se mám ke Kuei-jinům jako má kreveta ke kolečkovým bruslím.	}
@@ -65,7 +65,7 @@
 {	171	}{	Nihongo o hanesemasu ka? Jak je na tom tvá japonština?	}{	Nihongo o hanesemasu ka? Jak je na tom tvá japonština?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	To beru. Řekni mi něco o tom hengeyokaiovi.	}{	To beru. Řekni mi něco o tom hengeyokaiovi.	}{	161	}{	G.Yukie_Heng == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	173	}{	Ale mohla bys být trochu konkrétnější.	}{	Ale mohla bys být trochu konkrétnější.	}{	181	}{	G.Yukie_Heng == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	174	}{	Hej, vrať se do školy, děvče. Mohla bys taky přijít k úrazu.	}{	Hej, vrať se do školy, děvče. Mohla bys taky přijít k úrazu.	}{	181	}{	G.Yukie_Heng == 2	}{	}{	}{	}{	}{	}{	}{	}{	Na takové záležitosti to chce pořádné koule, nikoliv fešnou tvářičku.	}
+{	174	}{	Hej, vrať se do školy, děvče. Mohla bys taky přijít k úrazu.	}{	Hej, vrať se do školy, děvče. Mohla bys taky přijít k úrazu.	}{	181	}{	G.Yukie_Heng == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	Vím, že je nedaleko, edo, ztratila jsem stopu. Ty potkáváš hengeyokaie?	}{	Vím, že je nedaleko, edo, ztratila jsem stopu. Ty potkáváš hengeyokaie?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Yukie_Heng = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Nikdy jsem žádnýho neviděl. Ale budu mít oči na stopkách...	}{	Nikdy jsem žádnýho neviděla. Ale budu mít oči na stopkách...	}{	231	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když ho ucítím, přijdu pro tebe.	}
 {	183	}{	Jak ho poznám, když ho potkám?	}{	Jak ho poznám, když ho potkám?	}{	201	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -91,7 +91,7 @@
 {	232	}{	Ještě bych se na něco zeptal...	}{	Ještě bych se na něco zeptala...	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jímá mě zvědavost.	}
 {	233	}{	Rozumím. Najdu ho.	}{	Rozumím. Najdu ho.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bude litovat dne, kdy jsme se setkali.	}
 {	234	}{	Na lovce jseš hodně v klidu. Tak zatím.	}{	Na lovce jseš hodně v klidu. Tak zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj osud je smutný, ovšem můj též.	}
-{	235	}{	Jo. Zlí démoni zaslouží skosit. Úplně souhlasím, he he...	}{	Jo. Zlí démoni zaslouží skosit. Úplně souhlasím, he he...	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Jo. Zlí démoni zaslouží skosit. Úplně souhlasím, he he...	}
+{	235	}{	Jo. Zlí démoni zaslouží skosit. Úplně souhlasím, he he...	}{	Jo. Zlí démoni zaslouží skosit. Úplně souhlasím, he he...	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	Nani?	}{	Nani?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Co víš o Kuei-jinech?	}{	Co víš o Kuei-jinech?	}{	251	}{	G.Yukie_Kuei == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ti tvorové v chrámu. Promluv o nich.	}
 {	243	}{	Můžeš mi říct něco bližšího o tom hengeyokaiovi?	}{	Můžeš mi říct něco bližšího o tom hengeyokaiovi?	}{	261	}{	G.Yukie_Fish == 0 and G.Yukie_Quest < 2	}{	}{	}{	}{	}{	}{	}{	}{	Ten pach je silný. Proč?	}
@@ -110,16 +110,17 @@
 {	272	}{	Fajn. Ještě mám dotaz.	}{	Fajn. Ještě mám dotaz.	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	To je pech. Stále mě jímá zvědavost.	}
 {	273	}{	Stejně je to určitě pěknej šmejd. Trhni si.	}{	Stejně je to určitě pěknej šmejd. Trhni si.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Stejně ho doopravdy nechci. Pá pá.	}
 {	274	}{	Třeba si ho jednou vezmu z tvé mrtvoly. Nazdar.	}{	Třeba si ho jednou vezmu z tvé mrtvoly. Nazdar.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tnul, kdybys mi ho dala pochovat. Snad jindy.	}
+{	281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	291	}{	Konbanwa... Démone.	}{	Konbanwa... Démone.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	Jde o hengeyokaie...	}{	Jde o hengeyokaie...	}{	181	}{	G.Yukie_Heng >= 1 and G.Yukie_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ten démon, co ho lovíš...	}
 {	293	}{	Jde o hengeyokaie...	}{	Jde o hengeyokaie...	}{	301	}{	G.Yukie_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ten démon, co ho lovíš...	}
 {	294	}{	Mám dotaz...	}{	Mám dotaz...	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jímá mě zvědavost.	}
 {	295	}{	No jak myslíš. Sbohem.	}{	No jak myslíš. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ano... Jsem pryč.	}
-{	296	}{	Lovče...	}{	Lovče...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Lovče...	}
+{	296	}{	Lovče...	}{	Lovče...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	301	}{	Doko desu ka? Kde?	}{	Doko desu ka? Kde?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	Je v rybí tržnici. A neví o tobě.	}{	Je v rybí tržnici. A neví o tobě.	}{	311	}{	G.Zyg_Yukie == 1 and G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	Rybí trh. Neví, že je loven.	}
 {	303	}{	Mám se s ním setkat v rybí tržnici. Můžeme ho tam přepadnout.	}{	Mám se s ním setkat v rybí tržnici. Můžeme ho tam přepadnout.	}{	321	}{	G.Zyg_Meet == 1 and G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	Schovává svůj pach na rybím trhu. Budeme ninjové a přepadneme ho.	}
-{	304	}{	Je mi líto, ale myslím, že jsem ho zabil u Rudého draka. Ranař se žlutýma očima? }{	Je mi líto, ale myslím, že jsem ho zabila u Rudého draka. Ranař se žlutýma očima?	}{	391	}{	G.Zyg_Human == 1	}{	G.Yukie_Quest = 2; pc.SetQuest("Yukie",7); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Vypadal jako muž a pak ho má ruka zabila...	}
+{	304	}{	Je mi líto, ale myslím, že jsem ho zabil u Rudého draka. Ranař se žlutýma očima?	}{	Je mi líto, ale myslím, že jsem ho zabila u Rudého draka. Ranař se žlutýma očima?	}{	391	}{	G.Zyg_Human == 1	}{	G.Yukie_Quest = 2; pc.SetQuest("Yukie",7); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Vypadal jako muž a pak ho má ruka zabila...	}
 {	305	}{	Pořád ho hledám, promiň.	}{	Pořád ho hledám, promiň.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Někde, kde nevím kde... Musím odcházet.	}
 {	311	}{	To má být lest, démone? Jak najdeš hengeyokaie?	}{	To má být lest, démone? Jak najdeš hengeyokaie?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	312	}{	Bože, no tak půjdu s tebou. Stejně vypadáš, že budeš potřebovat pomoc.	}{	Bože, no tak půjdu s tebou. Stejně vypadáš, že budeš potřebovat pomoc.	}{	331	}{	}{	}{	}{	}{	}{	}{	}{	}{	To není vtip. Bohužel. Zde, vezmi mě s sebou.	}
@@ -150,7 +151,7 @@
 {	382	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	391	}{	Hengeyokai je v pekle. Má pomsta je dokonána. Domo arigato gozaimashta, démone.	}{	Hengeyokai je v pekle. Má pomsta je dokonána. Domo arigato gozaimashta, démone.	}{	#	}{	npc.SetDisposition("Joy", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	392	}{	Za co budeš bojovat teď?	}{	Za co budeš bojovat teď?	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	Po které cestě se vydáš nyní?	}
-{	393	}{	Fíha... Vsadím se, že jseš ráda, že neměl tykadla, co?	}{	Fíha... Vsadím se, že jseš ráda, že neměl tykadla, co?	}{	401	}{	G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	Moc pěkné sekátko na dlouhé zimní večery...	}
+{	393	}{	Fíha... Vsadím se, že jseš ráda, že neměl tykadla, co?	}{	Fíha... Vsadím se, že jseš ráda, že neměl tykadla, co?	}{	401	}{	G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	394	}{	Žraločí chlap? Tak teď už jsem viděl fakt všechno...	}{	Žraločí chlap? Tak teď už jsem viděla fakt všechno...	}{	401	}{	G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	Asi mám halucinace. Nebo to byl boj se zřaločím mužem?	}
 {	395	}{	No ale teď jeho kousky prdí do hlíny...	}{	No ale teď jeho kousky prdí do hlíny...	}{	401	}{	not IsClan(pc,"Malkavian") and G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	401	}{	... Vzdoruj své nátuře, démone. Člověk trpí i bez tvé pomoci. Sayonara.	}{	... Vzdoruj své nátuře, démone. Člověk trpí i bez tvé pomoci. Sayonara.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Yukie_Leave = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -159,8 +160,9 @@
 {	412	}{	Jo, jdu první.	}{	Jo, jdu první.	}{	0	}{	G.Zyg_Human == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme rybařit.	}
 {	413	}{	Je mi líto, ale myslím, že jsem ho zabil u Rudého draka. Ranař se žlutýma očima?	}{	Je mi líto, ale myslím, že jsem ho zabila u Rudého draka. Ranař se žlutýma očima?	}{	391	}{	G.Zyg_Human == 1	}{	G.Yukie_Quest = 2; pc.SetQuest("Yukie",7); FindPlayer().HumanityAdd( 1 )	}{	}{	}{	}{	}{	}{	}{	Vypadal jako muž a pak byl mrtev.	}
 {	421	}{	Namu...	}{	Namu...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Yukie_Follow = 2	}{	}{	}{	}{	}{	}{	}{	}
-{	422	}{	Co? Jo, dál už půjdu sám. Díky za pomoc.	}{	Co? Jo, dál už půjdu sama. Díky za pomoc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nerozuměno. Budu pokračovat bez tebe.	}
-{	423 	}{ 	Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal? }{ Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal? }{ 471 }{ Persuasion 10 }{ }{ }{ }{ }{ }{ }{ }{ Ještě ne. Můžeš zprovoznit čáry máry dveře vedoucí do jejího doupěte pod velkým domem? }
+{	422	}{	Co? Jo, dál už půjdu sám. Díky za pomoc.	}{	Co? Jo, dál už půjdu sama. Díky za pomoc.	}{	0	}{	G.Yukie_Follow == 1	}{	}{	}{	}{	}{	}{	}{	}{	Nerozuměno. Budu pokračovat bez tebe.	}
+{	423	}{	Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal?	}{	Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal?	}{	0	}{	G.Yukie_Follow == 2	}{	}{	}{	}{	}{	}{	}{	}{	Ještě ne. Můžeš zprovoznit čáry máry dveře vedoucí do jejího doupěte pod velkým domem?	}
+{	424	}{	Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal?	}{	Počkej! Ming se určitě schovává hluboko pod chrámem. Nemohla bys otevřít nějaký magický portál in front of it, který by mě tam dostal?	}{	471	}{	Persuasion 10	}{	}{	}{	}{	}{	}{	}{	}{	Ještě ne. Můžeš zprovoznit čáry máry dveře vedoucí do jejího doupěte pod velkým domem?	}
 {	431	}{	Ty se chovat, démone?	}{	Ty se chovat, démone?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Yukie_Found = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	Kde se tu bereš?	}{	Kde se tu bereš?	}{	441	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě stále nejsi v Japonsku.	}
 {	433	}{	Poteče tady spousta krve, měla bys zmizet.	}{	Poteče tady spousta krve, měla bys zmizet.	}{	451	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na zdech bude krev. Ovšem ne pro tebe.	}
@@ -175,17 +177,20 @@
 {	462	}{	Jestli chceš, tak pojď se mnou.	}{	Jestli chceš, tak pojď se mnou.	}{	491	}{	}{	G.Yukie_Follow = 1	}{	}{	}{	}{	}{	}{	}{	Jak je libo. Opakuj mé pohyby.	}
 {	463	}{	Rozmyslel jsem si to. Zůstaň tady.	}{	Rozmyslela jsem si to. Zůstaň tady.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl se pořád mění. Ty zůstaň se svým mečem hněvu a já půjdu.	}
 {	471	}{	Ya Ta!	}{	Ya Ta!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	472 	}{ 	Bezva, jsem zvědav, co dokážeš. }{ Bezva, jsem zvědavá, co dokážeš. }{ 481 }{ }{ G.Yukie_Shortcut = 1 }{ }{ }{ }{ }{ }{ }{ Tvá magie mě nemálo zajímá. }
+{	472	}{	Bezva, jsem zvědav, co dokážeš.	}{	Bezva, jsem zvědavá, co dokážeš.	}{	481	}{	}{	G.Yukie_Shortcut = 1	}{	}{	}{	}{	}{	}{	}{	Tvá magie mě nemálo zajímá.	}
 {	481	}{	Haa! [Battle Yell]	}{	Haa! [Battle Yell]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	482	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	491	}{	Yaa! [Battle Yell]	}{	Yaa! [Battle Yell]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	492	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	501	}{	[Hurt sound#1]	}{	[Hurt sound#1]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	511	}{	[Hurt Sound#2]	}{	[Hurt Sound#2]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	521	}{	[Dying sound]	}{	[Dying sound]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	501	}{	[Hurt sound#1]Ah!	}{	[Hurt sound#1]Ah!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	511	}{	[Hurt Sound#2]Uh!	}{	[Hurt Sound#2]Uh!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	521	}{	[Dying sound]Ooaahhh....	}{	[Dying sound]Ooaahhh....	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	531	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	541	}{	Ano! Hengeyokai páchne po rybě! Víš něco?	}{	Ano! Hengeyokai páchne po rybě! Víš něco?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	Něco cítím. Co to je?	}{	Něco cítím. Co to je?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	543	}{	Ne, ale proč to páchne po rybě?	}{	Ne, ale proč to páchne po rybě?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	551	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	561	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	570	}{	(Starting Condition)	}{	}{	421	}{	G.Yukie_Follow > 0 and G.Story_State > 100	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	571	}{	(Starting Condition)	}{	}{	451	}{	G.Yukie_Found == 1 and G.Story_State > 100	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	572	}{	(Starting Condition)	}{	}{	431	}{	G.Yukie_Leave == 1 and G.Story_State > 100	}{	}{	}{	}{	}{	}{	}{	}{	}

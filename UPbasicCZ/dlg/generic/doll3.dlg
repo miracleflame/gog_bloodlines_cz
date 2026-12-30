@@ -10,13 +10,13 @@
 {	13	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
 {	14	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
 {	15	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	To nevím, možná kdybych se ti mohl líp prohlídnout...	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pokud tě mé oči lépé prozkoumají, možná řeknu ano.	}
-{	16	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	17	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	18	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	19	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	20	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	21	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
-{	22	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Proč se ptáte? Potřebujete něco?	}
+{	16	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	17	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	18	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	19	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	20	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	22	}{	Proč? Co po mě chceš?	}{	Proč? Co po mě chceš?	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	281	}{	Seduction -6 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}
 {	24	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	291	}{	Seduction -6 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}
 {	25	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}{	301	}{	Seduction -6 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vždyť ani neznáme sami sebe. To je hlavolam života.	}
@@ -37,13 +37,13 @@
 {	43	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Už teď se z tebe vznáším v oblacích. Je to krása.	}
 {	44	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Už teď se z tebe vznáším v oblacích. Je to krása.	}
 {	45	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	Děvče, jsem z tebe úplně mimo. Zamysli se nad tím.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Už teď se z tebe vznáším v oblacích. Je to krása.	}
-{	46	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	47	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	48	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	49	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	50	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	51	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
-{	52	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}
+{	46	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	47	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	48	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	49	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	50	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	Myslím, že nejerotičtější část ženskýho těla jsou kozičky.	}{	Přitahuješ mě jako mouchu přitahuje hromada voňavýho hnoje.	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	281	}{	Seduction -6 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahleď se do hloubi mých očí a rázem budeš má.	}
 {	54	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	291	}{	Seduction -6 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahleď se do hloubi mých očí a rázem budeš má.	}
 {	55	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	Podívej se mi do očí. Nejsi zhypnotizovaná?	}{	301	}{	Seduction -6 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahleď se do hloubi mých očí a rázem budeš má.	}
@@ -119,20 +119,20 @@
 {	186	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pusť mě blíž a budeš skučet slastí. To si nelze splést.	}
 {	187	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pusť mě blíž a budeš skučet slastí. To si nelze splést.	}
 {	188	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	Bejby, chci ti to udělat neskutečným způsobem. A pak si to zopáknout.	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Pusť mě blíž a budeš skučet slastí. To si nelze splést.	}
-{	191	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	192	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	193	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	194	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	195	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	196	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	197	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Budu se tě držet jako klíště na psovi.	}
-{	198	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	199	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	200	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	201	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	202	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	203	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
-{	204	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem, či šprýmem.	}
+{	191	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	192	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	193	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	194	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	195	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	196	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	197	}{	Budu se tě držet jako klíště na psovi.	}{	Budu se tě držet jako klíště na psovi.	}{	344	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	198	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	199	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	200	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	202	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	203	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	204	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	Myslím, že mé pocity vůči tobě by se nejlépe vyjádřily rýmem... Nahoď první verš.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	206	}{	Já bych rád, ale při pohledu na tebe ztrácím řeč.	}{	Já bych ráda, ale při pohledu na tebe ztrácím řeč.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	To nemohu, tvá krása blokuje můj jazyk.	}
 {	211	}{	Že mi jen nevalíš šrouby do hlavy?	}{	Že mi jen nevalíš šrouby do hlavy?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Nejsem ten typ, ale ty jseš každopádně můj.	}{	Nejsem ten typ, ale ty jseš každopádně můj.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	To v tvé přítomnosti ani nechci umět.	}
@@ -194,6 +194,7 @@
 {	342	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	344	}{	Dám ti svý číslo. Můžeš? Tady máš první číslici. [Gives player the finger]	}{	Dám ti svý číslo. Můžeš? Tady máš první číslici. [Gives player the finger]	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	345	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	354	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	355	}{	(Starting Condition)	}{	}{	121	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	356	}{	(Starting Condition)	}{	}{	91	}{	G.Doll3_Seduce == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	357	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

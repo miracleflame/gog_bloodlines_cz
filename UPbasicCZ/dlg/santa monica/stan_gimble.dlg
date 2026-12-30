@@ -1,5 +1,5 @@
 {	1	}{	Dobrý den, mohl bych mluvit s panem McGee?	}{	Dobrý den, mohl bych mluvit s panem McGee?	}{	#	}{	}{	G.Gimble_Phone = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Zdá se, že tu momentálně není. Mohu vám pomoci?	}{	Zdá se, že tu momentálně není. Mohu vám pomoci?	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne. Umíte vyřešit záhadu zmizelého McGee?	}
+{	2	}{	Zdá se, že tu momentálně není. Mohu vám pomoci?	}{	Zdá se, že tu momentálně není. Mohu vám pomoci?	}{	11	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ne. Umíte vyřešit záhadu zmizelého McGee?	}
 {	3	}{	Mám jeho telefon, ale zdá se, že tu momentálně není. Mohu vám pomoci?	}{	Mám jeho telefon, ale zdá se, že tu momentálně není. Mohu vám pomoci?	}{	11	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ne, pouze s jeho telefonem. Umíte vyřešit záhadu zmizelého McGee?	}
 {	11	}{	Víte, to si nejsem jist. Měl jsem s ním před několika dny domluvenu schůzku, ale zdá se, že se tu neobjevil. Nevíte, kdy by se mohl vrátit?	}{	Víte, to si nejsem jist. Měl jsem s ním před několika dny domluvenu schůzku, ale zdá se, že se tu neobjevil. Nevíte, kdy by se mohl vrátit?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	To tedy nevím. Co to mělo být za schůzku?	}{	To tedy nevím. Co to mělo být za schůzku?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nahlašte, co to mělo být za rande!	}
@@ -53,7 +53,7 @@
 {	152	}{	Počkat. Snad jste si...	}{	Počkat. Snad jste si...	}{	161	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	153	}{	Pokračujte...	}{	Pokračujte...	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už vidím to pahýlovité zakončení příběhu...	}
 {	161	}{	A tak jsem se rozhodl, vlastně zčistajasna, že si uříznu svou vlastní ruku. Mé výrobky, jak si jistě dokážete představit, jsou od té doby mnohem kvalitnější.	}{	A tak jsem se rozhodl, vlastně zčistajasna, že si uříznu svou vlastní ruku. Mé výrobky, jak si jistě dokážete představit, jsou od té doby mnohem kvalitnější.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	162	}{	Úžasný! A já se zrovna dověděl, že místní márnice dnes nabízí mrtvoly na vědecký výzkum. }{ Úžasný! A já se zrovna dověděla, že místní márnice dnes nabízí mrtvoly na vědecký výzkum. }{ 255 }{ Persuasion 6 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1) }{ }{ }{ }{ }{ }{ }{ }{ Senzace! Jaké štěstí, že nemocniční chladírna má dnes tuháče zdarma! }
+{	162	}{	Úžasný! A já se zrovna dověděl, že místní márnice dnes nabízí mrtvoly na vědecký výzkum.	}{	Úžasný! A já se zrovna dověděla, že místní márnice dnes nabízí mrtvoly na vědecký výzkum.	}{	255	}{	Persuasion 5 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Senzace! Jaké štěstí, že nemocniční chladírna má dnes tuháče zdarma!	}
 {	163	}{	Tak tomu říkám nadšení pro věc! Můžeme už jít fotit?	}{	Tak tomu říkám nadšení pro věc! Můžeme už jít fotit?	}{	111	}{	G.Gimble_Model == 1	}{	}{	}{	}{	}{	}{	}{	}{	Už žádná slova! Chci se vyhřívat ve světle čoček!	}
 {	164	}{	Zajímavé. Možná bychom už měli začít s těmi fotkami...	}{	Zajímavé. Možná bychom už měli začít s těmi fotkami...	}{	111	}{	G.Gimble_Model == 1 and not IsClan (pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	165	}{	Tak tomu říkám nadšení pro věc! Vraťme se ale k panu McGee...	}{	Tak tomu říkám nadšení pro věc! Vraťme se ale k panu McGee...	}{	171	}{	G.Gimble_Questions == 1	}{	}{	}{	}{	}{	}{	}{	}{	A nyní se zaměřme na McGee...	}
@@ -64,18 +64,21 @@
 {	182	}{	Aha. Říká vám něco jméno Carson?	}{	Aha. Říká vám něco jméno Carson?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Carson se rovněž neukázal?	}
 {	191	}{	Carson? Ne. To mi nic neříká. Ale počkejte... Vzpomněl jsem si, že mám nějaké informace o panu McGee ve svém archivu. Chcete, abych je zkusil vydolovat?	}{	Carson? Ne. To mi nic neříká. Ale počkejte... Vzpomněl jsem si, že mám nějaké informace o panu McGee ve svém archivu. Chcete, abych je zkusil vydolovat?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	Jo, to by bylo bezvadný. Děkuju předem...	}{	Jo, to by bylo bezvadný. Děkuju předem...	}{	201	}{	}{	}{	}{	}{	}{	}{	}{	}{	Běžte dolovat poklad, údový pane!	}
-{	193	}{	Teď ne, díky. Mimochodem, slyšel jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	Teď ne, díky. Mimochodem, slyšela jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	255	}{	Persuasion 6 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Ne ne ne. Ale santamonická márnice má dnes údy a části těl zdarma!	}
+{	193	}{	Teď ne, díky. Mimochodem, slyšel jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	Teď ne, díky. Mimochodem, slyšela jsem, že místní márnice dnes ponouká mrtvoly na vědecké výskumy protéz.	}{	255	}{	Persuasion 5 & (G.Vandal_Quest == 1 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	Ne ne ne. Ale santamonická márnice má dnes údy a části těl zdarma!	}
 {	201	}{	To nestojí za řeč. Jen tu momentík počkejte a já budu hned zpátky.	}{	To nestojí za řeč. Jen tu momentík počkejte a já budu hned zpátky.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	202	}{	Díky. Počkám...	}{	Díky. Počkám...	}{	251	}{	G.Gimble_Vandal == 0 }{	}{	}{	}{	}{	}{	}{	}{	Momentík je kouskem věčnosti. Počkám.	}
+{	202	}{	Díky. Počkám...	}{	Díky. Počkám...	}{	251	}{	G.Gimble_Vandal == 0	}{	}{	}{	}{	}{	}{	}{	}{	Momentík je kouskem věčnosti. Počkám.	}
 {	203	}{	Počkám tady.	}{	Počkám tady	}{	0	}{	G.Gimble_Vandal == 1	}{	}{	}{	}{	}{	}{	}{	}{	Momentík je kouskem věčnosti. Počkám.	}
 {	211	}{	...	}{	...	}{	#	}{	}{	G.No_Idle = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	212	}{	Haló?	}{	Haló?	}{	1	}{ G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}
+{	212	}{	Haló?	}{	Haló?	}{	1	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}
 {	213	}{	Zdravím, to jsou Gimblovy protézy?	}{	Zdravím, to jsou Gimblovy protézy?	}{	1	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Hovořím s mužem, co řeže údy?	}
+{	221	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	231	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	241	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	Máte tak nádherné paže. Za každou cenu je musím mít!	}{	Máte tak nádherné paže. Za každou cenu je musím mít!	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Gimble_Leave = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	Cože?	}{	Cože?	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	NE.	}
 {	255	}{	Ó, to je úžasné.	}{	Ó, to je úžasné.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	256	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý. }{ Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý. }{ 201 }{ pc.humanity >= 4	}{	G.Vandal_Quest = 3; G.Gimble_Vandal = 1; pc.SetQuest("Danielle",7); FindPlayer().HumanityAdd( -1 ); G.Gimble_Humanity = 1 }{ }{ }{ }{ }{ }{ }{ Vandal vás přijme s potěšením, protože jste výjimečný. }
-{	257	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý. }{ Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý. }{ 201 }{ pc.humanity < 4	}{	G.Vandal_Quest = 3; G.Gimble_Vandal = 1; pc.SetQuest("Danielle",7) }{ }{ }{ }{ }{ }{ }{ Vandal vás přijme s potěšením, protože jste výjimečný. }
+{	256	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý.	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý.	}{	201	}{	Humanity 4 	}{	G.Vandal_Quest = 3; G.Gimble_Vandal = 1; pc.SetQuest("Danielle",7); FindPlayer().HumanityAdd( -1 ); G.Gimble_Humanity = 1	}{	}{	}{	}{	}{	}{	}{	Vandal vás přijme s potěšením, protože jste výjimečný.	}
+{	257	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý.	}{	Přesně tak, ptejte se po chlápkovi, co si říká Vandal. Pro odborníka jako vy to bude to pravý.	}{	201	}{	Humanity -4	}{	G.Vandal_Quest = 3; G.Gimble_Vandal = 1; pc.SetQuest("Danielle",7)	}{	}{	}{	}{	}{	}{	}{	Vandal vás přijme s potěšením, protože jste výjimečný.	}
 {	261	}{	Hello there.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	Yes?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	263	}{	What are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -91,6 +94,7 @@
 {	273	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	274	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	275	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	(Starting Condition)	}{	}{	81	}{	IsClan(pc,"Nosferatu") and G.Gimble_Phone == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	283	}{	(Starting Condition)	}{	}{	91	}{	G.Gimble_Model == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	284	}{	(Starting Condition)	}{	}{	96	}{	G.Gimble_Questions == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

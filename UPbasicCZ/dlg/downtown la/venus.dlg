@@ -29,7 +29,7 @@
 {	43	}{	Slyšelas o tom skladu, co vyletěl v Santa Monice do luftu? To jsem byl já.	}{	Slyšelas o tom skladu, co vyletěl v Santa Monice do luftu? To jsem byla já.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé vlastní ruce odstřelily budovu v Santa Monice.	}
 {	44	}{	Chutná mi krev. Lidská.	}{	Chutná mi krev. Lidská.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Popíjím železné mléko ze zranění živých...	}
 {	45	}{	Jednou jsem volil republikány.	}{	Jednou jsem volila republikány.	}{	51	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	46	}{	Někdy, když mi příšera ze snu zamává, zamávám zpět.	}{	Někdy, když mi příšera ze snu zamává, zamávám zpět.	}{	381	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Někdy, když mi příšera ze snu zamává, zamávám zpět.	}
+{	46	}{	Někdy, když mi příšera ze snu zamává, zamávám zpět.	}{	Někdy, když mi příšera ze snu zamává, zamávám zpět.	}{	381	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	[shocked but interested]Skutečně? Tak to se bojím, že tu nemám nic, čím by se takový hřích dal smýt. Ale víš ty co, naser na to, v nebi se stejně neděje nic vzrušujícího, no ne?	}{	[shocked but interested]Skutečně? Tak to se bojím, že tu nemám nic, čím by se takový hřích dal smýt. Ale víš ty co, naser na to, v nebi se stejně neděje nic vzrušujícího, no ne?	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Jo, být andělem je na prd.	}{	Jo, být andělem je na prd.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vskutku. A já se andělem stejně nestanu.	}
 {	61	}{	Jo jo, na někoho jako ty jsem čekala. Víš, jedna záležitost se mi tak trochu vymkla z rukou a teď potřebuju někoho, kdo by vyřídil jistým lidem, že tento měsíc nedostanou zaplaceno. Mám tvou pozornost?	}{	Jo jo, na někoho jako ty jsem čekala. Víš, jedna záležitost se mi tak trochu vymkla z rukou a teď potřebuju někoho, kdo by vyřídil jistým lidem, že tento měsíc nedostanou zaplaceno. Mám tvou pozornost?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Venus_Job = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -60,22 +60,22 @@
 {	122	}{	Tak jsem to vyřídil.	}{	Tak jsem to vyřídila.	}{	131	}{	G.Igor_Talk == 1	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj vzkaz byl doručen, bohyně...	}
 {	124	}{	Ta práce... Cože to mám udělat?	}{	Ta práce... Cože to mám udělat?	}{	71	}{	G.Venus_Job == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jaký žes pro mě měla úkol, bohyně?	}
 {	125	}{	Ta práce... udělám to.	}{	Ta práce... udělám to.	}{	111	}{	G.Venus_Job == 2 and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Budu tvým poslíčkem.	}
-{	126	}{	Chtěl bych se vyzpovídat.	}{	Chtěla bych se vyzpovídat.	}{	41	}{	G.Venus_Know == 1 and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mám něco ke zpovědi.	}
+{	126	}{	Chtěl bych se vyzpovídat.	}{	Chtěla bych se vyzpovídat.	}{	41	}{	G.Venus_Know == 1 and G.Venus_Quest == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	129	}{	Ten chlápek... udělám to.	}{	Ten chlápek... udělám to.	}{	201	}{	G.Venus_Boris == 1	}{	}{	}{	}{	}{	}{	}{	}{	Zničím bíleho Rusa.	}
 {	130	}{	Ale nic. Nashle.	}{	Ale nic. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	131	}{	Nic neslyším, promluvíme si u mě v kanclu.	}{	Nic neslyším, promluvíme si u mě v kanclu.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	132	}{	OK.	}{	OK.	}{	0	}{	}{	G.Venus_Office = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	132	}{	OK.	}{	OK.	}{	0	}{	}{	G.Venus_Office = 1	}{	}{	}{	}{	}{	}{	}{	Done.	}
 {	141	}{	Larry? Takže ty jseš ten [paraphrasing a reference she does not understand]'hustej bouchač', co mi sem poslal?	}{	Larry? Takže ty jseš ta [paraphrasing a reference she does not understand]'zabijácká Kleopatra', co mi sem poslal?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Larry_Venus = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	G.Venus_Job == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	143	}{	Jo, to jsem.	}{	Jo, to jsem.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sím, ano.	}
+{	143	}{	Jo, to jsem.	}{	Jo, to jsem.	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	[Somewhat disgusted]Mrtvolná šťáva hraje v Ďáblově sluji. Tady je Zpovědnice. Žádný zrůdičky ve svým podniku nechci.	}{	[Somewhat disgusted]Mrtvolná šťáva hraje v Ďáblově sluji. Tady je Zpovědnice. Žádný zrůdičky ve svým podniku nechci.	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	152	}{	Larry se zmínil?	}{	Larry se zmínil?	}{	141	}{	G.Larry_Venus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jdu od tlusťocha, bohyně lásky.	}
+{	152	}{	Larry se zmínil?	}{	Larry se zmínil?	}{	141	}{	G.Larry_Venus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	154	}{	Tak pardon. Sbohem.	}{	Tak pardon. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	155	}{	V pohodě, to je jen maska. Ale asi půjdu.	}{	V pohodě, to je jen maska. Ale asi půjdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	Každopádně jseš lepší než můj vyhazovač. Chudák malej teď nemůže otočit hlavu doprava... [frenetic, antsy]Boris už volal. Nebyl z toho dneška nadšenej, xindl jeden. Hele, jak by se ti líbilo podnikat v klubu, hmm?	}{	Každopádně jseš lepší než můj vyhazovač. Chudák malej teď nemůže otočit hlavu doprava... [frenetic, antsy]Boris už volal. Nebyl z toho dneška nadšenej, xindl jeden. Hele, jak by se ti líbilo podnikat v klubu, hmm?	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	G.Venus_Quest = 2; pc.SetQuest("Confession",5)	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Asi se nechytám.	}{	Asi se nechytám.	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hmm? Nějak mě rozptylovaly hlasy.	}
 {	163	}{	Boris?	}{	Boris?	}{	171	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Boris?	}
-{	164	}{	Vlastnit svůj klub? To jsem vždycky chtěl!	}{	Vlastnit svůj klub? To jsem vždycky chtěla!	}{	171	}{	G.Extra_Lines == 1 and IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	Není to tak super jako pinball, ale ano.	}
+{	164	}{	Vlastnit svůj klub? To jsem vždycky chtěl!	}{	Vlastnit svůj klub? To jsem vždycky chtěla!	}{	171	}{	G.Extra_Lines == 1 and IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	165	}{	Jasně, co by ne.	}{	Jasně, co by ne.	}{	171	}{	G.Extra_Lines == 1 and not IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	Nový měsíc mě vždy vábí.	}
 {	166	}{	Poslouchám...	}{	Poslouchám...	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není to tak vzrušující jako kolotoče, ale ano.	}
 {	171	}{	Abych to tu mohla otevřít, musela jsem si vzít dost velkou půjčku od vrchního hajzla jménem Boris. A pokaždý, když nedám dohromady splátku i s úrokama, ten šmejd si vezme, co se mu zachce, jako náhradu...	}{	Abych to tu mohla otevřít, musela jsem si vzít dost velkou půjčku od vrchního hajzla jménem Boris. A pokaždý, když nedám dohromady splátku i s úrokama, ten šmejd si vezme, co se mu zachce, jako náhradu...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Igor_Talk = 2	}{	}{	}{	}{	}{	}{	}{	}
@@ -110,7 +110,7 @@
 {	252	}{	Neboj se, ještě se uvidíme. Měj se, Venuše.	}{	Neboj se, ještě se uvidíme. Měj se, Venuše.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Budu se vracet spolu s hvězdami, bohyně.	}
 {	253	}{	Vlastně bych měl nějaký návrhy ke klubu...	}{	Vlastně bych měla nějaký návrhy ke klubu...	}{	261	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ovoce mých horečnatých snů by výborně vymalovalo okolní zdi.	}
 {	261	}{	To bych si ráda poslechla, ale teď musím najít novýho dýdžeje. Ten náš furt točí tu hopsací elektroniku z osmdesátých - příšerně ojetá pakárna. Ale stejně, díky moc.	}{	To bych si ráda poslechla, ale teď musím najít novýho dýdžeje. Ten náš furt točí tu hopsací elektroniku z osmdesátých - příšerně ojetá pakárna. Ale stejně, díky moc.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	262	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	262	}{	My pleasure.	}{	My pleasure.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Heaps of pleasures.	}
 {	271	}{	No to je dost, že jdeš. Hotovo?	}{	No to je dost, že jdeš. Hotovo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	Radši si promluvme v kanceláři.	}{	Radši si promluvme v kanceláři.	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jen pro tvé uši.	}
 {	276	}{	Ještě ne. Nashle.	}{	Ještě ne. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hotovo? Ne, zapomenuto. Jsem pryč.	}
@@ -141,6 +141,8 @@
 {	372	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	381	}{	Příšera ze snu? Výborně, někdo zase rozdával pochybný cukroví. Ale to je v poho - žádnej rozum, žádnej strach, že jo?	}{	Příšera ze snu? Výborně, někdo zase rozdával pochybný cukroví. Ale to je v poho - žádnej rozum, žádnej strach, že jo?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	382	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	391	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	401	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	403	}{	(Starting Condition)	}{	}{	301	}{	G.Venus_Money == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	404	}{	(Starting Condition)	}{	}{	211	}{	G.Venus_Office == 1 and G.Venus_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	405	}{	(Starting Condition)	}{	}{	271	}{	G.Venus_Quest == 3 and G.Venus_Office == 0	}{	}{	}{	}{	}{	}{	}{	}{	}

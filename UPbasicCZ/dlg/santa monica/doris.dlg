@@ -1,6 +1,6 @@
 {	1	}{	[Monotone, robotic and surly]Tak co to bude?	}{	[Monotone, robotic and surly]Co to bude, zlato?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Ta smetana je sražená. Je to cítit. A támhleto vypadá jako krysí bobky.	}{	Ta smetana je sražená. Je to cítit. A támhleto vypadá jako krysí bobky.	}{	11	}{	not IsClan(pc,"Gangrel") and G.Doris_Bribe == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ve vzduchu zkažený pach. Na podlaze kuličky od hlodavců. Vy tu prodáváte špínu?	}
-{	3	}{	Máte to tady zamořené krysami. Víte to vůbec?	}{	Máte to tady zamořené krysami. Víte to vůbec?	}{	11	}{	IsClan(pc,"Gangrel") and G.Doris_Bribe == 0	}{	}{	}{	}{	}{	}{	}{	}{	Máte to tady zamořené krysami. Víte to vůbec?	}
+{	3	}{	Máte to tady zamořené krysami. Víte to vůbec?	}{	Máte to tady zamořené krysami. Víte to vůbec?	}{	11	}{	IsClan(pc,"Gangrel") and G.Doris_Bribe == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	Viděla jste tu někdy pozdě v noci takové divné, bledé lidi?	}{	Viděla jste tu někdy pozdě v noci takové divné, bledé lidi?	}{	111	}{	G.E_Quest == 1 and G.Doris_Lily == 0	}{	}{	}{	}{	}{	}{	}{	}{	V hlavě mám bledou dívku. Viděla jste tutéž bledou dívku?	}
 {	6	}{	Tipuju, že pro mě tu nic nemáte. Sbohem.	}{	Tipuju, že pro mě tu nic nemáte. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tipuju, že pro mě tu nic nemáte. Sbohem.	}
 {	11	}{	Vy jste z hygieny?	}{	Vy jste z hygieny?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -12,17 +12,19 @@
 {	22	}{	Odporný!	}{	Odporný!	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Rozkošné!	}
 {	31	}{	Víte, předchozí hygienik měl aspoň dost slušnosti, aby dal jasně najevo, že chce úplatek. Tady máte padesát babek. A já mám zase na celý měsíc pokoj. [Unenthusiastically]Bezva.	}{	Víte, předchozí hygienik měl aspoň dost slušnosti, aby dal jasně najevo, že chce úplatek. Tady máte padesát babek. A já mám zase na celý měsíc pokoj. [Unenthusiastically]Bezva.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Doris_Bribe = 1; pc.MoneyAdd(50)	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Omluvte mě, musím zkontrolovat další podnik.	}{	Omluvte mě, musím zkontrolovat další podnik.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Musím hledat další příležitosti pro korupci. Sbohem.	}
+{	41	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	Jo, tahle holka. Moc hodná. První slušné stvoření, které jsem tu za dlouhou dobu potkala - ne jako všichni ti feťáci a uchyláci, co sem jinak lezou. Jo, pamatuju si ji. Aby ne. Nechala tu tuzér, ale nic si neobjednala.	}{	Jo, tahle holka. Moc hodná. První slušné stvoření, které jsem tu za dlouhou dobu potkala - ne jako všichni ti feťáci a uchyláci, co sem jinak lezou. Jo, pamatuju si ji. Aby ne. Nechala tu tuzér, ale nic si neobjednala.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Doris_Lily = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	61	}{	A to vypadala, že má pořádný hlad. Jen tam seděla celou noc nad sklenicí vody a mluvila sama se sebou. Vypadala opuštěně a vystrašeně, tak jsem ji nechala v boxu až do zavíračky. Zapomněla si tu nějaký věci - zdá se, že ji znáte. Co kdybyste jí je dal, až na ni narazíte?	}{	A to vypadala, že má pořádný hlad. Jen tam seděla celou noc nad sklenicí vody a mluvila sama se sebou. Vypadala opuštěně a vystrašeně, tak jsem ji nechala v boxu až do zavíračky. Zapomněla si tu nějaký věci - zdá se, že ji znáte. Co kdybyste jí je dala, až na ni narazíte?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Děkuju mockrát. Určitě jí je dám.	}{	Děkuju mockrát. Určitě jí je dám.	}{	0	}{	}{	G.Doris_Purse = 1; playerGotPurse()	}{	}{	}{	}{	}{	}{	}{	Květinová dívka je velmi blízko. Ale nemůže přijít, tak je doručím já.	}
 {	63	}{	Jasně, proč ne.	}{	Jasně, proč ne.	}{	0	}{	}{	G.Doris_Purse = 1; playerGotPurse()	}{	}{	}{	}{	}{	}{	}{	Ano. Naše cesty se zkříží.	}
+{	71	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Tak co to- PANE BOŽE, KRISTE PANE!	}{	Tak co to- PANE BOŽE, KRISTE PANE!	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	G.Doris_Scare = G.Doris_Scare +1	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	Jen hledám-	}{	Jen hledám-	}{	91	}{	G.Doris_Scare == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jen hledám-	}
-{	83	}{	Uklidněte se. Co se vám děje?	}{	Uklidněte se. Co se vám děje?	}{	91	}{	G.Doris_Scare == 1	}{	}{	}{	}{	}{	}{	}{	}{	Uklidněte se. Co se vám děje?	}
-{	84	}{	BU BU BU BU BU!	}{	BU BU BU BU BU!	}{	91	}{	G.Doris_Scare == 2	}{	}{	}{	}{	}{	}{	}{	}{	BU BU BU BU BU!	}
-{	85	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity 3 & G.Doris_Scare == 3	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	SPOLKNU VAŠI DUŠI!	}
-{	86	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity -3 & G.Doris_Scare == 3	}{	}{	}{	}{	}{	}{	}{	}{	SPOLKNU VAŠI DUŠI!	}
+{	82	}{	Jen hledám-	}{	Jen hledám-	}{	91	}{	G.Doris_Scare == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	83	}{	Uklidněte se. Co se vám děje?	}{	Uklidněte se. Co se vám děje?	}{	91	}{	G.Doris_Scare == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	84	}{	BU BU BU BU BU!	}{	BU BU BU BU BU!	}{	91	}{	G.Doris_Scare == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	85	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity 3 & G.Doris_Scare == 3	}{	FindPlayer().HumanityAdd( -1 )	}{	}{	}{	}{	}{	}{	}{	}
+{	86	}{	SPOLKNU VAŠI DUŠI!	}{	SPOLKNU VAŠI DUŠI!	}{	101	}{	Humanity -3 & G.Doris_Scare == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	[Screams and faints]. . .	}{	[Screams and faints]. . .	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	101	}{	Můj... Ježíši... mé srdce! [Has heart attack, dies]	}{	Můj... Ježíši... mé srdce! [Has heart attack, dies]	}{	#	}{	npc.SetDisposition("Fear", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -59,5 +61,7 @@
 {	156	}{	Tak nic. Sbohem.	}{	Tak nic. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	161	}{	Hmm... Vím, že už jsem to slyšela...	}{	Hmm... Vím, že už jsem to slyšela...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	162	}{	Možná se o tom někdy zmínila taková pěkná, zvláštní dívka...	}{	Možná se o tom někdy zmínila taková pěkná, zvláštní dívka...	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Třeba o tom mumlala taková bledá květinová dívka...	}
+{	171	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	181	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	184	}{	(Starting Condition)	}{	}{	81	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	185	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

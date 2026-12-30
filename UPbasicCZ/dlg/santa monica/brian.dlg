@@ -28,29 +28,34 @@
 {	28	}{	Pusť mě dovnitř.	}{	Pusť mě dovnitř.	}{	41	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	29	}{	Mě nemůžeš zastavit, smrtelníku!	}{	Mě nemůžeš zastavit, smrtelníku!	}{	41	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	30	}{	No dobře, dobře. Už padám.	}{	No dobře, dobře. Už padám.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už tady nejsem.	}
+{	31	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	No tak jo, běž dál. A jestli fakt chceš, abych si to užil, tak vevnitř udělej průser. To by se mi fakt líbilo.	}{	No tak jo, běž dál. A jestli fakt chceš, abych si to užil, tak vevnitř udělej průser. To by se mi fakt líbilo.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Brian_Permission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Budu si to pamatovat. Dík.	}{	Budu si to pamatovat. Dík.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvoje řeči končí v prázdnotě mé hlavy. Sbohem.	}
 {	43	}{	Tvá osobnost určitě nemá nic společného s tím, že hlídáš venku.	}{	Tvá osobnost určitě nemá nic společného s tím, že hlídáš venku.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ať tě zima utěší, kousací pse. Sbohem.	}
 {	44	}{	Radši ve svém zájmu doufej, že na to nedojde.	}{	Radši ve svém zájmu doufej, že na to nedojde.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Průser nebude spuštěn.	}
+{	51	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	61	}{	Víš co? Pustím tě tam. Kdyby sis pak na cestě ven chtěl dohodnout férovější podmínky pro další nákupy, zastav se u mě. Já jsem Brian.	}{	Víš co? Pustím tě tam. Kdyby sis pak na cestě ven chtěla dohodnout férovější podmínky pro další nákupy, zastav se u mě. Já jsem Brian.	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Brian_Permission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Uvidíme, Briane. Zatím.	}{	Uvidíme, Briane. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mezitím mysli na nafukovací míč.	}
 {	71	}{	[Disgusted]Proboha! Tak běž dál...	}{	[Disgusted]Proboha! Tak běž dál...	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	G.Brian_Permission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Tak padej za šéfem. Než si to rozmyslím.	}{	Tak padej za šéfem. Než si to rozmyslím.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Brian_Permission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	91	}{	[shocked]A kurva!	}{	[shocked]A kurva!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	[shocked]A kurva!	}{	[shocked]A kurva!	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	(Auto-Link)	}{	(Auto-Link)	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	Táhni pryč, obludo! Myslím to vážně, ztrať se mi z očí.	}{	Táhni pryč, obludo! Myslím to vážně, ztrať se mi z očí.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Co zase? Neříkal jsem ti, aby ses ztratil?	}{	Co zase? Neříkal jsem ti, aby ses ztratila?	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Že by neříkal?	}{	Že by neříkal?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Na to mám negativní odpověď, pane.	}
 {	113	}{	Říkal, ale já se rozhodl jinak.	}{	Říkal, ale já se rozhodla jinak.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Odpověď je pozitivní.	}
 {	120	}{	Ano, odcházím.	}{	Ano, odcházím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	Všichni sem, hned!	}{	Všichni sem, hned!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	Všichni sem, hned!	}{	Všichni sem, hned!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	<Groans in pain>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	<Dies>	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	Tak ale teď si to užiju, debile!	}{	Tak ale teď si to užiju, krávo!	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Já taky.	}{	Já taky.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	171	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	173	}{	(Starting Condition)	}{	}{	101	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	174	}{	(Starting Condition)	}{	}{	81	}{	G.Brian_Permission == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	175	}{	(Starting Condition)	}{	}{	91	}{	not pc.HasWeaponEquipped("item_w_fists") and not pc.HasWeaponEquipped("item_w_unarmed")	}{	}{	}{	}{	}{	}{	}{	}{	}

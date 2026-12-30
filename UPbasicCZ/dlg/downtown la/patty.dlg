@@ -1,6 +1,7 @@
 {	1	}{	...	}{	...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	[Annoying, superficial, presumptuous, insecure. Segue into anxious and fiending like an addict on the verge of full-blown withdrawl]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	[Annoying, superficial, presumptuous, insecure. Segue into anxious and fiending like an addict on the verge of full-blown withdrawal]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Já věděla, že se se mnou pustíš do řeči. Přísahala bych, že tě naprosto přitahuju. Překvapuje mě, že tě neznám. Normálně znám všechny vampíry, co jich v L.A. je. Dneska vás venku moc není, což je divný, páč nevím o žádných velkých akcích...	}{	Já věděla, že se se mnou pustíš do řeči. Přísahala bych, že tě naprosto přitahuju. Překvapuje mě, že tě neznám. Normálně znám všechny vampíry, co jich v L.A. je. Dneska vás venku moc není, což je divný, páč nevím o žádných velkých akcích...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Nemám ponětí, co to meleš.	}{	Nemám ponětí, co to meleš.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Veškerý magnetizmus mezi námi je jen výplod tvého rozjařeného vnímání.	}
 {	13	}{	Myslím, že sis mě s někým spletla...	}{	Myslím, že sis mě s někým spletla...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ani mi nemůžeš být cizejší, cizinko.	}
@@ -57,12 +58,13 @@
 {	104	}{	Jasně, v pohodě. Jeď za ním, on si tě tam najde.	}{	Jasně, v pohodě. Jeď za ním, on si tě tam najde.	}{	0	}{	G.Patty_Pisha == 1	}{	pc.SetQuest("Junky",2)	}{	}{	}{	}{	}{	}{	}{	Jistě bude rád, že má svého mazlíka zpět.	}
 {	105	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	0	}{	G.Skelter_Quest < 3 and G.Patty_SM == 1	}{	pc.SetQuest("Danielle",4)	}{	}{	}{	}{	}{	}{	}{	Ta louže venku je dost velká, aby jí mohli nadávat dva.	}
 {	106	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	Jasně, v pohodě. Běž za ním, on si tě najde.	}{	0	}{	G.Skelter_Quest == 3 and G.Patty_SM == 1	}{	pc.SetQuest("Danielle",4); pc.SetQuest("Junky",2)	}{	}{	}{	}{	}{	}{	}{	Ta louže venku je dost velká, aby jí mohli nadávat dva.	}
-{	111	}{	[scared]Wh-what are you doing here? Where's Kent?	}{	[scared]Wh-what are you doing here? Where's Kent?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	[Scared]Wh-what are you doing here? Where's Kent?	}{	[Scared]Wh-what are you doing here? Where's Kent?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	113	}{	[scared]Wh-Why are you looking at me like that?	}{	[scared]Wh-Why are you looking at me like that?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 3	}{	}{	}{	}{	}{	}{	}{	}
+{	113	}{	[Scared]Wh-Why are you looking at me like that?	}{	[Scared]Wh-Why are you looking at me like that?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Patty_Alley = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	114	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	115	}{	. . .	}{	. . .	}{	#	}{	}{	npc.SetRelationship("player D_FR 5"); G.Patty_Alley = 4	}{	}{	}{	}{	}{	}{	}{	}
+{	115	}{	...	}{	...	}{	#	}{	}{	npc.SetRelationship("player D_FR 5"); G.Patty_Alley = 4	}{	}{	}{	}{	}{	}{	}{	}
 {	116	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	(Starting Condition)	}{	}{	11	}{	G.Patty_Known == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	124	}{	(Starting Condition)	}{	}{	111	}{	G.Patty_Alley == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	(Starting Condition)	}{	}{	113	}{	G.Patty_Alley == 2	}{	}{	}{	}{	}{	}{	}{	}{	}

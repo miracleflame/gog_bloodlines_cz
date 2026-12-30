@@ -10,13 +10,13 @@
 {	13	}{	Čau, nemáš zájem o masáž?	}{	Čau, nemáš zájem o masáž?	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ahoj, umím teď bezvadně masírovat, ale nemám zrovna koho.	}
 {	14	}{	Čau, nemáš zájem o masáž?	}{	Čau, nemáš zájem o masáž?	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ahoj, umím teď bezvadně masírovat, ale nemám zrovna koho.	}
 {	15	}{	Čau, nemáš zájem o masáž?	}{	Čau, nemáš zájem o masáž?	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ahoj, umím teď bezvadně masírovat, ale nemám zrovna koho.	}
-{	16	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	17	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	18	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	19	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	20	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	21	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
-{	22	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano!	}
+{	16	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	17	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	18	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	19	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	20	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	21	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	22	}{	Spíš jo, jo, JO!	}{	Spíš jo, jo, JO!	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	281	}{	Seduction -8 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
 {	24	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	291	}{	Seduction -8 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
 {	25	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	301	}{	Seduction -8 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
@@ -24,7 +24,7 @@
 {	27	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	321	}{	Seduction -8 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
 {	28	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	331	}{	Seduction -8 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
 {	29	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jeden sexy vampír.	}{	Zahrajeme si. Ty budeš vyplašená vesnická holka a já jedna sexy vampírka.	}{	341	}{	Seduction -8 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zahrajeme si hru? Je o vampírech a o sexu.	}
-{	30	}{	Pardon, s někým jsem si vás spletl.	}{	Pardon, s někým jsem si vás spletla.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl se bohužel nachází jinde...	}
+{	30	}{	Pardon, s někým jsem si vás spletl.	}{	Pardon, s někým jsem si vás spletla.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	Můj kluk je hroznej hňup...	}{	Můj kluk je hroznej hňup...	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Kdokoliv s tebou nezachází jako s královnou, za to nestojí.	}{	A napadlo tě někdy, že nepotřebuješ kluka?	}{	151	}{	Seduction 8 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Jako šašek a královna? Tobě netřeba šašků.	}
 {	33	}{	Kdokoliv s tebou nezachází jako s královnou, za to nestojí.	}{	A napadlo tě někdy, že nepotřebuješ kluka?	}{	181	}{	Seduction 8 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Jako šašek a královna? Tobě netřeba šašků.	}
@@ -37,13 +37,13 @@
 {	43	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
 {	44	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
 {	45	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	Možná bys mohla zkusit něco z toho, co umím já...	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Moje zboží není tak požkozené.	}
-{	46	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	47	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	48	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	49	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	50	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	51	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
-{	52	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Jsem větší hňup než on. Vyměň ho za mě.	}
+{	46	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	47	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	48	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	49	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	50	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	51	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	52	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	Jsem větší hňup než on. Vyměň ho za mě.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	53	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	281	}{	Seduction -8 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Co když je to obráceně?	}
 {	54	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	291	}{	Seduction -8 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Co když je to obráceně?	}
 {	55	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	A nenapadlo tě někdy, že možná ty jseš blbá?	}{	301	}{	Seduction -8 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Co když je to obráceně?	}
@@ -89,20 +89,20 @@
 {	124	}{	Počkám tady, jestli si pak budeš chtít pořád popovídat.	}{	Počkám tady, jestli si pak budeš chtít pořád popovídat.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	He, he, he, úkol splněn.	}{	He, he, he, úkol splněn.	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	No tak... Vážně?	}{	No tak... Vážně?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	153	}{	Na to vem jed.	}{	Na to vem jed.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	154	}{	Na to vem jed.	}{	Na to vem jed.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	155	}{	Na to vem jed.	}{	Na to vem jed.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	156	}{	Na to vem jed.	}{	Na to vem jed.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	157	}{	Na to vem jed.	}{	Na to vem jed.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	158	}{	Na to vem jed.	}{	Na to vem jed.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	159	}{	Na to vem jed.	}{	Na to vem jed.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Na mou duši, na psí uši, na kočičí svědomí.	}
-{	161	}{	Jasně.	}{	Jasně.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	162	}{	Jasně.	}{	Jasně.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	163	}{	Jasně.	}{	Jasně.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	164	}{	Jasně.	}{	Jasně.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	165	}{	Jasně.	}{	Jasně.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	166	}{	Jasně.	}{	Jasně.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
-{	167	}{	Jasně.	}{	Jasně.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano prosím.	}
+{	153	}{	Na to vem jed.	}{	Na to vem jed.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	154	}{	Na to vem jed.	}{	Na to vem jed.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	155	}{	Na to vem jed.	}{	Na to vem jed.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	156	}{	Na to vem jed.	}{	Na to vem jed.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	157	}{	Na to vem jed.	}{	Na to vem jed.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	158	}{	Na to vem jed.	}{	Na to vem jed.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	159	}{	Na to vem jed.	}{	Na to vem jed.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	Jasně.	}{	Jasně.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	162	}{	Jasně.	}{	Jasně.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	163	}{	Jasně.	}{	Jasně.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	164	}{	Jasně.	}{	Jasně.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	165	}{	Jasně.	}{	Jasně.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	166	}{	Jasně.	}{	Jasně.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	167	}{	Jasně.	}{	Jasně.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	168	}{	No jistě.	}{	No jistě.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	No jistě.	}
 {	169	}{	Jseš v pohodě.	}{	Jseš v pohodě.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	A proč by ne?	}
 {	170	}{	Jseš v pohodě.	}{	Jseš v pohodě.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	A proč by ne?	}
@@ -198,6 +198,8 @@
 {	332	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Můžeš se postavit někam dál? Nechci, aby si pohlední chlapi mysleli, že patříme k sobě.	}{	Můžeš se postavit někam dál? Nechci, aby si pohlední chlapi mysleli, že patříme k sobě.	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	344	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	354	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	355	}{	(Starting Condition)	}{	}{	121	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	356	}{	(Starting Condition)	}{	}{	91	}{	G.Doll4_Seduce == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	357	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

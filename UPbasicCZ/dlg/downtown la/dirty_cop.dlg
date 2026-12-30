@@ -1,11 +1,11 @@
 {	1	}{	[loud whisper]Hej, kámo, tady jsem...	}{	[loud whisper]Hej, slečno, tady jsem...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	[loud whisper]To jsem já, Jacobsonův člověk.	}{	[loud whisper]Pssst... Pojď sem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	3	}{	[loud whisper]That's you right? Is that you?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	[louder, to someone 30 yards away]Sorry, uh, investigator. . . Thought you were someone else. Carry on.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	5	}{	What the hell was that thing!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	6	}{	[over the radio]Heinz to Jacobson, er- Anderson. Heinz to Anderson. Come in Anderson.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	7	}{	[Anderson(different voice)]Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	This is a PC response that will be overridden if the player is a malkavian	}
-{	8	}{	[over the radio]Come check this out, I just saw a baleen whale!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	[Loud whisper]That's you right? Is that you?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	[Louder, to someone 30 yards away]Sorry, uh... investigator. Thought you were someone else. Carry on.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	5	}{	What the hell was that thing?!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	6	}{	[Over the radio]Heinz to Jacobson, er- Anderson. Heinz to Anderson. Come in, Anderson.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	7	}{	[Anderson(different voice)]Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	8	}{	[Over the radio]Come check this out, I just saw a baleen whale!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	9	}{	[Anderson(different voice)]On my way.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Bože můj, vyřiď Jacobsonovi, že jestli hodlá někdy dělat šéfredaktora, měl by se mnou spolupracovat. Nemůžu mu pořád dohazovat takový sólokapry, když mi bude posílat nedostudovaný pisálky, co na sebe ani neumí hodit něco, v čem by zapadli.	}{	Bože můj, vyřiď Jacobsonovi, že jestli hodlá někdy dělat šéfredaktora, měl by se mnou spolupracovat. Nemůžu mu pořád dohazovat takový sólokapry, když mi bude posílat nedostudovaný pisálky, co na sebe ani neumí hodit něco, v čem by zapadli.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Neříkal nic o tom, že to má být nějaká formální akce.	}{	Neříkal nic o tom, že to má být nějaká formální akce.	}{	21	}{	Persuasion 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -13,15 +13,17 @@
 {	14	}{	Co mi můj vydavatel říká, je mezi námi dvěma.	}{	Co mi můj vydavatel říká, je mezi námi dvěma.	}{	21	}{	Intimidate 3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	15	}{	Copak má ztřeštěnost nepasuje k téhle strašlivé lodi duchů?	}{	Copak má ztřeštěnost nepasuje k téhle strašlivé lodi duchů?	}{	31	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	16	}{	Pohleď na mě jako na Jacobsonova zkaženého parťáka!	}{	Pohleď na mě jako na Jacobsonova zkaženého parťáka!	}{	61	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	17	}{	Chceš říct, že jsem nějakej námezdník?	}{	Chceš říct, že jsem nějaká námezdnice?	}{	21	}{	Persuasion -2 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	17	}{	Chceš říct, že jsem nějakej námezdník?	}{	Chceš říct, že jsem nějaká námezdnice?	}{	21	}{	Persuasion -3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	18	}{	No... Jacobson totiž...	}{	No... Jacobson totiž...	}{	21	}{	Intimidate -3 & not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	19	}{	Co to meleš?	}{	Co to meleš?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé uši tě příliš nesledují.	}
 {	20	}{	No tak já radši půjdu.	}{	No tak já radši půjdu.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Opouštím jeviště...	}
 {	21	}{	Ježíši. Co to musí být za výmaza, že ho ani nenapadne se voháknout jako vyšetřovatel, pobřežní stráž, cokoliv... Tos nikdy neviděl žádnou detektivku? Nebo ty diplomy dneska rozdávají na požádání?	}{	Ježíši. Co to musí být za výmaza, že ho ani nenapadne se voháknout jako vyšetřovatel, pobřežní stráž, cokoliv... Tos nikdy neviděla žádnou detektivku? Nebo ty diplomy dneska rozdávají na požádání?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Radši přejdeme k věci, než si jeden z nás bude muset zaplavat.	}{	Radši přejdeme k věci, než si jeden z nás bude muset zaplavat.	}{	61	}{	Intimidate 2	}{	}{	}{	}{	}{	}{	}{	}{	Cítíš se na noční plavání?	}
-{	23	}{	Moje oblečení by nemělo být problém. Dá se přece sundat.	}{	Moje oblečení by nemělo být problém. Dá se přece sundat.	}{	61	}{	F_Seduction 3	}{	}{	}{	}{	}{	}{	}{	}{	Můj oděv je odstranitelný, když se k moři nehodí.	}
+{	22	}{	Radši přejdeme k věci, než si jeden z nás bude muset zaplavat.	}{	Radši přejdeme k věci, než si jeden z nás bude muset zaplavat.	}{	61	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Cítíš se na noční plavání?	}
+{	23	}{	Moje oblečení by nemělo být problém. Dá se přece sundat.	}{	Moje oblečení by nemělo být problém. Dá se přece sundat.	}{	61	}{	F_Seduction 3 & G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Můj oděv je odstranitelný, když se k moři nehodí.	}
 {	24	}{	A dost. Musíme to zmáknout rychle, než nás někdo chytí.	}{	A dost. Musíme to zmáknout rychle, než nás někdo chytí.	}{	71	}{	Persuasion 3	}{	}{	}{	}{	}{	}{	}{	}{	Náš cíl vyžaduje spěch.	}
-{	27	}{	Sklapni a dělej, co ti ten Jacobstein řekl, že máš udělat.	}{	Sklapni a dělej, co ti ten Jacobstein řekl, že máš udělat.	}{	31	}{	Intimidate -2	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj otvor potřebuje zavřít. Mám ti s tím pomoci?	}
+{	25	}{	You will tell me what you know, now.	}{	You will tell me what you know, now.	}{	71	}{	Dominate 1 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	26	}{	You will tell me what you know, now.	}{	You will tell me what you know, now.	}{	71	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	27	}{	Sklapni a dělej, co ti ten Jacobstein řekl, že máš udělat.	}{	Sklapni a dělej, co ti ten Jacobstein řekl, že máš udělat.	}{	31	}{	Intimidate -3	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj otvor potřebuje zavřít. Mám ti s tím pomoci?	}
 {	28	}{	Co si to dovoluješ? Já koukám na detektivky pořád.	}{	Co si to dovoluješ? Já koukám na detektivky pořád.	}{	31	}{	Persuasion -3	}{	}{	}{	}{	}{	}{	}{	}{	Detektivky jsou můj kamarád.	}
 {	29	}{	To si snad nemusím nechat líbit.	}{	To si snad nemusím nechat líbit.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nepotřebuji poslouchat fňukání milovníka koblih.	}
 {	30	}{	Jakej diplom? Co to sakra vykládáš?	}{	Jakej diplom? Co to sakra vykládáš?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvá slova mě matou.	}
@@ -30,7 +32,7 @@
 {	41	}{	Fajn, pokud jde o mě, klidně si zase odpádluj ke břehu. Když budeš mít kliku, nechá tě po tomhle Jacobson psát leda tak nekrology.	}{	Fajn, pokud jde o mě, klidně si zase odpádluj ke břehu. Když budeš mít kliku, nechá tě po tomhle Jacobson psát leda tak nekrology.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Dirtycop_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Jak je libo.	}{	Jak je libo.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Směji se.	}
 {	51	}{	No to je ale překvapení. Mělo mně dojít, že jseš flundra. Tipuju, že si tě Jacobson nenajal kvůli vzdělání.	}{	No to je ale překvapení. Mělo mně dojít, že jseš flundra. Tipuju, že si tě Jacobson nenajal kvůli vzdělání.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	52	}{	Prostě přejdi k věci.	}{	Prostě přejdi k věci.	}{	71	}{	Persuasion 3	}{	}{	}{	}{	}{	}{	}{	}{	Hloupý policajte. Dej mi potřebnou informaci.	}
+{	52	}{	Prostě přejdi k věci.	}{	Prostě přejdi k věci.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hloupý policajte. Dej mi potřebnou informaci.	}
 {	53	}{	Tvou pomoc nepotřebuju, prase.	}{	Tvou pomoc nepotřebuju, prase.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pach svině mě zahlcuje.	}
 {	61	}{	Klídek, frajírku. Ještě furt se tu bavíš s policajtem.	}{	Klídek, děvenko. Ještě furt se tu bavíš s policajtem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Tak přejděme k věci, Barney.	}{	Tak přejděme k věci, Barney.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaké role hrajeme v této hře?	}
@@ -46,15 +48,15 @@
 {	82	}{	Jasný.	}{	Jasný.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když se zaseknu, tak se odseknu...	}
 {	91	}{	Tak mazej. A Jacobsonovi vyřiď, že za tuhle fušku beru dvojnásobek.	}{	Tak mazej. A Jacobsonovi vyřiď, že za tuhle fušku beru dvojnásobek.	}{	#	}{	}{	G.Dirtycop_Ending = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zapamatuju si to.	}
-{	93	}{	[impatient]Just head down there.	}{	[impatient]Just head down there.	}{	#	}{	}{	G.Dirtycop_Ending = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	93	}{	[Impatient]Just head down there.	}{	[Impatient]Just head down there.	}{	#	}{	}{	G.Dirtycop_Ending = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	95	}{	[impatient]Gangway B stairs, now go!	}{	[impatient]Gangway B stairs, now go!	}{	#	}{	}{	G.Dirtycop_Ending = 3	}{	}{	}{	}{	}{	}{	}{	}
+{	95	}{	[Impatient]Gangway B stairs, now go!	}{	[Impatient]Gangway B stairs, now go!	}{	#	}{	}{	G.Dirtycop_Ending = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	96	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	97	}{	You waitin' for your cheauffer to pull around the dinghy?	}{	You waitin' for your cheauffer to pull around the dinghy?	}{	#	}{	}{	G.Dirtycop_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	98	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	99	}{	I'm tellin you, scram. This is your last warning.	}{	I'm tellin you, scram. This is your last warning.	}{	#	}{	}{	G.Dirtycop_Pissed = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	100	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	101	}{	[shouting]Shit! There's some kind of fucking monster!	}{	[shouting]Shit! There's some kind of fucking monster!	}{	#	}{	}{	G.Dirtycop_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	[Shouting]Shit! There's some kind of fucking monster!	}{	[Shouting]Shit! There's some kind of fucking monster!	}{	#	}{	}{	G.Dirtycop_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-Link)	}{	(Auto-Link)	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	103	}{	Help! Officer under attack!	}{	Help! Officer under attack!	}{	#	}{	}{	G.Dirtycop_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	104	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -66,6 +68,7 @@
 {	112	}{	Jo. Všechno jasný.	}{	Jo. Všechno jasný.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Poplavu k té krásné bóji.	}
 {	121	}{	Co to sakra bylo?!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	(Starting Condition)	}{	}{	101	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	(Starting Condition)	}{	}{	93	}{	G.Dirtycop_Ending == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	143	}{	(Starting Condition)	}{	}{	95	}{	G.Dirtycop_Ending == 2	}{	}{	}{	}{	}{	}{	}{	}{	}

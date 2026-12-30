@@ -1,9 +1,12 @@
-{	1	}{	[whimpering in fear]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	[Whimpering in fear]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	[teeth chattering, horrified, completely unnerved]V-viděl jste to?	}{	[teeth chattering, horrified, completely unnerved]V-viděla jste to?	}{	#	}{	}{	npc.WillTalk(0)	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Ty krvavý jatka? To hned tak někomu neujde.	}{	Ty krvavý jatka? To hned tak někomu neujde.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tu klátící se bezhlavou hrůzu?	}
 {	13	}{	Cos viděl?	}{	Cos viděl?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Řekni svým očím, ať promluví!	}
-{	14	}{	Ne.	}{	Ne.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne.	}
-{	15	}{	To je tvoje práce, že jo?	}{	To je tvoje práce, že jo?	}{	111	}{	humanity -4	}{	}{	}{	}{	}{	}{	}{	}{	Ponořil ses do krvavé lázně, že?	}
+{	14	}{	Ne.	}{	Ne.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	15	}{	To je tvoje práce, že jo?	}{	To je tvoje práce, že jo?	}{	111	}{	Humanity -4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	On ho roztrhal. Rovnou vejpůl. Jako hadrovou panenku.	}{	On ho roztrhal. Rovnou vejpůl. Jako hadrovou panenku.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	Tak co se tady stalo?	}{	Tak co se tady stalo?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Spusť pro mě film ve své hlavě!	}
 {	23	}{	Kdo to udělal?	}{	Kdo to udělal?	}{	31	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Byl to zabiják ze stínu?	}
@@ -19,8 +22,8 @@
 {	47	}{	Kdo byl přítelem toho bezhlavého?	}{	Kdo byl přítelem toho bezhlavého?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	Ten mrtvej mu říkal Muddy.	}{	Ten mrtvej mu říkal Muddy.	}{	#	}{	}{	G.Bum_Muddy = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	A ten mrtvej chlap a Muddy... co tady dělali?	}{	A ten mrtvej chlap a Muddy... co tady dělali?	}{	41	}{	G.Bum_Story == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o hnusných skutcích Muddyho a jeho bezhlavého nohsleda...	}
-{	53	}{	Pokračuj.	}{	Pokračuj.	}{	61	}{	G.Extra_Lines == 1 and G.Bum_Story == 2	}{	}{	}{	}{	}{	}{	}{	}{	Roztoč svůj příběh, kořalečníku!	}
-{	54	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1 & (IsClan(pc,"Ventrue") and G.Bum_Story == 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	53	}{	Pokračuj.	}{	Pokračuj.	}{	61	}{	G.Bum_Story == 2	}{	}{	}{	}{	}{	}{	}{	}{	Roztoč svůj příběh, kořalečníku!	}
+{	54	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1 & G.Bum_Story == 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Thaumaturgy 1 & (G.Patch_Plus == 1 and G.Bum_Story == 3)	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	56	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	101	}{	Presence 1 & (G.Patch_Plus == 1 and G.Bum_Story == 3)	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	57	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	101	}{	Persuasion 5 & G.Bum_Story == 3	}{	}{	}{	}{	}{	}{	}{	}{	Tento příběh tě přivede do polstrované cely. Musíš mlčet, máš-li rád svobodu...	}
@@ -34,7 +37,7 @@
 {	81	}{	Nic moc jsem nerozuměl. O nějaké pomstě, co prej udělal. Zabiják chtěl, aby ho ten mrtvej poznal a pak ho rozpáral. Roztrhl ho na kusy. A pomalu, aby chlápek řval.	}{	Nic moc jsem nerozuměl. O nějaké pomstě, co prej udělal. Zabiják chtěl, aby ho ten mrtvej poznal a pak ho rozpáral. Roztrhl ho na kusy. A pomalu, aby chlápek řval.	}{	#	}{	}{	pc.SetQuest("Serial",3)	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	A ten druhej se vrátil?	}{	A ten druhej se vrátil?	}{	91	}{	G.Bum_Muddy == 0	}{	}{	}{	}{	}{	}{	}{	}{	Vrátil se Ichabodův přítel?	}
 {	83	}{	A co ten druhej, Muddy? Vrátil se?	}{	A co ten druhej, Muddy? Vrátil se?	}{	91	}{	G.Bum_Muddy == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vrátil se Muddy do těchto vod?	}
-{	84	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1 and IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	84	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	101	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	87	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	101	}{	Persuasion 5	}{	}{	}{	}{	}{	}{	}{	}{	Tento příběh tě přivede do polstrované cely. Musíš mlčet, máš-li rád svobodu...	}
@@ -43,7 +46,7 @@
 {	91	}{	Ne. Už se nevrátil.	}{	Ne. Už se nevrátil.	}{	#	}{	}{	G.Bum_Story = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Nezaslech jsi jeho jméno?	}{	Nezaslech jsi jeho jméno?	}{	51	}{	G.Bum_Muddy == 0 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	Slyšel jsi jméno Ichabodova přítele?	}{	Slyšel jsi jméno Ichabodova přítele?	}{	46	}{	G.Bum_Muddy == 0 and IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	94	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1 and IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	94	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	95	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	Zapomeneš na to, cos tu viděl. Jdi pryč a nikdy se nevracej.	}{	101	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	96	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	Teď budeš hodný hoch a zapomeneš na to, cos tu viděl.	}{	101	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	97	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	Jestli o tom někomu řekneš, zavřou tě, až zčernáš. Měl bys odsud odejít.	}{	101	}{	Persuasion 5	}{	}{	}{	}{	}{	}{	}{	}{	Tento příběh tě přivede do polstrované cely. Musíš mlčet, máš-li rád svobodu...	}
@@ -55,4 +58,6 @@
 {	112	}{	To dává smysl. Tak co se tu stalo?	}{	To dává smysl. Tak co se tu stalo?	}{	21	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	113	}{	A co se tu teda odehrálo?	}{	A co se tu teda odehrálo?	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pořiď mi historku, kořalečníku!	}
 {	114	}{	Nevěřím ti ani slovo. Neumíš ani lhát a teď zaplatíš za svý činy...	}{	Nevěřím ti ani slovo. Neumíš ani lhát a teď zaplatíš za svý činy...	}{	0	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	Tvoje slova páchnout hůř než ty. A teď budu soudit tvé zločiny...	}
+{	121	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	134	}{	(Starting Condition)	}{	}{	11	}{	G.Killer_Message == 1 or npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

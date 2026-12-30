@@ -17,19 +17,19 @@
 {	20	}{	Máš pěknej zadeček.	}{	Máš pěknej zadeček.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Tvé dvě půlky si říkají o dvě ruce.	}
 {	21	}{	Máš pěknej zadeček.	}{	Máš pěknej zadeček.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Tvé dvě půlky si říkají o dvě ruce.	}
 {	22	}{	Máš pěknej zadeček.	}{	Máš pěknej zadeček.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Tvé dvě půlky si říkají o dvě ruce.	}
-{	23	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	281	}{	Seduction -4 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	24	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	291	}{	Seduction -4 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	25	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	301	}{	Seduction -4 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	26	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	311	}{	Seduction -4 & OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	27	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	321	}{	Seduction -4 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	28	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	331	}{	Seduction -4 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
-{	29	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	341	}{	Seduction -4 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Panečku!! Mé oči si nepamatují nic tak sexy!	}
+{	23	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	281	}{	Seduction -4 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	24	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	291	}{	Seduction -4 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	25	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	301	}{	Seduction -4 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	26	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	311	}{	Seduction -4 & OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	27	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	321	}{	Seduction -4 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	28	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	331	}{	Seduction -4 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	29	}{	Teda bejby, ty jseš ale kočka!!!	}{	Teda bejby, ty jseš ale kočka!!!	}{	341	}{	Seduction -4 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	30	}{	O nic nejde, omluvte mě.	}{	O nic nejde, omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíte s mým stínem...	}
 {	31	}{	Hmm?	}{	Hmm?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	151	}{	Seduction 5 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
-{	33	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	181	}{	Seduction 5 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
-{	34	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	211	}{	Seduction 5 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
-{	35	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	241	}{	Seduction 5 & OneOfSet(4,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
+{	32	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	151	}{	Seduction 4 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
+{	33	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	181	}{	Seduction 4 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
+{	34	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	211	}{	Seduction 4 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
+{	35	}{	Páni, myslel jsem, že když jsem dostal v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všiml tebe.	}{	Páni, myslela jsem, že když jsem dostala v práci pořádně přidáno, už se mi dneska nemůže nic lepšího stát. A pak jsem si všimla tebe.	}{	241	}{	Seduction 4 & OneOfSet(4,4)	}{	}{	}{	}{	}{	}{	}{	}{	Vyšší mzda nebyla za dnešek to nejlepší. Zlatý hřeb přichází až nyní.	}
 {	39	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Nic nepokazíš, když na mě upneš svůj zrak.	}
 {	40	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Nic nepokazíš, když na mě upneš svůj zrak.	}
 {	41	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	Teď sleduj. A když říkám sleduj, myslím tím mě.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Nic nepokazíš, když na mě upneš svůj zrak.	}
@@ -44,33 +44,33 @@
 {	50	}{	Určitě se ti líbí chlapi. A já jsem po krátkém přechodném období hodně příjemný.	}{	Čauky. Pojď se spřátelit.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zrovna mám chuť se pářit. S tebou, aby nedošlo k omylu.	}
 {	51	}{	Určitě se ti líbí chlapi. A já jsem po krátkém přechodném období hodně příjemný.	}{	Čauky. Pojď se spřátelit.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zrovna mám chuť se pářit. S tebou, aby nedošlo k omylu.	}
 {	52	}{	Určitě se ti líbí chlapi. A já jsem po krátkém přechodném období hodně příjemný.	}{	Čauky. Pojď se spřátelit.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Zrovna mám chuť se pářit. S tebou, aby nedošlo k omylu.	}
-{	53	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	281	}{	Seduction -4 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	54	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	291	}{	Seduction -4 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	55	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	301	}{	Seduction -4 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	56	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	311	}{	Seduction -4 & OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	57	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	321	}{	Seduction -4 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	58	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	331	}{	Seduction -4 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
-{	59	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	341	}{	Seduction -4 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Oba dva jsme k nakousnutí. Nezajdeme na večeři?	}
+{	53	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	281	}{	Seduction -4 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	54	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	291	}{	Seduction -4 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	55	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	301	}{	Seduction -4 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	56	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	311	}{	Seduction -4 & OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	57	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	321	}{	Seduction -4 & OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	58	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	331	}{	Seduction -4 & OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	59	}{	Mám dvě otázky. Co ráda jíš a kdybych to byl já, dala by sis mě?	}{	Mám dvě otázky. Co ráda jíš a kdybych to byla já, dala by sis mě?	}{	341	}{	Seduction -4 & OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	60	}{	Omluv mě.	}{	Omluv mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pardonek.	}
 {	61	}{	Nazdárek...	}{	Nazdárek...	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Čím jsem si zasloužil tak krásný úsměv?	}{	Čím jsem si zasloužila tak krásný úsměv?	}{	151	}{	Seduction 4 & OneOfSet(1,4)	}{	}{	}{	}{	}{	}{	}{	}{	Za co mě odměňuješ tak krásným úsměvem?	}
 {	63	}{	Čím jsem si zasloužil tak krásný úsměv?	}{	Čím jsem si zasloužila tak krásný úsměv?	}{	181	}{	Seduction 4 & OneOfSet(2,4)	}{	}{	}{	}{	}{	}{	}{	}{	Za co mě odměňuješ tak krásným úsměvem?	}
 {	64	}{	Čím jsem si zasloužil tak krásný úsměv?	}{	Čím jsem si zasloužila tak krásný úsměv?	}{	211	}{	Seduction 4 & OneOfSet(3,4)	}{	}{	}{	}{	}{	}{	}{	}{	Za co mě odměňuješ tak krásným úsměvem?	}
 {	65	}{	Čím jsem si zasloužil tak krásný úsměv?	}{	Čím jsem si zasloužila tak krásný úsměv?	}{	241	}{	Seduction 4 & OneOfSet(4,4)	}{	}{	}{	}{	}{	}{	}{	}{	Za co mě odměňuješ tak krásným úsměvem?	}
-{	69	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	70	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	71	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	72	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	73	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	74	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	75	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Dobrý večer. Jak se vede? Vede se dobře?	}
-{	76	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	77	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	78	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	79	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	80	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	81	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
-{	82	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	S tebou je mé já kompletní.	}
+{	69	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	70	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	71	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	72	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	73	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	74	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	75	}{	Čau. Tak jak se vede? A tak vůbec...	}{	Čau. Tak jak se vede? A tak vůbec...	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	76	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	77	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	78	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	79	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	80	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	82	}{	Ty mě doplňuješ.	}{	Ty mě doplňuješ.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	281	}{	Seduction -4 & OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vsadím na sebe dolárky, že odolám tvým svodům.	}
 {	84	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	291	}{	Seduction -4 & OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vsadím na sebe dolárky, že odolám tvým svodům.	}
 {	85	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	Sázím takových deset babek, že se se mnou nevyspíš.	}{	301	}{	Seduction -4 & OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Vsadím na sebe dolárky, že odolám tvým svodům.	}
@@ -106,13 +106,13 @@
 {	168	}{	Musím to vůbec říkat?	}{	Musím to vůbec říkat?	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Myslím, že to oba víme.	}
 {	169	}{	Vážně.	}{	Vážně.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vážně vážně.	}
 {	181	}{	[Laughs]To myslíš mě?	}{	[Laughs]To myslíš mě?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	182	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	183	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	184	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	185	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	186	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	187	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
-{	188	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	Ano, každý tvůj centimetr krychlový.	}
+{	182	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	183	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	184	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	301	}{	OneOfSet(3,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	185	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	311	}{	OneOfSet(4,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	186	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	321	}{	OneOfSet(5,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	187	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	331	}{	OneOfSet(6,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	188	}{	Každý kousíček z tebe.	}{	Každý kousíček z tebe.	}{	341	}{	OneOfSet(7,7)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	189	}{	U tohodle baru, potamžo v tomhle městě není nikdo jiný, komu bych to mohl říct.	}{	U tohodle baru, potamžo v tomhle městě není nikdo jiný, komu bych to mohla říct.	}{	271	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nikdo jiný, kdo by si to zasloužil, není v dohledu ani v doslechu... a ani dál.	}
 {	191	}{	Já se nesnažím sbalit každou prdelku, kterou uvidím...	}{	Já se nesnažím sbalit každou prdelku, kterou uvidím...	}{	281	}{	OneOfSet(1,7)	}{	}{	}{	}{	}{	}{	}{	}{	Při balení panenek si náhodou dost vybírám.	}
 {	192	}{	Já se nesnažím sbalit každou prdelku, kterou uvidím...	}{	Já se nesnažím sbalit každou prdelku, kterou uvidím...	}{	291	}{	OneOfSet(2,7)	}{	}{	}{	}{	}{	}{	}{	}{	Při balení panenek si náhodou dost vybírám.	}
@@ -159,7 +159,7 @@
 {	271	}{	[Flirtatious, naughty giggle]Hmm-mmm...	}{	[Flirtatious, naughty giggle]Hmm-mmm...	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	G.Doll2_Seduce = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	272	}{	Ukážu ti jeden trik, co jsem se nedávno naučil...	}{	Chci ti něco pošeptat, pojď blíž...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Dobrá, toto se ti bude velmi zamlouvat.	}
 {	273	}{	Líbí se ti to? A co tohle...?	}{	Ukážu ti slast, jakou jsi ještě nezažila.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Líbí se mi, že se ti to líbí. Nyní udělám další krok.	}
-{	274	}{	Voníš jako víno... Chci se napít z láhve...	}{	Co takhle pusa na rozloučenou...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Voníš jako víno... Chci se napít z láhve...	}
+{	274	}{	Voníš jako víno... Chci se napít z láhve...	}{	Co takhle pusa na rozloučenou...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	}
 {	275	}{	Něčím sis polila tvář, ukaž, postarám se o to...	}{	Slibuju, že budu něžná...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Jen malý polibek a zjistíš, žes neudělala chybu...	}
 {	281	}{	Svlékáš mě pohledem? Už mě máš v hlavě? Fajn, protože to je tak všechno, co se ti u mě kdy podaří.	}{	Svlékáš mě pohledem? Už mě máš v hlavě? Fajn, protože to je tak všechno, co se ti u mě kdy podaří.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -175,6 +175,7 @@
 {	332	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Něco ti povím. Když sem během pěti minut přijdou papež, prezident a můj učitel dějepisu ze střední společně, udělám ti to přímo před nima.	}{	Něco ti povím. Když sem během pěti minut přijdou papež, prezident a můj učitel dějepisu ze střední společně, udělám ti to přímo před nima.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	354	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	355	}{	(Starting Condition)	}{	}{	121	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	356	}{	(Starting Condition)	}{	}{	91	}{	G.Doll2_Seduce == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	357	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

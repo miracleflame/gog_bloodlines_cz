@@ -1,10 +1,10 @@
 {	1	}{	Copak to tu máme? Další báječnou hračku, co zavítala do mého klubu? Voníš novotou, hošánku, jako rosa ze změkčovadla na čerstvě posekaném pažitu. Snad tě neděsím, nebo ano, kachňátko?	}{	Copak to tu máme? Další báječnou hračku, co zavítala do mého klubu? Voníš novotou, děvenko, jako rosa ze změkčovadla na čerstvě posekaném pažitu. Snad tě neděsím, nebo ano, kachňátko?	}{	#	}{	}{	G.Jeanette_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	2	}{	Kdo jsi?	}{	Kdo jsi?	}{	11	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Kdo jsi?	}
+{	2	}{	Kdo jsi?	}{	Kdo jsi?	}{	11	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	3	}{	Neřekl bych, že mě děsíš, spíš vzrušuješ.	}{	Neřekla bych, že mě děsíš, spíš vzrušuješ.	}{	21	}{	Seduction 2 & not IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
-{	4	}{	Co máš sakra za problém?	}{	Co máš sakra za problém?	}{	41	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Co máš sakra za problém?	}
-{	5	}{	Nech mě na pokoji.	}{	Nech mě na pokoji.	}{	51	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Nech mě na pokoji.	}
-{	6	}{	Před sebou vidím krásku, co je stejně šílená jako já...	}{	Před sebou vidím krásku, co je stejně šílená jako já...	}{	751	}{	IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Před sebou vidím krásku, co je stejně šílená jako já...	}
-{	7	}{	Tvá slova tvoří ztřeštěnou symfonii hloubky a harmonie...	}{	Tvá slova tvoří ztřeštěnou symfonii hloubky a harmonie...	}{	751	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Tvá slova tvoří ztřeštěnou symfonii hloubky a harmonie...	}
+{	4	}{	Co máš sakra za problém?	}{	Co máš sakra za problém?	}{	41	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	5	}{	Nech mě na pokoji.	}{	Nech mě na pokoji.	}{	51	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	6	}{	Před sebou vidím krásku, co je stejně šílená jako já...	}{	Před sebou vidím krásku, co je stejně šílená jako já...	}{	751	}{	IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
+{	7	}{	Tvá slova tvoří ztřeštěnou symfonii hloubky a harmonie...	}{	Tvá slova tvoří ztřeštěnou symfonii hloubky a harmonie...	}{	751	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Jsem prst na tvé páteři, když je pozhasínáno. Jsem jméno na zdech všech pánských toalet. Když se mračím, celý svět se mě snaží rozveselit. A každý chce vždycky vědět, kdo - je - ta - holka?	}{	Jsem prst na tvé páteři, když je pozhasínáno. Jsem jméno na zdech všech pánských toalet. Když se mračím, celý svět se mě snaží rozveselit. A každý chce vždycky vědět, kdo - je - ta - holka?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	A máš taky jméno?	}{	A máš taky jméno?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	A máš taky jméno?	}
 {	13	}{	Nejseš ty ale koketa? Máš jméno, který si můžu zapamatovat?	}{	Nejseš ty ale koketa? Máš jméno, který si můžu zapamatovat?	}{	71	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Mé srdce buší jako tisícovka bubnů. Dej mi dar svého jména...	}
@@ -79,7 +79,7 @@
 {	192	}{	Jo. Tereza by teď měla odvolat ten spor s Tungem.	}{	Jo. Tereza by teď měla odvolat ten spor s Tungem.	}{	221	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ano. Visí za krk a má brnění! Ta druhá říkala, že odpustí červovi.	}
 {	193	}{	Určitě to předej Tereze. Říkala, že za to odvolá spor s Tungem.	}{	Určitě to předej Tereze. Říkala, že za to odvolá spor s Tungem.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	A pro temnou dceru. Slíbila za odměnu odpustit červovi.	}
 {	194	}{	Vypadalo by to na tobě dobře. Ostatně jako cokoliv.	}{	Vypadalo by to na tobě dobře. Ostatně jako cokoliv.	}{	201	}{	Seduction 2 & not IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
-{	195	}{	Rád bych to viděl lesknout se proti tvé bledé kůži...	}{	Ráda bych to viděla lesknout se proti tvé bledé kůži...	}{	801	}{	Seduction 2 & IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Rád bych to viděl lesknout se proti tvé bledé kůži...	}
+{	195	}{	Rád bych to viděl lesknout se proti tvé bledé kůži...	}{	Ráda bych to viděla lesknout se proti tvé bledé kůži...	}{	801	}{	Seduction 2 & IsClan(pc,"Malkavian")	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
 {	201	}{	To byla velmi předvídatelná fráze, ale můžeš ji říkat, kdy budeš chtít, a já budu dělat, že jseš první a jediný.	}{	To byla velmi předvídatelná fráze, ale můžeš ji říkat, kdy budeš chtít, a já budu dělat, že jseš první a jediná.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	Hele, Tereza říkala, že odvolá ten spor s Tungem.	}{	Hele, Tereza říkala, že odvolá ten spor s Tungem.	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	Určitě to říkáš všem chlapům. Všem stodvaceti.	}{	Určitě to říkáš všem holkám. Všem stodvaceti.	}{	211	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -133,7 +133,7 @@
 {	325	}{	Potřebuju mluvit s Tungem. Tohle je k ničemu.	}{	Potřebuju mluvit s Tungem. Tohle je k ničemu.	}{	341	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji se hlavně vidět s červem...	}
 {	331	}{	Nepotřebuješ takto brzy další nepřátele. Za pár let se objeví sami.	}{	Nepotřebuješ takto brzy další nepřátele. Za pár let se objeví sami.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	332	}{	Tak co mám udělat?	}{	Tak co mám udělat?	}{	351	}{	G.Extra_Lines == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jaký podlý skutek pro mě máš?	}
-{	333	}{	Miluju nepřízeň osudu, drží mě ve střehu. Tak pokračuj.	}{	Miluju nepřízeň osudu, drží mě ve střehu. Tak pokračuj.	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	Miluju nepřízeň osudu, drží mě ve střehu. Tak pokračuj.	}
+{	333	}{	Miluju nepřízeň osudu, drží mě ve střehu. Tak pokračuj.	}{	Miluju nepřízeň osudu, drží mě ve střehu. Tak pokračuj.	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	341	}{	Já myslela, že tohle už jsme si vyříkali. Tereza tu není. A dokud to Bertram neuslyší od ní, bude dál jako skleněná tabulka na dně moře - neviditelný.	}{	Já myslela, že tohle už jsme si vyříkali. Tereza tu není. A dokud to Bertram neuslyší od ní, bude dál jako skleněná tabulka na dně moře - neviditelný.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	342	}{	Fajn. Tak co mám udělat?	}{	Fajn. Tak co mám udělat?	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký skutek tedy musím provést?	}
 {	343	}{	Poslouchám.	}{	Poslouchám.	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé uši naslouchají, bílá bohyně.	}
@@ -144,7 +144,7 @@
 {	354	}{	Peníze na charitu krást nebudu.	}{	Peníze na charitu krást nebudu.	}{	371	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Nekradu almužny pro nevinné...	}
 {	355	}{	Pěkně je rozpárám a jestli se mi někdo připlete do cesty...	}{	Pěkně je rozpárám a jestli se mi někdo připlete do cesty...	}{	381	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Můj nůž umí řezat do plátna i do masa...	}
 {	356	}{	Rozřezat obrazy? Tak to ne. To je vrchol! Jdu pryč.	}{	Rozřezat obrazy? Tak to ne. To je vrchol! Jdu pryč.	}{	291	}{	not IsClan(pc,"Toreador")	}{	G.Jeanette_Refuse = 2; G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Nebudu ničit výtvor cizího mozku. Sbohem...	}
-{	357	}{	Ničit umění? Nechci ani pomyslet na tak hnusný čin. To odmítám. Sbohem.	}{	Ničit umění? Nechci ani pomyslet na tak hnusný čin. To odmítám. Sbohem.	}{	291	}{	IsClan(pc,"Toreador")	}{	G.Jeanette_Refuse = 2; G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Ničit umění? Nechci ani pomyslet na tak hnusný čin. To odmítám. Sbohem.	}
+{	357	}{	Ničit umění? Nechci ani pomyslet na tak hnusný čin. To odmítám. Sbohem.	}{	Ničit umění? Nechci ani pomyslet na tak hnusný čin. To odmítám. Sbohem.	}{	291	}{	IsClan(pc,"Toreador")	}{	G.Jeanette_Refuse = 2; G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	}
 {	361	}{	Tereza jistě s nadšením splní svůj slib, jakmile se vrátíš. Ale nejdřív tedy zajdi do muzea, zlikviduj ty obrazy a přijď zpátky. Chci slyšet každou podrobnost, tak si pospěš, sama se nemůžu zabavit napořád.	}{	Tereza jistě s nadšením splní svůj slib, jakmile se vrátíš. Ale nejdřív tedy zajdi do muzea, zlikviduj ty obrazy a přijď zpátky. Chci slyšet každou podrobnost, tak si pospěš, sama se nemůžu zabavit napořád.	}{	#	}{	npc.SetDisposition("joy",1)	}{	G.Jeanette_Refuse = 0; G.Jeanette_Quest = 1; pc.SetQuest("Slashterpiece",1); pc.GiveItem("item_w_knife")	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	Tak zatím.	}{	Tak zatím.	}{	811	}{	}{	}{	}{	}{	}{	}{	}{	}{	Žádné plátno neunikne.	}
 {	363	}{	Nikdy bych tě nenechal čekat schválně, Žaneto.	}{	Nikdy bych tě nenechala čekat schválně, Žaneto.	}{	811	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Budu na tebe myslet, až budu řezat ty mazanice...	}
@@ -157,11 +157,11 @@
 {	381	}{	Víno nechej v láhvi. Krev sklidím, až bude čas. Dnes není čas na žně, jasné?	}{	Víno nechej v láhvi. Krev sklidím, až bude čas. Dnes není čas na žně, jasné?	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	382	}{	Dobře, udělám to, ale pak už ten spor padne, OK?	}{	Dobře, udělám to, ale pak už ten spor padne, OK?	}{	361	}{	}{	}{	}{	}{	}{	}{	}{	}{	Po tomto temném skutku bude červ volný?	}
 {	391	}{	[Rapidly, frightened]Hrozně se mi ulevilo, že jseš v pořádku! Chtěla jsem tě varovat, když jsem se doslechla, že je to past, ale Tereza na mě vytáhla zbraň a já se zamkla v koupelně a ona vyhrožuje, že mě zabije, a já potřebuji tvou pomoc!	}{	[Rapidly, frightened]Hrozně se mi ulevilo, že jseš v pořádku! Chtěla jsem tě varovat, když jsem se doslechla, že je to past, ale Tereza na mě vytáhla zbraň a já se zamkla v koupelně a ona vyhrožuje, že mě zabije, a já potřebuji tvou pomoc!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	392	}{	Pomalu. Co se stalo?	}{	Pomalu. Co se stalo?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pomaličku, bílá bohyně. Pověz, co je v nepořádku...	}
-{	393	}{	Jistěže tě zachráním. Ale nejdřív mi řekni, co se stalo?	}{	Jistěže tě zachráním. Ale nejdřív mi řekni, co se stalo?	}{	411	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Budu tvů bílý rytíř, slonovinová bohyně. Řekni svůj příběh.	}
+{	392	}{	Pomalu. Co se stalo?	}{	Pomalu. Co se stalo?	}{	411	}{	G.Jeanette_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pomaličku, bílá bohyně. Pověz, co je v nepořádku...	}
+{	393	}{	Jistěže tě zachráním. Ale nejdřív mi řekni, co se stalo?	}{	Jistěže tě zachráním. Ale nejdřív mi řekni, co se stalo?	}{	411	}{	Seduction 2 & G.Jeanette_Quest == 1	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Budu tvů bílý rytíř, slonovinová bohyně. Řekni svůj příběh.	}
 {	394	}{	Proč ti mám pomáhat?	}{	Proč ti mám pomáhat?	}{	421	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Jsi přece tak oblíbená. Zavolej jinému...	}
 {	401	}{	[Rapidly, frightened]Byla to past! Poslyš, já vím, že jsme se v lecčems neshodli, ale musíš mi věřit! Tereza tě chtěla zabít! Musela jsem se zamknout v koupelně, protože má pistoli a... Musíš mi pomoct!!	}{	[Rapidly, frightened]Byla to past! Poslyš, já vím, že jsme se v lecčems neshodli, ale musíš mi věřit! Tereza tě chtěla zabít! Musela jsem se zamknout v koupelně, protože má pistoli a... Musíš mi pomoct!!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{	Pomalu. Co se stalo?	}{	Pomalu. Co se stalo?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pomaličku, bílá bohyně. Pověz, co je v nepořádku...	}
+{	402	}{	Pomalu. Co se stalo?	}{	Pomalu. Co se stalo?	}{	411	}{	G.Jeanette_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pomaličku, bílá bohyně. Pověz, co je v nepořádku...	}
 {	403	}{	Proč ti mám pomáhat?	}{	Proč ti mám pomáhat?	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsi přece tak oblíbená. Zavolej jinému...	}
 {	411	}{	Tereza celou dobu věděla, žes byl v té galerii. Narafičila to na tebe a... [Sound of gunfire]Slyšels to? Úplně zešílela! Zaplatila si ty gaunery. Zabije každýho, kdo se připlete do jejích plánů stát se nejvyšší šéfovou v Santa Monice.	}{	Tereza celou dobu věděla, žes byla v té galerii. Narafičila to na tebe a... [Sound of gunfire]Slyšelas to? Úplně zešílela! Zaplatila si ty gaunery. Zabije každýho, kdo se připlete do jejích plánů stát se nejvyšší šéfovou v Santa Monice.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	Dobře. Jdu tam.	}{	Dobře. Jdu tam.	}{	431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přijdu to napravit...	}
@@ -172,6 +172,8 @@
 {	422	}{	Proč by nás Tereza měla chtít zabít?	}{	Proč by nás Tereza měla chtít zabít?	}{	431	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč se temná dcera obrací proti mě?	}
 {	431	}{	Honem! Nevím, jak dlouho tu ještě vydržím!	}{	Honem! Nevím, jak dlouho tu ještě vydržím!	}{	#	}{	}{	pc.SetQuest("Tourette",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	441	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	451	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	461	}{	[Melancholy]To jseš ty. Divím, se, že se vracíš na místo činu, když už tu není tvá kámoška Tereza. Chceš snad pohřbít tu trpkost, co je mezi námi dvěma? Na to už je pozdě. Hodně pozdě. Tak si zahraj na včelu a odbzuč. Žádný med tu pro tebe nemám.	}{	[Melancholy]To jseš ty. Divím, se, že se vracíš na místo činu, když už tu není tvá kámoška Tereza. Chceš snad pohřbít tu trpkost, co je mezi námi dvěma? Na to už je pozdě. Hodně pozdě. Tak si zahraj na včelu a odbzuč. Žádný med tu pro tebe nemám.	}{	#	}{	npc.SetDisposition("apathy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	462	}{	Fajn, sbohem.	}{	Fajn, sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvá lhostejnost je pro mne požehnáním, bílá čubičko...	}
 {	463	}{	To s Terezou mě mrzí. Sbohem.	}{	To s Terezou mě mrzí. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Temná dcera mi bude chybět. Sbohem.	}
@@ -182,16 +184,20 @@
 {	482	}{	Není ti tu smutno?	}{	Není ti tu smutno?	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Plaveš tu v moři samoty, bílá princezno?	}
 {	483	}{	Dostal jsem tvůj e-mail. Citíš se tu sama, co?	}{	Dostala jsem tvůj e-mail. Citíš se tu sama, co?	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	Toto kachňátko se přikolébalo zpět. Jseš sama?	}
 {	484	}{	Tak co nového v Santa Monice?	}{	Tak co nového v Santa Monice?	}{	491	}{	G.Story_State > 10	}{	}{	}{	}{	}{	}{	}{	}{	Co nového v dámě u moře?	}
-{	485	}{	Nějaké novoty?	}{	Nějaké novoty?	}{	501	}{	G.Story_State > 40	}{	}{	}{	}{	}{	}{	}{	}{	Co nového, bílá bohyně?	}
+{	485	}{	Nějaké novoty?	}{	Nějaké novoty?	}{	501	}{	G.Story_State > 40 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Co nového, bílá bohyně?	}
 {	486	}{	Rád jsem tě zase viděl, Žaneto, jako vždy. Nashle.	}{	Rád jsem tě zase viděla, Žaneto, jako vždy. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
 {	487	}{	Zůstaň pořád stejně praštěná. Sbohem.	}{	Zůstaň pořád stejně praštěná. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé šílenství je jako mateřské mléko. Sbohem...	}
 {	491	}{	Příliv klesá, pak se vzdouvá a pak se znovu odporoučí do moře. Bude trvat několik let, než toto město probudím k životu.	}{	Příliv klesá, pak se vzdouvá a pak se znovu odporoučí do moře. Bude trvat několik let, než toto město probudím k životu.	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	492	}{	Není ti tu smutno?	}{	Není ti tu smutno?	}{	511	}{	G.Jeanette_Seduce >= 8 or G.Jeanette_Invite == 1	}{	}{	}{	}{	}{	}{	}{	}{	Plaveš tu v moři samoty, bílá princezno?	}
-{	493	}{	Rád jsem tě zase viděl. Nashle.	}{	Rád jsem tě zase viděl. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
-{	494	}{	Jasně. Měj se.	}{	Jasně. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
+{	492	}{	Není ti tu smutno?	}{	Není ti tu smutno?	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Plaveš tu v moři samoty, bílá princezno?	}
+{	493	}{	Rád jsem tě zase viděl. Nashle.	}{	Rád jsem tě zase viděl. Nashle.	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
+{	494	}{	Jasně. Měj se.	}{	Jasně. Měj se.	}{	501	}{	G.Story_State > 40 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
+{	495	}{	Rád jsem tě zase viděl. Nashle.	}{	Rád jsem tě zase viděl. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mé osobnosti tě vždy rády uvidí, má sladká bledosti...	}
+{	496	}{	Jasně. Měj se.	}{	Jasně. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	501	}{	Kamarilla se mi snažila strkat ruce pod sukni, tak jsem je pěkně propleskla. Prej princ! Jediný titul, co chci, je pro krvavě červené Porsche. Je jasné, že jdou po krvi, ale já teď mám nový kamarády - Ninese a Izáka, znáš je?	}{	Kamarilla se mi snažila strkat ruce pod sukni, tak jsem je pěkně propleskla. Prej princ! Jediný titul, co chci, je pro krvavě červené Porsche. Je jasné, že jdou po krvi, ale já teď mám nový kamarády - Ninese a Izáka, znáš je?	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	502	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já též nesu vlajku Anarchů. Sbohem...	}
-{	503	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Následuj Kamarilu, divoško, nebo tě plameny vlastního nerozumu sežehnou.	}
+{	502	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	To znám. Je fajn, že ses nedala ke Kamíkům. Měj se.	}{	511	}{	G.Jeanette_Seduce >= 8 and G.Jeanette_Mail == 0	}{	}{	}{	}{	}{	}{	}{	}{	Já též nesu vlajku Anarchů. Sbohem...	}
+{	503	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	511	}{	G.Jeanette_Mail == 1	}{	}{	}{	}{	}{	}{	}{	}{	Následuj Kamarilu, divoško, nebo tě plameny vlastního nerozumu sežehnou.	}
+{	504	}{	Yeah, I do. Glad to see you didn't join the Cam. Goodbye.	}{	Yeah, I do. Glad to see you didn't join the Cam. Goodbye.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I too fly the Anarch flag. Farewell.	}
+{	505	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	Myslím, že děláš chybu. Měla ses přidat k princi. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Následuj Kamarilu, divoško, nebo tě plameny vlastního nerozumu sežehnou.	}
 {	511	}{	No poslední dobou hrozně, zlatíčko. Jsem malá opuštěná holka v deštivém dni. Neznáš nějakou hru, co bysme si mohli zahrát?	}{	No poslední dobou hrozně, zlatíčko. Jsem malá opuštěná holka v deštivém dni. Neznáš nějakou hru, co bysme si mohli zahrát?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	512	}{	Máš tu Člověče, nezlob se?	}{	Máš tu Člověče, nezlob se?	}{	521	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohli bychom vrhat kostky...	}
 {	513	}{	Jedna věc mě napadla, ale nevím jistě, jestli by to šlo...	}{	Jedna věc mě napadla, ale nevím jistě, jestli by to šlo...	}{	541	}{	G.Jeanette_Boink == 0 and pc.bloodpool > 1 and (not pc.IsMale() or G.Player_Homo == 0)	}{	}{	}{	}{	}{	}{	}{	}{	Pamatuji na sladké lidské kratochvíle. Můžeme si jich užít i po smrti?	}
@@ -205,11 +211,11 @@
 {	525	}{	Zabíjení je sranda. Co kdybysme zašli na pláž, našli si tam pobudu a...	}{	Zabíjení je sranda. Co kdybysme zašli na pláž, našli si tam pobudu a...	}{	531	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Pojďme lovit dohromady a užijme si rudosti utečenců a pobudů...	}
 {	526	}{	Možná jindy. Měj se.	}{	Možná jindy. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hraní zůstalo ležet v mém předchozím prostoduchém životě. Sbohem...	}
 {	531	}{	Na to zrovna nejsem. Asi bys měl jít sám.	}{	Na to zrovna nejsem. Asi bys měla jít sama.	}{	#	}{	npc.SetDisposition("apathy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	532	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	532	}{	Maybe I will.	}{	Maybe I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'll discuss it between myself.	}
 {	541	}{	No je to trochu jiné, ale určitě to jde. Pojď si sem vedle mě sednout, předvedu ti to...	}{	No je to trochu jiné, ale určitě to jde. Pojď si sem vedle mě sednout, předvedu ti to...	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Boink = 1; pc.Bloodloss(1)	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	...	}{	...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	551	}{	Mám ti snad nakreslit plánek? Galerie je přímo na Hlavní ulici.	}{	Mám ti snad nakreslit plánek? Galerie je přímo na Hlavní ulici.	}{	#	}{	npc.SetDisposition("neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	552	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	552	}{	No need, I'll find it.	}{	No need, I'll find it.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I have a map in my head already.	}
 {	561	}{	Čau sluníčko, zase jsi mě přišel spálit?	}{	Čau sluníčko, zase jsi mě přišla spálit?	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	Cože to mám vlastně udělat?	}{	Cože to mám vlastně udělat?	}{	311	}{	G.Jeanette_Refuse == 1	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi, co je třeba udělat.	}
 {	563	}{	Jako bych měl na výběr...	}{	Jako bych měla na výběr...	}{	311	}{	G.Jeanette_Refuse == 1	}{	}{	}{	}{	}{	}{	}{	}{	Volba je iluze poskytovaná těmi, co vládnou...	}
@@ -226,44 +232,48 @@
 {	584	}{	Na to zapomeň. Už mám plný zuby vám dvěma dělat poskoka. Jdu odsud.	}{	Na to zapomeň. Už mám plný zuby vám dvěma dělat poskoka. Jdu odsud.	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Již nic dalšího pro Janusovy dcery neuskutečním...	}
 {	585	}{	A co by ti tak udělalo radost?	}{	A co by ti tak udělalo radost?	}{	311	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Jakým skutkem mohu rozveselit toto zmoklé děťátko?	}
 {	591	}{	Zevnitř jsme všichni jen mrtvé maso, koťátko.	}{	Zevnitř jsme všichni jen mrtvé maso, koťátko.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	592	}{	Asi jo.	}{	Asi jo.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Asi jo.	}
-{	593	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	151	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}
-{	594	}{	Aspoň někdo to chápe.	}{	Aspoň někdo to chápe.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Aspoň někdo to chápe.	}
-{	601	}{	She's crazy! HELP!	}{	She's crazy! HELP!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	She's crazy! HELP!	}
-{	611	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}
-{	621	}{	Your city?  Last time I looked it was called Santa Monica, not stuck-up Bitch.	}{	Your city?  Last time I looked it was called Santa Monica, not stuck-up Bitch.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	Your city?  Last time I looked it was called Santa Monica, not stuck-up Bitch.	}
-{	631	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs.  I always assumed you could do nothing but look down on me.	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs.  I always assumed you could do nothing but look down on me.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs.  I always assumed you could do nothing but look down on me.	}
-{	641	}{	[Laughs] Let she who is without sin, cast the fierce tone.	}{	[Laughs] Let she who is without sin, cast the fierce tone.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	[Laughs] Let she who is without sin, cast the fierce tone.	}
-{	651	}{	[Upset]Don't you call me that!	}{	[Upset]Don't you call me that!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	[Upset]Don't you call me that!	}
-{	661	}{	I'm your sister! How can you treat me like this!	}{	I'm your sister! How can you treat me like this!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	I'm your sister! How can you treat me like this!	}
-{	671	}{	Father? Oh, Therese. . .you poor, deluded dear. . . I treated father exactly the way he deserved to be treated. . .and he treated you like a-	}{	Father? Oh, Therese. . .you poor, deluded dear. . . I treated father exactly the way he deserved to be treated. . .and he treated you like a-	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	Father? Oh, Therese. . .you poor, deluded dear. . . I treated father exactly the way he deserved to be treated. . .and he treated you like a-	}
-{	681	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}
-{	691	}{	You take that back! You bitch!	}{	You take that back! You bitch!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	You take that back! You bitch!	}
+{	592	}{	Asi jo.	}{	Asi jo.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	593	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	Pokud vypadáš zevnitř stejně jako zvenku, tak jseš všechno, jen ne mrtvá.	}{	151	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
+{	594	}{	Aspoň někdo to chápe.	}{	Aspoň někdo to chápe.	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	She's crazy! HELP!	}{	She's crazy! HELP!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	611	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	I wasn't sticking my fingers in anyone's pie, dear sister.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	Your city? Last time I looked it was called Santa Monica, not Stuck-up Bitch.	}{	Your city? Last time I looked it was called Santa Monica, not Stuck-up Bitch.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	631	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs. I always assumed you could do nothing but look down on me.	}{	Oh, Therese, you really do paint a flattering portrait of me with your turn-of-the-century barbs. I always assumed you could do nothing but look down on me.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	641	}{	[Laughs]Let she who is without sin, cast the fierce tone.	}{	[Laughs]Let she who is without sin, cast the fierce tone.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	651	}{	[Upset]Don't you call me that!	}{	[Upset]Don't you call me that!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	661	}{	I'm your sister! How can you treat me like this?	}{	I'm your sister! How can you treat me like this?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	671	}{	Father? Oh, Therese... you poor, deluded dear... I treated father exactly the way he deserved to be treated... and he treated you like a -	}{	Father? Oh, Therese... you poor, deluded dear... I treated father exactly the way he deserved to be treated... and he treated you like a -	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	681	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	Your heart still belongs to Daddy after all these years, eh, sister?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	691	}{	You take that back, you bitch!	}{	You take that back, you bitch!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	701	}{	Hello, kitten.	}{	Hello, kitten.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	702	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	711	}{	Hmm. . .mmm, heh-heh.	}{	Hmm. . .mmm, heh-heh.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	711	}{	Hmm... mmm, heh-heh.	}{	Hmm... mmm, heh-heh.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 2	}{	}{	}{	}{	}{	}{	}{	}
 {	712	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	721	}{	Here kitty, kitty, kitty, kitty.	}{	Here kitty, kitty, kitty, kitty.	}{	#	}{	npc.SetDisposition("joy",3)	}{	G.Jeanette_Float = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	722	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	731	}{	Ssss.	}{	Ssss.	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	731	}{	[Hiss.]	}{	}{	#	}{	npc.SetDisposition("anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	732	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	741	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	751	}{	Cože? Páni. Malkavian! No to bude absolutně skvostné! Kdo ví, co dvě praštěné hlavy jako ty naše, dají dohromady.	}{	Cože? Páni. Malkavianka! No to bude absolutně skvostné! Kdo ví, co dvě praštěné hlavy jako ty naše, dají dohromady.	}{	#	}{	npc.SetDisposition("joy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	752	}{	Zdravíčko, Janusova dcero...	}{	Zdravíčko, Janusova dcero...	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zdravíčko, Janusova dcero...	}
+{	752	}{	Zdravíčko, Janusova dcero...	}{	Zdravíčko, Janusova dcero...	}{	761	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	761	}{	[Laughing]Ale to sis popletl chlapečku! Nemáš moc jasno v tom, co je realita a co ne, že? Janus... moment - není to ten římský bůh se dvěma tvářemi? No jistě, máš pravdu. Jen se ti poštěstilo potkat tu pěknější tvář jako první...	}{	[Laughing]Ale to sis popletla holčičko! Nemáš moc jasno v tom, co je realita a co ne, že? Janus... moment - není to ten římský bůh se dvěma tvářemi? No jistě, máš pravdu. Jen se ti poštěstilo potkat tu pěknější tvář jako první...	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	762	}{	Ty jsi ta bílá, ta barvy alabastru a slonoviny...	}{	Ty jsi ta bílá, ta barvy alabastru a slonoviny...	}{	771	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	771	}{	Ha! Jen počkej, až tohle uslyší Tereza! Já jsem bílá a ona černá. Ta nejspíš vyletí z kůže. Na žádnou svatbu bych si ovšem nic bílého nevzala. Ale to probereme později.	}{	Ha! Jen počkej, až tohle uslyší Tereza! Já jsem bílá a ona černá. Ta nejspíš vyletí z kůže. Na žádnou svatbu bych si ovšem nic bílého nevzala. Ale to probereme později.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	772	}{	Pověz mi jméno, Janusova dcero...	}{	Pověz mi jméno, Janusova dcero...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi jméno, Janusova dcero...	}
-{	773	}{	Strach a láska jsou dvě strany stejné mince...	}{	Strach a láska jsou dvě strany stejné mince...	}{	21	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Strach a láska jsou dvě strany stejné mince...	}
-{	774	}{	Jedině s vůni mnoha nápadníků...	}{	Jedině s vůni mnoha nápadníků...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jedině s vůni mnoha nápadníků...	}
-{	775	}{	Tvé feromony mě neuchvacují.	}{	Tvé feromony mě neuchvacují.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvé feromony mě neuchvacují.	}
+{	772	}{	Pověz mi jméno, Janusova dcero...	}{	Pověz mi jméno, Janusova dcero...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	773	}{	Strach a láska jsou dvě strany stejné mince...	}{	Strach a láska jsou dvě strany stejné mince...	}{	21	}{	Seduction 2	}{	G.Jeanette_Seduce = G.Jeanette_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	}
+{	774	}{	Jedině s vůni mnoha nápadníků...	}{	Jedině s vůni mnoha nápadníků...	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	775	}{	Tvé feromony mě neuchvacují.	}{	Tvé feromony mě neuchvacují.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	781	}{	Svět je bublající kotel krve a přitom z něj všichni neustále pijeme. Dává to lepší smysl?	}{	Svět je bublající kotel krve a přitom z něj všichni neustále pijeme. Dává to lepší smysl?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	782	}{	Pověz své jméno.	}{	Pověz své jméno.	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	783	}{	Nech si tu rozbitou mysl pro sebe, bílá kurtizáno...	}{	Nech si tu rozbitou mysl pro sebe, bílá kurtizáno...	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	791	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	801	}{	Mmmm. Nikdo neumí flirtovat jako Malkaviani. Z tvých poklon mě příjemně šimrá.	}{	Mmmm. Nikdo neumí flirtovat jako Malkaviani. Z tvých poklon mě příjemně šimrá.	}{	#	}{	npc.SetDisposition("joy",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	802	}{	Temná dcera tvého otce slíbila prominout skrytému červu...	}{	Temná dcera tvého otce slíbila prominout skrytému červu...	}{	221	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	803	}{	Naneštěstí tvé šimrání není přímo vzácná výsada.	}{	Naneštěstí tvé šimrání není přímo vzácná výsada.	}{	211	}{	}{	G.Jeanette_Seduce = G.Jeanette_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	}
 {	811	}{	Jo, tam byl nějaký problém s těmi obrazy... Co to bylo... Nemůžu si vzpomenout. No nevadí, užij si to, kachňátko.	}{	Jo, tam byl nějaký problém s těmi obrazy... Co to bylo... Nemůžu si vzpomenout. No nevadí, užij si to, kachňátko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	812	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	812	}{	I will.	}{	I will.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	We will.	}
+{	821	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	831	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	832	}{	(Starting Condition)	}{	}{	481	}{	G.Jeanette_Baron == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	833	}{	(Starting Condition)	}{	}{	461	}{	G.Therese_Dead == 1 and G.Jeanette_Side < 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	834	}{	(Starting Condition)	}{	}{	471	}{	G.Therese_Dead == 1 and G.Jeanette_Side >= 4	}{	}{	}{	}{	}{	}{	}{	}{	}

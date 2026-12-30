@@ -1,4 +1,7 @@
 {	1	}{	[Black Vietnam vet. Hot blooded; everything said with a tint of anger or urgency. Drill sergeant like.]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	2	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	4	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	[false and pointed enthusiasm]A hele, jestli tohle není naše celebrita. Výstavní děcko kamarillské [cam-er-ILL-uh]blahovůle. Tak jakou pochůzku ti princ nadělil dneska, hochu?	}{	[false and pointed enthusiasm]A hele, jestli tohle není naše celebrita. Výstavní děcko kamarillské [cam-er-ILL-uh]blahovůle. [loudly, to others]Tak čím dneska zaměstnal princ svou malou čubu?	}{	#	}{	}{	G.Skelter_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	12	}{	Šašek hraje svou hru a posílá za sebe svého malého pěšáka...	}{	Šašek hraje svou hru a posílá za sebe svého malého pěšáka...	}{	651	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	Moc vtipný. Je tu někde Nines Rodriguez?	}{	Moc vtipný. Je tu někde Nines Rodriguez?	}{	21	}{	not IsClan(pc,"Malkavian") and G.Nines_Chat == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -133,9 +136,9 @@
 {	252	}{	Jasně. Ale ještě se chci na něco zeptat...	}{	Jasně. Ale ještě se chci na něco zeptat...	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
 {	259	}{	Najdu ji a vyřídím to. Zatím.	}{	Najdu ji a vyřídím to. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prohlédnu ulice po té malé Patty. Sbohem.	}
 {	261	}{	Hmph. Tak ne že to někde rozkecáš, jasný?	}{	Hmph. Tak ne že to někde rozkecáš, jasný?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	262	}{	I když... Mohl bych to udělat.	}{	I když... Mohla bych to udělat.	}{	251	}{	G.Skelter_Quest = 1 }{	}{	}{	}{	}{	}{	}{	}{	Počkat! Vytrestám malou upovídanou Patty.	}
-{	269	}{	Jasný. Nashle.	}{	Jasný. Nashle.	}{	0	}{ G.Skelter_Quest == 1	}{ G.Skelter_Quest = 2	}{	}{	}{	}{	}{	}{	}{	Rozkecám to jen svým ostatním já. Sbohem.	}
-{	270	}{	Jasný. Nashle.	}{	Jasný. Nashle.	}{	0	}{ G.Skelter_Quest != 1	}{	}{	}{	}{	}{	}{	}{	}{	Rozkecám to jen svým ostatním já. Sbohem.	}
+{	262	}{	I když... Mohl bych to udělat.	}{	I když... Mohla bych to udělat.	}{	251	}{	G.Skelter_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Počkat! Vytrestám malou upovídanou Patty.	}
+{	269	}{	Jasný. Nashle.	}{	Jasný. Nashle.	}{	0	}{	G.Skelter_Quest == 1	}{	G.Skelter_Quest = 2	}{	}{	}{	}{	}{	}{	}{	Rozkecám to jen svým ostatním já. Sbohem.	}
+{	270	}{	Jasný. Nashle.	}{	Jasný. Nashle.	}{	0	}{	G.Skelter_Quest != 1	}{	}{	}{	}{	}{	}{	}{	}{	Rozkecám to jen svým ostatním já. Sbohem.	}
 {	271	}{	Dobrá práce. Lidští ghúlové jsou podle mě akorát na obtíž. Jsou jednoduše slabí a nespolehliví.	}{	Dobrá práce. Lidští ghúlové jsou podle mě akorát na obtíž. Jsou jednoduše slabí a nespolehliví.	}{	#	}{	}{	G.Skelter_Quest = 4; pc.SetQuest("Junky",3)	}{	}{	}{	}{	}{	}{	}{	}
 {	278	}{	Chci se na něco zeptat.	}{	Chci se na něco zeptat.	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
 {	279	}{	Udělal jsem to pro dobro Maškarády. Zatím.	}{	Udělala jsem to pro dobro Maškarády. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Závoj nás stále kryje, pomotaný Skeltere. Sbohem.	}
@@ -150,6 +153,7 @@
 {	288	}{	Ten problém s Patty jsem vyřešil.	}{	Ten problém s Patty jsem vyřešila.	}{	271	}{	G.Patty_SD == 1 and G.Skelter_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	Malá Patty už nebude dělat potíže...	}
 {	289	}{	S Patty jsem to vyřídil...	}{	S Patty jsem to vyřídila...	}{	576	}{	G.Patty_Alley > 0 and not IsDead ("Patty") and G.Test_Patty == 0 and G.Skelter_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	Malá Patty už nebude dělat potíže...	}
 {	290	}{	Chtěl bych se na něco zeptat...	}{	Chtěla bych se na něco zeptat...	}{	591	}{	}{	G.Skelter_Questions = 1	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
+{	291	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	300	}{	Mizím odsud.	}{	Mizím odsud.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	301	}{	Ty mizernej zmrde. To máš teda kuráž se tu ještě ukazovat, hajzle.	}{	Ty mizerná děvko. To máš teda kuráž se tu ještě ukazovat, svině.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Skelter_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	Co jsem udělal?	}{	Co jsem udělala?	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nač ta ostrá slova, pomotaný Skeltere?	}
@@ -192,7 +196,8 @@
 {	396	}{	Ten problém s Patty jsem vyřešil.	}{	Ten problém s Patty jsem vyřešila.	}{	271	}{	G.Patty_SD == 1 and G.Skelter_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	Malá Patty už nebude dělat potíže...	}
 {	397	}{	S Patty jsem to vyřídil...	}{	S Patty jsem to vyřídila...	}{	576	}{	G.Patty_Alley > 0 and not IsDead ("Patty") and G.Test_Patty == 0 and G.Skelter_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	Malá Patty už nebude dělat potíže...	}
 {	398	}{	Chci se na něco zeptat.	}{	Chci se na něco zeptat.	}{	591	}{	}{	G.Skelter_Questions = 1	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
-{	399	}{	Nic. Sbohem.	}{	Nic. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem někde jinde.	}
+{	399	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	405	}{	Nic. Sbohem.	}{	Nic. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už jsem někde jinde.	}
 {	406	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svodobnýho státu, kterej urvou. Jo, znám je.	}{	Jestli znám Kuei-jiny[KWAY Jin]? Hmph. Ti zmrdi přilezli do Kalifornie před pěti rokama a drží se zuby nehty každýho kousku svodobnýho státu, kterej urvou. Jo, znám je.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	407	}{	Jací jsou ve srovnání s náma?	}{	Jací jsou ve srovnání s náma?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou Kuei-jinové a našinci příbuzní?	}
 {	408	}{	Můžou se s vampírama rovnat?	}{	Můžou se s vampírama rovnat?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsou pro nás soupeřem v boji?	}
@@ -217,7 +222,7 @@
 {	442	}{	Předpokládám, že to bude další kamarillská konspirace, že jo?	}{	Předpokládám, že to bude další kamarillská konspirace, že jo?	}{	451	}{	IsClan(pc,"Ventrue") or IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	443	}{	Nemůže to být nějaký trik Kamarilly?	}{	Nemůže to být nějaký trik Kamarilly?	}{	451	}{	Intelligence 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	444	}{	Myslíš, že si to vymyslela Kamarilla?	}{	Myslíš, že si to vymyslela Kamarilla?	}{	451	}{	Intelligence -3	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	449	}{	Ještě mám další dotaz...	}{	Ještě mám další dotaz...	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat v tvé šedé kůře?	}
+{	449	}{	Ještě mám další dotaz...	}{	Ještě mám další dotaz...	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	450	}{	Když to říkáš... Měj se.	}{	Když to říkáš... Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	451	}{	Ne-e, Kamarilla tyhle věci popírá. Vampírští otcové, proroctví o soudném dni, tohle jsou pro Kamíky jen pověry.	}{	Ne-e, Kamarilla tyhle věci popírá. Vampírští otcové, proroctví o soudném dni, tohle jsou pro Kamíky jen pověry.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	452	}{	Tak kdo tomu vlastně věří?	}{	Tak kdo tomu vlastně věří?	}{	461	}{	}{	}{	}{	}{	}{	}{	}{	}{	A kdo tedy slézá tak vysoké pověsti?	}
@@ -248,7 +253,7 @@
 {	505	}{	Někdo zabil malkavianského primogena a já viděl Ninese na místě činu.	}{	Někdo zabil malkavianského primogena a já viděla Ninese na místě činu.	}{	511	}{	G.Skelter_Saw == 2 and not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	511	}{	To sou kecy. Nevím, jestli tě na tohle někdo nasadil, ale radši si dávej bacha na jazyk. Vím, co teď dělá, a nemá to nic společnýho s Kamarillou. Máme na starosti i jiný věci.	}{	To sou kecy. Nevím, jestli tě na tohle někdo nasadil, ale radši si dávej bacha na jazyk. Vím, co teď dělá, a nemá to nic společnýho s Kamarillou. Máme na starosti i jiný věci.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	512	}{	Když myslíš. Máš minutku?	}{	Když myslíš. Máš minutku?	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	513	}{	Okej, ale taky jsem našel tohle. Vypadá to, že Grout sejmul toho Toreadorskýho páprdu od Patty.	}{	Okej, ale taky jsem našla tohle. Vypadá to, že Grout sejmul toho Toreadorskýho páprdu od Patty.	}{	261	}{	G.Patty_Known == 1 and pc.HasItem("item_w_tzimisce2_claw") 	}{	pc.RemoveItem("item_w_tzimisce2_claw"); G.Grout_Kent = 1	}{	}{	}{	}{	}{	}{	}{	Okidoki. A tady je obrázek pána od Patty, který nahoře shořel.	}
+{	513	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	519	}{	Chci ti věřit, ale vím, co jsem viděl. Zatím.	}{	Chci ti věřit, ale vím, co jsem viděla. Zatím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu důvěřovat jen své sítnici.	}
 {	520	}{	Asi jo. Měj se.	}{	Asi jo. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přeberu si to ve svém bludišti myšlenek.	}
 {	521	}{	Rád tě vidím, bratře.	}{	Rád tě vidím, sestro.	}{	#	}{	}{	G.Skelter_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -282,6 +287,7 @@
 {	598	}{	Víš něco o Kuei-jinech?	}{	Víš něco o Kuei-jinech?	}{	406	}{	G.Gary_Quest > 0 and G.Story_State < 90	}{	}{	}{	}{	}{	}{	}{	}{	Jaká máš slova o žroutech života Kuei-jinech?	}
 {	599	}{	Chtěl bych se na někoho zeptat...	}{	Chtěla bych se na někoho zeptat...	}{	631	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám někoho ve své hlavě...	}
 {	600	}{	Jdu pryč.	}{	Jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
+{	601	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	611	}{	[Lowers his voice]Kain, čéče. Otec všech vampírů. Zabil svého bratra Ábela a bůh ho proklel nesmrtelností a touhou po krvi. Dost hustý, čéče.	}{	[Lowers his voice]Kain, čéče. Otec všech vampírů. Zabil svého bratra Ábela a bůh ho proklel nesmrtelností a touhou po krvi. Dost hustý, čéče.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	612	}{	Ale tomu vážně nevěříš, že ne?	}{	Ale tomu vážně nevěříš, že ne?	}{	621	}{	G.Skelter_Caine == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ty věříš na takového strašáka?	}
 {	613	}{	Myslíš Kaina z bible? Fakt? Je to pravda?	}{	Myslíš Kaina z bible? Fakt? Je to pravda?	}{	621	}{	G.Skelter_Caine == 0	}{	}{	}{	}{	}{	}{	}{	}{	Syn Adama a Evy?	}
@@ -320,6 +326,18 @@
 {	688	}{	Pověz o temném otci!	}{	Pověz o temném otci!	}{	611	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	689	}{	Mohu dolovat v tvé šedé kůře?	}{	Mohu dolovat v tvé šedé kůře?	}{	591	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	690	}{	Jsem úplně pryč.	}{	Jsem úplně pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	691	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	701	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	711	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	721	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	731	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	741	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	751	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	761	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	771	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	781	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	791	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	801	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	807	}{	(Starting Condition)	}{	}{	571	}{	G.Story_State == 115 and G.Skelter_Pope == 1 and G.Nines_Ending == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	808	}{	(Starting Condition)	}{	}{	561	}{	G.Story_State == 115 and G.Skelter_Pope == 1 and G.Nines_Ending == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	809	}{	(Starting Condition)	}{	}{	521	}{	G.Story_State == 115 and G.Skelter_Pope == 0 and G.Nines_Ending == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -329,6 +347,6 @@
 {	813	}{	(Starting Condition)	}{	}{	391	}{	G.Skelter_Skeptical == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	814	}{	(Starting Condition)	}{	}{	481	}{	G.Story_State == 20 and G.Skelter_Saw == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	815	}{	(Starting Condition)	}{	}{	281	}{	G.Story_State == 20 and G.Skelter_Saw > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	817	}{	(Starting Condition)	}{	}{	301	}{	G.Story_State >= 25 and G.Skelter_Setup == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	818	}{	(Starting Condition)	}{	}{	281	}{	G.Skelter_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	819	}{	(Starting Condition)	}{	}{	11	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	816	}{	(Starting Condition)	}{	}{	301	}{	G.Story_State >= 25 and G.Skelter_Setup == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	817	}{	(Starting Condition)	}{	}{	281	}{	G.Skelter_Know == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	818	}{	(Starting Condition)	}{	}{	11	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -1,4 +1,4 @@
-{	1	}{	Táhni k čertu, svině! }{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	Táhni k čertu, svině!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Cože?	}{	Cože?	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	3	}{	Ano.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -58,6 +58,7 @@
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	[shouting, terrified]Baba Jaga! Baba Jaga!	}{	[shouting, terrified]Baba Jaga! Baba Jaga!	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Dema_Hostile = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	91	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	(Starting Condition)	}{	}{	5	}{	IsClan(pc,"Nosferatu") and not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	95	}{	(Starting Condition)	}{	}{	81	}{	IsClan(pc,"Nosferatu") and IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	96	}{	(Starting Condition)	}{	}{	21	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

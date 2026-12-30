@@ -2,7 +2,7 @@
 {	2	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	Chci se zeptat na tu nemoc, co trápí bezdomovce v okolí...	}{	11	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji vedět o té nákaze, co sužuje nebydlící...	}
 {	3	}{	Nic, jen jdu kolem.	}{	Nic, jen jdu kolem.	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	11	}{	Vážně? No, určitě by mně bylo mnohem víc do řeči, kdybyste mi dal pár babek, chápete? Co takhle dvacku na promazání mých starých hlasivek?	}{	Vážně? No, určitě by mně bylo mnohem víc do řeči, kdybyste mi dala pár babek, chápete? Co takhle dvacku na promazání mých starých hlasivek?	}{	#	}{	}{	G.TinCanBill_Heard_M = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 & IsClan(pc, "Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	12	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	13	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	21	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	21	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	A nevybavíš si svůj příběh pro známou, přátelskou tvář?	}
 {	15	}{	Začni mluvit, jinak ti ty hlasivky vyrvu a ukážu ti, jak vypadají.	}{	Začni mluvit, jinak ti ty hlasivky vyrvu a ukážu ti, jak vypadají.	}{	21	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Mluv, jinak udělám guláš z tvých vnitřností...	}
@@ -18,7 +18,7 @@
 {	33	}{	Díky.	}{	Díky.	}{	0	}{	not (pc.GetQuestState("Plague") == 9 or pc.GetQuestState("Plague") == 6)	}{	pc.SetQuest("Plague",5); ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
 {	34	}{	Díky.	}{	Díky.	}{	0	}{	pc.GetQuestState("Plague") == 6 or pc.GetQuestState("AllPlague") == 11	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Jsem někde pryč.	}
 {	41	}{	Tak to se mi nechce zrovna mluvit...	}{	Tak to se mi nechce zrovna mluvit...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 & IsClan(pc, "Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	42	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	43	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	21	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	21	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	A nevybavíš si svůj příběh pro známou, přátelskou tvář?	}
 {	45	}{	Víckrát tě varovat nebudu, dědo.	}{	Víckrát tě varovat nebudu, dědo.	}{	21	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Mluv, jinak udělám guláš z tvých vnitřností...	}
@@ -42,7 +42,7 @@
 {	76	}{	P-prosím, nehcte mě na pokoji!	}{	P-prosím, nehcte mě na pokoji!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	77	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	}
 {	81	}{	Máte nějaký lupeny?	}{	Máte nějaký lupeny?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 & IsClan(pc, "Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	82	}{	Řekni mi, co chci vědět!	}{	Řekni mi, co chci vědět!	}{	21	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	Zpívej píseň o temné nemoci, duchaprázdný člověče!	}{	21	}{	Dementation 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	Hej! Vždyť se známe z útulku. Mně můžeš věřit...	}{	21	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	A nevybavíš si svůj příběh pro známou, přátelskou tvář?	}
 {	85	}{	Ne. Ale ty uvidíš něco červenýho, jestli okamžitě nezačneš mluvit.	}{	Ne. Ale ty uvidíš něco červenýho, jestli okamžitě nezačneš mluvit.	}{	21	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Mluv, jinak udělám guláš z tvých vnitřností...	}
@@ -51,6 +51,7 @@
 {	88	}{	Fajn. Tumáš dvacku a spusť.	}{	Fajn. Tumáš dvacku a spusť.	}{	21	}{	Haggle -5 & pc.CurrentMoney() >= 20	}{	pc.MoneyRemove( 20 )	}{	}{	}{	}{	}{	}{	}{	Vezmi si to zlato a pověz svůj příběh...	}
 {	89	}{	Rád bych pro vás něco měl... Nashle.	}{	Ráda bych pro vás něco měla... Nashle.	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Má kapsa je prázdná jako má hlava...	}
 {	90	}{	Jseš trapnej ubožák. Sbohem.	}{	Jseš trapnej ubožák. Sbohem.	}{	0	}{	}{	ResetBumName()	}{	}{	}{	}{	}{	}{	}{	Nemám lupeny na tvé drmolení...	}
+{	91	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	(Starting Condition)	}{	}{	0	}{	SetBumName(npc.GetName())	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	93	}{	(Starting Condition)	}{	}{	51	}{	IsClan(pc,"Nosferatu") and G.TinCanBill_Nos == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	94	}{	(Starting Condition)	}{	}{	76	}{	IsClan(pc,"Nosferatu") and G.TinCanBill_Nos == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -24,13 +24,13 @@
 {	63	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	91	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	64	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	65	}{	Já myslel, že klub patří Žanetě.	}{	Já myslela, že klub patří Žanetě.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	A nevlastní tento azyl bílá bohyně?	}
-{	66	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	66	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	Žaneta je pouťová atrakce, kterou si tu držím, aby přilákala zvědavé zákazníky. S návštěvníky to umí, ale její manažersko-obchodní schopnosti jsou zhruba na úrovni čtyřletého dítěte s jednodolarovou účtenkou z blešáku.	}{	Žaneta je pouťová atrakce, kterou si tu držím, aby přilákala zvědavé zákazníky. S návštěvníky to umí, ale její manažersko-obchodní schopnosti jsou zhruba na úrovni čtyřletého dítěte s jednodolarovou účtenkou z blešáku.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	81	}{	not IsClan(pc,"Nosferatu") and G.Therese_Bother == 0	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji zažehnat spor s červem, temná dámo...	}
 {	73	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	Potřebuji, abys odvolala spor s Bertramem Tungem.	}{	91	}{	IsClan(pc,"Nosferatu") and G.Therese_Bother == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	74	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Dominate 1 & G.Therese_Bother == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	75	}{	Měl bych na tebe pár otázek.	}{	Měla bych na tebe pár otázek.	}{	671	}{	G.Therese_Questions == 1	}{	}{	}{	}{	}{	}{	}{	}{	Mohu z tvé hlavy vytáhnout nějaké odpovědi?	}
-{	76	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	76	}{	Odvolej ten spor.	}{	Odvolej ten spor.	}{	181	}{	Thaumaturgy 1 & G.Patch_Plus == 1 and G.Therese_Bother == 0	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	77	}{	Musím už letět. Zatím.	}{	Musím už letět. Zatím.	}{	0	}{	G.Therese_Questions == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	81	}{	Ujišťuji tě, že Tung si svůj exil zvolil dobrovolně. Na druhou stranu, proč bych toho ohavného všiváka neměla nenávidět? Zatracení Nosferatu. Jsou tak... nečistí.	}{	Ujišťuji tě, že Tung si svůj exil zvolil dobrovolně. Na druhou stranu, proč bych toho ohavného všiváka neměla nenávidět? Zatracení Nosferatu. Jsou tak... nečistí.	}{	#	}{	npc.SetDisposition("Apathy",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Tvoje fóbie mě nezajímají. Prostě mu dej vědět, že všechno je zase v pohodě.	}{	Tvoje fóbie mě nezajímají. Prostě mu dej vědět, že všechno je zase v pohodě.	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechci se míchat do tvého šílenství, jen zařiď mír s červem.	}
@@ -96,7 +96,7 @@
 {	233	}{	To beru vážně. A umím to ocenit. Nashle.	}{	To beru vážně. A umím to ocenit. Nashle.	}{	661	}{	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Tvá slova jsou jako nejrudější nektar, temná dcero. Sbohem.	}
 {	234	}{	Dobře. Nashle.	}{	Dobře. Nashle.	}{	661	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	241	}{	Pokud mě tedy omluvíš, mám tady nějakou práci.	}{	Pokud mě tedy omluvíš, mám tady nějakou práci.	}{	#	}{	npc.SetDisposition("Apathy",1)	}{	G.Therese_Bother = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	242	}{	Mám pár otázek.	}{	Mám pár otázek.	}{	671	}{	G.Therese_Bother == 1	}{	}{	}{	}{	}{	}{	}{	}{	Ještě nějaké odpovědi z tvé šedé kůry...	}
+{	242	}{	Mám pár otázek.	}{	Mám pár otázek.	}{	671	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě nějaké odpovědi z tvé šedé kůry...	}
 {	243	}{	Dobře. Nashle.	}{	Dobře. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tedy se odeberu do oceánského domu.	}
 {	251	}{	Ty! Co tě to napadlo?!	}{	Ty! Co tě to napadlo?!	}{	#	}{	npc.SetDisposition("Anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	Já--	}{	Já--	}{	471	}{	G.Jeanette_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	Já--	}
@@ -120,7 +120,7 @@
 {	284	}{	Jsi přece racionální profesionálka. Jistě se najde něco, co mohu udělat.	}{	Jsi přece racionální profesionálka. Jistě se najde něco, co mohu udělat.	}{	371	}{	Persuasion 2	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Promluvme si jako dva rovní. Nechť obchod je naším žvatláním...	}
 {	291	}{	To život nebývá. Neměla jsem takovou věc svěřit do rukou amatéra. Zamyslel ses vůbec nad tím, cos udělal? Zamyslel? Útěchou ti může být, že nejsi první, koho Žaneta využila.	}{	To život nebývá. Neměla jsem takovou věc svěřit do rukou amatérce. Zamyslela ses vůbec nad tím, cos udělala? Zamyslela? Útěchou ti může být, že nejsi první, koho Žaneta využila.	}{	#	}{	npc.SetDisposition("Anger",2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	292	}{	To je fuk. S naší dohodou to nemá co dělat...	}{	To je fuk. S naší dohodou to nemá co dělat...	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Snášej břímě své sestry a dodrž naši úmluvu...	}
-{	293	}{	To je fuk. S naší dohodou to nemá co dělat... Aspoň ti nesu tady ten deník.	}{	To je fuk. S naší dohodou to nemá co dělat... Aspoň ti nesu tady ten deník.	}{	301	}{ pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1	}{ pc.RemoveItem("item_g_oh_diary")	}{	}{	}{	}{	}{	}{	}{	Snášej břímě své sestry a dodrž naši úmluvu... Mé já také odtamtud přináší nalezená stará slova.	}
+{	293	}{	To je fuk. S naší dohodou to nemá co dělat... Aspoň ti nesu tady ten deník.	}{	To je fuk. S naší dohodou to nemá co dělat... Aspoň ti nesu tady ten deník.	}{	301	}{	pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1	}{	pc.RemoveItem("item_g_oh_diary")	}{	}{	}{	}{	}{	}{	}{	Snášej břímě své sestry a dodrž naši úmluvu... Mé já také odtamtud přináší nalezená stará slova.	}
 {	294	}{	Proč ti to Žaneta dělá?	}{	Proč ti to Žaneta dělá?	}{	331	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč tě bílá bohyně zrazuje?	}
 {	295	}{	Ta svině! Já věděl, že se jí nedá věřit.	}{	Ta svině! Já věděla, že se jí nedá věřit.	}{	351	}{	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Byl omyl poslouchat její medově prolhané řečičky!	}
 {	296	}{	Dobře ti tak. Nemáš ji podceňovat.	}{	Dobře ti tak. Nemáš ji podceňovat.	}{	341	}{	}{	G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Nosíš svou slabost jako starý klobout. Podceňuješ ji.	}
@@ -148,8 +148,9 @@
 {	352	}{	A co?	}{	A co?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký další úkol?	}
 {	353	}{	Milerád to napravím. Na Žanetu mám vztek.	}{	Mileráda to napravím. Na Žanetu mám vztek.	}{	371	}{	}{	G.Therese_Seduce = G.Therese_Seduce + 1	}{	}{	}{	}{	}{	}{	}{	Nechci nic jiného, než očistit se od bílé dcery...	}
 {	354	}{	Udělej si to sama. Ja pracuju pro prince.	}{	Udělej si to sama. Ja pracuju pro prince.	}{	321	}{	G.Therese_Prince == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mě zajímá pouze šaškův úkol...	}
-{	361	}{	What?! You can't tell me what to do anymore, Father! You'll never tell me what to do ever again!	}{	What?! You can't tell me what to do anymore, Mother! You'll never tell me what to do ever again!	}{	#	}{	npc.SetDisposition("Therese",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	363	}{	No dobře, dobře! Čím to můžu napravit?	}{	No dobře, dobře! Čím to můžu napravit?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jakým skutkem se musím kát?	}
+{	361	}{	What?!? You can't tell me what to do anymore, Father! You'll never tell me what to do ever again!	}{	What?!? You can't tell me what to do anymore, Mother! You'll never tell me what to do ever again!	}{	#	}{	npc.SetDisposition("Therese",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	362	}{	No dobře, dobře! Čím to můžu napravit?	}{	No dobře, dobře! Čím to můžu napravit?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jakým skutkem se musím kát?	}
+{	363	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	371	}{	[Sighs, composes herself]Trochu jsem sestře vyhrožovala. Byly to plané výhružky, něco o ohni a jejích bezbožných saténových prostěradlech. Vzala to poněkud vážně a teď se mi vyhýbá. Chci jí vysvětlit, že jsem to řekla jen v rozčilení.	}{	[Sighs, composes herself]Trochu jsem sestře vyhrožovala. Byly to plané výhružky, něco o ohni a jejích bezbožných saténových prostěradlech. Vzala to poněkud vážně a teď se mi vyhýbá. Chci jí vysvětlit, že jsem to řekla jen v rozčilení.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	372	}{	(Auto-Link)	}{	(Auto-Link)	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
 {	381	}{	Chtěla jsem se s ní usmířit v jídelně Surfside, ale musím vyřídit nějaké obchodní záležitosti. Chtěla bych, abys zašel do té jídelny a přesvědčil ji, že se jí nehodlám mstít. Počkej na ni u zadního stolu, u telefonů.	}{	Chtěla jsem se s ní usmířit v jídelně Surfside, ale musím vyřídit nějaké obchodní záležitosti. Chtěla bych, abys zašla do té jídelny a přesvědčila ji, že se jí nehodlám mstít. Počkej na ni u zadního stolu, u telefonů.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Therese_Quest = 3; pc.SetQuest("Diner",1)	}{	}{	}{	}{	}{	}{	}{	}
@@ -162,13 +163,13 @@
 {	401	}{	Za všechny její otravné výstřelky a nemožné naschvály bych jí to měla spočítat. Ale je to má sestra a měla bych jí umět ty přestupky odpustit. Nakonec jsem její stvořitelka. Prosím, pospěš si.	}{	Za všechny její otravné výstřelky a nemožné naschvály bych jí to měla spočítat. Ale je to má sestra a měla bych jí umět ty přestupky odpustit. Nakonec jsem její stvořitelka. Prosím, pospěš si.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	402	}{	Dobře. Zařídím to.	}{	Dobře. Zařídím to.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	411	}{	Chci ji vidět. Ano, jakmile s ní promluvím, odvolám ten spor. Jen udělej, co říkám.	}{	Chci ji vidět. Ano, jakmile s ní promluvím, odvolám ten spor. Jen udělej, co říkám.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	412	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	412	}{	I'll do.	}{	I'll do.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Done and done.	}
 {	421	}{	[Sighs]Musím si s Žanetou promluvit z očí do očí. Nemám cas se o tom dohadovat.	}{	[Sighs]Musím si s Žanetou promluvit z očí do očí. Nemám cas se o tom dohadovat.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	422	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	422	}{	I understand.	}{	I understand.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I feel you.	}
 {	431	}{	Už spolu nemáme o čem mluvit. Nezapomenu, co se tu stalo, ale ty raději zapomeň. Pokud budeš mlcet a nebudeš zasahovat, vyhneme se konfliktu. Pamatuj, komu toto město patří.	}{	Už spolu nemáme o čem mluvit. Nezapomenu, co se tu stalo, ale ty raději zapomeň. Pokud budeš mlcet a nebudeš zasahovat, vyhneme se konfliktu. Pamatuj, komu toto město patří.	}{	#	}{	npc.SetDisposition("Anger",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	432	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	432	}{	I remember.	}{	I remember.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	We keep it between our minds.	}
 {	441	}{	Dobrý večer. Předpokládám, že se ti vede dobře. Co tě přivádí zpět do mého panství?	}{	Dobrý večer. Předpokládám, že se ti vede dobře. Co tě přivádí zpět do mého panství?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	443	}{	Tak jak to teď v Santa Monice vypadá?	}{	Tak jak to teď v Santa Monice vypadá?	}{	451	}{	G.Story_State > 20	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi o dámě u moře...	}
+{	443	}{	Tak jak to teď v Santa Monice vypadá?	}{	Tak jak to teď v Santa Monice vypadá?	}{	451	}{	G.Story_State > 20 and G.Credits_Running == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi o dámě u moře...	}
 {	444	}{	Jak se daří tvému městu?	}{	Jak se daří tvému městu?	}{	461	}{	G.Story_State > 35	}{	}{	}{	}{	}{	}{	}{	}{	Pověz o svém království...	}
 {	445	}{	Rád jsem tě zase viděl, Terezo. Nashle.	}{	Rád jsem tě zase viděla, Terezo. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem úplně někde jinde...	}
 {	446	}{	Moc ti zachutnala, co? Měj se a užij si to.	}{	Moc ti zachutnala, co? Měj se a užij si to.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -179,10 +180,10 @@
 {	462	}{	Kdybys někdy něco potřebovala, dej mi vědět. Nashle, Terezo.	}{	Kdybys někdy něco potřebovala, dej mi vědět. Nashle, Terezo.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tvůj stín je jako indický inkoust. Sbohem.	}
 {	463	}{	To, jakým tónem to říkáš, je znepokojující. Sbohem, Terezo.	}{	To, jakým tónem to říkáš, je znepokojující. Sbohem, Terezo.	}{	0	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	471	}{	Ta galerie! To byla moje výstava! Myslel sis, že na to nepřijdu?	}{	Ta galerie! To byla moje výstava! Myslela sis, že na to nepřijdu?	}{	#	}{	npc.SetDisposition("Anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	472	}{	Ale-	}{	Ale-	}{	481	}{	pc.GetQuestState("Slashterpiece") != 2	}{	pc.SetQuest("Slashterpiece",5)	}{	}{	}{	}{	}{	}{	}{	Ale-	}
-{	473	}{	Počkat--	}{	Počkat--	}{	481	}{	G.Extra_Lines == 1 and pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	Počkat--	}
-{	474	}{	Já-	}{	Já-	}{	481	}{	G.Extra_Lines == 1 and pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	Já-	}
-{	475	}{	Ale-	}{	Ale-	}{	481	}{	pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	Ale-	}
+{	472	}{	Ale-	}{	Ale-	}{	481	}{	pc.GetQuestState("Slashterpiece") != 2	}{	pc.SetQuest("Slashterpiece",5)	}{	}{	}{	}{	}{	}{	}{	}
+{	473	}{	Počkat--	}{	Počkat--	}{	481	}{	G.Extra_Lines == 1 and pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	474	}{	Já-	}{	Já-	}{	481	}{	G.Extra_Lines == 1 and pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	475	}{	Ale-	}{	Ale-	}{	481	}{	pc.GetQuestState("Slashterpiece") == 2	}{	G.Gallery_Slashed = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	481	}{	Sklapni! Myslela jsem, že sestru zvládnu, když Tung nebude moci zasahovat, ale všechno je při starém! Měla jsem čekat, že se Žanetě podaří tě oblbnout jako ostatní, ale jak ses opovážil?!	}{	Sklapni! Myslela jsem, že sestru zvládnu, když Tung nebude moci zasahovat, ale všechno je při starém! Měla jsem čekat, že se Žanetě podaří tě oblbnout jako ostatní, ale jak ses opovážila?!	}{	#	}{	npc.SetDisposition("Anger",3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	482	}{	To jsem nebyl já! Přísahám!	}{	To jsem nebyla já! Přísahám!	}{	511	}{	G.Therese_Seduce >= 3	}{	}{	}{	}{	}{	}{	}{	}{	Netuším, co tvé rty vypouští!	}
 {	483	}{	To jsem nebyl já! Přísahám!	}{	To jsem nebyla já! Přísahám!	}{	491	}{	G.Therese_Seduce < 3	}{	}{	}{	}{	}{	}{	}{	}{	Netuším, co tvé rty vypouští!	}
@@ -193,8 +194,8 @@
 {	495	}{	Aspoň jsem ti přinesl ten zatracenej krám z hotelu! Vem si ho!	}{	Aspoň jsem ti přinesla ten zatracenej krám z hotelu! Vem si ho!	}{	501	}{	Persuasion -3 & (pc.HasItem("item_g_ghost_pendant") and (not pc.HasItem("item_g_oh_diary") or G.Patch_Plus == 0))	}{	pc.SetQuest("Hotel",3); pc.SetQuest("Release the Spirit",3); pc.RemoveItem("item_g_ghost_pendant"); G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Alespoň tu pro tebe mám přízračnou tretku...	}
 {	496	}{	Přísahám, že to nebyla moje práce! Dokonce tu pro tebe mám tu věc z toho hotelu a deník, tumáš.	}{	Přísahám, že to nebyla moje práce! Dokonce tu pro tebe mám tu věc z toho hotelu, tumáš.	}{	521	}{	Persuasion 3 & (pc.HasItem("item_g_ghost_pendant") and pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1)	}{	G.Therese_Liar = 1; pc.RemoveItem("item_g_ghost_pendant"); pc.RemoveItem("item_g_oh_diary"); G.Therese_Seduce = G.Therese_Seduce + 2	}{	}{	}{	}{	}{	}{	}{	Mám tu pro tebe přízračnou tretku...	}
 {	497	}{	Aspoň jsem ti přinesl ten zatracenej krám z hotelu a deník! Vem si je!	}{	Aspoň jsem ti přinesla ten zatracenej krám z hotelu a deník! Vem si je!	}{	501	}{	Persuasion -3 & (pc.HasItem("item_g_ghost_pendant") and pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1)	}{	pc.SetQuest("Hotel",3); pc.SetQuest("Release the Spirit",3); pc.RemoveItem("item_g_ghost_pendant"); pc.RemoveItem("item_g_oh_diary"); G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Alespoň tu pro tebe mám přízračnou tretku...	}
-{	498	}{	Přísahám, že to nebyla moje práce! Dokonce tu pro tebe mám tu věc z toho hotelu, tumáš.	}{	Přísahám, že to nebyla moje práce! Dokonce tu pro tebe mám tu věc z toho hotelu, tumáš.	}{	521	}{	Persuasion 3 & (pc.HasItem("item_g_ghost_pendant") and (not pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1))	}{	G.Therese_Liar = 1; pc.RemoveItem("item_g_ghost_pendant"); G.Therese_Seduce = G.Therese_Seduce + 2	}{	}{	}{	}{	}{	}{	}{	Mám tu pro tebe přízračnou tretku...	}
-{	499	}{	Aspoň jsem ti přinesl ten zatracenej krám z hotelu! Vem si ho!	}{	Aspoň jsem ti přinesla ten zatracenej krám z hotelu! Vem si ho!	}{	501	}{	Persuasion -3 & (pc.HasItem("item_g_ghost_pendant") and (not pc.HasItem("item_g_oh_diary") or G.Patch_Plus == 0))	}{	pc.SetQuest("Hotel",3); pc.SetQuest("Release the Spirit",3); pc.RemoveItem("item_g_ghost_pendant"); G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Alespoň tu pro tebe mám přízračnou tretku...	}
+{	498	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	499	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	501	}{	Má galerie je zničená, chápeš to? A jestli to chceš napravit nebo mě přesvědčit o své nevinně, mám tu ještě jednu věc, kterou je potřeba vyřídit.	}{	Má galerie je zničená, chápeš to? A jestli to chceš napravit nebo mě přesvědčit o své nevinně, mám tu ještě jednu věc, kterou je potřeba vyřídit.	}{	#	}{	npc.SetDisposition("Anger",2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	A to?	}{	A to?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jaký další úkol?	}
 {	503	}{	Měli jsme dohodu!	}{	Měli jsme dohodu!	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Naše slovní dohoda neměla dodatky...	}
@@ -204,9 +205,9 @@
 {	513	}{	Jo. Taky tu mám tu věc z toho hotelu.	}{	Jo. Taky tu mám tu věc z toho hotelu.	}{	521	}{	pc.HasItem("item_g_ghost_pendant") and (not pc.HasItem("item_g_oh_diary") or G.Patch_Plus == 0)	}{	pc.RemoveItem("item_g_ghost_pendant"); G.Therese_Seduce = G.Therese_Seduce + 2	}{	}{	}{	}{	}{	}{	}{	Ano. A též tu pro tebe mám přízračnou tretku...	}
 {	514	}{	Zkus hádat.	}{	Zkus hádat.	}{	531	}{	G.Extra_Lines == 1 and not pc.HasItem("item_g_ghost_pendant")	}{	}{	}{	}{	}{	}{	}{	}{	Zajisté...	}
 {	515	}{	Jo. Taky tu mám tu věc z toho hotelu a deník.	}{	Jo. Taky tu mám tu věc z toho hotelu a deník.	}{	521	}{	pc.HasItem("item_g_ghost_pendant") and pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1	}{	pc.RemoveItem("item_g_ghost_pendant"); pc.RemoveItem("item_g_oh_diary"); G.Therese_Seduce = G.Therese_Seduce + 2	}{	}{	}{	}{	}{	}{	}{	Ano. A též tu pro tebe mám přízračnou tretku a slova...	}
-{	516	}{	Jo. Taky tu mám tu věc z toho hotelu.	}{	Jo. Taky tu mám tu věc z toho hotelu.	}{	521	}{	pc.HasItem("item_g_ghost_pendant") and pc.HasItem("item_g_oh_diary") and G.Patch_Plus == 1	}{	pc.RemoveItem("item_g_ghost_pendant"); G.Therese_Seduce = G.Therese_Seduce + 2	}{	}{	}{	}{	}{	}{	}{	Ano. A též tu pro tebe mám přízračnou tretku...	}
+{	516	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	521	}{	Výborně. Vezmu si to. Nicméně...	}{	Výborně. Vezmu si to. Nicméně...	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	pc.SetQuest("Hotel",3); pc.SetQuest("Release the Spirit",3)	}{	}{	}{	}{	}{	}{	}{	}
-{	522	}{	(Auto-Link)	}{	(Auto-Link)	}{	531	}{	G.Therese_Liar == 0	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
+{	522	}{	(Auto-Link)	}{	(Auto-Link)	}{	531	}{	G.Therese_Liar == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	523	}{	(Auto-Link)	}{	(Auto-Link)	}{	511	}{	G.Therese_Liar == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	531	}{	Je tu ještě jeden problém. Jestli se Tung dozví, že jsem Žanetě vyhrožovala, což už se nejspíš stalo, asi mi hned tak neuvěří. Takže abych mohla skutečně odvolat ten spor, budeš muset přemluvit Žanetu, aby mi odpustila.	}{	Je tu ještě jeden problém. Jestli se Tung dozví, že jsem Žanetě vyhrožovala, což už se nejspíš stalo, asi mi hned tak neuvěří. Takže abych mohla skutečně odvolat ten spor, budeš muset přemluvit Žanetu, aby mi odpustila.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Therese_Respect = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	532	}{	A jak to mám jako udělat?	}{	A jak to mám jako udělat?	}{	371	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jak lze takový skutek provést?	}
@@ -222,13 +223,13 @@
 {	554	}{	Buď ten spor ihned odvoláš, nebo tě přinutím ho odvolat.	}{	Buď ten spor ihned odvoláš, nebo tě přinutím ho odvolat.	}{	311	}{	}{	G.Therese_Seduce = G.Therese_Seduce - 1	}{	}{	}{	}{	}{	}{	}{	Osvoboď červa nebo já osvobodím tvou úskočnou hlavu od tvého těla...	}
 {	561	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítl podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítla podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	#	}{	}{	pc.SetQuest("Tourette",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	562	}{	(Auto-Link)	}{	(Auto-Link)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-Link)	}
-{	571	}{	Of course you weren't!  Just like you weren't working with him---	}{	Of course you weren't!  Just like you weren't working with him---	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	571	}{	Of course you weren't! Just like you weren't working with him.	}{	Of course you weren't! Just like you weren't working with him.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	581	}{	So vulgar. I can't even look at you sometimes, you jezebel.	}{	So vulgar. I can't even look at you sometimes, you jezebel.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	591	}{	Just the sight of you -- the sight of that wicked, painted pout concealing that dirty, diseased mind.  Sin! You have no shame.	}{	Just the sight of you -- the sight of that wicked, painted pout concealing that dirty, diseased mind.  Sin! You have no shame.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	601	}{	Go ahead and mock me.  You pull your pranks, make fun of my ways.  It suits you. You're just one big joke.	}{	Go ahead and mock me.  You pull your pranks, make fun of my ways.  It suits you. You're just one big joke.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	591	}{	Just the sight of you - the sight of that wicked, painted pout concealing that dirty, diseased mind. Sin! You have no shame.	}{	Just the sight of you - the sight of that wicked, painted pout concealing that dirty, diseased mind. Sin! You have no shame.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	Go ahead and mock me. You pull your pranks, make fun of my ways. It suits you. You're just one big joke.	}{	Go ahead and mock me. You pull your pranks, make fun of my ways. It suits you. You're just one big joke.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	611	}{	Should I start calling a duck a pig as well?	}{	Should I start calling a duck a pig as well?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	621	}{	Is it any different than the way you treated father?	}{	Is it any different than the way you treated father?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	631	}{	You don't say a word about father!	}{	You don't say a word about father!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	621	}{	Is it any different than the way you treated Father?	}{	Is it any different than the way you treated Father?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	631	}{	You don't say a word about Father!	}{	You don't say a word about Father!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	641	}{	At least he loved me.	}{	At least he loved me.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	651	}{	That's it, Jeanette. Run away from the truth. I'll take care of everything, as always.	}{	That's it, Jeanette. Run away from the truth. I'll take care of everything, as always.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	661	}{	A než zapomenu, vezmi si tohle. Teď v noci se k tomu hotelu dostaneš jedině tunelem z kanalizace. Tímto klíčem otevřeš vrátka do toho tunelu.	}{	A než zapomenu, vezmi si tohle. Teď v noci se k tomu hotelu dostaneš jedině tunelem z kanalizace. Tímto klíčem otevřeš vrátka do toho tunelu.	}{	#	}{	}{	pc.GiveItem("item_k_oceanhouse_sewer_key"); G.Therese_Questions = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -236,12 +237,16 @@
 {	663	}{	Kanalizace? Snad nečekáš, že se budu brodit takovým svinstvem?	}{	Kanalizace? Snad nečekáš, že se budu brodit takovým svinstvem?	}{	171	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	664	}{	No pokud je to potřeba...	}{	No pokud je to potřeba...	}{	241	}{	}{	}{	}{	}{	}{	}{	}{	}{	Provedu, co bude zapotřebí...	}
 {	666	}{	Kanály? Teď už to vážně přeháníš.	}{	Kanály? Teď už to vážně přeháníš.	}{	171	}{	not IsClan(pc,"Malkavian") and not IsClan(pc,"Toreador") and not IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	671	}{	[Sigh]...	}{	[Sigh]...	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	[Sigh]...	}
+{	671	}{	[Sigh]...	}{	[Sigh]...	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	672	}{	Proč Bertrama Tunga nesnášíš?	}{	Proč Bertrama Tunga nesnášíš?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Proč ta nenávist mezi tebou a červem?	}
 {	673	}{	Řekni mi něco o své sestře.	}{	Řekni mi něco o své sestře.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi o sestře, bíle princezně.	}
 {	674	}{	Mám se postarat o ten problém v hotelu Ocean House. Co mám udělat?	}{	Mám se postarat o ten problém v hotelu Ocean House. Co mám udělat?	}{	191	}{	G.Therese_Quest == 0	}{	G.Therese_Questions = 0	}{	}{	}{	}{	}{	}{	}{	Odeberu se do oceánského domu. Co je třeba udělat?	}
 {	675	}{	Cože to mám udělat v tom hotelu?	}{	Cože to mám udělat v tom hotelu?	}{	191	}{	G.Therese_Quest == 1	}{	}{	}{	}{	}{	}{	}{	}{	Jaký skutek je třeba provést v oceánském domě?	}
 {	676	}{	Rozmyslel jsem si to. Sbohem.	}{	Rozmyslela jsem si to. Sbohem.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl je pryč. Mé tělo ji následuje.	}
+{	681	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	691	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	701	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	711	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	713	}{	(Starting Condition)	}{	}{	431	}{	G.Jeanette_Dead == 1 and G.Therese_Side < 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	714	}{	(Starting Condition)	}{	}{	441	}{	G.Jeanette_Dead == 1 and G.Therese_Side >= 3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	715	}{	(Starting Condition)	}{	}{	421	}{	G.Therese_Quest == 3	}{	}{	}{	}{	}{	}{	}{	}{	}

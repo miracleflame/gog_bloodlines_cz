@@ -9,9 +9,9 @@
 {	22	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	Už jsem říkal, že se vám budu věnovat, až budete na řadě. Běžte se posadit.	}{	Už jsem říkal, že se vám budu věnovat, až budete na řadě. Běžte se posadit.	}{	#	}{	npc.SetDisposition("Anger", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Malá bludička pomalu mizí v noci...	}{	Malá bludička pomalu mizí v noci...	}{	101	}{	G.Heather_Know == 1 and G.Heather_Drank == 0 and G.Malcolm_Bother == 0 and IsClan(pc,"Malkavian")	}{	G.Malcolm_Bother = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	34	}{	Ale vedle leží dívka a vypadá to, že umře.	}{	Ale vedle leží dívka a vypadá to, že umře.	}{	11	}{	G.Heather_Know == 1 and G.Heather_Drank == 0 and G.Malcolm_Bother == 0 and not IsClan(pc,"Malkavian")	}{	G.Malcolm_Bother = 1	}{	}{	}{	}{	}{	}{	}
+{	34	}{	But there's this girl over there, and I think she's going to die.	}{	But there's this girl over there, and I think she's going to die.	}{	11	}{	G.Heather_Know == 1 and G.Heather_Drank == 0 and G.Malcolm_Bother == 0 and not IsClan(pc,"Malkavian")	}{	G.Malcolm_Bother = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	35	}{	Jste Malcolm? Ví vaše žena o vaší milence?	}{	Jste Malcolm? Ví vaše žena o vaší milence?	}{	61	}{	G.Malcolm_Affair == 3 and G.Malcolm_Wife == 1	}{	}{	}{	}{	}{	}{	}{	}{	Vy jste doktor, co si rád hraje se sestrami na doktory?	}
-{	36	}{	. . .	}{	. . .	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	36	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To sit or not to sit.	}
 {	41	}{	Pane bože! Vaše kůže! Musíme ty popáleniny ihned ošetřit!	}{	Pane bože! Vaše kůže! Musíme ty popáleniny ihned ošetřit!	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Jaké popáleniny?	}{	Jaké popáleniny?	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	43	}{	Hej, tady vedle leží dívka--	}{	Hej, tady vedle leží dívka--	}{	11	}{	G.Heather_Know == 1 and G.Heather_Drank == 0 and G.Malcolm_Bother == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -27,10 +27,10 @@
 {	71	}{	Chcete mě vydírat? Neznáte mou ženu, neuvěří vám ani slovo. A teď vypadněte...	}{	Chcete mě vydírat? Neznáte mou ženu, neuvěří vám ani slovo. A teď vypadněte...	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Tak já jdu přeposlat ten e-mail od "Paige" na adresu Trina@SOL.vtm.	}{	Tak já jdu přeposlat ten e-mail od "Paige" na adresu Trina@SOL.vtm.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná by si Trina a Paige měly popovídat o doktorech...	}
 {	81	}{	Tak moment. Co chcete?	}{	Tak moment. Co chcete?	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	82	}{	75 babek.	}{	75 babek.	}{	91	}{	}{	G.Malcolm_Affair = 4	}{	}{	}{	}{	}{	}{	}{	75 penízů.	}
-{	83	}{	150 babek.	}{	150 babek.	}{	91	}{	Intimidate 3	}{	G.Malcolm_Affair = 5	}{	}{	}{	}{	}{	}{	}{	150 penízů.	}
+{	82	}{	$75	}{	$75	}{	91	}{	}{	G.Malcolm_Affair = 4	}{	}{	}{	}{	}{	}{	}{	$75	}
+{	83	}{	$150	}{	$150	}{	91	}{	Intimidate 3	}{	G.Malcolm_Affair = 5	}{	}{	}{	}{	}{	}{	}{	$150	}
 {	91	}{	Platí. Ale teď vážně nemám čas, doručím je později. A už o tom se mnou nikdy nemluvte.	}{	Platí. Ale teď vážně nemám čas, doručím je později. A už o tom se mnou nikdy nemluvte.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	Peníze dejte do schránky 508 v bytovce nad zastavárnou, doktore.	}{	Peníze dejte do schránky 508 v bytovce nad zastavárnou, doktore.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zanechte mou výplatu ve skříňce 508 pro byt nad obchodem se zastavenými věcmi. Sbohem.	}
+{	92	}{	Peníze dejte do schránky 508 v bytovce nad zastavárnou, doktore.	}{	Peníze dejte do schránky 508 v bytovce nad zastavárnou, doktore.	}{	0	}{	G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	Zanechte mou výplatu ve skříňce 508 pro byt nad obchodem se zastavenými věcmi. Sbohem.	}
 {	93	}{	Dejte to za květináče v chodbě činžáku naproti přes ulici, doktore.	}{	Dejte to za květináče v chodbě činžáku naproti přes ulici, doktore.	}{	0	}{	G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	Odložte mé zelené lupínky za zelené lupínky v květináčích ve velké noclehárně na druhé straně silnice. Sbohem.	}
 {	101	}{	[confused]Víte určitě, že jste tu správně? Psychiatrie je ve třetím poschodí.	}{	[confused]Víte určitě, že jste tu správně? Psychiatrie je ve třetím poschodí.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Můj rozhled je čistý jako zablácená dešťová voda.	}{	Můj rozhled je čistý jako zablácená dešťová voda.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -38,6 +38,9 @@
 {	112	}{	Ale malý anděl zatím dále klesá do velké temné propasti...	}{	Ale malý anděl zatím dále klesá do velké temné propasti...	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	Poslyšte. Myslím, že mluvíte o té dívce vedle, chápu vás. Ale právě teď tady mám chlapa s kulkou v hlavě a ten mě potřebuje víc než ona. Zatím u ní zůstaňte a postarejte se, aby nedostala šok. Já brzy přijdu.	}{	Poslyšte. Myslím, že mluvíte o té dívce vedle, chápu vás. Ale právě teď tady mám chlapa s kulkou v hlavě a ten mě potřebuje víc než ona. Zatím u ní zůstaňte a postarejte se, aby nedostala šok. Já brzy přijdu.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	131	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	151	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	(Starting Condition)	}{	}{	51	}{	IsClan(pc,"Nosferatu") and npc.times_talked >= 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	153	}{	(Starting Condition)	}{	}{	31	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	154	}{	(Starting Condition)	}{	}{	41	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}

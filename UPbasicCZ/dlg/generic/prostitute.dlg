@@ -1,4 +1,4 @@
-mému{	1	}{	Čau, kotě. Hledáš společnost?	}{	Čau, kotě. Hledáš společnost?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1	}{	Čau, kotě. Hledáš společnost?	}{	Čau, kotě. Hledáš společnost?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Možná. Tak kolik?	}{	Možná. Tak kolik?	}{	21	}{	Appearance 2	}{	G.Whore_Price = 1	}{	}{	}{	}{	}{	}{	}{	O kolik by odlehčila mou šrajtofli?	}
 {	3	}{	Možná. Tak kolik?	}{	Možná. Tak kolik?	}{	71	}{	Appearance -2 & G.Whore_Price == 0	}{	G.Whore_Price = 2	}{	}{	}{	}{	}{	}{	}{	O kolik by odlehčila mou šrajtofli?	}
 {	4	}{	Uhádlas.	}{	Uhádlas.	}{	51	}{	G.Whore_Price == 1 and pc.CurrentMoney() >= 40	}{	pc.MoneyRemove( 40 )	}{	}{	}{	}{	}{	}{	}{	Potvrzuji.	}
@@ -41,8 +41,8 @@ mému{	1	}{	Čau, kotě. Hledáš společnost?	}{	Čau, kotě. Hledáš společn
 {	94	}{	Noci tráví péčí o osiřelé děti.	}{	Noci tráví péčí o osiřelé děti.	}{	121	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	Tak to ne. Tam mě nedostaneš. Co jseš to za úchyla?	}{	Tak to ne. Tam mě nedostaneš. Co jseš to za úchyla?	}{	#	}{	npc.SetDisposition("Disgust", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Ujišťuji tě, že budeš v naprostém bezpečí.	}{	Ujišťuji tě, že budeš v naprostém bezpečí.	}{	111	}{	Persuasion 4	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	103	}{	Půjdeš se mnou!	}{	Půjdeš se mnou!	}{	111	}{	Dominate 2 & IsClan(pc,"Ventrue") and G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	104	}{	Mně můžeš věřit.	}{	Mně můžeš věřit.	}{	111	}{	Presence 2 & (G.Patch_Plus == 1 and IsClan(pc,"Toreador"))	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	103	}{	Půjdeš se mnou!	}{	Půjdeš se mnou!	}{	111	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 & G.Patch_Plus == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	104	}{	Mně můžeš věřit.	}{	Mně můžeš věřit.	}{	111	}{	Presence 2 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	105	}{	Že by ten dobrej?	}{	Že by ten dobrej?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	111	}{	Nevím, proč bych ti měla věřit... no dobře. Ale vážně se naštvu, jestli se ukáže, že jsi psychopatický zabiják. Jdeme.	}{	Nevím, proč bych ti měla věřit... no dobře. Ale vážně se naštvu, jestli se ukáže, že jsi psychopatická vrahyně. Jdeme.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.SetQuest("Loser",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	120	}{	Pojď za mnou.	}{	Pojď za mnou.	}{	0	}{	}{	G.Whore_Follower = 1; G.Romero_Whore = 2; makeFollower()	}{	}{	}{	}{	}{	}{	}{	Kráčej v mých stopách...	}
@@ -82,6 +82,11 @@ mému{	1	}{	Čau, kotě. Hledáš společnost?	}{	Čau, kotě. Hledáš společn
 {	250	}{	Tak jo, jdu pryč.	}{	Tak jo, jdu pryč.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	251	}{	Běžte pryč! Nechte mě být! Aaaaaaa!	}{	Běžte pryč! Nechte mě být! Aaaaaaa!	}{	#	}{	}{	npc.SetRelationship("player D_FR 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	261	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	271	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	291	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	301	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	(Starting Condition)	}{	}{	0	}{	changeProstituteName(npc.GetName())	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	303	}{	(Starting Condition)	}{	}{	241	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	304	}{	(Starting Condition)	}{	}{	171	}{	G.Whore_Orphans == 1 and G.In_Cemetery == 1 and npc.IsFollowerOf( pc )	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -13,7 +13,7 @@
 {	33	}{	Aha. Tak dobrou noc.	}{	Aha. Tak dobrou noc.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mluvíte se vzduchem.	}
 {	41	}{	Neřekla jsem zrovna, že mám pozvánku? Myslela jsem, že jo. Jo, mám pozvánku.	}{	Neřekla jsem zrovna, že mám pozvánku? Myslela jsem, že jo. Jo, mám pozvánku.	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	42	}{	Tak mi ji dejte.	}{	Tak mi ji dejte.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dávejte!	}
-{	43	}{	Tak mi ji dejte.	}{	Tak mi ji dejte.	}{	81	}{	Dominate 3	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	Tak mi ji dejte.	}{	Tak mi ji dejte.	}{	81	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	44	}{	Když mi ji dáte, udělám, že se ta cesta přestane točit.	}{	Když mi ji dáte, udělám, že se ta cesta přestane točit.	}{	181	}{	Dementation 3	}{	}{	}{	}{	}{	}{	}{	}{	Když mi ji dáte, udělám, že se ta cesta přestane točit.	}
 {	45	}{	No dobře. Nashle.	}{	No dobře. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	51	}{	Můj muž, on je... pěkně vostrej ranař... takže mi můžeš políbit zadek, hulváte.	}{	Můj muž, on je... pěkně vostrej ranař... takže mi můžeš políbit zadek, zlato.	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	G.Maria_Pissed = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -35,13 +35,15 @@
 {	92	}{	(Auto-Link)	}{	(Auto-Link)	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	101	}{	Buďte zticha. Ani jsem nechtěla přijít.	}{	Buďte zticha. Ani jsem nechtěla přijít.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-
-{	111	}{	Blah, blah, blah. I'm not embarrasing anybody no-how.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	121	}{	[Shrieks in fear]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	Blah, blah, blah. I'm not embarrasing anybody no-how.	}{	Blah, blah, blah. I'm not embarrasing anybody no-how.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	112	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	121	}{	[Shrieks in fear]Heeah!	}{	[Shrieks in fear]Heeah!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	gio1_victorMariaFlee()	}{	}{	}{	}{	}{	}{	}{	}
 {	131	}{	Kde mám tu pozvánku... To je fuk, jde se domů.	}{	Kde mám tu pozvánku... To je fuk, jde se domů.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	132	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	141	}{	Huh?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	151	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	Maria... Maria Rosselini.	}{	Maria... Maria Rosselini.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Maria_Know = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	Snad se tam uvidíme, Mario.	}{	Snad se tam uvidíme, Mario.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Možná se potkáme ve slepé uličce. Nebo vevnitř. Pá pá.	}
 {	181	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	Ale ona se neto... to ne...[sounds like she's getting queasy] zastavte to! Chci vystoupit... Má hlava.... Bože...[queasy, sick noises]	}{	#	}{	npc.SetDisposition("Sad", 2)	}{	G.Maria_Dominate = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -54,8 +56,9 @@
 {	195	}{	Uh-uh.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	196	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	197	}{	Wha?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	198	}{	I can't. . .nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	198	}{	I can't... nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	199	}{	Here ya go.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	(Starting Condition)	}{	}{	51	}{	G.Maria_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	(Starting Condition)	}{	}{	91	}{	G.Maria_Dominate == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	204	}{	(Starting Condition)	}{	}{	11	}{	IsClan(pc,"nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}

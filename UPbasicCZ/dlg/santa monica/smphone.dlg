@@ -18,7 +18,7 @@
 {	51	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítl podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	Hrozně mě to mrzí. Má sestra se hrozně rozzuřila, když ses odmítla podílet na jejích plánech, proto na tebe poslala ty muže, aby tě zabili. Ale já už se postarám, aby se to neopakovalo. Zastav se, vyřídíme tu věc s Tungem.	}{	#	}{	}{	pc.SetQuest("Tourette",2)	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	61	}{	Zbláznila se! POMÓÓC!	}{	Zbláznila se! POMÓÓC!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	...	}{	...	}{	0	}{	}{	G.No_Idle = 0	}{	}{	}{	}{	}{	}{	}{	...	}
+{	62	}{	...	}{	...	}{	0	}{	}{	G.No_Idle = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	...	}{	...	}{	#	}{	}{	G.No_Idle = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Haló?	}{	Haló?	}{	1	}{	G.Jeanette_Seduce >= 8 and G.Therese_Respect == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}
 {	73	}{	Haló?	}{	Haló?	}{	11	}{	G.Jeanette_Seduce < 8 and G.Therese_Respect == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano?	}

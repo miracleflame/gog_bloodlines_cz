@@ -21,8 +21,9 @@
 {	45	}{	Řekněte, kde Zygaena je.	}{	Řekněte, kde Zygaena je.	}{	81	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	46	}{	A teď mluvte, jinak bude zle.	}{	A teď mluvte, jinak bude zle.	}{	51	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	47	}{	Zygaena vyskočí z vašich rtů do mé hlavy.	}{	Zygaena vyskočí z vašich rtů do mé hlavy.	}{	91	}{	Dementation 1	}{	}{	}{	}{	}{	}{	}{	}{	Zygaena vyskočí z vašich rtů do mé hlavy.	}
-{	49	}{	Neptal bych se, kdyby to nebylo důležité. Musíte mi pomoci.	}{	Neptala bych se, kdyby to nebylo důležité. Musíte mi pomoci.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pomožte, protože jinak nesplním misi.	}
-{	50	}{	Zaplatím, pokud si o to říkáte.	}{	Zaplatím, pokud si o to říkáte.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chcete-li poklad, mám plnou truhlici, do které můžete zabořit ruce.	}
+{	48	}{	Neptal bych se, kdyby to nebylo důležité. Musíte mi pomoci.	}{	Neptala bych se, kdyby to nebylo důležité. Musíte mi pomoci.	}{	111	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pomožte, protože jinak nesplním misi.	}
+{	49	}{	Zaplatím, pokud si o to říkáte.	}{	Zaplatím, pokud si o to říkáte.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chcete-li poklad, mám plnou truhlici, do které můžete zabořit ruce.	}
+{	50	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	51	}{	To je smutné, ale obávám se, že ta osoba, kterou hledáte, je mnohem horší... Mohu vědět, proč ho vlastně hledáte? Možná když budu znát vaše důvody, nebudu tolik otálet s prozrazením té informace.	}{	To je smutné, ale obávám se, že ta osoba, kterou hledáte, je mnohem horší... Mohu vědět, proč ho vlastně hledáte? Možná když budu znát vaše důvody, nebudu tolik otálet s prozrazením té informace.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Někdo známý ho hledá...	}{	Někdo známý ho hledá...	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má fanynku...	}
 {	53	}{	Už mu na světě nezbývá moc času.	}{	Už mu na světě nezbývá moc času.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všichni jednou zemřeme, já to musím vědět...	}
@@ -92,7 +93,7 @@
 {	233	}{	Jasně, stejně není můj typ. A peníze se můžou hodit. Nashle.	}{	Jasně, stejně není můj typ. A peníze se můžou hodit. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Holek je mnoho, ale pokladu nikdy dost.	}
 {	234	}{	Nic neslibuju, ale domluvte to, budu tam.	}{	Nic neslibuju, ale domluvte to, budu tam.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Objevíme se. A vy udělejte něco s tím pachem.	}
 {	241	}{	Už jsem řekl dost... Omluvte mě.	}{	Už jsem řekl dost... Omluvte mě.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	242	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	242	}{	Okay.	}{	Okay.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Excuse accepted.	}
 {	251	}{	[Laughing]Ha Ha hah ahahah...	}{	[Laughing]Ha Ha hah ahahah...	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	252	}{	Co tady sakra děláte? Kde je Zygaena?	}{	Co tady sakra děláte? Kde je Zygaena?	}{	261	}{	not IsDead("Yukie")	}{	}{	}{	}{	}{	}{	}{	}{	Ten smrad...	}
 {	253	}{	Co je tak k smíchu, debile?	}{	Co je tak k smíchu, debile?	}{	261	}{	not IsDead("Yukie")	}{	}{	}{	}{	}{	}{	}{	}{	HA HA HA HA HA HA!	}
@@ -109,7 +110,7 @@
 {	281	}{	[Laughs again]HA Ha ha haha... He he... Překvapení.	}{	[Laughs again]HA Ha ha haha... He he... Překvapení.	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	282	}{	(Auto-Link)	}{	(Auto-Link)	}{	291	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	291	}{	[Sound of pain, transforms into monster]. . .	}{	[Sound of pain, transforms into monster]. . .	}{	#	}{	npc.SetDisposition("Anger", 2)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	292	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	292	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	G.Zyg_Shark = 1 }{	}{	}{	}{	}{	}{	}{	}
 {	301	}{	Na dodání produktu stojí má pověst. Mám větší důvod podezřívat vás.	}{	Na dodání produktu stojí má pověst. Mám větší důvod podezřívat vás.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	302	}{	Ten puch je neskutečný...	}{	Ten puch je neskutečný...	}{	311	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	311	}{	Nemám tolik trpělivosti. Chcete obchodovat nebo ne?	}{	Nemám tolik trpělivosti. Chcete obchodovat nebo ne?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -123,7 +124,12 @@
 {	335	}{	There's nothing I can do.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	336	}{	The fish market tonight. Don't forget.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	337	}{	Excuse me.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	338	}{	As I said-	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	338	}{	As I said -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	339	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	340	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	341	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	351	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	361	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	362	}{	(Starting Condition)	}{	}{	251	}{	G.Zyg_Fish == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	363	}{	(Starting Condition)	}{	}{	241	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	364	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

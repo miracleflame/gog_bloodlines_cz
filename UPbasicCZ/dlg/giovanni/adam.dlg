@@ -64,14 +64,16 @@
 {	163	}{	Neklape to, že ne?	}{	Neklape to, že ne?	}{	141	}{	Persuasion 8	}{	}{	}{	}{	}{	}{	}{	}{	Vaše studna vyschla, správně?	}
 {	164	}{	Jistě pochopíte, že budu muset odmítnout.	}{	Jistě pochopíte, že budu muset odmítnout.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je v rozkladu.	}
 {	171	}{	To... to je výborná zpráva. A já se bál, že ho vyberou jen kvůli jménu. Už teď to vypadá líp. Tu máte... A nebojte, jsou pravé.	}{	To... to je výborná zpráva. A já se bál, že ho vyberou jen kvůli jménu. Už teď to vypadá líp. Tu máte... A nebojte, jsou pravé.	}{	#	}{	npc.SetDisposition("Joy", 1)	}{	G.Adam_Told = 1; G.Chris_Secret = 2; spawnWatch(); pc.AwardExperience("Gio01")	}{	}{	}{	}{	}{	}{	}{	}
-{	172	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Mira_Secret == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	173	}{	Mluvil jsem s Mirou. Je HIV pozitivní kvůli závislosti na heroinu.	}{	Mluvila jsem s Mirou. Je HIV pozitivní kvůli závislosti na heroinu.	}{	181	}{	G.Mira_Secret == 1 and G.Mira_Told == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mira si píchla jedovatou jehlu. Je pozitivní.	}
-{	174	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nalezu do zdejších hlav a navrátím se.	}
+{	172	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Mira_Secret == 2 and G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	173	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Mira_Secret == 2 and G.Patch_Plus == 1	}{	pc.SetQuest("Dirt",2)	}{	}{	}{	}{	}{	}{	}{	}
+{	174	}{	Mluvil jsem s Mirou. Je HIV pozitivní kvůli závislosti na heroinu.	}{	Mluvila jsem s Mirou. Je HIV pozitivní kvůli závislosti na heroinu.	}{	181	}{	G.Mira_Secret == 1 and G.Mira_Told == 0	}{	}{	}{	}{	}{	}{	}{	}{	Mira si píchla jedovatou jehlu. Je pozitivní.	}
+{	175	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nalezu do zdejších hlav a navrátím se.	}
 {	181	}{	Mira je...? Kdysi jsem se do ní zamiloval. Škoda... obchod je obchod. Děkuju moc. Tohle budete moct střelit, má 18 karátů, nenechte si namluvit nic jiného.	}{	Mira je...? Kdysi jsem se do ní zamiloval. Škoda... obchod je obchod. Děkuju moc. Tohle budete moct střelit, má 18 karátů, nenechte si namluvit nic jiného.	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Adam_Told = 1; G.Mira_Secret = 2; spawnGold(); pc.AwardExperience("Gio02")	}{	}{	}{	}{	}{	}{	}{	}
-{	182	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Chris_Secret == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	183	}{	Fajn, Christopher není skutečný Giovanni. Jeho matka měla známost.	}{	Fajn, Christopher není skutečný Giovanni. Jeho matka měla známost.	}{	171	}{	G.Chris_Secret == 1 and G.Chris_Told == 0	}{	}{	}{	}{	}{	}{	}{	}{	Christopherova krev není od Giovanni. Jeho matka je běhna.	}
-{	184	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nalezu do zdejších hlav a navrátím se.	}
-{	191	}{	Mira a Chris budou rádi, když je strýc Bruno nevydědí, až se to o nich dozví. Na tohle jsem čekal od doby, kdy jsem poznal tajemství naší rodiny... Pokud bude v mé moci přijmout i vás, vemte na to jed, že to udělám.	}{	Mira a Chris budou rádi, když je strýc Bruno nevydědí, až se to o nich dozví. Na tohle jsem čekal od doby, kdy jsem poznal tajemství naší rodiny... Pokud bude v mé moci přijmout i vás, vemte na to jed, že to udělám.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Adam_Win = 1; pc.AwardExperience("Gio03"); pc.SetQuest("Dirt",2)	}{	}{	}{	}{	}{	}{	}{	}
+{	182	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Chris_Secret == 2 and G.Patch_Plus == 0	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	183	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	G.Chris_Secret == 2 and G.Patch_Plus == 1	}{	pc.SetQuest("Dirt",2)	}{	}{	}{	}{	}{	}{	}{	}
+{	184	}{	Fajn, Christopher není skutečný Giovanni. Jeho matka měla známost.	}{	Fajn, Christopher není skutečný Giovanni. Jeho matka měla známost.	}{	171	}{	G.Chris_Secret == 1 and G.Chris_Told == 0	}{	}{	}{	}{	}{	}{	}{	}{	Christopherova krev není od Giovanni. Jeho matka je běhna.	}
+{	185	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	Uvidíme, co zjistím dál. Dám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nalezu do zdejších hlav a navrátím se.	}
+{	191	}{	Mira a Chris budou rádi, když je strýc Bruno nevydědí, až se to o nich dozví. Na tohle jsem čekal od doby, kdy jsem poznal tajemství naší rodiny... Pokud bude v mé moci přijmout i vás, vemte na to jed, že to udělám.	}{	Mira a Chris budou rádi, když je strýc Bruno nevydědí, až se to o nich dozví. Na tohle jsem čekal od doby, kdy jsem poznal tajemství naší rodiny... Pokud bude v mé moci přijmout i vás, vemte na to jed, že to udělám.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Adam_Win = 1; pc.AwardExperience("Gio03")	}{	}{	}{	}{	}{	}{	}{	}
 {	192	}{	Nepodělejte to, Adame. Hodně štěstí.	}{	Nepodělejte to, Adame. Hodně štěstí.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Smontujte svou rozbitou vůli.	}
 {	193	}{	Hlavně nezapomeňte, kdo vám pomohl.	}{	Hlavně nezapomeňte, kdo vám pomohl.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Umím obracet hlasy nejlépe na světe. Pamatujte.	}
 {	201	}{	Popřemýšlel jste o té příležitosti?	}{	Popřemýšlela jste o té příležitosti?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -90,14 +92,17 @@
 {	231	}{	Ještě jednou díky za informace.	}{	Ještě jednou díky za informace.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	Nepodělejte to, Adame. Hodně štěstí.	}{	Nepodělejte to, Adame. Hodně štěstí.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Smontujte svou rozbitou vůli.	}
 {	233	}{	Hlavně nezapomeňte, kdo vám pomohl.	}{	Hlavně nezapomeňte, kdo vám pomohl.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Umím obracet hlasy nejlépe na světe. Pamatujte.	}
-{	241	}{	I'm ruined. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	241	}{	I'm ruined....	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	243	}{	No.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	244	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	245	}{	I don't know.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	246	}{	Huh?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	247	}{	I have no idea.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	248	}{	Uh. . .sure.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	248	}{	Uh... sure.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	249	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	251	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	261	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	262	}{	(Starting Condition)	}{	}{	225	}{	G.Adam_Secret == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	263	}{	(Starting Condition)	}{	}{	231	}{	G.Adam_Win == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	264	}{	(Starting Condition)	}{	}{	71	}{	G.Adam_Pissed == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

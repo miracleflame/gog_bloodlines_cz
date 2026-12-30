@@ -6,7 +6,7 @@
 {	14	}{	Znáš Mercuria?	}{	Znáš Mercuria?	}{	51	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	15	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	61	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Dej sem astrální světla nebo se tvůj směšný pytlík změní v rybu.	}
 {	16	}{	Znáš rychlonohého boha?	}{	Znáš rychlonohého boha?	}{	251	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Znáš rychlonohého boha?	}
-{	17	}{	A teď se rozluč se životem, šmejde!	}{	Strč si tu svou čokoládu do prdele!	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Potřebuju, abys chcíplnul, prosím.	}
+{	17	}{	A teď se rozluč se životem, šmejde!	}{	Strč si tu svou čokoládu do prdele!	}{	201	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Potřebuju, abys chcíplnul, prosím.	}
 {	21	}{	Jo... Tohle na svý práci miluju. Krásný ženský chodí do mýho domu nakupovat můj matroš. A ani jim nemusím volat domů nebo co. Řekněte, krásná dámo, co pro vás mohu dnes večer udělat?	}{	Jo... Tohle na svý práci miluju. Krásný ženský chodí do mýho domu nakupovat můj matroš. A ani jim nemusím volat domů nebo co. Řekněte, krásná dámo, co pro vás mohu dnes večer udělat?	}{	#	}{	npc.SetDisposition("Joy", 3)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	A co prodáváš?	}{	A co prodáváš?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	A co je k mání v tvém batohu?	}
 {	23	}{	Sháním Astrolit. Měl bys?	}{	Sháním Astrolit. Měl bys?	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Potřebuji astrální světla, co zapálí oblohu...	}
@@ -16,20 +16,20 @@
 {	34	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	61	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Dej sem astrální světla nebo se tvůj směšný pytlík změní v rybu.	}
 {	35	}{	Znáš rychlonohého boha?	}{	Znáš rychlonohého boha?	}{	251	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	No to je ale náhodička. Víš, že už jseš druhej zákazník, co to dneska chce? Vzhledem k tomu, že to není zrovna věc, co by šla moc na odbyt, musím se zeptat, jak tě napadlo, že něco takovýho mám.	}{	No to je ale náhodička. Víš, že už jseš druhej zákazník, co to dneska chce? Vzhledem k tomu, že to není zrovna věc, co by šla moc na odbyt, musím se zeptat, jak tě napadlo, že něco takovýho mám.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	42	}{	Ihned mi předej ten Astrolit.	}{	Ihned mi předej ten Astrolit.	}{	71	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	Ihned mi předej ten Astrolit.	}
-{	43	}{	To není důležité. Dej mi astrální světla.	}{	To není důležité. Dej mi astrální světla.	}{	71	}{	Dementation 1	}{	}{	}{	}{	}{	}{	}{	}{	To není důležité. Dej mi astrální světla.	}
-{	44	}{	Ihned mi předej ten Astrolit.	}{	Ihned mi předej ten Astrolit.	}{	71	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	Ihned mi předej ten Astrolit.	}
+{	42	}{	Ihned mi předej ten Astrolit.	}{	Ihned mi předej ten Astrolit.	}{	71	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	43	}{	To není důležité. Dej mi astrální světla.	}{	To není důležité. Dej mi astrální světla.	}{	71	}{	Dementation 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	44	}{	Ihned mi předej ten Astrolit.	}{	Ihned mi předej ten Astrolit.	}{	71	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	45	}{	Ten Astrolit je pro mě jako stvořený.	}{	Ten Astrolit je pro mě jako stvořený.	}{	71	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	46	}{	Myslím, že bych mohl zkusit někoho jinýho, ale slyšel jsem, že ty jseš ten správnej člověk.	}{	Myslím, že bych mohla zkusit někoho jinýho, ale slyšel jsem, že ty jseš ten správnej člověk.	}{	81	}{	Persuasion 3	}{	}{	}{	}{	}{	}{	}{	}{	Hlasy říkali, že ty máš to, co potřebuji, ale možná se mýlily.	}
 {	47	}{	Doneslo se to ke mně.	}{	Doneslo se to ke mně.	}{	91	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	48	}{	Slyšel jsem tvé jméno v nočním vánku.	}{	Slyšel jsem tvé jméno v nočním vánku.	}{	261	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Slyšel jsem tvé jméno v nočním vánku.	}
+{	48	}{	Slyšel jsem tvé jméno v nočním vánku.	}{	Slyšel jsem tvé jméno v nočním vánku.	}{	261	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	49	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	61	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Dej sem astrální světla nebo se tvůj směšný pytlík změní v rybu.	}
 {	51	}{	Mercurio? Jo, toho známe. [talking to others in the house]Mercuria známe, že jo? Jak se má náš kámoš Mercurio?	}{	Mercurio? Jo, toho známe. [talking to others in the house]Mercuria známe, že jo? Jak se má náš kámoš Mercurio?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Moc dobře ne. Jsem tu pro ten Astrolit, cos mu slíbil.	}{	Moc dobře ne. Jsem tu pro ten Astrolit, cos mu slíbil.	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Je zjizven tvou zradou. Jsem tu pro to, co mu náleží.	}
 {	53	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	Dej jsem ten Astrolit a já na oplátku nevyhodím tvý koule do oceánu.	}{	61	}{	Intimidate 3	}{	}{	}{	}{	}{	}{	}{	}{	Dej sem astrální světla nebo se tvůj směšný pytlík změní v rybu.	}
-{	54	}{	Žije. A to je víc, než co bude za chvíli s tebou. Tomuhle se říká odplata, kokote.	}{	Žije. A to je víc, než co bude za chvíli s tebou. Tomuhle se říká odplata, kokote.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Udělá se mu líp, když mu přinesu některé tvé orgány.	}
+{	54	}{	Žije. A to je víc, než co bude za chvíli s tebou. Tomuhle se říká odplata, kokote.	}{	Žije. A to je víc, než co bude za chvíli s tebou. Tomuhle se říká odplata, kokote.	}{	191	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	Udělá se mu líp, když mu přinesu některé tvé orgány.	}
 {	61	}{	[Laughs]Svý koule mám rád tam, kde jsou, díky. Kurva, ty jseš asi ten nějvětší dement, co existuje. Co jsem ti říkal, když jsi přišel, co?  [talking to others in the house]Nastartujte člun, chlapi. Jdeme lovit žraloky.	}{	[Laughs]Svý koule mám rád tam, kde jsou, díky. Kurva, ty jseš asi ta nějvětší pizda, co existuje. Co jsem ti říkal, když jsi přišla, co?  [talking to others in the house]Nastartujte člun, chlapi. Jdeme lovit žraloky.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	62	}{	Ha, ha. Jen do toho.	}{	Ha, ha. Jen do toho.	}{	0	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
+{	62	}{	Ha, ha. Jen do toho.	}{	Ha, ha. Jen do toho.	}{	181	}{	}{	npc.SetRelationship("player D_HT 5")	}{	}{	}{	}{	}{	}{	}{	}
 {	71	}{	Výbušniny? S těma je sranda. Docela přitahují pozornost. Možná něco mám. K čemu potřebuješ takový prskavky?	}{	Výbušniny? S těma je sranda. Docela přitahují pozornost. Možná něco mám. K čemu potřebuješ takový prskavky?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	Na ryby.	}{	Na ryby.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ryby jsou zralé na ulovení.	}
 {	73	}{	Problémy s prachama. Kvůli pojistce potřebuju vystřelit káru na Měsíc.	}{	Problémy s prachama. Kvůli pojistce potřebuju vystřelit káru na Měsíc.	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chci podpálit noc...	}
@@ -71,11 +71,14 @@
 {	171	}{	To by stačilo.	}{	To by stačilo.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	Hej, někdo tu je.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	191	}{	Hey, look over here!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	201	}{	What the hell?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	182	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	191	}{	Hey, look over here!	}{	Hey, look over here!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	192	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	What the hell?!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	202	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	211	}{	Someone fix the goddamn lights!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	221	}{	Hey! Fix the lights, damn it!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	231	}{	[Dies]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	231	}{	[Dies]Ah, ugh!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	A určitě je máš? Protože jestli ne, tak to znamená jen to, že si s chlapama vyjedeme na noční lov žraloků, jestli to chápeš. Na. Vem si to, ale jak mi nezaplatíš, jseš v prdeli. Jasný?	}{	A určitě je máš? Protože jestli ne, tak to znamená jen to, že si s chlapama vyjedeme na noční lov žraloků, jestli to chápeš. Na. Vem si to, ale jak mi nezaplatíš, jseš v prdeli. Jasný?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	pc.GiveItem("item_g_astrolite"); G.Dennis_Astrolite = 1; G.Dennis_Owe = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	242	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	0	}{	pc.GetQuestState("Astrolite") == 1	}{	pc.SetQuest("Astrolite",2)	}{	}{	}{	}{	}{	}{	}{	Chápačka. Břicho velké ryby není místo pro mě.	}
 {	250	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	Jasně, že rozumím. Přinesu je co nevidět. Sbohem.	}{	0	}{	pc.GetQuestState("Astrolite") == 4	}{	pc.SetQuest("Astrolite",5)	}{	}{	}{	}{	}{	}{	}{	Chápačka. Břicho velké ryby není místo pro mě.	}

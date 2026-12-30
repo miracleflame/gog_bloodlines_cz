@@ -12,11 +12,11 @@
 {	14	}{	Zrovna u sebe nic nemám...	}{	Zrovna u sebe nic nemám...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má hlava i kapsy jsou prázdné...	}
 {	15	}{	Na to zapomeň, dědo. Najdi si práci.	}{	Na to zapomeň, dědo. Najdi si práci.	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ze mě ti žádná kořist nekápne, smrdutý člověče...	}
 {	21	}{	Nemám pocit, že bych si na něco vzpomněl, dokud nebudu mít pár chechtáků. [cough, cough]Až se budete chtít rozdělit, zastavte se...	}{	Nemám pocit, že bych si na něco vzpomněl, dokud nebudu mít pár chechtáků. [cough, cough]Až se budete chtít rozdělit, zastavte se...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Mluv!	}{	Mluv!	}{	41	}{	Dominate 2 & IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	22	}{	Mluv!	}{	Mluv!	}{	41	}{	Dominate 2 | (getattr(pc,"base_dominate") >= 2 and G.Patch_Plus == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	Nechtěj, abych se naštval, staříku. A teď mluv...	}{	Nechtěj, abych se naštvala, staříku. A teď mluv...	}{	41	}{	Intimidate 4	}{	}{	}{	}{	}{	}{	}{	}{	Rozvaž svůj jazyk, jinak o něj přijdeš...	}
 {	24	}{	Ale no tak, dědouši. Když mi řekneš svoje tajemství, taky ti jedno prozradím...	}{	Ale no tak, dědouši. Když mi řekneš svoje tajemství, taky ti jedno prozradím...	}{	51	}{	Seduction 4 & not IsMale(pc)	}{	}{	}{	}{	}{	}{	}{	}{	Shoď to ze sebe a já shodím svou blůzu.	}
 {	25	}{	Fajn. Tady máš pět babek. Tak co se teda děje?	}{	Fajn. Tady máš pět babek. Tak co se teda děje?	}{	31	}{	pc.CurrentMoney() >= 5	}{	pc.MoneyRemove(5)	}{	}{	}{	}{	}{	}{	}{	Tady je tvé zlato. A nyní promluv...	}
-{	26	}{	Pro mě jsi vzpomeneš na cokoliv.	}{	Pro mě jsi vzpomeneš na cokoliv.	}{	31	}{	Presence 2 & (G.Patch_Plus == 1 and IsClan(pc,"Toreador"))	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	26	}{	Pro mě jsi vzpomeneš na cokoliv.	}{	Pro mě jsi vzpomeneš na cokoliv.	}{	31	}{	Presence 2 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	27	}{	Jak chceš. Ještě se uvidíme.	}{	Jak chceš. Ještě se uvidíme.	}{	0	}{	}{	G.Bill_ComeBackLater = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	31	}{	Děkuju moc! [cough, cough]Budu muset jít nakoupit nějakou samohonku. [cough, cough]Na uzdravení, chápete...[laughs again, ending in a cough]	}{	Děkuju moc! [cough, cough]Budu muset jít nakoupit nějakou samohonku. [cough, cough]Na uzdravení, chápete...[laughs again, ending in a cough]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -40,7 +40,7 @@
 {	95	}{	Bille, vydrž! Všechno se zase urovná!	}{	Bille, vydrž! Všechno se zase urovná!	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	Bestiální bratr už tě nebude strašit...	}
 {	96	}{	Díky za tip a měj se.	}{	Díky za tip a měj se.	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	Ochraňuj se, kořalečníku.	}
 {	97	}{	Tak chcípneš už konečně?	}{	Tak chcípneš už konečně?	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	Smrt si dává na čas, než vezme tvou vínem nasáklou duši.	}
-{	101	}{	[Bill dies]... }{	[Bill dies]...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Bill_Dead = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	101	}{	[Bill dies]...	}{	[Bill dies]...	}{	#	}{	npc.SetDisposition("Sad", 1)	}{	G.Bill_Dead = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Bez obav, Bille. Tohle si někdo vyžere.	}{	Bez obav, Bille. Tohle si někdo vyžere.	}{	0	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Bestiální bratr zaplatí za tvé propíchnutí.	}
 {	103	}{	Tak to je pech.	}{	Tak to je pech.	}{	0	}{	Humanity 6	}{	}{	}{	}{	}{	}{	}{	}{	Další vlákno gobelínu se rozpadlo. Sbohem.	}
 {	104	}{	No konečně, ty trapnej kořalo.	}{	No konečně, ty trapnej kořalo.	}{	0	}{	Humanity -6	}{	}{	}{	}{	}{	}{	}{	}{	Vychutnej si poslední likér. Opilci vždy umírají sami.	}
@@ -62,5 +62,7 @@
 {	155	}{	Vydrž, Bille! Seženu pomoc!	}{	Vydrž, Bille! Seženu pomoc!	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
 {	156	}{	Měl by ses zklidnit.	}{	Měl by ses zklidnit.	}{	101	}{	Humanity 6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
 {	157	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	Hehe. To vypada na dost hnusnej kašel, staříku...	}{	101	}{	Humanity -6 & pc.GetQuestState("AllPlague") != 0	}{	pc.SetQuest("AllPlague",11)	}{	}{	}{	}{	}{	}{	}{	}
+{	161	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	171	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	(Starting Condition)	}{	}{	121	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	173	}{	(Starting Condition)	}{	}{	111	}{	G.Bill_ComeBackLater == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

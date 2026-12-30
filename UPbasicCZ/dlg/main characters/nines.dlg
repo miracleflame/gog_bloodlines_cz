@@ -9,9 +9,9 @@
 {	13	}{	Budu si to pamatovat.	}{	Budu si to pamatovat.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	14	}{	Pamatuju si tě z toho divadla.	}{	Pamatuju si tě z toho divadla.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	Měl sis dát větší pozor. Radši se drž v kanálech.	}{	Měla sis dát větší pozor. Radši se drž v kanálech.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	22	}{	Málem jsem je dostal!	}{	Málem jsem je dostala!	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Měli být zničeni mou rukou!	}
-{	23	}{	Budu si to pamatovat.	}{	Budu si to pamatovat.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jedna z mých osobností si to zapamatuje.	}
-{	24	}{	Pamatuju si tě z toho divadla.	}{	Pamatuju si tě z toho divadla.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Byl jsi na šaškově procesu...	}
+{	22	}{	Málem jsem je dostal!	}{	Málem jsem je dostala!	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	23	}{	Budu si to pamatovat.	}{	Budu si to pamatovat.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	24	}{	Pamatuju si tě z toho divadla.	}{	Pamatuju si tě z toho divadla.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	Měl sis dát větší pozor. Tohle není předměstí.	}{	Měla sis dát větší pozor. Tohle není předměstí.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	32	}{	Málem jsem je dostal!	}{	Málem jsem je dostala!	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Měli být zničeni mou rukou!	}
 {	33	}{	Budu si to pamatovat.	}{	Budu si to pamatovat.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jedna z mých osobností si to zapamatuje.	}
@@ -33,13 +33,13 @@
 {	82	}{	Jasně.	}{	Jasně.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ocením pohádku.	}
 {	83	}{	Rozmyslím si to.	}{	Rozmyslím si to.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Když mě tam nohy zanesou, proč ne.	}
 {	91	}{	Tohle je bídná existence. Dávej na sebe pozor.	}{	Tohle je bídná existence. Dávej na sebe pozor.	}{	#	}{	}{	G.Nines_Farewell = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	92	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	92	}{	I'll try.	}{	I'll try.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Maybe, or maybe not.	}
 {	101	}{	Tak jseš tady. Fajn. Chci ti říct tohle - abys věděl, nebudu poučovat ani obviňovat, nejsem byrokrat, jsem prostě chlápek odnikud, co se zapletl do něčeho, co je asi tak pětsetkrát větší než my dva.	}{	Tak jseš tady. Fajn. Chci ti říct tohle - abys věděla, nebudu poučovat ani obviňovat, nejsem byrokrat, jsem prostě chlápek odnikud, co se zapletl do něčeho, co je asi tak pětsetkrát větší než my dva.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Nines_Chat = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	102	}{	Pokračuj.	}{	Pokračuj.	}{	131	}{	pc.GetQuestState("Dane") == 4	}{	pc.SetQuest("Dane",5)	}{	}{	}{	}{	}{	}{	}{	VÍCE!	}
 {	103	}{	Jen ne další podělanej proslov.	}{	Jen ne další podělanej proslov.	}{	111	}{	pc.GetQuestState("Dane") == 4	}{	pc.SetQuest("Dane",5)	}{	}{	}{	}{	}{	}{	}{	Z tvé pusy tečou slova, měl bys ji uzavřít.	}
 {	104	}{	Pokračuj.	}{	Pokračuj.	}{	131	}{	pc.GetQuestState("Dane") != 4	}{	}{	}{	}{	}{	}{	}{	}{	VÍCE!	}
 {	105	}{	Jen ne další podělanej proslov.	}{	Jen ne další podělanej proslov.	}{	111	}{	pc.GetQuestState("Dane") != 4	}{	}{	}{	}{	}{	}{	}{	}{	Z tvé pusy tečou slova, měl bys ji uzavřít.	}
-{	111	}{	[Can't hear]Cože? Moment. [Turns to the bar]DRŽTE HUBY! [bar gets quieter]Jak už jsem říkal, tohle všechno, to, jak fungujeme... je to chaos. Je to starší než tohle město, než celá tahle země, kdo ví, jak dlouho už to trvá.	}{	[Can't hear]Cože? Moment. [Turns to the bar]DRŽTE HUBY! [bar gets quieter]Jak už jsem říkal, tohle všechno, to, jak fungujeme... je to chaos. Je to starší než tohle město, než celá tahle země, kdo ví, jak dlouho už to trvá.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tohle všechno, to, jak fungujeme... je to chaos. Je to starší než tohle město, než celá tahle země, kdo ví, jak dlouho už to trvá.	}
+{	111	}{	[Can't hear]Cože? Moment. [Turns to the bar]DRŽTE HUBY! [bar gets quieter]Jak už jsem říkal, tohle všechno, to, jak fungujeme... je to chaos. Je to starší než tohle město, než celá tahle země, kdo ví, jak dlouho už to trvá.	}{	[Can't hear]Cože? Moment. [Turns to the bar]DRŽTE HUBY! [bar gets quieter]Jak už jsem říkal, tohle všechno, to, jak fungujeme... je to chaos. Je to starší než tohle město, než celá tahle země, kdo ví, jak dlouho už to trvá.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Pokračuj.	}{	Pokračuj.	}{	131	}{	}{	}{	}{	}{	}{	}{	}{	}{	VÍCE!	}
 {	113	}{	Bude to na dlouho?	}{	Bude to na dlouho?	}{	121	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chceš mě uvěznit svým tlacháním na věčnost plus dvě?	}
 {	121	}{	Slibuju, že do rána odsud budeš venku.	}{	Slibuju, že do rána odsud budeš venku.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -50,7 +50,7 @@
 {	142	}{	A vy nejste součást Kamarilly?	}{	A vy nejste součást Kamarilly?	}{	151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsme snad všichni součástí jedné velké šťastné rodiny, co se jmenuje Kamarilla?	}
 {	143	}{	A není princ vůdce Kamarilly?	}{	A není princ vůdce Kamarilly?	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	Princ není vrchní vampír?	}
 {	144	}{	To je sice hrozně zajímavý, ale musím už vážně jít.	}{	To je sice hrozně zajímavý, ale musím už vážně jít.	}{	171	}{	}{	}{	}{	}{	}{	}{	}{	}{	Má hlava by tu mohla zůstat a poslouchat, ale mé tělo musí odejít...	}
-{	145	}{	Už můžu jít?	}{	Už můžu jít?	}{	171	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Už můžu jít?	}
+{	145	}{	Už můžu jít?	}{	Už můžu jít?	}{	171	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	146	}{	A ha ha ha... Rebel, co nemá ponětí. Copak nic nechápeš?	}{	A ha ha ha... Rebel, co nemá ponětí. Copak nic nechápeš?	}{	821	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	151	}{	To beru jako urážku, nováčku - ale jseš mladej a pitomej, tak ti to neomlátím o hlavu. Víš, Kamarilla tě považuje za člena, i když o to nemáš zájem, což je pochopitelně ta největší pičovina, jakou kdo kdy vymyslel.	}{	To beru jako urážku, děvče - ale jseš mladá a pitomá, tak ti to neomlátím o hlavu. Víš, Kamarilla tě považuje za člena, i když o to nemáš zájem, což je pochopitelně ta největší pičovina, jakou kdo kdy vymyslel.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Nines_Cam = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	Tak jak to s váma teda je?	}{	Tak jak to s váma teda je?	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechť tedy zazní pravda.	}
@@ -86,15 +86,15 @@
 {	223	}{	To vypadá, že ty jseš princ mezi Anarchy.	}{	To vypadá, že ty jseš princ mezi Anarchy.	}{	241	}{	G.Nines_Leader == 0	}{	}{	}{	}{	}{	}{	}{	}{	A ty jseš princ zlodějů se svou věrnou tlupou?	}
 {	224	}{	Ještě jeden dotaz. Měl bys pro mě nějakou radu?	}{	Ještě jeden dotaz. Měl bys pro mě nějakou radu?	}{	261	}{	G.Nines_Leader == 1 and G.Nines_Hate == 1	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl je stále měkká. Měl bys pro ni nějaký tvar?	}
 {	226	}{	A to říká chlap, jehož základna smrdí jako levná whisky s chcankama.	}{	A to říká chlap, jehož základna smrdí jako levná whisky s chcankama.	}{	251	}{	not IsClan(pc,"Toreador") and not IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Neměla by teď začít hrát tvá znělka? HA HA HA...	}
-{	227	}{	A tím je tvé klišé dokonáno.	}{	A tím je tvé klišé dokonáno.	}{	251	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	A tím je tvé klišé dokonáno.	}
-{	228	}{	Vy jste akorát školní klub, ve kterém chybí zábava, hudba a loajalita.	}{	Vy jste akorát školní klub, ve kterém chybí zábava, hudba a loajalita.	}{	251	}{	IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Vy jste akorát školní klub, ve kterém chybí zábava, hudba a loajalita.	}
+{	227	}{	A tím je tvé klišé dokonáno.	}{	A tím je tvé klišé dokonáno.	}{	251	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	228	}{	Vy jste akorát školní klub, ve kterém chybí zábava, hudba a loajalita.	}{	Vy jste akorát školní klub, ve kterém chybí zábava, hudba a loajalita.	}{	251	}{	IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	231	}{	LaCroix je všechno, co nenávidím - Kamarilla, nabubřelý aristokrat, zazobaný kšeftař, zkorumpovaný politik. Jediný místo, kam doopravdy patří, je urna.	}{	LaCroix je všechno, co nenávidím - Kamarilla, nabubřelý aristokrat, zazobaný kšeftař, zkorumpovaný politik. Jediný místo, kam doopravdy patří, je urna.	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Nines_Hate = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	232	}{	A zkusili jste s Kamarillou vyjednávat?	}{	A zkusili jste s Kamarillou vyjednávat?	}{	221	}{	G.Nines_Brujah == 0	}{	deagleNines()	}{	}{	}{	}{	}{	}{	}{	Vyjednávejte. Kecy na všechny strany!	}
 {	233	}{	To vypadá, že ty jseš princ mezi Anarchy.	}{	To vypadá, že ty jseš princ mezi Anarchy.	}{	241	}{	G.Nines_Leader == 0	}{	}{	}{	}{	}{	}{	}{	}{	A ty jseš princ zlodějů se svou věrnou tlupou?	}
 {	234	}{	Ještě jeden dotaz. Měl bys pro mě nějakou radu?	}{	Ještě jeden dotaz. Měl bys pro mě nějakou radu?	}{	261	}{	G.Nines_Brujah == 1 and G.Nines_Leader == 1	}{	}{	}{	}{	}{	}{	}{	}{	Má mysl je stále měkká. Měl bys pro ni nějaký tvar?	}
 {	236	}{	A Anarchové - lenošní, agresivní, ufňukaní tlučhubové. Pravda bolí, že jo?	}{	A Anarchové - lenošní, agresivní, ufňukaní tlučhubové. Pravda bolí, že jo?	}{	251	}{	not IsClan(pc,"Toreador") and not IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	Rozum ze země, bahno za nehty a hnůj v hlavě.	}
-{	237	}{	Nebýt jich, kdo by sponzoroval umění? Vy? Pouliční bitky pro každého!	}{	Nebýt jich, kdo by sponzoroval umění? Vy? Pouliční bitky pro každého!	}{	251	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	Nebýt jich, kdo by sponzoroval umění? Vy? Pouliční bitky pro každého!	}
-{	238	}{	To vypadá, že tu někdo žárlí. Nemáte na to dostat se nahoru, že?	}{	To vypadá, že tu někdo žárlí. Nemáte na to dostat se nahoru, že?	}{	251	}{	IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	To vypadá, že tu někdo žárlí. Nemáte na to dostat se nahoru, že?	}
+{	237	}{	Nebýt jich, kdo by sponzoroval umění? Vy? Pouliční bitky pro každého!	}{	Nebýt jich, kdo by sponzoroval umění? Vy? Pouliční bitky pro každého!	}{	251	}{	IsClan(pc,"Toreador")	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	238	}{	To vypadá, že tu někdo žárlí. Nemáte na to dostat se nahoru, že?	}{	To vypadá, že tu někdo žárlí. Nemáte na to dostat se nahoru, že?	}{	251	}{	IsClan(pc,"Ventrue")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	241	}{	Nic takovýho... A opakuju, zelenáči, dávej si pozor, kde něco takovýho říkáš - koleduješ si o nakládačku. Už od svýho uchvácení bojuju za to, aby L.A. bylo svobodný. A po té době jsem jeden z mála, co nezradili ani nepřeběhli na jinou stranu. Prostě nejstarší veterán na bojišti.	}{	Nic takovýho... A opakuju, mládě, dávej si pozor, kde něco takovýho říkáš - koleduješ si o nakládačku. Už od svýho uchvácení bojuju za to, aby L.A. bylo svobodný. A po té době jsem jeden z mála, co nezradili ani nepřeběhli na jinou stranu. Prostě nejstarší veterán na bojišti.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Nines_Leader = 1	}{	}{	}{	}{	}{	}{	}{	Nepoužívej moje jméno a prince ve stejné věte, Malku. Už od svýho uchvácení bojuju za to, aby L.A. bylo svobodný. A po té době jsem jeden z mála, co nezradili ani nepřeběhli na jinou stranu. Prostě nejstarší veterán na bojišti.	}
 {	242	}{	Nejseš zrovna princův fanda, co?	}{	Nejseš zrovna princův fanda, co?	}{	231	}{	G.Nines_Hate == 0	}{	}{	}{	}{	}{	}{	}{	}{	Asi o víkendech nechodíš hrávat s princem golf...	}
 {	243	}{	A zkusili jste s Kamarillou vyjednávat?	}{	A zkusili jste s Kamarillou vyjednávat?	}{	221	}{	G.Nines_Brujah == 0	}{	deagleNines()	}{	}{	}{	}{	}{	}{	}{	Vyjednávejte. Kecy na všechny strany!	}
@@ -212,7 +212,7 @@
 {	532	}{	Navrhuje spojenectví s Anarchy, abysme mohli zničit Kuei-jiny.	}{	Navrhuje spojenectví s Anarchy, abysme mohli zničit Kuei-jiny.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chce s vámi spolupracovat na projektu 'Zničte Kuei-jiny'.	}
 {	541	}{	Hodně jsem o tobě slyšel. Prý se zasazuješ za dobrou věc. To oceňuju. Takže LaCroix nás najednou potřebuje, co?	}{	Hodně jsem o tobě slyšel. Prý se zasazuješ za dobrou věc. To oceňuju. Takže LaCroix nás najednou potřebuje, co?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	pc.SetQuest("Alliance",3)	}{	}{	}{	}{	}{	}{	}{	}
 {	542	}{	Jo. Potřebuje Anarchy, aby mu pomohli zbavit se Kuei-Jinů.	}{	Jo. Potřebuje Anarchy, aby mu pomohli zbavit se Kuei-Jinů.	}{	551	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chce s vámi spolupracovat na projektu 'Zničte Kuei-jiny'.	}
-{	551	}{	Nepovídej. Sami jsme s nima nedávno jednu válku skončili a ztratili v ní spoutu lidí, až moc. Čeká, že zase budeme bojovat sami, zatímco Kamarilla to bude sledovat pěkně zpovzdálí? Nebo se s těma ďáblama utkají tváří v tvář?	}{	Nepovídej. Sami jsme s nima nedávno jednu válku skončili a ztratili v ní spoutu lidí, až moc. Čeká, že zase budeme bojovat sami, zatímco Kamarilla to bude sledovat pěkně zpovzdálí? Nebo se s těma ďáblama utkají tváří v tvář?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	551	}{	Nepovídej. Sami jsme s nima nedávno jednu válku skončili a ztratili v ní spoutu lidí, až moc. Čeká, že zase budeme bojovat sami, zatímco Kamarilla to bude sledovat pěkně zpovzdálí? Nebo se s těma ďáblama utkají tváří v tvář?	}{	Nepovídej. Sami jsme s nima nedávno jednu válku skončili a ztratili v ní spoutu lidí, až moc. Čeká, že zase budeme bojovat sami, zatímco Kamarilla to bude sledovat pěkně zpovzdálí? Nebo se s těma ďáblama utkají tváří v tvář?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Griffith_Open = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	552	}{	Udělají, co bude potřeba, aby bylo spojenectví uzavřeno.	}{	Udělají, co bude potřeba, aby bylo spojenectví uzavřeno.	}{	561	}{	}{	}{	}{	}{	}{	}{	}{	}{	Chce to tak moc, že už nechal tisknout pamětní trika.	}
 {	553	}{	Budou bojovat. Princ se jich chce zbavit stejně jako vy.	}{	Budou bojovat. Princ se jich chce zbavit stejně jako vy.	}{	561	}{	}{	}{	}{	}{	}{	}{	}{	}{	Všichni se zapojí do bitky, dokud bude poslední Kuei-jin naživu.	}
 {	554	}{	Kdo ví, co vlastně plánuje...	}{	Kdo ví, co vlastně plánuje...	}{	561	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jen had ví, co si had myslí.	}
@@ -241,7 +241,8 @@
 {	631	}{	Ne, nechápeš to. Ten oheň nás neměl zabít. Honem, musíme chytit lanovku.	}{	Ne, nechápeš to. Ten oheň nás neměl zabít. Honem, musíme chytit lanovku.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	632	}{	Co to vykládáš? V čem je problém?	}{	Co to vykládáš? V čem je problém?	}{	641	}{	}{	}{	}{	}{	}{	}{	}{	}{	Něco je tu!	}
 {	641	}{	Neschovával jsem se tady kvůli pěknýmu výhledu, ale protože tady by mě nikdo nehledal. Tohle je rajón vlkodlaků.	}{	Neschovával jsem se tady kvůli pěknýmu výhledu, ale protože tady by mě nikdo nehledal. Tohle je rajón vlkodlaků.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	644	}{	No a?	}{	No a?	}{	651	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není se čeho bát, mám diplomatickou imunitu.	}
+{	642	}{	No a?	}{	No a?	}{	651	}{	}{	}{	}{	}{	}{	}{	}{	}{	Není se čeho bát, mám diplomatickou imunitu.	}
+{	644	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	651	}{	Za ten požár půjdou vlci po krvi. Honem, padáme!	}{	Za ten požár půjdou vlci po krvi. Honem, padáme!	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	652	}{	A nemůžeme jim říct, že to není naše práce?	}{	A nemůžeme jim říct, že to není naše práce?	}{	661	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mám plán. Oblečeme se jako vlkodlaci a svedeme je na špatnou stopu.	}
 {	653	}{	No tak je sejmeme!	}{	No tak je sejmeme!	}{	671	}{	}{	}{	}{	}{	}{	}{	}{	}{	No tak je povalíme a roztrháme!	}
@@ -281,7 +282,7 @@
 {	752	}{	Kdo bude první?	}{	Kdo bude první?	}{	761	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	První?	}
 {	753	}{	Jestli je hodláš sejmout, máš mou podporu.	}{	Jestli je hodláš sejmout, máš mou podporu.	}{	811	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Máš mou celou bytost a víc nepotřebuješ.	}
 {	754	}{	LaCroixovi urvu palici a Xiao vysaju do poslední kapky.	}{	LaCroixovi urvu palici a Xiao vysaju do poslední kapky.	}{	801	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Nasadím na Xiaino tělo LaCroixovu hlavu, to bude bžunda!	}
-{	761	}{	Už jsem po městě rozeslal svý jednotky, aby udělaly bordel. Kuei-Jinové si myslí, že nás zaměstnávají Kamíci, takže nebudou čekat útok. Víš, co je potřeba udělat, že jo?	}{	Už jsem po městě rozeslal svý jednotky, aby udělaly bordel. Kuei-Jinové si myslí, že nás zaměstnávají Kamíci, takže nebudou čekat útok. Víš, co je potřeba udělat, že jo?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Killxiao = 1; pc.SetQuest("Ming",2)	}{	}{	}{	}{	}{	}{	}{	}
+{	761	}{	Už jsem po městě rozeslal svý jednotky, aby udělaly bordel. Kuei-Jinové si myslí, že nás zaměstnávají Kamíci, takže nebudou čekat útok. Víš, co je potřeba udělat, že jo?	}{	Už jsem po městě rozeslal svý jednotky, aby udělaly bordel. Kuei-Jinové si myslí, že nás zaměstnávají Kamíci, takže nebudou čekat útok. Víš, co je potřeba udělat, že jo?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Killxiao = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	763	}{	To mi stačí. Xiao je mrtvá.	}{	To mi stačí. Xiao je mrtvá.	}{	851	}{	}{	}{	}{	}{	}{	}{	}{	}{	Čínská čtvrť prodělá malou přestavbu.	}
 {	764	}{	Snad po mně nemůžeš chtít, abych vyřídil všechny Kuei-Jiny sám.	}{	Snad po mně nemůžeš chtít, abych vyřídila všechny Kuei-Jiny sama.	}{	791	}{	Humanity 5 & G.Nines_FreeState == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano! A nyní se posaďme a silně si přejme, ať zemřou.	}
 {	771	}{	Vážně? Já myslím, že by byl v dost dobré pozici upevnit si moc, kdyby se mi něco stalo. LaCroix zabije kohokoliv, kdo mu stojí v cestě za absolutní mocí. Třeba tvou stvořitelku - prostě princovi překážela.	}{	Vážně? Já myslím, že by byl v dost dobré pozici upevnit si moc, kdyby se mi něco stalo. LaCroix zabije kohokoliv, kdo mu stojí v cestě za absolutní mocí. Třeba tvýho stvořitele - prostě princovi překážel.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Sire = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -303,13 +304,13 @@
 {	813	}{	Jo, tipuju, že teď jsem ten nejdrsnější bouchač ve městě. Kdo pude první?	}{	Jo, tipuju, že teď jsem ten nejdrsnější mrcha ve městě. Kdo pude první?	}{	761	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Špína mi nevadí a krev také ne.	}
 {	814	}{	Oba dva je nikdy nezastavíme.	}{	Oba dva je nikdy nezastavíme.	}{	791	}{	Humanity 5 & G.Nines_Killxiao == 0	}{	}{	}{	}{	}{	}{	}{	}{	Marnost!	}
 {	821	}{	[Irritated]To mě mělo napadnout, že vykládat něco podělanýmu pošukovi bude ztráta času. Táhni mi z očí, Malku.	}{	[Irritated]To mě mělo napadnout, že vykládat něco podělanýmu pošukovi bude ztráta času. Táhni mi z očí, Malku.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	822	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	822	}{	I am gone.	}{	I am gone.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I am gone.	}
 {	831	}{	Pokud teď odejdeš, nebudeš mít kam jít. Na černé listině Kamarilly už jseš díky LaCroixovi. Sabbati si nedají pokoj, dokud tě neuloví. A v L.A. nebo kdekoliv jinde, kde vlaje prapor Anarchů, tě taky nikdo nepřivítá.	}{	Pokud teď odejdeš, nebudeš mít kam jít. Na černé listině Kamarilly už jseš díky LaCroixovi. Sabbati si nedají pokoj, dokud tě neuloví. A v L.A. nebo kdekoliv jinde, kde vlaje prapor Anarchů, tě taky nikdo nepřivítá.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	832	}{	(Auto-Link)	}{	(Auto-Link)	}{	841	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	841	}{	Bude z tebe osamocený vyvrhel. Takhle chceš skončit, kluku? Páč já myslel, že jsi chytřejší. Nemůžu ti říkat, co máš dělat, je to tvůj osud. Ale jestli odejdeš, budeš zatracený mezi zatracenými. Vážně to chceš?	}{	Bude z tebe osamocený vyvrhel. Takhle chceš skončit, děvče? Páč já myslel, že jsi chytřejší. Nemůžu ti říkat, co máš dělat, je to tvůj osud. Ale jestli odejdeš, budeš zatracená mezi zatracenými. Vážně to chceš?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Choice = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	842	}{	Ne. Takže jak mám očistit svý jméno?	}{	Ne. Takže jak mám očistit svý jméno?	}{	761	}{	G.Nines_Mission == 0	}{	}{	}{	}{	}{	}{	}{	}{	Jak smyji skvrny ze svého jména?	}
 {	845	}{	Asi nemám jinou možnost, než zabít Xiao.	}{	Asi nemám jinou možnost, než zabít Xiao.	}{	861	}{	G.Nines_Mission == 1	}{	}{	}{	}{	}{	}{	}{	}{	Šíp mého osudu již proletěl Xiainou tváří.	}
-{	851	}{	Xiao už je v tomhle městě příliš dlouho. Zařiď, ať je to dnes naposledy.	}{	Xiao už je v tomhle městě příliš dlouho. Zařiď, ať je to dnes naposledy.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Mission = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	851	}{	Xiao už je v tomhle městě příliš dlouho. Zařiď, ať je to dnes naposledy.	}{	Xiao už je v tomhle městě příliš dlouho. Zařiď, ať je to dnes naposledy.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	852	}{	Pokud je to nutný pro ochranu zdejších našinců, udělám to.	}{	Pokud je to nutný pro ochranu zdejších našinců, udělám to.	}{	861	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	Jsem jako superhrdina.	}
 {	854	}{	Pokud nedokáže změnit svou podobu na tank, moc z ní nezůstane.	}{	Pokud nedokáže změnit svou podobu na tank, moc z ní nezůstane.	}{	861	}{	Humanity 5	}{	}{	}{	}{	}{	}{	}{	}{	I když se změní na slunce, vítězství bude mé.	}
 {	855	}{	Zabiju Xiao. Zabiju je všechny. Zbude po mě armáda mrtvol.	}{	Zabiju Xiao. Zabiju je všechny. Zbude po mě armáda mrtvol.	}{	861	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Maso Kuei-Jinů ucpe chodníky a vyrobí království pro mouchy.	}
@@ -324,13 +325,13 @@
 {	874	}{	Je čas jim ukázat, co Anarchové dovedou. Popřej ostatním štěstí.	}{	Je čas jim ukázat, co Anarchové dovedou. Popřej ostatním štěstí.	}{	934	}{	}{	}{	}{	}{	}{	}{	}{	}{	Popřej mi štěstí. Hodně štěstí. Díky!	}
 {	875	}{	Už aby to bylo za náma. Nashle, Ninesi.	}{	Už aby to bylo za náma. Nashle, Ninesi.	}{	934	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už to chci skončit, zdá se mi, že hraji celou věčnost.	}
 {	881	}{	Jsem celej dotrhanej. Nebyl bych ti k ničemu.	}{	Jsem celej dotrhanej. Nebyl bych ti k ničemu.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	882	}{	Xiao je mrtvá.	}{	Xiao je mrtvá.	}{	891	}{	IsDead("MingXiao")	}{	}{	}{	}{	}{	}{	}{	}{	Xiao má problémy existovat...	}
+{	882	}{	Xiao je mrtvá.	}{	Xiao je mrtvá.	}{	891	}{	G.Ming_Dead == 1 and G.Nines_Second == 0	}{	}{	}{	}{	}{	}{	}{	}{	Xiao má problémy existovat...	}
 {	884	}{	Odpočiň si. Nashle.	}{	Odpočiň si. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Až ti Anarchové pošlou pohled na uzdravení, řekni jim, ať ho za mě podepíšou.	}
 {	885	}{	Jo, ti vlkodlaci umí našincům zatopit. Zatím.	}{	Jo, ti vlkodlaci umí našincům zatopit. Zatím.	}{	0	}{	IsDead("Werewolf") or G.Werewolf_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	Něco tady máš. Asi je to zub z vlka.	}
-{	891	}{	Nepochyboval jsem, že tu svini odpravíš. Princátko máme zavřený ve svý věži. Je čas tam vletět a dát LaCroixovi, co mu patří.	}{	Nepochyboval jsem, že tu svini odpravíš. Princátko máme zavřený ve svý věži. Je čas tam vletět a dát LaCroixovi, co mu patří.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	891	}{	Nepochyboval jsem, že tu svini odpravíš. Princátko máme zavřený ve svý věži. Je čas tam vletět a dát LaCroixovi, co mu patří.	}{	Nepochyboval jsem, že tu svini odpravíš. Princátko máme zavřený ve svý věži. Je čas tam vletět a dát LaCroixovi, co mu patří.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	G.Nines_Second = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	892	}{	Chceš jít se mnou?	}{	Chceš jít se mnou?	}{	895	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uděláme já s Nines dohromady deset?	}
-{	895	}{	Nemůžu pro tebe nic udělat, hochu.	}{	Nemůžu pro tebe nic udělat, děvče.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	896	}{	OK.	}{	OK.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pak jsem jednicka.	}
+{	895	}{	Nemůžu pro tebe nic udělat, hochu.	}{	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	896	}{	OK.	}{	OK.	}{	0	}{	}{	G.Nines_Ending = 1	}{	}{	}{	}{	}{	}{	}{	Pak jsem jednicka.	}
 {	901	}{	... To samý, co se stalo už spoustě jiných Anarchů, Malku. Ale o tom už něco víš, že jo?	}{	... To samý, co se stalo už spoustě jiných Anarchů, Malku. Ale o tom už něco víš, že jo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	902	}{	(Auto-Link)	}{	(Auto-Link)	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	907	}{	[Courtroom][Pissed, mumbling under his breath.]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -346,9 +347,9 @@
 {	917	}{	[Lone Wolf Ending]Hey, hear me out!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	918	}{	[Lone Wolf Ending]We could use someone like you!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	919	}{	[Lone Wolf Ending]. . .Kid?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	920	}{	[As Ming Xiao]You- what are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	920	}{	[As Ming-Xiao]You! What are you doing here?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	921	}{	[As Ming Xiao]No-	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	922	}{	[As Ming Xiao]You should get out of here. This place is bad news. Uh. . .Pardon me.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	922	}{	[As Ming-Xiao]You should get out of here. This place is bad news. Uh... pardon me.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	923	}{	Later. . .	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	924	}{	Out. Now.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	925	}{	Yeah.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -358,20 +359,20 @@
 {	929	}{	What?!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	930	}{	Can't do nothing for you, kid.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	931	}{	Nice.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	932	}{	By the way-	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	932	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	933	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	934	}{	Prostě jdi až na konec téhle ulice.	}{	Prostě jdi až na konec téhle ulice.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	934	}{	Prostě jdi až na konec téhle ulice.	}{	Prostě jdi až na konec téhle ulice.	}{	#	}{	}{	pc.SetQuest("Ming",2); G.Nines_Mission = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	935	}{	Dobrá.	}{	Dobrá.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bum!	}
-{	937	}{	(Starting Condition)	}{	}{	881	}{	G.Nines_Mission == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	938	}{	(Starting Condition)	}{	}{	701	}{	G.Story_State == 115	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	939	}{	(Starting Condition)	}{	}{	541	}{	G.Story_State == 85 and G.Player_Anarch == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	940	}{	(Starting Condition)	}{	}{	531	}{	G.Story_State == 85 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	941	}{	(Starting Condition)	}{	}{	521	}{	G.Story_State == 85	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	942	}{	(Starting Condition)	}{	}{	511	}{	G.Nines_Timeup == 1 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	943	}{	(Starting Condition)	}{	}{	481	}{	G.Nines_Timeup == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	944	}{	(Starting Condition)	}{	}{	341	}{	G.Story_State == 15 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	945	}{	(Starting Condition)	}{	}{	331	}{	G.Story_State == 15	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	946	}{	(Starting Condition)	}{	}{	321	}{	G.Story_State == 10 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	947	}{	(Starting Condition)	}{	}{	311	}{	G.Story_State == 10 and G.Nines_Chat == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	948	}{	(Starting Condition)	}{	}{	101	}{	G.Story_State == 10	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	949	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	936	}{	(Starting Condition)	}{	}{	881	}{	G.Nines_Mission == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	937	}{	(Starting Condition)	}{	}{	701	}{	G.Story_State == 115	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	938	}{	(Starting Condition)	}{	}{	541	}{	G.Story_State == 85 and G.Player_Anarch == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	939	}{	(Starting Condition)	}{	}{	531	}{	G.Story_State == 85 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	940	}{	(Starting Condition)	}{	}{	521	}{	G.Story_State == 85	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	941	}{	(Starting Condition)	}{	}{	511	}{	G.Nines_Timeup == 1 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	942	}{	(Starting Condition)	}{	}{	481	}{	G.Nines_Timeup == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	943	}{	(Starting Condition)	}{	}{	341	}{	G.Story_State == 15 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	944	}{	(Starting Condition)	}{	}{	331	}{	G.Story_State == 15	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	945	}{	(Starting Condition)	}{	}{	321	}{	G.Story_State == 10 and G.Nines_Scorn == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	946	}{	(Starting Condition)	}{	}{	311	}{	G.Story_State == 10 and G.Nines_Chat == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	947	}{	(Starting Condition)	}{	}{	101	}{	G.Story_State == 10	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	948	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

@@ -15,9 +15,9 @@
 {	43	}{	Prostě mě pusťte.	}{	Prostě mě pusťte.	}{	51	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vyšlete mě rychle na vrchol slonovinové věže.	}
 {	51	}{	Moc rád bych vám otevřel, ale podle bezpečnostní směrnice číslo 916 pro tuto budovu se musím ujistit, že jste očekáván, než zpřístupním výtah. Mrzí mě, že musím být tak příkrý, ale na takovéto místo člověk nenarazí každý den.	}{	Moc rád bych vám otevřel, ale podle bezpečnostní směrnice číslo 916 pro tuto budovu se musím ujistit, že jste očekávána, než zpřístupním výtah. Mrzí mě, že musím být tak příkrý, ale na takovéto místo člověk nenarazí každý den.	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Jdu za LaCroixem.	}{	Jdu za LaCroixem.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jméno, které hledám, je LaCroix.	}
-{	53	}{	Ihned otevřete dveře.	}{	Ihned otevřete dveře.	}{	71	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	Otevři mi nebeskou pramici.	}
+{	53	}{	Ihned otevřete dveře.	}{	Ihned otevřete dveře.	}{	71	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	Otevřete mi plavidlo do nebes.	}{	Otevřete mi plavidlo do nebes.	}{	71	}{	Dementation 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	55	}{	Ihned otevřete dveře.	}{	Ihned otevřete dveře.	}{	71	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	Otevři mi nebeskou pramici.	}
+{	55	}{	Ihned otevřete dveře.	}{	Ihned otevřete dveře.	}{	71	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	56	}{	Pusťte mě nahoru, prosím.	}{	Pusťte mě nahoru, prosím.	}{	71	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	61	}{	Myslíte Sebastiana LaCroixe z LaCroix Foundation nebo Dwayna LaCroixe ze společnosti Batolecí výživa?	}{	Myslíte Sebastiana LaCroixe z LaCroix Foundation nebo Dwayna LaCroixe ze společnosti Batolecí výživa?	}{	#	}{	npc.SetDisposition("PrinceSitting", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	62	}{	Sebastiana LaCroixe.	}{	Sebastiana LaCroixe.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Sebastiana LaCroixe.	}
@@ -134,7 +134,7 @@
 {	366	}{	Zeptej se sám sebe, co je důležitější. Tvá mizerně placená práce nebo tvůj život?	}{	Zeptej se sám sebe, co je důležitější. Tvá mizerně placená práce nebo tvůj život?	}{	0	}{	Persuasion 9	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	Když ti dá smrt druhou šanci, budeš bojovat nebo utečeš?	}
 {	367	}{	Utíkej pryč.	}{	Utíkej pryč.	}{	0	}{	Dominate 1	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	368	}{	Pašíku, ty nevíš, že jsi v rožnící jámě? Začíná tu být horko...	}{	Pašíku, ty nevíš, že jsi v rožnící jámě? Začíná tu být horko...	}{	0	}{	Dementation 1	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	Pašíku, ty nevíš, že jsi v rožnící jámě? Začíná tu být horko...	}
-{	369	}{ Utíkej, smrtelníku! }{ Utíkej, smrtelníku! }{ 0 }{ Presence 1 & G.Patch_Plus == 1 }{ G.Dialog_Presence = 1; dialogParticles(); G.Chunk_Run = 1 }{ }{ }{ }{ }{ }{ }{ }
+{	369	}{	Utíkej, smrtelníku!	}{	Utíkej, smrtelníku!	}{	0	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles(); G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	370	}{	Utíkej pryč.	}{	Utíkej pryč.	}{	0	}{	Thaumaturgy 1 & G.Patch_Plus == 1	}{	dialogParticles(); G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	371	}{	Je mi líto, buchtičko, není to osobní, pochop, ale pan LaCroix říkal, že už sem nesmíš chodit a že tě mám vyprovodit ven... Doufám, že to chápeš.	}{	Je mi líto, buchtičko, není to osobní, pochop, ale pan LaCroix říkal, že už sem nesmíš chodit a že tě mám vyprovodit ven... Doufám, že to chápeš.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	372	}{	Nechci ti něco udělat, takže se seber a běž.	}{	Nechci ti něco udělat, takže se seber a běž.	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nechci rozlít tvůj džem, cukrový koblížku.	}
@@ -145,9 +145,9 @@
 {	377	}{	Uteč, smrtelníku!	}{	Uteč, smrtelníku!	}{	0	}{	Presence 1 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles(); G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	378	}{	Myslím, že tohle je konec. Tedy tvého života.	}{	Myslím, že tohle je konec. Tedy tvého života.	}{	0	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	Když ses dnes ráno probudil, napadlo tě, že zemřeš?	}
 {	379	}{	Teď máš šanci si zahrát na hrdinu. Zkus mě zastavit.	}{	Teď máš šanci si zahrát na hrdinu. Zkus mě zastavit.	}{	381	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dělej zeď, pokud musíš, ale varuji tě, že jsem demoliční koule.	}
-{	380	}{	Co kdybych nejel za LaCroixem, ale chtěl se jen podívat na střechu?	}{	Co kdybych nejela za LaCroixem, ale chtěla se jen podívat na střechu?	}{	421	}{	Persuasion 10 & G.Patch_Plus == 1	}{	G.Chunk_Skip = 1	}{	}{	}{	}{	}{	}{	}{ Ale co když se chci pouze pokochat výhledem ze střechy?	}
+{	380	}{	Co kdybych nejel za LaCroixem, ale chtěl se jen podívat na střechu?	}{	Co kdybych nejela za LaCroixem, ale chtěla se jen podívat na střechu?	}{	421	}{	Persuasion 10 & G.Patch_Plus == 1	}{	G.Chunk_Skip = 1	}{	}{	}{	}{	}{	}{	}{	Ale co když se chci pouze pokochat výhledem ze střechy?	}
 {	381	}{	No tak, prostě odejděte, ano? Nerad bych použil sílu, ale mám povoleno ji použít. Nenuťte mě k tomu, šéfe.	}{	No tak, prostě odejděte, ano? Nerad bych použil sílu, ale mám povoleno ji použít. Nenuťte mě k tomu, slečinko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	382	}{	Jedu nahoru. Můžeš mě zkusit zastavit nebo můžeš odejít.	}{	Jedu nahoru. Můžeš mě zkusit zastavit nebo můžeš odejít.	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	382	}{	Jedu nahoru. Můžeš mě zkusit zastavit nebo můžeš odejít.	}{	Jedu nahoru. Můžeš mě zkusit zastavit nebo můžeš odejít.	}{	401	}{	}{	}{	}{	}{	}{	}{	}{	}{	My highway has no exit. You can crash or you can swerve.	}
 {	383	}{	Dávám ti deset sekund, aby ses ztratil.	}{	Dávám ti deset sekund, aby ses ztratil.	}{	0	}{	Intimidate 8	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	Ušetřím tě jen následující tři vteřiny. 1...	}
 {	384	}{	Zeptej se sám sebe, co je důležitější. Tvá mizerně placená práce nebo tvůj život?	}{	Zeptej se sám sebe, co je důležitější. Tvá mizerně placená práce nebo tvůj život?	}{	0	}{	Persuasion 9	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	Když ti dá smrt druhou šanci, budeš bojovat nebo utečeš?	}
 {	385	}{	Utíkej pryč.	}{	Utíkej pryč.	}{	0	}{	Dominate 1	}{	G.Chunk_Run = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -159,8 +159,8 @@
 {	391	}{	Cože?	}{	Cože?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	392	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	G.Chunk_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	401	}{	Pokud neodejdete, tak... tak nemám na vybranou.	}{	Pokud neodejdete, tak... tak nemám na vybranou.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	402	}{ Jo, vybíráš si smrt. }{ Jo, vybíráš si smrt. }{ 0 }{ }{ G.Chunk_Attack = 1 }{ }{ }{ }{ }{ }{ }{ Nežít nebo nežít, to není otázka. }
-{	403	}{ A co kdybych vyjel až na střechu a ne za LaCroixem? }{ A co kdybych vyjela až na střechu a ne za LaCroixem? }{ 421 }{ Persuasion 10 & G.Patch_Plus == 1 }{ G.Chunk_Skip = 1 }{ }{ }{ }{ }{ }{ }{ Ale co když se chci místo toho raději pokochat pohledem ze střechy? }
+{	402	}{	Jo, vybíráš si smrt.	}{	Jo, vybíráš si smrt.	}{	0	}{	}{	G.Chunk_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Nežít nebo nežít, to není otázka.	}
+{	403	}{	A co kdybych vyjel až na střechu a ne za LaCroixem?	}{	A co kdybych vyjela až na střechu a ne za LaCroixem?	}{	421	}{	Persuasion 10 & G.Patch_Plus == 1	}{	G.Chunk_Skip = 1	}{	}{	}{	}{	}{	}{	}{	Ale co když se chci místo toho raději pokochat pohledem ze střechy?	}
 {	411	}{	Myslím, že pan LaCroix vás neočekává. Vlastně mi řekl, že vás mám zadržet, pokud byste přišel.	}{	Myslím, že pan LaCroix vás neočekává. Vlastně mi řekl, že vás mám zadržet, pokud byste přišla.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	412	}{	To, co pro něj mám, se mu bude líbit.	}{	To, co pro něj mám, se mu bude líbit.	}{	421	}{	}{	}{	}{	}{	}{	}{	}{	}{	Bude hltat má slova jako vy hltáte cukrové těsto.	}
 {	413	}{	Pusť mě dovnitř.	}{	Pusť mě dovnitř.	}{	421	}{	Dominate 1	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -170,8 +170,8 @@
 {	417	}{	Skutečně? Jen si mě chceš na pár minut uzmout, že jo?	}{	Skutečně? Jen si mě chceš na pár minut uzmout, že jo?	}{	421	}{	Seduction 8 & G.Chunk_Seduce == 1	}{	}{	}{	}{	}{	}{	}{	}{	Tak zadržet. A chceš mě přitlačit k zemi nebo mi dát pouta, gumídku?	}
 {	418	}{	Oba víme, že pan LaCroix si potrpí na silná slova. Jde jen o obchod.	}{	Oba víme, že pan LaCroix si potrpí na silná slova. Jde jen o obchod.	}{	421	}{	Persuasion 8	}{	}{	}{	}{	}{	}{	}{	}{	Jeho kručení v břiše ti bude dlouho znít v uších, pokud mě nepustíš.	}
 {	421	}{	No tak... asi to bude v pořádku. Jeďte nahoru. Páni, doufám, že mi za to nezabaví mou svítilnu.	}{	No tak... asi to bude v pořádku. Jeďte nahoru. Páni, doufám, že mi za to nezabaví mou svítilnu.	}{	#	}{	}{	G.Chunk_Open = 6	}{	}{	}{	}{	}{	}{	}{	}
-{	422 }{ Díky! }{ Díky! }{ 0 }{ G.Chunk_Skip == 0 }{ }{ }{ }{ }{ }{ }{ }{ Dík, dík, dík. }
-{	423 }{ Díky! }{ Díky! }{ 0 }{ G.Chunk_Skip == 1 }{ G.Chunk_Skip = 2 }{ }{ }{ }{ }{ }{ }{ Dík, dík, dík. }{	431	}{	[Scared]Vy... Držte se zpátky! Nevím, co jste zač, ale... radím vám vrátit se tam, odkud jste přišel! A myslím to vážně!	}{	[Scared]Vy... Držte se zpátky! Nevím, co jste zač, ale... radím vám vrátit se tam, odkud jste přišla! A myslím to vážně!	}{	#	}{	}{	G.Chunk_Spooked = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	422	}{	Díky!	}{	Díky!	}{	0	}{	G.Chunk_Skip == 0	}{	}{	}{	}{	}{	}{	}{	}{	Dík, dík, dík.	}
+{	423	}{	Díky!	}{	Díky!	}{	0	}{	G.Chunk_Skip > 0	}{	G.Chunk_Skip = 2	}{	}{	}{	}{	}{	}{	}{	Dík, dík, dík.	}
 {	431	}{	[Scared]Vy... Držte se zpátky! Nevím, co jste zač, ale... radím vám vrátit se tam, odkud jste přišel! A myslím to vážně!	}{	[Scared]Vy... Držte se zpátky! Nevím, co jste zač, ale... radím vám vrátit se tam, odkud jste přišla! A myslím to vážně!	}{	#	}{	}{	G.Chunk_Spooked = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	432	}{	Tak já jdu.	}{	Tak já jdu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	433	}{	Musím za  LaCroixem.	}{	Musím za  LaCroixem.	}{	441	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -190,7 +190,7 @@
 {	481	}{	Teď vás tam pustit nemůžu.	}{	Teď vás tam pustit nemůžu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	482	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	491	}{	Nemám prý nikomu otevírat, je mi líto, šéfiku.	}{	Nemám prý nikomu otevírat, je mi líto, slečinko.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	492	}{	(Auto-Link)	}{	(Auto-Link)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	492	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	501	}{	Obávám se, že teď vás tam pustit nemohu.	}{	Obávám se, že teď vás tam pustit nemohu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	502	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	511	}{	[Like Chunk, but distracted]Hmm? Jo, jeďte nahoru.	}{	[Like Chunk, but distracted]Hmm? Jo, jeďte nahoru.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -217,6 +217,8 @@
 {	612	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	621	}{	Dej ty pracky pryč!	}{	Dej ty pracky pryč!	}{	#	}{	}{	G.Chunk_Reset = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	622	}{	Omlouvám se.	}{	Omlouvám se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Uups.	}
+{	631	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	641	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	650	}{	(Starting Condition)	}{	}{	421	}{	G.Chunk_Skip == 2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	651	}{	(Starting Condition)	}{	}{	621	}{	G.Chunk_Reset == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	652	}{	(Starting Condition)	}{	}{	461	}{	G.Chunk_Spooked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

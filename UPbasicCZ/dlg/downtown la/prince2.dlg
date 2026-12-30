@@ -5,7 +5,7 @@
 {	13	}{	Všichni ve městě vás za vaše vůdcovství respektují.	}{	Všichni ve městě vás za vaše vůdcovství respektují.	}{	31	}{	Persuasion 6	}{	}{	}{	}{	}{	}{	}{	}{	Ne! To vy nosíte v této rodině kalhoty! Město vás zbožňuje!	}
 {	14	}{	Kdyby vaše rozhodnutí bylo čas od času správné, nikdo by si nestěžoval.	}{	Kdyby vaše rozhodnutí bylo čas od času správné, nikdo by si nestěžoval.	}{	41	}{	}{	G.Prince_Reaction = G.Prince_Reaction -1	}{	}{	}{	}{	}{	}{	}{	A k tomu ještě šaškovská čapka. Na tu nezapomeňte.	}
 {	15	}{	Budu se tvářit, že rozumím. K čemu míříte?	}{	Budu se tvářit, že rozumím. K čemu míříte?	}{	21	}{	not IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	17	}{	Víc! Jen víc! Opakovat! Takový roztomilý melodramatický monolog. Potlesk!	}{	Víc! Jen víc! Opakovat! Takový roztomilý melodramatický monolog. Potlesk!	}{	1191	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	Víc! Jen víc! Opakovat! Takový roztomilý melodramatický monolog. Potlesk!	}
+{	17	}{	Víc! Jen víc! Opakovat! Takový roztomilý melodramatický monolog. Potlesk!	}{	Víc! Jen víc! Opakovat! Takový roztomilý melodramatický monolog. Potlesk!	}{	1191	}{	IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	21	}{	Bude vyhlášena štvanice na Ninese Rodrigueze za vraždu Alistaira Grouta. Jeho poprava je jen otázkou času. Zažehnul jsem zápalnou šňůru, pokud se rozhoří válka, bude to má hlava, která skončí na kůlu.	}{	Bude vyhlášena štvanice na Ninese Rodrigueze za vraždu Alistaira Grouta. Jeho poprava je jen otázkou času. Zažehnul jsem zápalnou šňůru, pokud se rozhoří válka, bude to má hlava, která skončí na kůlu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	(Auto-Link)	}{	(Auto-Link)	}{	51	}{	G.Prince_Reaction >= 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	23	}{	(Auto-Link)	}{	(Auto-Link)	}{	61	}{	G.Prince_Reaction < -3	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -27,8 +27,8 @@
 {	81	}{	Ukraden?!	}{	Ukraden?!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Já--	}{	Já--	}{	91	}{	G.Prince_Reaction >= -3	}{	}{	}{	}{	}{	}{	}{	}{	Já--	}
 {	83	}{	Ukra--	}{	Ukra--	}{	91	}{	G.Prince_Reaction >= -3	}{	}{	}{	}{	}{	}{	}{	}{	Ukra--	}
-{	84	}{	Já--	}{	Já--	}{	1257	}{	G.Prince_Reaction < -3	}{	}{	}{	}{	}{	}{	}{	}{	Já--	}
-{	85	}{	Ukra--	}{	Ukra--	}{	1257	}{	G.Prince_Reaction < -3	}{	}{	}{	}{	}{	}{	}{	}{	Ukra--	}
+{	84	}{	Já--	}{	Já--	}{	1257	}{	G.Prince_Reaction < -3	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	85	}{	Ukra--	}{	Ukra--	}{	1257	}{	G.Prince_Reaction < -3	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	91	}{	[Furious]UKRADEN?! JAK? [Grunts in frustration/rage]Kdo by...? [Pauses, then, revelation]Gary. Gary, ty jeden proradný červe. Měl jsem tvou zradu čekat, ty kryso.	}{	[Furious]UKRADEN?! JAK? [Grunts in frustration/rage]Kdo by...? [Pauses, then, revelation]Gary. Gary, ty jeden proradný červe. Měl jsem tvou zradu čekat, ty kryso.	}{	#	}{	}{	G.Story_State = 35; pc.SetQuest("Museum",3)	}{	}{	}{	}{	}{	}{	}{	}
 {	92	}{	Gary?	}{	Gary?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Já též. Kdo je Gary?	}
 {	93	}{	Nechcete mi říct, kdo je sakra ten Gary?	}{	Nechcete mi říct, kdo je sakra ten Gary?	}{	101	}{	}{	}{	}{	}{	}{	}{	}{	}{	Gary... Gary... To jméno nic neznamená.	}
@@ -38,8 +38,8 @@
 {	111	}{	Chci ho najít! Chci ho...[stops himself from saying 'killed'] najít. Někdo by mohl sarkofág zneužít a způsobit ve městě kdovíjakou katastrofu... Pokud by padl do nesprávných rukou...	}{	Chci ho najít! Chci ho...[stops himself from saying 'killed'] najít. Někdo by mohl sarkofág zneužít a způsobit ve městě kdovíjakou katastrofu... Pokud by padl do nesprávných rukou...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	112	}{	Půjdu najít Garyho a ten sarkofág.	}{	Půjdu najít Garyho a ten sarkofág.	}{	141	}{	}{	G.Prince_Reaction = G.Prince_Reaction +1	}{	}{	}{	}{	}{	}{	}{	Dovolte mi dohledat toho Garyho.	}
 {	113	}{	Když říkáte 'chci ho najít', myslíte přitom na mě, že?	}{	Když říkáte 'chci ho najít', myslíte přitom na mě, že?	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejprve mrtvý muž, pak stará krabice, teď Gary... Je to jako vymetání odpadků.	}
-{	114	}{	A jakou má pro vás ten sarkofág cenu? Mohl bych vám ho najít.	}{	A jakou má pro vás ten sarkofág cenu? Mohla bych vám ho najít.	}{	121	}{	}{	G.Prince_Reaction = G.Prince_Reaction -1	}{	}{	}{	}{	}{	}{	}{	Kolik zlata za sarkofág?	}
-{	115	}{	Tak hodně štěstí. Odcházím.	}{	Tak hodně štěstí. Odcházím.	}{	131	}{	}{	G.Prince_Reaction = G.Prince_Reaction -1	}{	}{	}{	}{	}{	}{	}{	Ať se na vás přitom usmívá Štěstěna. Sbohem.	}
+{	114	}{	A jakou má pro vás ten sarkofág cenu? Mohl bych vám ho najít.	}{	A jakou má pro vás ten sarkofág cenu? Mohla bych vám ho najít.	}{	121	}{	}{	G.Prince_Reaction = G.Prince_Reaction -1	}{	}{	}{	}{	}{	}{	}{	}
+{	115	}{	Tak hodně štěstí. Odcházím.	}{	Tak hodně štěstí. Odcházím.	}{	131	}{	}{	G.Prince_Reaction = G.Prince_Reaction -1	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	Ten sakrofág mi najdeš, protože jsem ti jeho nalezení již svěřil. A zatím se ti nepodařilo ho přinést zpět, mám pravdu?	}{	Ten sakrofág mi najdeš, protože jsem ti jeho nalezení již svěřil. A zatím se ti nepodařilo ho přinést zpět, mám pravdu?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Ano, ale--	}{	Ano, ale--	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Dvojsmyslný úk--	}
 {	123	}{	Mějte roz--	}{	Mějte roz--	}{	141	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hmm...	}
@@ -52,7 +52,7 @@
 {	151	}{	Hollywoodský baron je Anarch jménem Izák. Je podstatně zdvořilejší než Anarchové v centru, přesto se nezdráhá dávat najevo svou nedůvěru ke mně. Mohl by vědět, jak Nosferatu kontaktovat.	}{	Hollywoodský baron je Anarch jménem Izák. Je podstatně zdvořilejší než Anarchové v centru, přesto se nezdráhá dávat najevo svou nedůvěru ke mně. Mohl by vědět, jak Nosferatu kontaktovat.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	152	}{	(Auto-Link)	}{	(Auto-Link)	}{	161	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	161	}{	Najdi Garyho a přiměj ho mluvit. Sarkofág by mohl být použit proti nám. Nevracej se, dokud jej nebudeš mít. Já nyní musím vyhlásit tu štvanici - a nést hlavní nápor následků. [To sheriff]Vyprovoď ho.	}{	Najdi Garyho a přiměj ho mluvit. Sarkofág by mohl být použit proti nám. Nevracej se, dokud jej nebudeš mít. Já nyní musím vyhlásit tu štvanici - a nést hlavní nápor následků. [To sheriff]Vyprovoď ji.	}{	#	}{	}{	Whisper("Quest"); G.Chunk_Open = 0; G.Prince_Gary = 1; G.Hollywood_Open = 1; G.Prince_Escort = 1; pc.SetQuest("Sarcophagus",1)	}{	}{	}{	}{	}{	}{	}{	}
-{	162	}{	...	}{	...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	162	}{	...	}{	...	}{	0	}{	}{	G.Wesp_Escort = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	171	}{	[Overjoyed]Mé zázračné dítě je zpět! Věděl jsem, že z celého mého dvora, jedině ty tento úkol dotáhneš do úspěšného konce. Ankarský sarkofág je konečně náš!	}{	[Overjoyed]Mé zázračné dítě je zpět! Věděl jsem, že z celého mého dvora, jedině ty tento úkol dotáhneš do úspěšného konce. Ankarský sarkofág je konečně náš!	}{	#	}{	}{	G.Prince_Reaction = G.Prince_Reaction +2; G.Story_State = 65; pc.SetQuest("Sarcophagus",4)	}{	}{	}{	}{	}{	}{	}{	}
 {	172	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	181	}{	Výborně! Někteří z mého dvora měli své pochybnosti, pokud jde o tvé schopnosti, ale vidím, že jsem důvěřoval správné osobě. Ankarský sarkofág je konečně náš!	}{	Výborně! Někteří z mého dvora měli své pochybnosti, pokud jde o tvé schopnosti, ale vidím, že jsem důvěřoval správné osobě. Ankarský sarkofág je konečně náš!	}{	#	}{	}{	G.Prince_Reaction = G.Prince_Reaction +2; G.Story_State = 65; pc.SetQuest("Sarcophagus",4)	}{	}{	}{	}{	}{	}{	}{	}
@@ -324,7 +324,7 @@
 {	1001	}{	Ty... Tys mě zradil... Dával jsem ti rady... zodpovědnost... příležitosti... moc... a ty nyní vstoupíš do mé budovy, zmrzačíš mou organizaci, pozabíjíš mé nejbližší spolupracovníky... Jidáši... ďáble... Myslíš, žes mě porazil? Pořád mám ten sarkofág.	}{	Ty... Tys mě zradila... Dával jsem ti rady... zodpovědnost... příležitosti... moc... a ty nyní vstoupíš do mé budovy, zmrzačíš mou organizaci, pozabíjíš mé nejbližší spolupracovníky... Jidáši... ďáble... Myslíš, žes mě porazila? Pořád mám ten sarkofág.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1002	}{	Ale nemáte ho čím otevřít, narozdíl ode mě.	}{	Ale nemáte ho čím otevřít, narozdíl ode mě.	}{	1021	}{	}{	}{	}{	}{	}{	}{	}{	}{	A já mám zase klíč.	}
 {	1003	}{	A já mám ten klíč, zkurvysyne.	}{	A já mám ten klíč, zkurvysyne.	}{	1021	}{	}{	}{	}{	}{	}{	}{	}{	}{	HA HA HA... Had v rukavicích, ale já mám vaše ruce.	}
-{	1004	}{	Chtěl jsi mě zabít, LaCroixi!	}{	Chtěl jsi mě zabít, LaCroixi!	}{	1031	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžete mě zkusit upéct, zarámovat, nakrmit mě psům, ale pořád jsem zde.	}
+{	1004	}{	Chtěl jsi mě zabít, LaCroixi!	}{	Chtěl jsi mě zabít, LaCroixi!	}{	1021	}{	}{	}{	}{	}{	}{	}{	}{	}{	Můžete mě zkusit upéct, zarámovat, nakrmit mě psům, ale pořád jsem zde.	}
 {	1011	}{	Jaká stvořitelka, takové dítě. Měl jsem tě tehdy zabít. Jak by mohlo něco tak podřadného jako ty zranit mě? Myslíš si, že jsi všechny porazil, ale já mám stále svůj sarkofág.	}{	Jaký stvořitel, takové dítě. Měl jsem tě tehdy zabít. Jak by mohlo něco tak podřadného jako ty zranit mě? Myslíš si, že jsi všechny porazila, ale já mám stále svůj sarkofág.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1012	}{	Ale nemáte ho čím otevřít, narozdíl ode mě.	}{	Ale nemáte ho čím otevřít, narozdíl ode mě.	}{	1021	}{	}{	}{	}{	}{	}{	}{	}{	}{	A já mám zase klíč.	}
 {	1013	}{	A já mám ten klíč, zkurvysyne.	}{	A já mám ten klíč, zkurvysyne.	}{	1021	}{	}{	}{	}{	}{	}{	}{	}{	}{	HA HA HA... Had v rukavicích, ale já mám vaše ruce.	}
@@ -332,11 +332,11 @@
 {	1022	}{	Z čeho se tak radujete?	}{	Z čeho se tak radujete?	}{	1031	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jste šťasten? Už tu padla poznámka o mém klíčí?	}
 {	1023	}{	No tak si ho pojďte vzít, když ho tak chcete.	}{	No tak si ho pojďte vzít, když ho tak chcete.	}{	1031	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zkuste mi ho vzít... Prosím!	}
 {	1024	}{	Zavři už ten rypák, ty nudnej žabožroutskej zmrde. Je po prdeli.	}{	Zavři už ten rypák, ty nudnej žabožroutskej zmrde. Je po prdeli.	}{	1031	}{	}{	}{	}{	}{	}{	}{	}{	}{	Prý jsou břicha princů plná zlata. Zjistíme to.	}
-{	1031	}{	[Smirks, giggles to self. Domination line]Dej mi ten klíč.	}{	[Smirks, giggles to self. Domination line]Dej mi ten klíč.	}{	#	}{	}{	dominatePlayer() }{	}{	}{	}{	}{	}{	}{	}
+{	1031	}{	[Smirks, giggles to self. Domination line]Dej mi ten klíč.	}{	[Smirks, giggles to self. Domination line]Dej mi ten klíč.	}{	#	}{	}{	dominatePlayer()	}{	}{	}{	}{	}{	}{	}{	}
 {	1032	}{	Nedám...	}{	Nedám...	}{	1041	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ne-e.	}
 {	1033	}{	Nikdy.	}{	Nikdy.	}{	1041	}{	}{	}{	}{	}{	}{	}{	}{	}{	HA HA HA...	}
 {	1034	}{	Naser si!	}{	Naser si!	}{	1041	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nestane se.	}
-{	1041	}{	[Domination line, angry]Říkám, dej mi ten klíč!	}{	[Domination line, angry]Říkám, dej mi ten klíč!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1041	}{	[Domination line, angry]Říkám, dej mi ten klíč!	}{	[Domination line, angry]Říkám, dej mi ten klíč!	}{	#	}{	}{	dominatePlayer()	}{	}{	}{	}{	}{	}{	}{	}
 {	1042	}{	Nesnažte se mě zase dominovat...	}{	Nesnažte se mě zase dominovat...	}{	0	}{	G.Story_State != 120 and G.Story_State != 105	}{	G.Prince_Decision = 1	}{	}{	}{	}{	}{	}{	}{	Hele, nějak to nefunguje.	}
 {	1043	}{	Sedněte si, LaCroixi.	}{	Sedněte si, LaCroixi.	}{	0	}{	G.Story_State != 120 and G.Story_State != 105	}{	G.Prince_Decision = 1	}{	}{	}{	}{	}{	}{	}{	HA HA HA... Sedni.	}
 {	1044	}{	Polibte si prdel!	}{	Polibte si prdel!	}{	0	}{	G.Story_State != 120 and G.Story_State != 105	}{	G.Prince_Decision = 1	}{	}{	}{	}{	}{	}{	}{	Mám vám dát pěstí do obličeje? S radostí!	}
@@ -347,8 +347,8 @@
 {	1052	}{	Zradil jste Kamarillu. Uvidíme se na popravě.	}{	Zradil jste Kamarillu. Uvidíme se na popravě.	}{	0	}{	G.Story_State == 120 and G.Patch_Plus == 0	}{	G.Prince_Regent = 1	}{	}{	}{	}{	}{	}{	}{	Opona zanedlouho padne. Poté, co ještě jednou vstoupíte na jeviště.	}
 {	1053	}{	Zradil jste Kamarillu. Uvidíme se na popravě.	}{	Zradil jste Kamarillu. Uvidíme se na popravě.	}{	0	}{	G.Story_State == 120 and G.Patch_Plus == 1	}{	G.Prince_Regent = 1; pc.SetQuest("Prince",8)	}{	}{	}{	}{	}{	}{	}{	Opona zanedlouho padne. Poté, co ještě jednou vstoupíte na jeviště.	}
 {	1054	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	0	}{	G.Story_State == 120 and G.Patch_Plus == 0	}{	G.Prince_Regent = 1	}{	}{	}{	}{	}{	}{	}{	Podívejme, kdo doopravdy jste...	}
-{	1055	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	0	}{	G.Story_State == 120 and G.Patch_Plus == 1	}{	G.Prince_Regent = 1; pc.SetQuest("Prince",5)	}{	}{	}{	}{	}{	}{	}{	Podívejme, kdo doopravdy jste...	}
-{	1056	}{	Vaše drahé město ovládnou Sabbati. A z vás bude brzy stvůra klanu Tzimisce.	}{	Vaše drahé město ovládnou Sabbati. A z vás bude brzy stvůra klanu Tzimisce.	}{	0	}{	G.Story_State == 105	}{	G.Sabbat_Ending = 1	}{	}{	}{	}{	}{	}{	}{	Kainův meč teď vládne městu andělů. A vy budete přetvořen pánem masa.	}
+{	1055	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	Město skutečně potřebuje vůdce, prý budou hledat nového prince.	}{	0	}{	G.Story_State == 120 and G.Patch_Plus == 1	}{	G.Prince_Regent = 1; pc.SetQuest("Prince",8)	}{	}{	}{	}{	}{	}{	}{	Podívejme, kdo doopravdy jste...	}
+{	1056	}{	Vaše drahé město ovládnou Sabbati. A z vás bude brzy stvůra klanu Tzimisce.	}{	Vaše drahé město ovládnou Sabbati. A z vás bude brzy stvůra klanu Tzimisce.	}{	0	}{	G.Story_State == 105	}{	G.Sabbat_Ending = 1; pc.SetQuest("Prince",5)	}{	}{	}{	}{	}{	}{	}{	Kainův meč teď vládne městu andělů. A vy budete přetvořen pánem masa.	}
 {	1061	}{	[Wounded]Takto nemohu skončit... Nechápeš? Kuei-Jinové nás pozabíjejí... Nesmím prohrát. Otevřu sarkofág, vybuduji říši... Neskončím tady...	}{	[Wounded]Takto nemohu skončit... Nechápeš? Kuei-Jinové nás pozabíjejí... Nesmím prohrát. Otevřu sarkofág, vybuduji říši... Neskončím tady...	}{	#	}{	}{	npc.SetDisposition("Damaged", 1)	}{	}{	}{	}{	}{	}{	}{	}
 {	1062	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	0	}{	G.Story_State == 125 and G.Patch_Plus == 0	}{	G.Prince_Givekey = 1	}{	}{	}{	}{	}{	}{	}{	Že by to otevřelo mé tělo? Hi hi... Ha haha, nechám to vám. Jsem pryč, jako vy.	}
 {	1063	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	0	}{	G.Story_State == 125 and G.Patch_Plus == 1	}{	G.Prince_Givekey = 1; pc.SetQuest("Prince",9)	}{	}{	}{	}{	}{	}{	}{	Že by to otevřelo mé tělo? Hi hi... Ha haha, nechám to vám. Jsem pryč, jako vy.	}
@@ -358,7 +358,7 @@
 {	1067	}{	Asi vezmu svůj klíč a kouknu se do svého sarkofágu.	}{	Asi vezmu svůj klíč a kouknu se do svého sarkofágu.	}{	0	}{	G.Patch_Plus == 1	}{	G.Prince_Keepkey = 1; pc.SetQuest("Prince",10)	}{	}{	}{	}{	}{	}{	}{	Hmm... Copak je v krabici? Kdo to ví? Počkat, já mám klíč!	}
 {	1068	}{	Je to moje. Všechno je to moje. Já vyhrál. Los angeles se podřídí mé vůli.	}{	Je to moje. Všechno je to moje. Já vyhrála. Los angeles se podřídí mé vůli.	}{	0	}{	G.Patch_Plus == 0	}{	G.Prince_Keepkey = 1	}{	}{	}{	}{	}{	}{	}{	Já mám klíč! Jsem vítěz! Podívejme se tedy na tu úžasnou kořist!	}
 {	1069	}{	Je to moje. Všechno je to moje. Já vyhrál. Los angeles se podřídí mé vůli.	}{	Je to moje. Všechno je to moje. Já vyhrála. Los angeles se podřídí mé vůli.	}{	0	}{	G.Patch_Plus == 1	}{	G.Prince_Keepkey = 1; pc.SetQuest("Prince",10)	}{	}{	}{	}{	}{	}{	}{	Já mám klíč! Jsem vítěz! Podívejme se tedy na tu úžasnou kořist!	}
-{	1070	}{	Jednou jsem viděl tajného vlka, chci vidět i tajný konec!	}{	Jednou jsem viděla tajného vlka, chci vidět i tajný konec!	}{	0	}{	G.Patch_Plus == 1 and G.Lucky_Wolf > 0	}{	G.Wolf_Ending = 1; pc.SetQuest("Prince",11)	}{	}{	}{	}{	}{	}{	}{	}
+{	1070	}{	Jednou jsem viděl tajného vlka, chci vidět i tajný konec!	}{	Jednou jsem viděla tajného vlka, chci vidět i tajný konec!	}{	0	}{	G.Patch_Plus == 1 and G.Lucky_Wolf > 0	}{	G.Wolf_Ending = 1; pc.SetQuest("Prince",11)	}{	}{	}{	}{	}{	}{	}{	I saw the easter wolfie, now I want to see the easter ending!	}
 {	1071	}{	[Astounded, happy, laughs]Blázne! Bylo to v tvých rukou - celé Los Angeles a ty to takto zahodíš! Proto nemůžeš být nikdy vůdce, nikdy nebudeš víc než obyčený poskok! Já teď vybuduji nový řád! Vyřiď to svým anarchům! Jejich dny jsou sečteny!	}{	[Astounded, happy, laughs]Blázne! Bylo to v tvých rukou - celé Los Angeles a ty to takto zahodíš! Proto nemůžeš být nikdy vůdce, nikdy nebudeš víc než obyčený poskok! Já teď vybuduji nový řád! Vyřiď to svým anarchům! Jejich dny jsou sečteny!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1072	}{	(Auto-Link)	}{	(Auto-Link)	}{	1081	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1081	}{	[Laughs]A teď má oběti, kdo jsi zač? [Sees the bomb, cracks up, starts to giggle insanely]	}{	[Laughs]A teď má oběti, kdo jsi zač? [Sees the bomb, cracks up, starts to giggle insanely]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -367,14 +367,14 @@
 {	1092	}{	(Auto-Link)	}{	(Auto-Link)	}{	1101	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1101	}{	[Hauls himself up]Za pár vteřin... všechno bude moje... moc.  [Sees the bomb, cracks up, starts to giggle insanely]	}{	[Hauls himself up]Za pár vteřin... všechno bude moje... moc.  [Sees the bomb, cracks up, starts to giggle insanely]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1111	}{	NE! Je to moje! Mám na to právo! Přestaň!	}{	NE! Je to moje! Mám na to právo! Přestaň!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1112	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	Že by to otevřelo mé tělo? Hi hi... Ha haha, nechám to vám. Jsem pryč, jako vy.	}
-{	1113	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pro vás, můj princi. Zasloužíte si to víc než kdokoliv. Pá pá.	}
+{	1112	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1113	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1115	}{	Už vás mám dost.	}{	Už vás mám dost.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1116	}{	Z toho boje mám sucho v puse. Budete dobrý předkrm...	}{	Z toho boje mám sucho v puse. Budete dobrý předkrm...	}{	1121	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1121	}{	NE! Prosím tě, ne!!	}{	NE! Prosím tě, ne!!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1131	}{	[Wounded]NE! Je to moje! Mám na to právo! Přestaň!	}{	[Wounded]NE! Je to moje! Mám na to právo! Přestaň!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1132	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	Že by to otevřelo mé tělo? Hi hi... Ha haha, nechám to vám. Jsem pryč, jako vy.	}
-{	1133	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pro vás, můj princi. Zasloužíte si to víc než kdokoliv. Pá pá.	}
+{	1132	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	Tak si ho vemte. Doufám, že dostanete, co zasloužíte. Sbohem.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1133	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	Chcete klíč, tak tady máte. Užijte si to, je to dárek od Anarchů.	}{	1091	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1135	}{	Už vás mám dost.	}{	Už vás mám dost.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1136	}{	Z toho boje mám sucho v puse. Budete dobrý předkrm...	}{	Z toho boje mám sucho v puse. Budete dobrý předkrm...	}{	1121	}{	Humanity -5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1141	}{	Zrádče! Víš vůbec, cos provedl? Zpaktovat se s těmi ďábly na úkor vlastní rodiny! Všechny nás zabijí! Chápeš to? Všem jsi nám to zpečetil!	}{	Zrádkyně! Víš vůbec, cos provedla? Zpaktovat se s těmi ďábly na úkor vlastní rodiny! Všechny nás zabijí! Chápeš to? Všem jsi nám to zpečetila!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -382,8 +382,9 @@
 {	1143	}{	Vyřizuji si to s vámi. Oni přijdou na řadu pak.	}{	Vyřizuji si to s vámi. Oni přijdou na řadu pak.	}{	1151	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejdřív vy, pak oni, pak toto město, pak celý svět, pak vesmír!	}
 {	1151	}{	Nikdy tě nenechají žít! Musíme otevřít ten sarkofág! Je to jediná cesta, jak-	}{	Nikdy tě nenechají žít! Musíme otevřít ten sarkofág! Je to jediná cesta, jak-	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1152	}{	[A hollow look of defeat fills LaCroix's face as he focuses on something behind the player. He understands and accepts he has been beaten and knows he will be dead soon]Už je pozdě.	}{	[A hollow look of defeat fills LaCroix's face as he focuses on something behind the player. He understands and accepts he has been beaten and knows he will be dead soon]Už je pozdě.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1161	}{	[Small gurgle as LaCroix's head is chopped off]	}{	[Small gurgle as LaCroix's head is chopped off]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1171	}{	[Flipped. Laughing to self, manaically, realizes he's staked all his power on one big joke and has lost his mind in his final seconds of life]	}{	[Flipped. Laughing to self, manaically, realizes he's staked all his power on one big joke and has lost his mind in his final seconds of life]	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1161	}{	[Small gurgle as LaCroix's head is chopped off]Ggghhh!	}{	[Small gurgle as LaCroix's head is chopped off]Ggghhh!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1171	}{	[Flipped. Laughing to self, maniacally, realizes he's staked all his power on one big joke and has lost his mind in his final seconds of life]Ha ha ha ha ha ha ha!	}{	[Flipped. Laughing to self, maniacally, realizes he's staked all his power on one big joke and has lost his mind in his final seconds of life]Ha ha ha ha ha ha ha!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1181	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1191	}{	Nečekal jsem, že bys tomu mohl rozumět. Ale takto se věci mají.	}{	Nečekal jsem, že bys tomu mohla rozumět. Ale takto se věci mají.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1192	}{	(Auto-Link)	}{	(Auto-Link)	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1201	}{	Co všechno?	}{	Co všechno?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -393,12 +394,13 @@
 {	1212	}{	Ještě mám jiný dotaz.	}{	Ještě mám jiný dotaz.	}{	301	}{	}{	}{	}{	}{	}{	}{	}{	}{	Ještě něco se mi chce vědět.	}
 {	1213	}{	Tak to bude vše.	}{	Tak to bude vše.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem na jiném místě.	}
 {	1216	}{	A abych ti ukázal, jak si tvých služeb vážím, zajistil jsem pro tebe nový úkryt, ve věžovém domu Skyeline. Doufám, že se ti bude líbit.	}{	A abych ti ukázal, jak si tvých služeb vážím, zajistil jsem pro tebe nový úkryt, ve věžovém domu Skyeline. Doufám, že se ti bude líbit.	}{	#	}{	}{	G.Prince_Skyline = 1; G.Heather_Clothes = 1; pc.GiveItem("item_k_skyline_haven_key")	}{	}{	}{	}{	}{	}{	}{	}
-{	1217	}{	(Auto-Link)	}{	(Auto-Link)	}{	1241	}{	G.Prince_Hardwarn == 0 and pc.masquerade == 4	}{	}{	}{	}{	}{	}{	}{	}{	If I die here, I'm pretty sure I have a free guy. And you'll be sorry.	}
-{	1218	}{	(Auto-Link)	}{	(Auto-Link)	}{	1231	}{	G.Prince_Lightwarn == 0 and pc.masquerade > 0	}{	}{	}{	}{	}{	}{	}{	}{	Let's chat like we used to, without so many explosives.	}
+{	1217	}{	(Auto-Link)	}{	(Auto-Link)	}{	1241	}{	G.Prince_Hardwarn == 0 and pc.masquerade == 4	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1218	}{	(Auto-Link)	}{	(Auto-Link)	}{	1231	}{	G.Prince_Lightwarn == 0 and pc.masquerade > 0	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1219	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	G.Patch_Plus == 0 or G.Heather_Drank == 0 or IsDead("Heather") or G.Heather_Haven == 0 or G.Heather_Gone == 1	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	1220	}{	Díky. Řekněte mé ghúlce, ať se tam přestěhuje taky.	}{	Díky. Řekněte mé ghúlce, ať se tam přestěhuje taky.	}{	0	}{	G.Patch_Plus == 1 and G.Heather_Drank == 1 and not IsDead("Heather") and G.Heather_Haven == 1 and G.Heather_Gone == 0	}{	}{	}{	}{	}{	}{	}{	}{	Ano! A ať je tam i mé zvířátko.	}
 {	1221	}{	Očekával jsem, že se dostaneš takhle daleko; Nepochyboval jsem o tvých schopnostech. Ale mě tak snadno nezradíš. Napadlo ti někdy, co to vyžaduje žít tak dlouho jako já a dostat se až sem? Uvažuj nad tímto nedostatkem soudnosti během svých posledních vteřin.	}{	Očekával jsem, že se dostaneš takhle daleko; Nepochyboval jsem o tvých schopnostech. Ale mě tak snadno nezradíš. Napadlo ti někdy, co to vyžaduje žít tak dlouho jako já a dostat se až sem? Uvažuj nad tímto nedostatkem soudnosti během svých posledních vteřin.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1224	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1222	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1224	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1226	}{	A ještě něco... Přitahuješ k sobě moc pozornosti, od smrtelníků, ale pro tentokrát to přehlédnu. Ale pokud budeš nadále porušovat Maškarádu, zařídím, aby se to už nikdy nestalo.	}{	A ještě něco... Přitahuješ k sobě moc pozornosti, od smrtelníků, ale pro tentokrát to přehlédnu. Ale pokud budeš nadále porušovat Maškarádu, zařídím, aby se to už nikdy nestalo.	}{	#	}{	}{	G.Prince_Lightwarn = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	1227	}{	Rozumím.	}{	Rozumím.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Souhlas.	}
 {	1231	}{	Ještě jedna věc... V poslední době nedbáš na Maškarádu. Postarej se, aby se to změnilo.	}{	Ještě jedna věc... V poslední době nedbáš na Maškarádu. Postarej se, aby se to změnilo.	}{	#	}{	}{	G.Prince_Lightwarn = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -411,8 +413,8 @@
 {	1252	}{	[Sound of a wounded LaCroix struggling, reaching out for the sarcophagus across the room]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1253	}{	[Sound of a wounded LaCroix trying to stop the player from opening the sarcophagus, though his body is shattered and prevents him from doing anything but dribbling out pathetic, blood-soaked pleas]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1254	}{	[Sound of prince getting hit]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1255	}{	[sound of prince spitting out a lot of blood after being hit hard]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1256	}{	[another prince getting struck sound]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1255	}{	[Sound of prince spitting out a lot of blood after being hit hard]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1256	}{	[Another prince getting struck sound]	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1257	}{	Ty...!	}{	Ty...!	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1258	}{	Cože? Ne! Říkam, že byl ukraden, ne že jsem ho ukradl!	}{	Cože? Ne! Říkam, že byl ukraden, ne že jsem ho ukradla!	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Klidně vám obrátím kapsy. Má ruka jej nevzala.	}
 {	1259	}{	Jděte se vycpat! Proč bych ho sakra kradl já?	}{	Jděte se vycpat! Proč bych ho sakra kradla já?	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	??? To bylo divoké nařčení! Moc vtipné! Ale už to neopakujte...	}
@@ -425,12 +427,27 @@
 {	1266	}{	[The alliance]Nejsi sice první, kdo mě na místo vyslance napadl, ale tvé relativní mládí a naivita bude v očích Anarchů vypadat mnohem upřímněji ve srovnání s mými jinými zástupci. Já zatím naplánuji válku. Zajisti tuto dohodu, záleží na tom budoucnost nás všech.	}{	[The alliance]Nejsi sice první, kdo mě na místo vyslance napadl, ale tvé relativní mládí a naivita bude v očích Anarchů vypadat mnohem upřímněji ve srovnání s mými jinými zástupci. Já zatím naplánuji válku. Zajisti tuto dohodu, záleží na tom budoucnost nás všech.	}{	#	}{	}{	pc.SetQuest("Alliance",1)	}{	}{	}{	}{	}{	}{	}{	}
 {	1267	}{	To chce klid.	}{	To chce klid.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To snad ne.	}
 {	1268	}{	Uvidíme.	}{	Uvidíme.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nelze mluvit o budoucnosti, když ani neumíte vyslovit mé jméno.	}
+{	1269	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1270	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1271	}{	[On bringing back the sarcophagus]Nakonec se ti ho podařilo přinést... Nebyl jsem si jist, zda tě zde ještě někdy uvidím, ale tady jsi, a dokonce se sarkofágem. [Claps hands twice]Bravo.	}{	[On bringing back the sarcophagus]Nakonec se ti ho podařilo přinést... Nebyl jsem si jist, zda tě zde ještě někdy uvidím, ale tady jsi, a dokonce se sarkofágem. [Claps hands twice]Bravo.	}{	#	}{	}{	G.Prince_Reaction = G.Prince_Reaction +2; G.Story_State = 65; pc.SetQuest("Sarcophagus",4)	}{	}{	}{	}{	}{	}{	}{	}
 {	1272	}{	(Auto-Link)	}{	(Auto-Link)	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1273	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1274	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1275	}{	Máš své rozkazy.	}{	Máš své rozkazy.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1276	}{	Ale...	}{	Ale...	}{	1278	}{	}{	}{	}{	}{	}{	}{	}{	}{	Co?	}
+{	1277	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1278	}{	Pro tuto chvíli už jsem řekl vše.	}{	Pro tuto chvíli už jsem řekl vše.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1279	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1279	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	G.Wesp_Escort = 2	}{	}{	}{	}{	}{	}{	}{	}
+{	1280	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1281	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1282	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1283	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1284	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1285	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1286	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1287	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1288	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1289	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1290	}{	Something else?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1291	}{	What?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1292	}{	Yes.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -440,20 +457,22 @@
 {	1296	}{	Excellent.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1297	}{	I'm not certain.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1298	}{	There's nothing I can do.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1299	}{	By the way-	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1299	}{	By the way -	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1300	}{	Take this.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1301	}{	I'll send you an email.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1302	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1303	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1304	}{	(Starting Condition)	}{	}{	1061	}{	G.Prince_Decision == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1305	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 105 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1306	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 105 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1307	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 120 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1308	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 120 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1305	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 105 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1306	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 105 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1307	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 120 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1308	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 120 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1309	}{	(Starting Condition)	}{	}{	1275	}{	G.Prince_Boy == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1310	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 125 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1311	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 125 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1310	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 125 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1311	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 125 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1312	}{	(Starting Condition)	}{	}{	1141	}{	G.Story_State == 100	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1313	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 115 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1314	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 115 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1313	}{	(Starting Condition)	}{	}{	1001	}{	G.Story_State == 115 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1314	}{	(Starting Condition)	}{	}{	1011	}{	G.Story_State == 115 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1315	}{	(Starting Condition)	}{	}{	1181	}{	G.Story_State == 110 and G.Ming_Dead == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1316	}{	(Starting Condition)	}{	}{	801	}{	G.Story_State == 110 and G.Prince_Reaction >= 5	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1317	}{	(Starting Condition)	}{	}{	811	}{	G.Story_State == 110 and G.Prince_Reaction < 5	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -465,4 +484,5 @@
 {	1323	}{	(Starting Condition)	}{	}{	1271	}{	G.Story_State >= 60 and G.Prince_Reaction < -2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1324	}{	(Starting Condition)	}{	}{	181	}{	G.Story_State >= 60 and G.Prince_Reaction < 4 and G.Prince_Reaction >= -2	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	1325	}{	(Starting Condition)	}{	}{	171	}{	G.Story_State >= 60 and G.Prince_Reaction >= 4	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	1326	}{	(Starting Condition)	}{	}{	1	}{	G.Story_State == 30	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1326	}{	(Starting Condition)	}{	}{	1278	}{	G.Wesp_Escort == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	1327	}{	(Starting Condition)	}{	}{	1	}{	G.Story_State == 30	}{	}{	}{	}{	}{	}{	}{	}{	}

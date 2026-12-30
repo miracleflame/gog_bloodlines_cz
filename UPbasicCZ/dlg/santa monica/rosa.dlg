@@ -102,6 +102,8 @@
 {	186	}{	Kdo mi může dát nějakou práci?	}{	Kdo mi může dát nějakou práci?	}{	161	}{	G.Rosa_Job == 0	}{	}{	}{	}{	}{	}{	}{	}{	Pověz mi, kdo potřebuje udělat skutek...	}
 {	188	}{	Kdo mi v pátý třídě ukradl kolo?	}{	Kdo mi v pátý třídě ukradl kolo?	}{	171	}{	G.Rosa_Bike == 0	}{	}{	}{	}{	}{	}{	}{	}{	Kdo zcizil můj kolový výtvor v pátém stupni?	}
 {	189	}{	Takže, podaří se mi vyhrát, až se všechno odehraje?	}{	Takže, podaří se mi vyhrát, až se všechno odehraje?	}{	121	}{	G.Rosa_Win == 0	}{	}{	}{	}{	}{	}{	}{	}{	Až padne opona, budu na straně vítězů?	}
+{	191	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	201	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	202	}{	(Starting Condition)	}{	}{	81	}{	G.Mercurio_Quest == 1 and G.Rosa_Signpost == 0 and not pc.HasItem("item_g_astrolite")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	203	}{	(Starting Condition)	}{	}{	51	}{	G.Rosa_Fortune >= 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	204	}{	(Starting Condition)	}{	}{	1	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	}

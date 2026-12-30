@@ -1,11 +1,11 @@
 {	1	}{	[tired]No? Tak co bys rád, zlato?	}{	[tired]No? Tak co bys ráda, zlato?	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	2	}{	Sebe a tebe na deset minut v soukromí...	}{	Sebe a tebe na deset minut v soukromí...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Provokativní soukromou party...	}
-{	3	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	3	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	11	}{	Dementation 3	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	5	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Někde jinde je něco, co musíš vidět...	}
 {	10	}{	Nic. Měj se.	}{	Nic. Měj se.	}{	0	}{	}{	G.Kerri_NoBiz = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	11	}{	[a little dreamily]Tak jo. Vrátím se do paláce rozkoše...	}{	[a little dreamily]Tak jo. Vrátím se do paláce rozkoše...	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	G.Kerri_Mesmerize = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	12	}{	Go ahead.	}{	Go ahead.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	I will be back there later.	}
 {	21	}{	Fajn. 200 babek za deset minut. Cokoliv budeš chtít, jen to musí být rychle, jasný?	}{	Fajn. 200 babek za deset minut. Cokoliv budeš chtít, jen to musí být rychle, jasný?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	22	}{	200 babek? Pro štamgasta jako jsem já? Co takhle pozornost podniku?	}{	200 babek? Pro štamgastku jako jsem já? Co takhle pozornost podniku?	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Co například volná jízda pro známou tvář?	}
 {	23	}{	Nestačilo by 150? Doba je zlá...	}{	Nestačilo by 150? Doba je zlá...	}{	31	}{	Haggle 6 & pc.CurrentMoney() >= 150	}{	pc.MoneyRemove( 150 )	}{	}{	}{	}{	}{	}{	}{	150 vypadá lépe...	}
@@ -18,7 +18,7 @@
 {	42	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
 {	51	}{	No? Potřebuješ ještě něco?	}{	No? Potřebuješ ještě něco?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	52	}{	Doufal jsem, že bysme se mohli trochu pobavit...	}{	Doufala jsem, že bysme se mohli trochu pobavit...	}{	21	}{	}{	}{	}{	}{	}{	}{	}{	}{	Třeba já a ty a zamotaném chumlu nebo muchlu?	}
-{	53	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	53	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	54	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	11	}{	Dementation 3	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	55	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Někde jinde je něco, co musíš vidět...	}
 {	60	}{	Nic. Měj se.	}{	Nic. Měj se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
@@ -28,11 +28,11 @@
 {	64	}{	Hmm. Dej mi vteřinu. Hned budu zpátky.	}{	Hmm. Dej mi vteřinu. Hned budu zpátky.	}{	0	}{	G.Kerri_Mesmerize == 1	}{	}{	}{	}{	}{	}{	}{	}{	Čekej, průzračná malá květino...	}
 {	71	}{	V pohodě. Jsou to tvý prachy.	}{	V pohodě. Jsou to tvý prachy.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	72	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
-{	81	}{	Hej! Už tu čekám deset minut! Co to má znamenat?	}{	Hej! Už tu čekám deset minut! Co to má znamenat?	}{	#	}{	npc.SetDisposition("Angry", 1)	}{	G.Kerri_Biz = 0; G.Kerri_TimesUp = 0; G.Kerri_Mesmerize = 0	}{	}{	}{	}{	}{	}{	}{	}
+{	81	}{	Hej! Už tu čekám deset minut! Co to má znamenat?	}{	Hej! Už tu čekám deset minut! Co to má znamenat?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	G.Kerri_Biz = 0; G.Kerri_TimesUp = 0; G.Kerri_Mesmerize = 0	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Vrať se tam. Hned tam budu.	}{	Vrať se tam. Hned tam budu.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	Vrať se a já budu tvůj stín...	}
-{	83	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 & IsClan(pc,"Ventrue")	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	83	}{	Chci, abys odsud odešla.	}{	Chci, abys odsud odešla.	}{	11	}{	Dominate 3 | (getattr(pc,"base_dominate") >= 3 and G.Patch_Plus == 1)	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	84	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	Bež rozkvést do jiného pokoje, malá květino!	}{	11	}{	Dementation 3	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	85	}{	Stojíš o mou společnost v soukromé místnosti?	}{	Stojíš o mou společnost v soukromé místnosti?	}{	11	}{	Presence 3 & (G.Patch_Plus == 1 and IsClan(pc,"Toreador"))	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
+{	85	}{	Stojíš o mou společnost v soukromé místnosti?	}{	Stojíš o mou společnost v soukromé místnosti?	}{	11	}{	Presence 3 & G.Patch_Plus == 1	}{	G.Dialog_Presence = 1; dialogParticles()	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	Někdo na tebe vedle čeká. Běž za ním.	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Někde jinde je něco, co musíš vidět...	}
 {	90	}{	Musím jít...	}{	Musím jít...	}{	0	}{	}{	G.Kerri_NoBiz = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	91	}{	To bude za dalších 200...	}{	To bude za dalších 200...	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -40,14 +40,15 @@
 {	93	}{	No tak, jsem tady pečenej vařenej. Jeden volňásek tě nezabije...	}{	No tak, jsem tady pečená vařená. Jeden volňásek tě nezabije...	}{	11	}{	Persuasion 6	}{	G.Chastity_Attack = 1	}{	}{	}{	}{	}{	}{	}{	Co například volná jízda pro známou tvář?	}
 {	100	}{	Tolik nemám. Měj se.	}{	Tolik nemám. Měj se.	}{	0	}{	}{	G.Kerri_NoBiz = 1	}{	}{	}{	}{	}{	}{	}{	Jsem někde jinde.	}
 {	101	}{	[frightened]Uh... Promiň. Takový typy jako ty nedě-- teda... vlastně... musím nutně odejít. Je mi nějak divně... možná Chastity... měj se.	}{	[frightened]Uh... Promiň. Takový typy jako ty nedě-- teda... vlastně... musím nutně odejít. Je mi nějak divně... možná Chastity... měj se.	}{	#	}{	npc.SetDisposition("Fear", 1)	}{	G.Chastity_Attack = 1 ; G.Kerri_Nos = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	102	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	(Auto-End)	}
+{	102	}{	Nobody loves me...	}{	Nobody loves me...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	111	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	121	}{	Hey, how ya doin'?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	122	}{	Yeah?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	123	}{	What do you want?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	124	}{	Get out of my face.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	125	}{	Uh-huh.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	126	}{	Nope.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	127	}{	Uh, Thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	127	}{	Uh, thanks.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	128	}{	What!?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	129	}{	What'd you just say to me?	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	130	}{	I dunno.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -56,7 +57,8 @@
 {	133	}{	By the way...	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	134	}{	Here.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	135	}{	I'll send you an email about it.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	143	}{	(Starting Condition)	}{	}{	101	}{	IsClan(pc,"Nosferatu")	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	144	}{	(Starting Condition)	}{	}{	81	}{	G.Kerri_TimesUp == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	144	}{	(Starting Condition)	}{	}{	81	}{	G.Kerri_Biz == 1 and G.Kerri_TimesUp == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	145	}{	(Starting Condition)	}{	}{	61	}{	G.Kerri_Biz == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	146	}{	(Starting Condition)	}{	}{	51	}{	G.Kerri_NoBiz == 1	}{	}{	}{	}{	}{	}{	}{	}{	}
