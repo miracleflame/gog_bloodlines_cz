@@ -3,8 +3,8 @@
 usage: build.py <extracted VTMBup120> <output folder>
 
 <extracted VTMBup120> has the folders basic and plus, each with an Unofficial_Patch folder.
-Output: basic/ and plus/ (both go to <game>/Unofficial_Patch) and female.txt, the list of
-sounds the installer copies from line..._col_e.mp3 to line..._col_f.mp3 (see README).
+Output: basic/ and plus/ (both go to <game>/Unofficial_Patch) and female.iss, installer
+entries that copy line..._col_e.mp3 to line..._col_f.mp3 in the player's game.
 """
 import os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -104,12 +104,17 @@ class Build:
             if src and cz[2]:
                 base = open(src, 'rb').read(); k = len(lips.phrases(base))
                 if k == 1: self.write('basic', stem + 'f.lip', lips.rewrite(base, [lips.spoken(cz[2])], WRAP_SAFE))
-        open(os.path.join(self.out, 'female.txt'), 'w', encoding='ascii', newline='').write(''.join(s.replace('/', '\\') + '\r\n' for s in out))
+        with open(os.path.join(self.out, 'female.iss'), 'w', encoding='ascii', newline='') as f:
+            f.write('[Files]\r\n')
+            for stem in out:
+                stem = stem.replace('/', '\\'); folder, name = stem.rsplit('\\', 1)
+                for place in ('Unofficial_Patch', 'Vampire'):         # the patch has some sounds, the game the rest
+                    f.write(f'Source: "{{app}}\\{place}\\{stem}e.mp3"; DestDir: "{{app}}\\Unofficial_Patch\\{folder}"; DestName: "{name}f.mp3"; Flags: external skipifsourcedoesntexist {"ignoreversion" if place == "Unofficial_Patch" else "onlyifdoesntexist"}\r\n')
         return len(out)
 
     def run(self):
         if os.path.exists(self.out):
-            if os.listdir(self.out) and not os.path.exists(os.path.join(self.out, 'female.txt')): sys.exit(f'{self.out} is not an output folder of this script')
+            if os.listdir(self.out) and not os.path.exists(os.path.join(self.out, 'female.iss')): sys.exit(f'{self.out} is not an output folder of this script')
             shutil.rmtree(self.out)
         for v in ('basic', 'plus'): self.files(v); print(v, 'subtitles', self.subtitles(v))
         self.write('basic', 'cfg/localization.ini', build_loader_ini.build())
