@@ -58,9 +58,9 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"Print"			// this is what the player must type in to trigger this function. (16 characters)
-			"description"	"Print Lab Results"		// this is a description of this function  (128 characters)
-			"runtext"	"Printing...."		// this text is printed when the player triggers this function.  (128 characters)
+			"name"		"tisk"			// this is what the player must type in to trigger this function. (16 characters)
+			"description"	"Vytisknout výsledky z laboratoře"		// this is a description of this function  (128 characters)
+			"runtext"	"Tisknu..."		// this text is printed when the player triggers this function.  (128 characters)
 		}
 	}
 }

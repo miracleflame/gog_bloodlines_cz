@@ -3576,7 +3576,7 @@ DisciplineTgt
 // Discipline Spellcasting Animations (alternative), added by EntenSchreck
 DisciplineTgt
 {
-	"Name"		"Use Spell Alt"
+	"Name"		"Netopýři návrat (Strata 1)"
 	"InternalName"	"Use_Spell_Alt"
 
 	"Discipline"	"Animalism"

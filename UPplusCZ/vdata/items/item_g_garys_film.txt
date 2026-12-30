@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	" "
 
 	"printname"	"Filmová kazeta"
-	"description"	"Omlácená kazeta s filmovou páskou. Hotýlek. Prvotřídní step."
+	"description"	"Omlácená krabice s filmovým kotoučem. Hotel Tap. Krok sun krok."
 
 
 	"bucket"		"1"

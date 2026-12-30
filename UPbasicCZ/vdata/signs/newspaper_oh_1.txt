@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"OCEAN HOUSE FIRE!"
+		"Text"				"POŽÁR V OCEAN HOUSE!"
 		"Font"				"Headline"
 		"XPos"				"230"
 		"YPos"				"145"

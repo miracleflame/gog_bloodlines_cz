@@ -22,7 +22,7 @@ WeaponData
 	"anim_prefix"		"m37"
 	"impact_snd_group"	"bullet"
 
-	"activation0"		"Single Pump"
+	"activation0"		"Přebíjení"
 	"activation1"		"Error"
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"

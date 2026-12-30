@@ -43,12 +43,14 @@ WeaponData
 	"throwing_weapon" "1"
 	"uses_accuracycursors"	"1"
 
+	"equip_effect"		"Item (Soak Pool)"	// added by wesp
+
 //Ammo
 	Magazine
 	{
 		//printname description and ammo_worth should be the same as in WeaponData
-		"printname"		"Fragmentation Grenade"
-		"description"		"Pull pin for fun and profit."
+		"printname"		"Tříštivý granát"
+		"description"		"Legraci a zisk uvolníte spolu s pojistkou."
 		"ammo_worth"		"200"
 
 		"Size"			"-1"

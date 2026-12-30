@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"			"Tříštivý granát"
-	"description"			"Legraci a zisk uvolníte spolu s pojistkou."	// changed by wesp
+	"description"			"Legraci a zisk uvolníte spolu s pojistkou. Ale spíš vyletíte do povětří."	// changed by wesp
 	"item_worth"			"200"
 
 	"viewmodel"		"models/weapons/grenade/pineapple/view/v_pineapple.mdl"

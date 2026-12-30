@@ -143,7 +143,7 @@ ClanDataTables
 		{
 			"TemplateName"		"Human"
 			"Name"			"None"
-			"Description"		"A normal human being."
+			"Description"		"Obyčejný člověk."
 		}
 
 		General
@@ -1078,7 +1078,7 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"TemplateName"		"mp-condotierre"	// changed by wesp
 			"Name"			"Condotierre"
-			"Description"		"Founded in the 15th century, the Condotierri is a quasi-military order created for the sole purpose of safeguarding the Society of Leopold and its Inquisitors. Condotierri tend to be recruited straight from the military or law enforcement agencies, and are well-trained in current firearms techniques, security measures, and unarmed combat. Unfortunately, their secular backgrounds often prevent them from understanding and accepting true faith. As a result, their Numina tends to be significantly underdeveloped."	// changed by wesp
+			"Description"		"Řád kondotiérů byl založen v 15. století. Jde o polovojenské uskupení, jehož jediným účelem je chránit Leopoldovu společnost a její inkvizitory. Kondotiéři bývají verbováni přímo z armády nebo od policie a jsou dobře vycvičeni v moderních střelných zbraních, bezpečnostních opatřeních a boji beze zbraně. Jejich světský původ jim bohužel často brání pochopit a přijmout pravou víru, a proto bývají jejich numina značně nevyvinutá."	// changed by wesp
 			"ShortDescription"		""
 			"ShortPenaltyDescription"	""
 		}
@@ -1177,7 +1177,7 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"TemplateName"		"mp-inquisitor"	// changed by wesp
 			"Name"			"Inquisitor"
-			"Description"		"More than mere hunters of vampires, the Inquisitors are holy crusaders dedicated to the eradication of supernaturals from the earth. Possessing both a fervent religious zeal as well as an unswerving loyalty to the Society of Leopold, Inquisitors are dangerous predators that are feared by the Damned more than any other group of mortals. Their faith affords them high levels of Numina, and they tend to be particularly adept at wielding melee weapons."	// changed by wesp
+			"Description"		"Inkvizitoři nejsou jen pouhými lovci vampírů, jsou to svatí křižáci, kteří zasvětili život vymýcení nadpřirozena z povrchu zemského. Inkvizitoři spojují horlivou zbožnost s neochvějnou věrností Leopoldově společnosti a zatracení se těchto nebezpečných predátorů bojí víc než kterýchkoli jiných smrtelníků. Víra jim propůjčuje vysoké úrovně numin a obvykle to obzvlášť umí s kontaktními zbraněmi."	// changed by wesp
 			"ShortDescription"		""
 			"ShortPenaltyDescription"	""
 		}
@@ -1276,7 +1276,7 @@ Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozho
 		{
 			"TemplateName"		"mp-mercenary"	// changed by wesp
 			"Name"			"Mercenary"	// changed by wesp
-			"Description"		"To pursuit the undead in areas where their brothers are not allowed to enter, the Society of Leopold employs female mercenaries. These tough women are normally of ex-military or law enforcement background and quite used to modern firearms, security technology, and unarmed fighting. Due to their greedy nature they are usually far from understanding the deep religious foundation of the Society, which as a consequence means that their Numina isn't up to the powers of the real believers."	// added by wesp
+			"Description"		"K pronásledování nemrtvých v místech, kam jejich bratři nemají přístup, zaměstnává Leopoldova společnost žoldnéřky. Tyto drsné ženy mívají za sebou službu v armádě nebo u policie a jsou zvyklé na moderní střelné zbraně, bezpečnostní techniku a boj beze zbraně. Kvůli své chamtivosti mají většinou daleko k pochopení hlubokých náboženských základů společnosti, takže se jejich numina nemohou rovnat schopnostem opravdových věřících."	// added by wesp
 			"ShortDescription"		""
 			"ShortPenaltyDescription"	""
 		}
@@ -1734,7 +1734,7 @@ Výhody: +2 body do Pátrání."
 			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
 Výhody: Krysy před Nosferatu neprchají a dávají více krve."
-			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
+			"ShortPenaltyDescription"	"Nevýhody: 0 bodů u Svádění je maximum. Nestvůrná podoba může způsobit porušení Maškarády."
 		}
 
 		General
@@ -1850,7 +1850,7 @@ Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 		{
 			"TemplateName"		"unused1"	// changed by wesp
 			"Name"			"Mercenary"	// changed by wesp
-			"Description"		"To pursuit the undead in areas where their brothers are not allowed to enter, the Society of Leopold employs female mercenaries. These tough women are normally of ex-military or law enforcement background and quite used to modern firearms, security technology, and unarmed fighting. Due to their greedy nature they are usually far from understanding the deep religious foundation of the Society, which as a consequence means that their Numina isn't up to the powers of the real believers."	// added by wesp
+			"Description"		"K pronásledování nemrtvých v místech, kam jejich bratři nemají přístup, zaměstnává Leopoldova společnost žoldnéřky. Tyto drsné ženy mívají za sebou službu v armádě nebo u policie a jsou zvyklé na moderní střelné zbraně, bezpečnostní techniku a boj beze zbraně. Kvůli své chamtivosti mají většinou daleko k pochopení hlubokých náboženských základů společnosti, takže se jejich numina nemohou rovnat schopnostem opravdových věřících."	// added by wesp
 			"ShortDescription"		""
 			"ShortPenaltyDescription"	""
 		}
@@ -1950,7 +1950,7 @@ Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 		{
 			"TemplateName"		"unused2"	// changed by wesp
 			"Name"			"Mercenary"	// changed by wesp
-			"Description"		"To pursuit the undead in areas where their brothers are not allowed to enter, the Society of Leopold employs female mercenaries. These tough women are normally of ex-military or law enforcement background and quite used to modern firearms, security technology, and unarmed fighting. Due to their greedy nature they are usually far from understanding the deep religious foundation of the Society, which as a consequence means that their Numina isn't up to the powers of the real believers."	// added by wesp
+			"Description"		"K pronásledování nemrtvých v místech, kam jejich bratři nemají přístup, zaměstnává Leopoldova společnost žoldnéřky. Tyto drsné ženy mívají za sebou službu v armádě nebo u policie a jsou zvyklé na moderní střelné zbraně, bezpečnostní techniku a boj beze zbraně. Kvůli své chamtivosti mají většinou daleko k pochopení hlubokých náboženských základů společnosti, takže se jejich numina nemohou rovnat schopnostem opravdových věřících."	// added by wesp
 			"ShortDescription"		""
 			"ShortPenaltyDescription"	""
 		}
@@ -2408,7 +2408,7 @@ Výhody: +2 body do Pátrání."
 			"Description"			"Ohyzdní, shrbení, ale mocní.  Nosferatu vyčnívají dokonce i mezi zrůdami.  Uchvácení jim zdeformovalo zevnějšek, takže se musejí skrývat v podzemí.  Nosferatu jsou pány stínů.  Kvůli své kletbě ovšem nemohou mít nikdy ani jeden bod ve vzhledu a musí se před obyčejnými smrtelníky skrývat.  Na druhou stranu tím, že jsou nuceni trávit tolik času mezi podzemní havětí, dokážou vampíři Nosferatu získat více krve z krys."
 			"ShortDescription"		"
 Výhody: Krysy před Nosferatu neprchají a dávají více krve."
-			"ShortPenaltyDescription"	"Penalty: Seduction maximum of 0. Monstrous visage can cause a Masquerade violation."
+			"ShortPenaltyDescription"	"Nevýhody: 0 bodů u Svádění je maximum. Nestvůrná podoba může způsobit porušení Maškarády."
 		}
 
 		General
@@ -2522,7 +2522,7 @@ Výhody: Krysy před Nosferatu neprchají a dávají více krve."
 		{
 			"TemplateName"			"mp-toreador"	// changed by wesp
 			"Name"				"Toreador"
-			"Description"			"Toreador picture themselves as artistes and visionaries, and they value the high society mentality that the Camarilla reinforces. Of all clans, the Toreador are the most connected to the mortal world through arts and entertainment. Toreador are beautiful creatures, svelte and seductive, and move almost effortlessly through the society of the living. The Toreador's empathy is both a gift and a burden. All Humanity shifts are doubled, but Toreador start with an Appearance bonus of one."	// changed by wesp
+			"Description"			"Toreadoři se vidí jako umělci a vizionáři a cení si mentality vyšší společnosti, kterou Kamarilla podporuje. Ze všech klanů jsou Toreadoři díky umění a zábavě nejvíce spojeni se světem smrtelníků. Jsou to krásné bytosti, štíhlé a svůdné, a společností živých proplouvají téměř bez námahy. Jejich schopnost vcítit se je darem i břemenem. Všechny změny Lidskosti se násobí dvěma, ale Toreadoři začínají s bonusem jednoho bodu do Vzhledu."	// changed by wesp
 			"ShortDescription"		"
 Výhody: Každý zisk lidskosti je násoben dvěma. Levnější cena při zvyšování lidskosti pomoci bodů zkušenosti."
 			"ShortPenaltyDescription"	"Nevýhody: Každá ztráta lidskosti se násobí dvěma."
@@ -2760,7 +2760,7 @@ Výhody: Divotvorství."
 		{
 			"TemplateName"			"mp-ventrue"	// changed by wesp
 			"Name"				"Ventrue"
-			"Description"			"Truly the upper echelons of society, the Ventrue are seen as the honorable and virtuous leaders of the Camarilla. They wholeheartedly support the Masquerade, influencing the mortal and undead worlds to help them maintain the Masquerade as well as garner support for themselves. Clan Ventrue is an exclusive and powerful gathering of immortals, and even the lowliest initiate of Clan Ventrue can expect special treatment in Kindred society. This regal bloodline starts with a Charisma bonus of one, however, gains no nourishment from the lowborn and thin-blooded. Ventrue gain no blood from feeding on animals. Feeding on lowlife humans - prostitutes and the homeless - can cause the Ventrue to vomit."	// changed by wesp
+			"Description"			"Ventrue jsou skutečná smetánka, považovaná za čestné a ctnostné vůdce Kamarilly. Z celého srdce podporují Maškarádu a ovlivňují svět smrtelníků i nemrtvých, aby ji pomohli udržet a zároveň získali podporu pro sebe. Klan Ventrue je výlučné a mocné společenství nesmrtelných a i ten nejposlednější zasvěcenec tohoto klanu může ve společnosti našinců čekat zvláštní zacházení. Tato vznešená linie začíná s bonusem jednoho bodu do Charizmatu, avšak krev neurozených a mdlokrevných ji nenasytí. Ventrue nezískají žádnou krev ze zvířat. Po krvi podřadných lidí - prostitutek a bezdomovců - mohou Ventrue zvracet."	// changed by wesp
 			"ShortDescription"		"
 Výhody: Snažší přijetí v Kamarille. Schopnost využívat Dominanci v rozhovoru."
 			"ShortPenaltyDescription"	"Nevýhody: Žádný užitek z pití krve zvířat. Krev podřadných smrtelníků může vyvolat zvracení."

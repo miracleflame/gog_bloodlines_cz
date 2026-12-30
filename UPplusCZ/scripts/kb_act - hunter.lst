@@ -1,5 +1,5 @@
 "+forward"			"Pohyb vpřed"
-"+back"			"Move Backward"
+"+back"			"Pohyb vzad"
 "+moveleft"		"Úkrok vlevo"				// changed by wesp
 "+moveright"		"Úkrok vpravo"				// changed by wesp
 "+strafe"			"Přepínač úkroků"
@@ -18,23 +18,23 @@
 "+attack"			"Primární útok"
 "+wpn_secondaryatk"	"Přepnout útočný režim"			// changed by wesp
 "+reload"			"Nabít zbraň"
-"+ironsights"		"Iron Sights"				// added by wesp
+"+ironsights"		"Míření přes mířidla"				// added by wesp
 "holster"			"Schovat zbraň"
 "lastinv"			"Předchozí zbraň"				// changed by wesp
-"dropitem"			"Zahodit věc"				// changed by wesp
+"dropitem"			"Zahodit zbraň"				// changed by wesp
 "slot2"			"Kontaktní zbraně"
 "slot3" 			"Střelné zbraně"
 "slot4"			"Vrhací zbraně"			// added by wesp
-"slot5"			"Brnění"			// changed by wesp
+"slot5"			"Oblečení"			// changed by wesp
 "slot6"			"Inventář"
-"slot1"			"Available Numina"			// added by wesp
-"vm_discipline"		"Použít vampírskou schopnost"			// changed by wesp, hunter
-"vdiscipline_endall"	"Ukončit aktivní schopnosti"			// changed by wesp, hunter
-"toggleuiside"		"Přepínač disciplín a zbraní"		// added by wesp, hunter
-"invprev"			"Výběr předchozí schopnosti/zbraně"		// changed by wesp, hunter
-"invnext"			"Výběr následující schopnosti/zbraně"			// changed by wesp, hunter
+"slot1"			"Dostupná numina"			// added by wesp
+"vm_discipline"		"Použít numina"			// changed by wesp, hunter
+"vdiscipline_endall"	"Ukončit všechna numina"			// changed by wesp, hunter
+"toggleuiside"		"Přepínač numin a zbraní"		// added by wesp, hunter
+"invprev"			"Předchozí numina/zbraň"		// changed by wesp, hunter
+"invnext"			"Následující numina/zbraň"			// changed by wesp, hunter
 "+use"			"Použít"
-"vm_feed"			"Pray"					// changed by wesp, hunter
+"vm_feed"			"Modlitba"					// changed by wesp, hunter
 " "				" "						// added by wesp
 "+questlog"		"Záznam úkolů"
 "+chareditor"		"Vlastnosti postavy"
@@ -43,26 +43,26 @@
 "dlgscrldn"		"Skrolovat záznam dialogů dolů"			// changed by wesp
 "save quick"		"Rychlé uložení"
 "load quick"		"Rychlé nahrání"
-"pause"			"Pause"					// added by wesp
-"skip"			"Skip Cutscene"				// added by wesp
-"snapshot"			"Screenshot"				// changed by wesp
+"pause"			"Pauza"					// added by wesp
+"skip"			"Přeskočit scénu"				// added by wesp
+"snapshot"			"Vyfotit obrazovku"				// changed by wesp
 "+mlook"			"Rozhlížení myší"
-"togglecamera"		"Přepnout kameru z/do třetího pohledu"				// changed by wesp
-"+camin"			"Přiblížení kamery"			// added by wesp
-"+camout"			"Oddálení kamery"			// added by wesp
-"cam_rotateleft" 	"Camera: Rotate Left"			// added by wesp
-"cam_rotateright" 	"Camera: Rotate Right"		// added by wesp
-"cam_restore" 		"Camera: Restore"			// added by wesp
+"togglecamera"		"Přepnout pohled"				// changed by wesp
+"+camin"			"Kamera: přiblížit"			// added by wesp
+"+camout"			"Kamera: oddálit"			// added by wesp
+"cam_rotateleft" 	"Kamera: otočit doleva"			// added by wesp
+"cam_rotateright" 	"Kamera: otočit doprava"		// added by wesp
+"cam_restore" 		"Kamera: výchozí poloha"			// added by wesp
 " "				" "						// added by wesp
 "showhotkeys"		"Menu kl. zkratek"				// added by wesp
-"vhotkey #1"		"Hotkey 1"					// added by wesp
-"vhotkey #2"		"Hotkey 2"					// added by wesp
-"vhotkey #3"		"Hotkey 3"					// added by wesp
-"vhotkey #4"		"Hotkey 4"					// added by wesp
-"vhotkey #5"		"Hotkey 5"					// added by wesp
-"vhotkey #6"		"Hotkey 6"					// added by wesp
-"vhotkey #7"		"Hotkey 7"					// added by wesp
-"vhotkey #8"		"Hotkey 8"					// added by wesp
-"vhotkey #9"		"Hotkey 9"					// added by wesp
-"vhotkey #10"		"Hotkey 10"				// added by wesp
+"vhotkey #1"		"Kl. zkratka 1"					// added by wesp
+"vhotkey #2"		"Kl. zkratka 2"					// added by wesp
+"vhotkey #3"		"Kl. zkratka 3"					// added by wesp
+"vhotkey #4"		"Kl. zkratka 4"					// added by wesp
+"vhotkey #5"		"Kl. zkratka 5"					// added by wesp
+"vhotkey #6"		"Kl. zkratka 6"					// added by wesp
+"vhotkey #7"		"Kl. zkratka 7"					// added by wesp
+"vhotkey #8"		"Kl. zkratka 8"					// added by wesp
+"vhotkey #9"		"Kl. zkratka 9"					// added by wesp
+"vhotkey #10"		"Kl. zkratka 10"				// added by wesp
 " "				" "						// added by wesp

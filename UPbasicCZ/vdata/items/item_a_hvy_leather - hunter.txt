@@ -11,7 +11,7 @@ WeaponData
 	"anim_prefix"	"hvy_leather"
 
 	"printname"		"Těžká kůže"
-	"description"	"Toto kožené oblečení funguje jako těžké brnění. Odolnost zvyšuje o 3 body, ale omezuje pohyb, což snižuje úroveň Obratnosti o 1 bod. Mezi tento typ oblečení patří pobité nebo vyztužené kožené bundy, přepásané kožené kalhoty a těžké kožené rukavice a boty." // changed by wesp
+	"description"	"Toto je sada těžkého koženého oblečení. Odolnost zvyšuje o 1 bod a neomezuje Obratnost. Mezi tento typ oblečení patří pobité nebo vyztužené kožené bundy, přepásané kožené kalhoty a těžké kožené rukavice a boty." // changed by wesp
 
 	"bucket"		"0"
 	"bucket_position"	"2"

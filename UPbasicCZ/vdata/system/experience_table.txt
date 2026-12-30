@@ -583,9 +583,9 @@ Library02 | Mise v knihovně se obešla bez obětí | 101
 > Hunter
 > Total Experience Value: 25
 > 
-Hunter01  | Cleaned the Chinatown temple | 501
-Hunter02  | Cleaned Hallowbrook Hotel | 501
-Hunter03  | Cleaned the Italian mansion | 501
-Hunter04  | Cleaned Santa Monica streets | 501
-Hunter05  | Defended the monestary | 501
+Hunter01  | Vyčištěn chrám v čínské čtvrti | 501
+Hunter02  | Vyčištěn hotel Hallowbrook | 501
+Hunter03  | Vyčištěno italské sídlo | 501
+Hunter04  | Vyčištěny ulice Santa Moniky | 501
+Hunter05  | Ubráněn klášter | 501
 

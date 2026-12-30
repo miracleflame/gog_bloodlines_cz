@@ -76,8 +76,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Zásobník NATO"	// changed by wesp
-		"ammodescription"	"Náboje ráže 5.56  do samopalu Steyr AUG A1."	// changed by wesp
+		"ammoprintname"		"Náboje 5,56 mm pro Steyr AUG A1"	// changed by wesp
+		"ammodescription"	"Zásobník s třiceti náboji 5,56 mm NATO pro Steyr AUG A1."	// changed by wesp
 		"ammo_worth"		"15"
 		"ammoinfomodel"		"models/weapons/ammo/steyr_aug/i_steyr_aug_ammo.mdl"
 

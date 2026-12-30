@@ -1175,7 +1175,7 @@ CharCreateWizard
 		Popup	// restored by wesp
 		{
 			// Social vs Stealth vs Intellect #6
-			"Text"		"Právě začínáš hrát jednu báječnou novou videohru, jenže je v ní plno chyb. Co uděláš?"
+			"Text"		"Právě začínáš hrát novou úžasnou počítačovou hru, jenže je v ní plno chyb. Co uděláš?"
 
 			"InternalName"	"Trait_Social_vs_Stealth_vs_Intellect"
 
@@ -1187,21 +1187,21 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"	"Navštívím diskuzní fóra a postěžuji si tam."
+				"Text"	"1. Navštívím diskuzní fóra a postěžuji si tam."
 				"Trait"	"Social"
 				"Next"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 			}
 
 			Action
 			{
-				"Text"	"Pošlu e-mail vývojářům, aby hru opravili."
+				"Text"	"2. Pošlu e-mail vývojářům, aby hru opravili."
 				"Trait"	"Stealth"
 				"Next"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 			}
 
 			Action
 			{
-				"Text"	"Podívám se do zdrojového kódu a napíšu si opravu."
+				"Text"	"3. Podívám se do kódu a opravím si to po svém."
 				"Trait"	"Intellect"
 				"Next"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 			}
@@ -1351,7 +1351,7 @@ CharCreateWizard
 		Popup // restored by wesp
 		{
 			// Unarmed vs Armed vs Ranged #5
-			"Text"		"Jsi na cestě do centra potkat se s jedním Nosferatu v temné uličce. Má na prodej cenné informace. Nečekáš potíže, ale opatrnosti není nikdy dost. Co uděláš?"
+			"Text"		"Máš namířeno do centra, kde se v uličce za čínskou restaurací sejdeš s jedním Nosferatu. Má na prodej cenné informace. Nečekáš potíže, ale opatrnosti není nikdy dost. Co uděláš?"
 
 			"InternalName"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 
@@ -3364,7 +3364,7 @@ CharCreateWizard
 
 			Action
 			{
-				"Text"		"2. Přepnout se rovnou do vytvářecího archu a nastavit klan své postavy a atributy i dovednosti ručně."	// changed by wesp
+				"Text"		"2. Přejít rovnou na arch postavy a ručně nastavit klan, pohlaví, minulost, atributy, dovednosti a disciplíny."	// changed by wesp
 				"Next"		""
 				"MultiLineText"	"1"
 				"ShowSeparator"	"1"
@@ -3380,7 +3380,7 @@ CharCreateWizard
 
 			Action	// added by wesp
 			{
-				"Text"		"3. <<< SPOILERS >>> Replay several Bloodlines levels as a human hunter from the Society of Leopold? <<< SPOILERS >>>"
+				"Text"		"3. <<< PROZRAZUJE DĚJ >>> Zahrát si znovu několik úrovní Bloodlines za lidského lovce z Leopoldovy společnosti. <<< PROZRAZUJE DĚJ >>>"
 				"Next"		"Hunter_Selection"
 				"MultiLineText"	"1"
 				"ShowSeparator"	"1"
@@ -3397,14 +3397,14 @@ CharCreateWizard
 
 		Popup		// added by wesp
 		{
-			"Text"		"You must select one of the hunter classes now. The Mercenary starts with a torch, Colt Police Positive Special, IMI Desert Eagle, IMI Uzi and Pyro Crossbow. The Condotierre starts with a knife, GLOCK 19, Franchi SPAS-15, Ingram MAC-10 and Remington M700. The Inquisitor starts with a Shin Gunto, Ithaca M37, Colt Anaconda, Steyr AUG and Remington M700P. All classes wear armor and have keyring, wallet, lockpick and fists. Once you have chosen a class you will be taken to the character sheet where you can name the hunter and see the default stats. You will get 250 XP to distribute once the game begins.
-So which hunter class should your new character belong to?"
+			"Text"		"Nyní si musíš zvolit jedno z loveckých povolání. Žoldnéřka začíná s pochodní, Coltem Police Positive Special, Desert Eaglem, Uzi a zápalnou kuší. Kondotiér začíná s nožem, GLOCKEM 19, Franchi SPAS-15, Ingramem MAC-10 a Remingtonem M700. Inkvizitor začíná se šin guntó, Ithacou M37, Coltem Anaconda, Steyrem AUG a Remingtonem M700P. Všichni nosí zbroj a mají klíčenku, peněženku, paklíč a pěsti. Po volbě povolání se dostaneš na arch postavy, kde můžeš lovce pojmenovat a prohlédnout si výchozí hodnoty. Po začátku hry dostaneš k rozdělení 250 bodů zkušenosti.
+Ke kterému loveckému povolání má tvá nová postava patřit?"
 
 			"InternalName"	"Hunter_Selection"
 
 			Action
 			{
-				"Text"		"1. Mercenary (female)"
+				"Text"		"1. Žoldnéřka (žena)"
 				"CharTemplate"	"mp-mercenary"
 				"Next"		""
 				"MultiLineText"	"1"
@@ -3421,7 +3421,7 @@ So which hunter class should your new character belong to?"
 
 			Action
 			{
-				"Text"		"2. Condotierre (male)"
+				"Text"		"2. Kondotiér (muž)"
 				"CharTemplate"	"mp-condotierre"
 				"Next"		""
 				"MultiLineText"	"1"
@@ -3438,7 +3438,7 @@ So which hunter class should your new character belong to?"
 
 			Action
 			{
-				"Text"		"3. Inquisitor (male)"
+				"Text"		"3. Inkvizitor (muž)"
 				"CharTemplate"	"mp-inquisitor"
 				"Next"		""
 				"MultiLineText"	"1"

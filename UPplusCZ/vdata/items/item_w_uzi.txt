@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"IMI Uzi"	// changed by wesp
-	"description"		"Uzi byla vyvinuta jako spolehlivá a kompaktní zbraň, dost robustní na to, aby něco vydržela, a dost přesná, aby se dala používat i ve spěchu. Díky ergonomickému návrhu je Uzi jedna z prvních zbraní, která používá zahnutou komoru a prostor pro zásobník přímo v pažbě, takže lze snadno a rychle vyměňovat munici. Slabý zpětný ráz a stoupavost umožňují střelbu z jedné ruky."	// changed by wesp
+	"description"		"Uzi, přezdívaný 'Lassiter Killmatic', byl vyvinut jako spolehlivá a kompaktní zbraň, dost robustní na to, aby něco vydržela, a dost přesná, aby se dala používat i ve spěchu. Díky ergonomickému návrhu patří Uzi k prvním zbraním, které používají závěr obepínající hlaveň a zásobník přímo v pažbičce, takže se dá snadno a rychle přebít. Slabý zpětný ráz a malý zdvih umožňují střelbu z jedné ruky."	// changed by wesp
 	"viewmodel"		"models/weapons/submachine_uzi/view/v_submachine_uzi.mdl"
 	"playermodel"		"models/weapons/submachine_uzi/ground/g_uzi.mdl"
 	"wieldmodel_f"		"models/weapons/submachine_uzi/wield/w_f_submachine_uzi.mdl"
@@ -39,7 +39,7 @@ WeaponData
 // Fixed for the 07/02/2004 Switch by JLR for Leonard
 //	"activation0"		"Single"
 //	"activation1"		"Full Auto"
-	"activation0"		"Auto"	// changed by wesp
+	"activation0"		"Automat"	// changed by wesp
 	"activation1"		"Dávka"
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"
@@ -66,8 +66,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Munice ráže 9mm"	// changed by wesp
-		"ammodescription"	"Zásobník do automatu Uzi."	// changed by wesp
+		"ammoprintname"		"Náboje 9 mm pro Uzi"	// changed by wesp
+		"ammodescription"	"Zásobník s třiceti dvěma náboji 9 mm Parabellum pro Uzi."	// changed by wesp
 		"ammo_worth"		"11"	// "15" changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/uzi/i_uzi_ammo.mdl"
 

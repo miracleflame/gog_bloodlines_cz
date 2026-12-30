@@ -10,7 +10,7 @@ NewspaperData
 
 	TextBlock
 	{
-		"Text"				"DAVY JONES SHOCKER!"		// changed by wesp
+		"Text"				"ZÁHADA Z HLUBIN!"		// changed by wesp
 		"Font"				"Headline"
 		"XPos"				"230"		// changed by wesp
 		"YPos"				"145"

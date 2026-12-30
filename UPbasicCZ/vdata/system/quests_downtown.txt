@@ -917,7 +917,7 @@ QuestTable
 		CompletionState	// changed by wesp
 		{
 			"ID"		"3" // Gary 431
-			"Description"	"Gary tě informoval, že sarkofág je ve vile Giovanniů. Dokonce ti nakreslil mapu. Je tak milý."
+			"Description"	"Gary ti řekl, kde je sarkofág. Dokonce ti nakreslil mapu. Je tak milý."
 			"Type"		"incomplete"
 			"AwardXP"	"Sarc02"
 		}

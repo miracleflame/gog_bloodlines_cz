@@ -601,13 +601,13 @@ StringData
 			"Name27" "[n]abídka"
 			"Name28" "[k]onec"
 			"Name29" "Zprávy pro: "
-			"Name30" "email"
+			"Name30" "e-mail"
 			"Name31" "Máte %d e-mailových zpráv, %d nepřečtených"	// changed by wesp
 			"Name32" "Pro skončení práce zadejte 'konec' nebo stiskněte 'ESC'"
 			"Name33" "konec"
 			"Name34" "?"
 			"Name35" "vypis"
-			"Name36" "email"
+			"Name36" "e-mail"
 			"Name37" "Obtížnost: "
 			"Name38" "Úroveň Hackování nedosahuje hodnoty obtížnosti terminálu: "	// changed by wesp
 			"Name39" "Heslo přijato: <%s>. Vstupuji do pošty."	// changed by wesp
@@ -624,8 +624,8 @@ StringData
 		LoadingContinue_Strings // added by atrblizzard
 		{
 			"Name0" "[Pokračujte klávesou 'ENTER']"
-			"Name1" "Press Space to continue..."
-			"Name2" "Click the left mouse button to continue..."
+			"Name1" "Pokračujte mezerníkem..."
+			"Name2" "Pokračujte levým tlačítkem myši..."
 		}
 		
 		// Some are Used in Hud Feedback Window Messages

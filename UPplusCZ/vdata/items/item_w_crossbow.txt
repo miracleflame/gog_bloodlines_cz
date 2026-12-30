@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Zápalná kuše" // changed by Wesp
-	"description"		"Moderní varianta starověké čínské zbraně. Střílí potichu fosforové šípy, které po zásahu vzplanou." // changed by Wesp
+	"description"		"Moderní varianta starověké čínské zbraně. Potichu střílí po jednom šípu a zapaluje jejich hroty, takže způsobují spalující zranění." // changed by Wesp
 
 	"viewmodel"			"models/weapons/crossbow/view/v_crossbow.mdl"
 	"playermodel"		"models/weapons/crossbow/ground/g_crossbow.mdl"

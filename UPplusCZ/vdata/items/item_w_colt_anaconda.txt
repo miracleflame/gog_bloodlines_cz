@@ -69,8 +69,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		".44 Magnum Rounds"	// changed by wesp
-		"ammodescription"	"Zásobník s několika náboji ráže .44 Magnum."	// changed by wesp
+		"ammoprintname"		"Náboje .44 Magnum"	// changed by wesp
+		"ammodescription"	"Rychlonabíječ se šesti náboji ráže .44 Magnum pro Colt Anaconda."	// changed by wesp
 		"ammo_worth"		"12"	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/anaconda/i_anaconda_ammo.mdl"
 

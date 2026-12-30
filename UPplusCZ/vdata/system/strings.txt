@@ -312,7 +312,7 @@ StringData
 			"Name2"		"Jako produktu českého veřejného školství je tato kniha za hranicemi tvého chápání."
 			"Name3"		"Jako by tam bylo napsáno něco jako 'Kopírování zakázáno!', ale určitě to čteš špatně."
 			"Name4"		"Páni, teď by se ti fakt hodilo vědět, co je to ten antidisestablishmentarizmus."
-			"Name5"		"Tvoje schopnosti číst jsou bohužel někde na úrovni batolete."
+			"Name5"		"Ve hře života jsou tvé čtenářské dovednosti asi jako 'E.T.' pro Atari 2600."
 			"Name6"		"Vampíři sice nemusí nosit brýle, ale měli by aspoň jednou zvládnout slabikář."
 			"Name7"		"Nemáš tolik pít z puberťáků, běž vycucnout knihovníka a třeba ti dojde, o čem to je."	//"You are unsure what benefits can be gained from this tome."
 		}
@@ -388,7 +388,7 @@ StringData
 			"Name3"		"Vlohy jsou vrozené dovednosti, které se zlepšují životními zkušenostmi."
 			"Name4"		"Schopnosti jsou dovednosti, které se lze naučit trénikem nebo je vyčíst z knih."
 			"Name5"		"Znalosti představují aplikované myšlení a často závisí na atributech rozumu."
-			"Name6"		"Mocné vampírské dovednosti. Každý klan má svou unikátní kolekci praktikovaných disciplín."	// changed by wesp
+			"Name6"		"Mocné nadpřirozené schopnosti. Každý klan ovládá vlastní jedinečnou sadu, společné jsou jen Léčení krví, které obnovuje zničené tělo, a Hlas krve, který posiluje atributy kondice."	// changed by wesp
 		}
 
 		StatCategoryLine2
@@ -562,8 +562,8 @@ StringData
 			"Name2" "Odemčeno"
 			"Name3" "Neúspěch"
 			"Name4" "Přerušeno"
-			"Name5" "Arming Bomb"		// changed by wesp
-			"Name6" "Bomb Armed"		// changed by wesp
+			"Name5" "Aktivuji bombu"		// changed by wesp
+			"Name6" "Bomba je aktivní"		// changed by wesp
 			"Name7"	"MOZEK!!!"
 			"Name8" "Jsem venku!"
 			"Name9" "Páčím"
@@ -601,13 +601,13 @@ StringData
 			"Name27" "[n]abídka"
 			"Name28" "[k]onec"
 			"Name29" "Zprávy pro: "
-			"Name30" "email"
+			"Name30" "e-mail"
 			"Name31" "Máte %d e-mailových zpráv, %d nepřečtených"					// changed by wesp
 			"Name32" "Pro skončení práce zadejte 'konec' nebo stiskněte 'ESC'"
 			"Name33" "konec"
 			"Name34" "?"
 			"Name35" "vypis"
-			"Name36" "email"
+			"Name36" "e-mail"
 			"Name37" "Obtížnost: "
 			"Name38" "Úroveň Hackování nedosahuje hodnoty obtížnosti terminálu: "	// changed by wesp
 			"Name39" "Heslo přijato: <%s>. Vstupuji do pošty."	// changed by wesp
@@ -617,15 +617,15 @@ StringData
 			"Name43" "Hlavní nabídka" 
 			"Name44" "- nabídka" 
 			"Name45" "%d e-mailových zpráv, vložte %d...%d"						// changed by wesp
-			"Name46" "%s nebo %s zpráva"								// changed by wesp
+			"Name46" "%s, %s další zprávy,"								// changed by wesp
 			"Name47" "%s vyskočí z pošty:   "
 		}
 
 		LoadingContinue_Strings	// added by atrblizzard
 		{
 			"Name0" "[Pokračujte klávesou 'ENTER']"
-			"Name1" "Press Space to continue..."
-			"Name2" "Click the left mouse button to continue..."
+			"Name1" "Pokračujte mezerníkem..."
+			"Name2" "Pokračujte levým tlačítkem myši..."
 		}
 
 		// Some are Used in Hud Feedback Window Messages

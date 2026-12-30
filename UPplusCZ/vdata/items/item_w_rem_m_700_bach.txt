@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"			"Remington M700P" // changed by Wesp
-	"description"			"Tato odstřelovací puška je běžnou výbavou u vojenských zásahových jednotek. Využívá dalekohled s desetinásobným přiblížením, aby se daly trefovat kapičky potu na čele oběti. Po každém výstřelu se musí přebít." // changed by Wesp
+	"description"			"Standardní taktická puška, kterou nejčastěji používají zásahové jednotky. Má dalekohled s desetinásobným zvětšením, aby se dala trefit i kapka potu na čele oběti. Po každém výstřelu se musí přebít." // changed by Wesp
 	"viewmodel"			"models/weapons/rifle_rem700/view/v_Rem700_bach.mdl"
 	"playermodel"			"models/weapons/rifle_rem700/ground/g_rifle_rem700_bach.mdl"
 	"wieldmodel_f"			"models/weapons/rifle_rem700/wield/w_f_rifle_rem700_bach.mdl"
@@ -76,7 +76,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"			"Dalekonosná munice"	// changed by Wesp
-		"ammodescription"		"Náboje .308 Winchester Match King pro přesné odstřelování z pušek Remington."	// changed by Wesp
+		"ammodescription"		"Náboj .308 Winchester MatchKing pro přesné odstřelování z pušek Remington."	// changed by Wesp
 		"ammo_worth"			"4"	// changed by Wesp
 		"ammoinfomodel"			"models/weapons/ammo/rem_700/i_rem_700_amma.mdl"	// changed by Wesp
 

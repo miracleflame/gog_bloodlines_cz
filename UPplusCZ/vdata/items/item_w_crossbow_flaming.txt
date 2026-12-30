@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Dračí dech"
-	"description"		"V souladu s Ženevskou dohodou z roku 1983 je zakázáno používat fosforovou munici v obydlených oblastech. Tato brokovnice s upilovanou hlavní ji ale přesto používá."	// changed by wesp
+	"description"		"Podle protokolu k Ženevské úmluvě z roku 1983 je používání fosforové munice v obydlených oblastech zakázáno. Tato brokovnice s upilovanou hlavní ji ale přesto střílí."	// changed by wesp
 
 	"viewmodel"		"models/weapons/breath/view/v_dragonbreath.mdl"
 	"playermodel"		"models/weapons/breath/world/g_dragonbreath.mdl"	// changed by wesp
@@ -37,8 +37,8 @@ WeaponData
 	"anim_prefix"		"m37"
 	"impact_snd_group"	"bullet"
 
-	"activation0"		"Single Pump"
-	"activation1"		"Error"
+	"activation0"		"Přebíjení"
+	"activation1"		"Attack"
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"
 	"bucket"		"1"
@@ -79,7 +79,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Fosforové patrony do Dračího dechu"		// changed by wesp
-		"ammodescription"	"Krabička ručně vyrobené munice s fosforem do upravené brokovnice."	// changed by wesp
+		"ammodescription"	"Dvě podomácku vyrobené fosforové brokové patrony ráže 12."	// changed by wesp
 		"ammo_worth"		"4"	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/shotgun/shotgon_shells.mdl"	// changed by wesp
 

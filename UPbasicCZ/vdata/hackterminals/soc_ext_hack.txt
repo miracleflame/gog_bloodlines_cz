@@ -1,0 +1,61 @@
+TerminalDefinition	// added by wesp
+{
+	"screen saver"		"Society of Leopold"	// Bounces around on the screen when the terminal is not being used, changed by wesp
+	"brackets"		""				// these surround the command prompt (2 characters), changed by wesp
+	"difficulty"		"5"
+
+	LogonScreen	// displayed when the user first logs on
+	{
+		// Any number of lines are acceptable
+		"line0"		"Society of Leopold"
+	}
+
+	SubDir
+	{
+		"name"			"power"
+		"password"		"soc"
+		"description"		"Zapnout nebo vypnout nálože"
+		
+		Function
+		{
+			"name"		"on"
+			"description"	"Zapne nálože"
+			"runtext"	"Nálože zapnuty."
+			"trigger"	"0"				// fires entity output 0 when this command is run
+		}
+
+		Function
+		{
+			"name"		"off"
+			"description"	"Vypne nálože"
+			"runtext"	"Nálože vypnuty."
+			"trigger"	"1"				// fires entity output 0 when this command is run
+		}
+	}
+
+	SubDir
+	{
+		"name"			"heat sig"
+		"password"		"soc"
+		"description"		"Změnit nastavení tepelné stopy"
+
+		Function
+		{
+			"name"		"human"
+			"description"	"Nastaví nálože na lidskou tepelnou stopu"
+			"runtext"	"Nálože nastaveny na člověka."
+			"trigger"	"3"				// fires entity output 3 when this command is run
+		}
+
+		Function
+		{
+			"name"		"vampire"
+			"description"	"Nastaví nálože na vampíří tepelnou stopu"
+			"runtext"	"Nálože nastaveny na vampíra."
+			"trigger"	"2"				// fires entity output 2 when this command is run
+			"runscript"	"vampireAttack()"
+		}
+
+
+	}
+}

@@ -1,4 +1,4 @@
-TerminalDefinition
+TerminalDefinition	// added by wesp
 {
 	"screen saver"		"Chateau Hotel"		// Bounces around on the screen when the terminal is not being used. 
 	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
@@ -9,58 +9,58 @@ TerminalDefinition
 	LogonScreen	// displayed when the user first logs on
 	{
 		// Any number of lines are acceptable
-		"line0"		"Anarch Stronghold"	// changed by wesp
+		"line0"		"Chateau Hotel"	// changed by wesp
 	}
 
  	SubDir
 	{
-		"name"			"Important"	//(128 characters)
+		"name"			"Důležité"	//(128 characters)
 		"password"		"master"
-		"description"		"Information about the Sabbat"	// changed by wesp
+		"description"		"Informace o Sabbatu"	// changed by wesp
 
 		Function
 		{
 			"name"		"Sabbat1"
-			"description"	"Sabbat Gargoyle"
-			"runtext"	"We suspect the Sabbat have taken over the old Asian Theater, and placed a Gargoyle to guard it."	// changed by wesp
+			"description"	"Sabbatský chrlič"
+			"runtext"	"Máme podezření, že Sabbat obsadil staré Asijské divadlo a na jeho stráž postavil chrliče."	// changed by wesp
 		}
 
 		Function
 		{
 			"name"		"Sabbat2"
-			"description"	"Gargoyle Weakness"
-			"runtext"	"The Gargoyle seems to be nearly impervious to firearms. Perhaps a blunt instrument would be more effective."
+			"description"	"Slabina chrliče"
+			"runtext"	"Chrlič je zřejmě téměř odolný vůči střelným zbraním. Možná by na něj lépe platil nějaký tupý předmět."
 		}
 
 	}
 
 	Email
 	{
-		"subject"	"The Sabbat are here."
+		"subject"	"Sabbat je tady."
 		"sender"	"IAbrams@starmail.vtm"	// changed by wesp
-		"body"		"Rumor has it that the Sabbat are infiltrating Los Angeles. I'll get you more information when I can."
+		"body"		"Povídá se, že Sabbat proniká do Los Angeles. Jakmile to půjde, opatřím ti víc informací."
 	}
 
 	Email
 	{
-		"subject"	"Re: The Sabbat are here."
+		"subject"	"Re: Sabbat je tady."
 		"sender"	"IAbrams@starmail.vtm"	// changed by wesp
-		"body"		"It is confirmed. They are located in the old subway tunnels or the sewers."	// changed by wesp
+		"body"		"Je to potvrzené. Usadili se ve starých tunelech podzemky nebo v kanálech."	// changed by wesp
 	}
 
 	Email		// added by wesp
 	{
-		"subject"	"Re: The Sabbat are here."
+		"subject"	"Re: Sabbat je tady."
 		"sender"	"IAbrams@starmail.vtm"	// changed by wesp
-		"body"		"I found someone to clean them out of the underground. They dealt with the Gargoyle too and that wasn't even connected to the Sabbat."
+		"body"		"Našel jsem někoho, kdo je z podzemí vyčistí. Vypořádali se i s chrličem, a ten se Sabbatem ani neměl nic společného."
 		"dependency"	"G.Gargoyle_Convinced == 0"
 	}
 
 	Email		// added by wesp
 	{
-		"subject"	"Re: The Sabbat are here."
+		"subject"	"Re: Sabbat je tady."
 		"sender"	"IAbrams@starmail.vtm"	// changed by wesp
-		"body"		"I found someone to clean them out of the underground. They even persuaded the Gargoyle to join us, as it wasn't connected to the Sabbat."
+		"body"		"Našel jsem někoho, kdo je z podzemí vyčistí. Dokonce přesvědčili chrliče, aby se k nám přidal, protože se Sabbatem neměl nic společného."
 		"dependency"	"G.Gargoyle_Convinced == 1"
 	}
 
@@ -68,7 +68,19 @@ TerminalDefinition
 	{
 		"subject"	"Nines Rodriguez"
 		"sender"	"IAbrams@starmail.vtm"	// changed by wesp
-		"body"		"Nines has been seriously wounded while fighting a werewolf. I have guaranteed to keep him safe so defend the hotel at all cost!"
+		"body"		"Nines byl těžce zraněn v boji s vlkodlakem. Zaručil jsem se, že u nás bude v bezpečí, takže hotel braňte za každou cenu!"
 	}
 
+	SubDir
+	{
+		"name"			"Tiskárna"
+		"description"		"Ovládání tiskárny"	
+
+		Function
+		{
+			"name"		"faktury"
+			"description"	"vytisknout seznam posledních transakcí"	
+			"runtext"		"Odesílám seznam faktur na tiskárnu, čekejte prosím..."
+		}
+	}
 }

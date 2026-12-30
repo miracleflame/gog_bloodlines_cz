@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Ithaca M37"	// changed by wesp
-	"description"		"Malorážka M37 je dělaná na boj zblízka a používá se jako domácí zbraň. Je používaná a osvědčená i mezi policisty a v armádě. Má celokovovou konstrukci a nabíjecí komoru a vyhazovač nábojnic jak pro leváky, tak pro praváky. Má mírný zpětný ráz a je poměrně lehká."	// changed by wesp
+	"description"		"Brokovnice M37 je určena pro boj zblízka a k obraně domova. Osvědčila se u policie i v armádě, má celokovovou konstrukci a spodní podávání i vyhazování nábojnic, takže vyhovuje levákům i pravákům. Má mírný zpětný ráz a je poměrně lehká, což usnadňuje používání."	// changed by wesp
 	"viewmodel"		"models/weapons/m37/view/v_m37.mdl"
 	"playermodel"		"models/weapons/m37/world/w_m37.mdl"
 	"wieldmodel_f"		"models/weapons/m37/wield/w_f_m37.mdl"
@@ -39,7 +39,7 @@ WeaponData
 	"anim_prefix"		"m37"
 	"impact_snd_group"	"bullet"
 
-	"activation0"		"Single Pump"
+	"activation0"		"Přebíjení"
 	"activation1"		"Error"
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"
@@ -73,8 +73,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Patrony do malorážky"	// changed by wesp
-		"ammodescription"	"Krabička munice do malorážky Ithaca M37."	// changed by wesp
+		"ammoprintname"		"Patrony ráže 12 pro Ithacu M37"	// changed by wesp
+		"ammodescription"	"Pět brokových patron ráže 12 do trubicového zásobníku brokovnice Ithaca M37."	// changed by wesp
 		"ammo_worth"		"10" //"12" changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/shotgun/shotgun_shells.mdl"
 

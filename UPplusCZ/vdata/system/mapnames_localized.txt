@@ -49,11 +49,11 @@ MapNames
 	"hw_sinbin_1"			"Hollywood (Kotel hříchů)"
 	"hw_tawni_1"			"Hollywood (Tawni)"				// changed by wesp
 	"hw_vesuvius_1"			"Hollywood (Vesuvius)"
-	"hw_warrens_1"			"Hollywood (bludiště 1)"					// changed by wesp
-	"hw_warrens_2"			"Hollywood (bludiště 2)"				// changed by wesp
-	"hw_warrens_2b"			"Hollywood (bludiště, zkratka)"				// added by wesp
-	"hw_warrens_3"			"Hollywood (bludiště 3)"					// changed by wesp
-	"hw_warrens_4"			"Hollywood (bludiště 4)"					// changed by wesp
+	"hw_warrens_1"			"Hollywood (kanály, horní část)"					// changed by wesp
+	"hw_warrens_2"			"Hollywood (kanály, vodárna)"				// changed by wesp
+	"hw_warrens_2b"			"Hollywood (kanály, zkratka)"				// added by wesp
+	"hw_warrens_3"			"Hollywood (kanály, střední část)"					// changed by wesp
+	"hw_warrens_4"			"Hollywood (kanály, dolní část)"					// changed by wesp
 	"hw_warrens_5"			"Hollywood (doupě Nosferatu)"				// changed by wesp
 	"la_abandoned_building_1"	"LA (opuštěný barák)"			// changed by wesp
 	"la_bradbury_1"			"LA (Hallowbrook, atrium)"		// added by wesp
@@ -131,8 +131,8 @@ MapNames
 	"sp_soc_3"				"Leopoldova společnost (podzemí)"		// changed by wesp
 	"sp_soc_4"				"Leopoldova společnost (jeskyně)"			// changed by wesp
 	"sp_taxiride"			"Speciální (taxík)"
-	"sp_theatre"			"Speciální (divadlo)"				// changed by wesp
-	"sp_tutorial_1"			"Speciální (Tutoriál)"						// changed by wesp
+	"sp_theatre"			"LA (divadlo Nocturne)"				// changed by wesp
+	"sp_tutorial_1"			"LA (tutoriál)"						// changed by wesp
 	"sp_endsequences_a"		"Speciální (záverečná sekvence)"
 	"sp_endsequences_b"		"Speciální (záverečná sekvence)"
 }

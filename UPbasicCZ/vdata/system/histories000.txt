@@ -8,9 +8,9 @@ HistoryDataTables
 		Text
 		{
 			"Name"				"None"
-			"Description"			"You don't remember anything from before you were embraced.
-			No stat changes."
-			"ShortDescription"		"No stat changes."
+			"Description"			"Nepamatuješ si nic z doby před uchvácením.
+			Žádné změny vlastností."
+			"ShortDescription"		"Žádné změny vlastností."
 			"ShortPenaltyDescription"	""
 		}
 
@@ -27,9 +27,9 @@ HistoryDataTables
 		Text
 		{
 			"Name"				"Homosexuál"
-			"Description"			"Lidé tvého pohlaví tě vždy přitahovali více než ti ostatní, i když mnozí s tím stále mají problém. Možná to bude ve společnosti vampírů jiné...
-			Začínáš s homosexuální orientací."
-			"ShortDescription"		"No stat changes."
+			"Description"			"Osoby tvého pohlaví tě vždy přitahovaly víc než to druhé, i když mnozí s tím stále mají problém. Možná to bude ve společnosti vampírů jiné...
+			Žádné změny vlastností."
+			"ShortDescription"		"Žádné změny vlastností."
 			"ShortPenaltyDescription"	""
 		}
 
@@ -993,12 +993,10 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Mrtvolná zrůda"
-			"Description"			"Každý projev vampirizmu je jedinečný. V tvém případě s sebou nese neblahé postižení. Tvé tělo stále hnije. Všechno se dá překonat, ale tohle ti neustále ubírá sil.
-			Tvé tělo se hojí pomaleji, protože je třeba více energie, aby se hnijící maso plně uzdravilo. Na druhou stranu, tvé svaly jsou poddajnější. Zvyšování atributů Kondice je levnější. Jo, a tvé Charizma nemůže být na úrovni vyšší než tři. To kvůli tomu... podivnému zápachu.
-			Výhody: Zvyšování atributů Kondice je levnější.
-			Postih: Pomalejší hojení ran, Charizma nejvýše na úrovni 3."	// changed by wesp
+			"Description"			"Každý projev vampirizmu je jedinečný. V tvém případě s sebou nese neblahé postižení. Tvé tělo má sklon hnít. Dá se to překonat, ale neustále tě to vysiluje.
+			Tvé zranění se hojí pomaleji. Na druhou stranu je tvé maso tvárné, takže zvyšování atributů kondice tě stojí méně zkušeností. Jo a zvyšování Charizmatu stojí víc, a to kvůli tomu... podivnému zápachu."	// changed by wesp
 			"ShortDescription"		"Výhody: Zvyšování atributů Kondice je levnější."
-			"ShortPenaltyDescription"	"Postih: Pomalejší hojení ran, Charizma nejvýše na úrovni 3."
+			"ShortPenaltyDescription"	"Postih: Pomalejší hojení ran, zvyšování Charizmatu stojí víc."
 		}
 		General
 		{
@@ -1157,11 +1155,9 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		{
 			"Name"		"Hmyzavec"
 			"Description"			"Možná je to tím neurčitým nutkáním příst pavučiny nebo občasnou snahou používat svá fiktivní tykadla, ale nějak prostě cítíš, že tvá gangrelská krev je výjimečná.
-			Dokážeš prodloužit trvání disciplín Morfizmus a Síla vůle. Naneštěstí tvá nátura je ještě vzdálenější od světa lidí než u běžného Gangrela. Kvůli tomu nemůžeš zvyšovat Důvtip, Charizma ani Vzhled nad úroveň tři.
-			Výhody: O 20% delší trvání Síly vůle.
-			Postih: Důvtip, Charizma a Vzhled nelze zvyšovat nad úroveň 3."	// changed by wesp
+			Dokážeš prodloužit trvání Síly vůle. Tvá povaha je ale ještě vzdálenější lidské než u běžného Gangrela, takže zvyšování Důvtipu, Charizmatu a Vzhledu tě stojí víc."	// changed by wesp
 			"ShortDescription"		"Výhody: O 20% delší trvání Síly vůle."
-			"ShortPenaltyDescription"	"Postih: Důvtip, Charizma a Vzhled nelze zvyšovat nad úroveň 3."
+			"ShortPenaltyDescription"	"Postih: Zvyšování Důvtipu, Charizmatu a Vzhledu stojí víc."
 		}
 		General
 		{
@@ -1714,11 +1710,10 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Magor do okultizmu"
-			"Description"	"Kdo by si kdy pomyslel, že něco z toho může být skutečné? Dříve tě bavily temné fantazie a považuješ se za znalce okultizmu. Teď když jsi mezi našinci, zjišťuješ, že leccos z toho opravdu ovládáš a nemůžeš se dočkat, až se o svém novém neživotě dozvíš víc. Získáváš bonus do Vzdělání a do získávání bodů zkušeností, ale ostatní tebou pohrdají a vesměs s tebou nechtějí nic mít.
-			Výhody: +1 do Vzdělání, více bodů zkušenosti.
-			Postih: Charizma nejvýše na úrovni 3."	// changed by wesp
+			"Description"	"Kdo by si kdy pomyslel, že něco z toho může být skutečné? Dříve tě bavily temné fantazie a považuješ se za znalce okultizmu. Teď když jsi mezi našinci, zjišťuješ, že o některých věcech opravdu něco víš, a nemůžeš se dočkat, až se o svém novém stavu neživota dozvíš víc.
+			Získáváš bonus do Vzdělanosti a do získávání bodů zkušenosti, ale ostatní tebou pohrdají, takže zvyšování Charizmatu tě stojí víc."	// changed by wesp
 			"ShortDescription"		"Výhody: +1 do Vzdělání, více bodů zkušenosti."
-			"ShortPenaltyDescription"	"Postih: Charizma nejvýše na úrovni 3."
+			"ShortPenaltyDescription"	"Postih: Zvyšování Charizmatu stojí víc."
 		}
 
 		General
@@ -1794,11 +1789,10 @@ Změní důležitost dovedností tvé postavy na pořadí Schopnosti, Znalosti, 
 		Text
 		{
 			"Name"		"Šmírák"	// changed by wesp
-			"Description"	"Nemůžeš za to, že tě příroda neobdařila dobrým vzhledem. Protože tě nikdo nechtěl, tvé nenaplněné a potlačované sexuální touhy z tebe udělaly docela velkého úchyláka. Teď po smrti zjišťuješ, že vstřebáváš životní sílu od osob opačného pohlaví s vyšším účinkem.
-			Výhody: Více krve ze žen.
-			Postih: Charizma nejvýše na úrovni 3."	// changed by wesp
+			"Description"	"Nemůžeš za to, že tě příroda neobdařila dobrým vzhledem. Protože tě nikdo nechtěl, tvé nenaplněné a potlačované sexuální touhy z tebe udělaly docela velkého úchyláka.
+			Teď po smrti zjišťuješ, že krev osob opačného pohlaví vstřebáváš s vyšším účinkem, ale zvyšování Charizmatu tě stojí víc."	// changed by wesp
 			"ShortDescription"		"Výhody: Více krve ze žen."
-			"ShortPenaltyDescription"	"Postih: Charizma nejvýše na úrovni 3."
+			"ShortPenaltyDescription"	"Postih: Zvyšování Charizmatu stojí víc."
 		}
 
 		General

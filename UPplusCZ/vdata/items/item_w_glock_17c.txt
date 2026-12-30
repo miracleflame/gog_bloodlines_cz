@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"GLOCK 19"	// changed by wesp
-	"description"		"Tato standardní devítka s polymerovou rukojetí i hlavní je lehčí, než podobné pistole.  Používá ji většina bezpečnostních složek.  Odlehčená konstrukce má ovšem za následek silnější zpětný ráz, proto je stoupavost hlavně kompenzována otvorem na horní straně kluzné lišty."	// changed by wesp
+	"description"		"Standardní devítimilimetrová pistole s polymerovou rukojetí a vodicí tyčí (místo kovových), díky čemuž je lehčí než jiné pistole. Používá ji většina bezpečnostních složek."	// changed by wesp
 
 	"viewmodel"		"models/weapons/pistol_glock/view/v_pistol_glock.mdl"
 	"playermodel"		"models/weapons/pistol_glock/ground/g_pistol_glock.mdl"
@@ -64,8 +64,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Zásobník 9mm"	// changed by wesp
-		"ammodescription"	"Zásobník nábojů ráže 9mm pro pistoli Glock 19."	// changed by wesp
+		"ammoprintname"		"Náboje 9 mm pro GLOCK 19"	// changed by wesp
+		"ammodescription"	"Zásobník s patnácti náboji 9 mm Parabellum pro GLOCK 19."	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/glock/i_glock_ammo.mdl"
 
 		"Size"			"15"	// changed by wesp

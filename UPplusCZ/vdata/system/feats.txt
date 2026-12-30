@@ -230,7 +230,7 @@ FeatData
 
 		Feat
 		{
-			"Name"		"Combat Defense"	// changed by wesp
+			"Name"		"Obrana"	// changed by wesp
 			"InternalName"	"Defensive_Maneuvers"
 			"HelpText"		"Určuje schopnost postavy vyhnout se v boji zranění jakéhokoliv druhu. Obrana se odvíjí od atributu Důvtip a dovednosti Uhýbání."	// changed by wesp
 

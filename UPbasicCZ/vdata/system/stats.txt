@@ -1091,7 +1091,7 @@ StatData
 		{
 			"Name"		"Kontakt.zbr."
 			"InternalName"	"Melee"
-			"HelpText"		"Schopnost bojovat zblízka s ručními zbraněmi jako jsou meče nebo nože."
+			"HelpText"		"Schopnost bojovat zblízka s ručními zbraněmi, jako jsou nože a meče. Kontaktní zbraně zvyšují činnost Na blízko."
 			"HelpText2"		""
 
 			"ShownInFeedback"	"1"
@@ -1183,7 +1183,7 @@ StatData
 		{
 			"Name"		"Vzdělanost"
 			"InternalName"	"Academics"
-			"HelpText"		"Určuje, jak dobře umí tvá postava získat informace, diskutovat a učit se nové věci. Na vzdělanosti zavisí úroveň Přesvědčování a Učení."
+			"HelpText"		"Určuje, jak dobře umí tvá postava získat informace, diskutovat a učit se nové věci. Vzdělanost zvyšuje Učení a Přesvědčování a je nutná k rozpoznání a aktivaci vzácných artefaktů."
 			"HelpText2"		""
 
 			"ShownInFeedback"	"1"
@@ -1367,7 +1367,7 @@ StatData
 			{
 				"Name"		"Bloodheal"	// changed by wesp
 				"InternalName"	"Blood_Healing"
-				"HelpText"	"One of the vampire's greatest feats is the ability to reconstitute their broken body. By focusing the blood they can close buckshot wounds and regrow lost appendages."
+				"HelpText"	"Jednou z nejúžasnějších vampířích schopností je obnova zničeného těla. Soustředěním krve dokáže vampír zacelit rány po brocích a nechat dorůst ztracené končetiny."
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
@@ -1761,7 +1761,7 @@ StatData
 			{
 				"Name"		"Síla vůle"
 				"InternalName"	"Fortitude"
-				"HelpText"	"Síla vůle umožní tvé postavě projevit ohromující tělesnou konstituci. Ta zaručí, že určité množství zranění z každého útoku nebude mít efekt. Používání Síly vůle s sebou nenese riziko porušení Maškarády."	// changed by wesp
+				"HelpText"	"Síla vůle umožní tvé postavě projevit ohromující tělesnou odolnost. Zaručí, že určité množství zranění z každého útoku nebude mít efekt, ať pochází odkudkoliv, s výjimkou ohně a žáru. Používání Síly vůle s sebou nenese riziko porušení Maškarády."	// changed by wesp
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
@@ -1800,7 +1800,7 @@ StatData
 			{
 				"Name"		"Mizení"
 				"InternalName"	"Obfuscate"
-				"HelpText"	"Vampírská neviditelnost. Aktivovat Mizení lze jen tehdy, když tě nikdo nevidí. Pokud se přestaneš hýbat, časomíra aktivace se zastaví. Každá vyšší úroveň Mizení má všechny vlastností nižších úrovní. Mizením nelze porušit Maškarádu. During frenzy level limits are ignored."	// changed by wesp
+				"HelpText"	"Vampírská neviditelnost. Aktivovat Mizení lze jen tehdy, když tě nikdo nevidí. Pokud se přestaneš hýbat, časomíra se zastaví a Mizení může trvat neomezeně dlouho. Klávesou útoku můžeš potichu zabíjet a přitom zůstat neviditelný(á)."	// changed by wesp
 				"HelpTextH1"	"Úroveň 1: Skrýš"
 				"HelpTextH2"	"Úroveň 2: Částečná neviditelnost"
 				"HelpTextH3"	"Úroveň 3: Tajný zabiják"
@@ -1810,7 +1810,7 @@ StatData
 				"HelpTextL2"	"V podřepu se můžeš neviditelně pohybovat. Efekt skončí, pokud se někoho dotkneš nebo provedeš nějaký zásah do svého okolí, nebo někoho v tichosti zabiješ. Aktivace stojí jednu dávku krve a trvá 20 sekund."	// changed by wesp
 				"HelpTextL3"	"Pod rouškou Mizení můžeš zabíjet zezadu beze ztráty neviditelnosti. Nesmíš se ale dotknout oběti zepředu, jinak efekt skončí. Navíc útok, který prolomí Mizení úrovně 3, bude o 50% účinnější. Aktivace stojí jednu dávku krve a trvá 22 sekund."	// changed by wesp
 				"HelpTextL4"	"Můžeš se neviditelně pohybovat bez omezení. Pokud ale nějak zasáhneš do svého okolí nebo se někoho dotkneš, efekt skončí. Navíc útok, který prolomí Mizení úrovně 4, bude dvojnásobně účinný. Aktivace stojí jednu dávku krve a trvá 24 sekund."	// changed by wesp
-				"HelpTextL5"	"Můžeš se bez omezení pohybovat i zasahovat do svého okolí. Efekt skončí, pokud se někoho dotkneš. Navíc útok, který prolomí Mizení úrovně 5, bude trojnásobně účinný. Aktivace stojí jednu dávku krve a trvá 26 sekund."	// changed by wesp
+				"HelpTextL5"	"Můžeš se bez omezení pohybovat i zasahovat do svého okolí. Efekt skončí, pokud se někoho dotkneš. Navíc útok kontaktní zbraní nebo beze zbraně, který prolomí Mizení úrovně 5, způsobí trojnásobné zranění. Aktivace stojí jednu dávku krve a trvá 26 sekund."	// changed by wesp
 
 				"Min"			"-1"
 				"Max"			"5"
@@ -2103,19 +2103,19 @@ StatData
 			// These are the human ones
 			Stat
 			{
-				"Name"		"Faith Shield"	// changed by wesp
+				"Name"		"Štít víry"	// changed by wesp
 				"InternalName"	"Shield_of_Faith"
-				"HelpText"	"The Faith Shield protects the hunter from any physical damage inflicted by the undead spawn of evil and it also raises the chance to withstand their disgusting mental attacks."	// added by wesp
+				"HelpText"	"Štít víry chrání lovce před veškerým fyzickým zraněním, které způsobí nemrtvé plémě zla, a zároveň zvyšuje šanci odolat jejich odporným útokům na mysl."	// added by wesp
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
 				"HelpTextH4"	"Úroveň 4:"
 				"HelpTextH5"	"Úroveň 5:"
-				"HelpTextL1"	"Adds 1 guaranteed point to all soak feats and to Discipline resistance. Costs 1 faith per activation. Lasts 25 seconds per activation."	// added by wesp
-				"HelpTextL2"	"Adds 2 guaranteed points to all soak feats and to Discipline resistance. Costs 1 faith per activation. Lasts 25 seconds per activation."	// added by wesp
-				"HelpTextL3"	"Adds 3 guaranteed points to all soak feats and to Discipline resistance. Costs 1 faith per activation. Lasts 25 seconds per activation."	// added by wesp
-				"HelpTextL4"	"Adds 4 guaranteed points to all soak feats and to Discipline resistance. Costs 1 faith per activation. Lasts 25 seconds per activation."	// added by wesp
-				"HelpTextL5"	"Adds 5 guaranteed points to all soak feats and to Discipline resistance. Costs 1 faith per activation. Lasts 25 seconds per activation."	// added by wesp
+				"HelpTextL1"	"Přidá 1 zaručený bod ke všem druhům Odolnosti a k odolnosti vůči disciplínám. Aktivace stojí 1 bod víry a trvá 25 sekund."	// added by wesp
+				"HelpTextL2"	"Přidá 2 zaručené body ke všem druhům Odolnosti a k odolnosti vůči disciplínám. Aktivace stojí 1 bod víry a trvá 25 sekund."	// added by wesp
+				"HelpTextL3"	"Přidá 3 zaručené body ke všem druhům Odolnosti a k odolnosti vůči disciplínám. Aktivace stojí 1 bod víry a trvá 25 sekund."	// added by wesp
+				"HelpTextL4"	"Přidá 4 zaručené body ke všem druhům Odolnosti a k odolnosti vůči disciplínám. Aktivace stojí 1 bod víry a trvá 25 sekund."	// added by wesp
+				"HelpTextL5"	"Přidá 5 zaručených bodů ke všem druhům Odolnosti a k odolnosti vůči disciplínám. Aktivace stojí 1 bod víry a trvá 25 sekund."	// added by wesp
 				"ShownInFeedback"	"1"
 
 				"Min"			"-1"
@@ -2140,19 +2140,19 @@ StatData
 
 			Stat
 			{
-				"Name"		"Divine Vision"
+				"Name"		"Boží zrak"
 				"InternalName"	"Divine_Vision"
-				"HelpText"	"Divine Vision enables the crusader to see better in darkness and to perceive the auras of living & undead. Living's auras will appear white, and undead's will be red. All levels of Divine Vision cost one faith per activation."	// changed by wesp
+				"HelpText"	"Boží zrak umožňuje křižákovi lépe vidět ve tmě a vnímat aury živých i nemrtvých. Aura živých je bílá, aura nemrtvých rudá. Aktivace stojí na všech úrovních jeden bod víry."	// changed by wesp
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
 				"HelpTextH4"	"Úroveň 4:"
 				"HelpTextH5"	"Úroveň 5:"
-				"HelpTextL1"	"Reveals the auras of the living & undead within a short distance. Lasts 20 seconds per activation."	// added by wesp
-				"HelpTextL2"	"Reveals the auras of all living & undead within a modest distance. Lasts 24 seconds per activation."	// added by wesp
-				"HelpTextL3"	"Reveals the auras of all living & undead within a large distance. Lasts 28 seconds per activation."	// added by wesp
-				"HelpTextL4"	"Reveals the auras of all living & undead within a great distance. Lasts 32 seconds per activation."	// added by wesp
-				"HelpTextL5"	"Reveals the auras of all living & undead within a tremendous distance. Lasts 36 seconds per activation."	// added by wesp
+				"HelpTextL1"	"Odhalí aury živých i nemrtvých v malém okolí. Aktivace trvá 20 sekund."	// added by wesp
+				"HelpTextL2"	"Odhalí aury všech živých i nemrtvých ve středním okolí. Aktivace trvá 24 sekund."	// added by wesp
+				"HelpTextL3"	"Odhalí aury všech živých i nemrtvých ve velkém okolí. Aktivace trvá 28 sekund."	// added by wesp
+				"HelpTextL4"	"Odhalí aury všech živých i nemrtvých ve velmi velkém okolí. Aktivace trvá 32 sekund."	// added by wesp
+				"HelpTextL5"	"Odhalí aury všech živých i nemrtvých v obrovském okolí. Aktivace trvá 36 sekund."	// added by wesp
 
 				"ShownInFeedback"	"1"
 
@@ -2176,19 +2176,19 @@ StatData
 
 			Stat
 			{
-				"Name"		"Holy Light"
+				"Name"		"Svaté světlo"
 				"InternalName"	"Holy_Light"
-				"HelpText"	"Evoking Holy Light brings the glory of God down on the undead heathens, thereby blinding them temporarily for easy killing."	// changed by wesp
+				"HelpText"	"Vyvolání Svatého světla sešle na nemrtvé pohany slávu Boží a dočasně je oslepí, takže je lze snadno zabít."	// changed by wesp
 				"HelpTextH1"	"Úroveň 1:"
 				"HelpTextH2"	"Úroveň 2:"
 				"HelpTextH3"	"Úroveň 3:"
 				"HelpTextH4"	"Úroveň 4:"
 				"HelpTextH5"	"Úroveň 5:"
-				"HelpTextL1"	"Costs 1 faith per activation. Lasts 4 seconds per activation."	// added by wesp
-				"HelpTextL2"	"Costs 2 faith per activation. Lasts 6 seconds per activation."	// added by wesp
-				"HelpTextL3"	"Costs 3 faith per activation. Lasts 8 seconds per activation."	// added by wesp
-				"HelpTextL4"	"Costs 4 faith per activation. Lasts 10 seconds per activation."	// added by wesp
-				"HelpTextL5"	"Costs 5 faith per activation. Lasts 12 seconds per activation."	// added by wesp
+				"HelpTextL1"	"Aktivace stojí 1 bod víry a trvá 4 sekundy."	// added by wesp
+				"HelpTextL2"	"Aktivace stojí 2 body víry a trvá 6 sekund."	// added by wesp
+				"HelpTextL3"	"Aktivace stojí 3 body víry a trvá 8 sekund."	// added by wesp
+				"HelpTextL4"	"Aktivace stojí 4 body víry a trvá 10 sekund."	// added by wesp
+				"HelpTextL5"	"Aktivace stojí 5 bodů víry a trvá 12 sekund."	// added by wesp
 
 				"ShownInFeedback"	"1"
 
@@ -2212,7 +2212,7 @@ StatData
 
 			Stat	// not selectable
 			{
-				"Name"		"Mind Shield"
+				"Name"		"Štít mysli"
 				"InternalName"	"Mind_Shield"
 				"HelpText"	""
 				"HelpTextH1"	"Úroveň 1:"
@@ -3887,7 +3887,7 @@ StatData
 
 			Stat
 			{
-				"Name"		"Shield of Faith"	// changed by wesp
+				"Name"		"Štít víry"	// changed by wesp
 				"InternalName"	"Active_Shield_of_Faith"
 				"Min"			"0"
 				"Max"			"Shield_of_Faith"
@@ -3958,7 +3958,7 @@ StatData
 
 			Stat
 			{
-				"Name"		"Divine Vision"
+				"Name"		"Boží zrak"
 				"InternalName"	"Active_Divine_Vision"
 				"Min"			"0"
 				"Max"			"Divine_Vision"
@@ -4029,7 +4029,7 @@ StatData
 
 			Stat
 			{
-				"Name"		"Holy Light"
+				"Name"		"Svaté světlo"
 				"InternalName"	"Active_Holy_Light"
 				"Min"			"0"
 				"Max"			"Holy_Light"
@@ -4097,7 +4097,7 @@ StatData
 
 			Stat
 			{
-				"Name"		"Mind Shield"	// changed by wesp
+				"Name"		"Štít mysli"	// changed by wesp
 				"InternalName"	"Active_Mind_Shield"
 				"Min"			"0"
 				"Max"			"Mind_Shield"

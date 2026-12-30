@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"		"Bojový nůž"	// changed by wesp
-	"description"	"Toto je sériově vyráběná replika tradičního japonského meče. Není tak účinná jako skutečná katana, ale je podobně nebezpečná."	// changed by wesp
+	"printname"		"Šin guntó"	// changed by wesp
+	"description"	"Toto je sériově vyráběná vojenská verze tradiční japonské katany. Není tak účinná jako pravá katana, ale i tak je dost nebezpečná."	// changed by wesp
 
 	"viewmodel"	"models/weapons/w_null.mdl"
 	"playermodel"	"models/weapons/ShinGunto/world/g_ShinGunto.mdl"	// changed by wesp

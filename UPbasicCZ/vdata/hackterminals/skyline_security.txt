@@ -83,15 +83,15 @@ Hana Glazerová.  Zlatej důl! U ní je vždycky nějaká sexy akce, obvykle s H
 
 	SubDir	// added by wesp
 	{
-		"name"			"Apt 3 Safe"
-		"description"		"Safe is locked"
+		"name"			"Byt 3 sejf"
+		"description"		"Sejf je zamčený"
 		"dependency"		"G.PP == 1 and G.Safe_Unlocked == 0"
 	}
 
 	SubDir	// added by wesp
 	{
-		"name"			"Apt 3 Safe"
-		"description"		"Safe is unlocked"
+		"name"			"Byt 3 sejf"
+		"description"		"Sejf je odemčený"
 		"dependency"		"G.PP == 1 and G.Safe_Unlocked == 1"
 	}
 

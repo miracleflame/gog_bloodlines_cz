@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Franchi SPAS-15"	// changed by wesp
-	"description"		"Automatická brokovnice Franchi SPAZZ-15 vypadá a střílí spíše jako útočná puška než jako tradiční brokovnice. Umí střílet po dávkách s ničivou kadencí. Franchi SPAZZ-15 má jak poloautomatický, tak opakovací palebný režim."	// changed by wesp
+	"description"		"Automatická brokovnice SPAS-15, zvaná též 'Jaegerspas XV', vypadá a střílí spíš jako útočná puška než jako tradiční brokovnice. Smrtící dávky pálí s ničivou kadencí. SPAS-15 umí střílet automaticky i s ručním přebíjením."	// changed by wesp
 	"viewmodel"		"models/weapons/supershotgun/view/v_supershotgun.mdl"
 	"playermodel"		"models/weapons/supershotgun/ground/g_supershotgun.mdl"
 	"wieldmodel_f"		"models/weapons/supershotgun/wield/w_f_supershotgun.mdl"
@@ -37,7 +37,7 @@ WeaponData
 	"impact_snd_group"	"bullet"
 
 	"activation0"		"Normál"	// changed by wesp
-	"activation1"		"Auto"	// changed by wesp
+	"activation1"		"Automat"	// changed by wesp
 	"jammed0"		"Jammed"
 	"jammed1"		"Jammed"
 	"bucket"		"1"
@@ -70,8 +70,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"12 Patronů do brokovnice SPAZZ-15"	// changed by wesp
-		"ammodescription"	"Krabička dvanácti patron pro SPAZZ-15."	// changed by wesp
+		"ammoprintname"		"Patrony ráže 12 pro SPAS-15"	// changed by wesp
+		"ammodescription"	"Zásobník se šesti brokovými patronami ráže 12 pro SPAS-15."	// changed by wesp
 		"ammo_worth"		"12"//"18"
 		"ammoinfomodel"		"models/weapons/ammo/supershotgun/i_supershotgun_ammo.mdl"
 

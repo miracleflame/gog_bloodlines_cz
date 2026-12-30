@@ -1,6 +1,6 @@
 TerminalDefinition
 {
-	"screen saver"		"Nazdar bazar, čus bambus!"	// Bounces around on the screen when the terminal is not being used, changed by wesp. 
+	"screen saver"		"Hezký den, krvesaji!"	// Bounces around on the screen when the terminal is not being used, changed by wesp. 
 	"brackets"		"[]"			// these surround the command prompt (2 characters)
 	"email_username"	"mamlas"		// printed at the top of the email window, not used for log in.
 	"email_password"	"sunrise"		// printed at the top of the email window, not used for log in.

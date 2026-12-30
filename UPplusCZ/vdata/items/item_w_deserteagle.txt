@@ -8,8 +8,8 @@
 
 WeaponData
 {
-	"printname"		"McLusky ráže .50"	// changed by wesp
-	"description"		"Tato těžká pistole byla původně navržena jako sportovní zbraň pro střílení na terč. Ale díky zastrašujícímu vzhledu její masivní hlavně se začala používat ve filmech a televizních seriálech jako kvér pro každou příležitost. Desert Eagle je jedna z mála plynem poháněných ručních zbraní, které se vůbec vyrábějí, a patří mezi nejtěžší a nejvýkonnější zbraně na trhu."	// changed by wesp
+	"printname"		"IMI Desert Eagle"	// changed by wesp
+	"description"		"Tato těžká pistole, přezdívaná 'McLusky', byla původně navržena jako sportovní zbraň pro střelbu na terč. Díky zastrašujícímu vzhledu téhle masivní padesátky se ve filmech a televizních seriálech začala používat jako kvér pro každou příležitost. Desert Eagle je jedna z mála plynem poháněných ručních zbraní, které se kdy vyráběly, a patří mezi nejtěžší a nejvýkonnější pistole na trhu."	// changed by wesp
 	"viewmodel"		"models/weapons/desert_eagle/view/v_desert_eagle.mdl"
 	"playermodel"		"models/weapons/desert_eagle/ground/g_desert_eagle.mdl"
 // WIP! We don't have a female model currently!!!
@@ -70,8 +70,8 @@ WeaponData
 //Weapon Ammo
 	Magazine
 	{
-		"ammoprintname"		"Zásobník munice ráže .50"	// changed by wesp
-		"ammodescription"	"Náboje ráže .50 pro pistoli Desert Eagle." // changed by wesp
+		"ammoprintname"		"Náboje ráže .50 pro Desert Eagle"	// changed by wesp
+		"ammodescription"	"Zásobník se sedmi náboji .50 Action Express pro Desert Eagle." // changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/desert_eagle/i_desert_eagle_ammo.mdl"	// changed by wesp
 
 		"Size"			"7"	// changed by wesp

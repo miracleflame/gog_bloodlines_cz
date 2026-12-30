@@ -2,8 +2,8 @@
 
 WeaponData
 {
-	"printname"		"Osmatřicítka"	// changed by wesp
-	"description"		"Tohle je levná pistole malé ráže, kterou nejčastěji používají začínající lupiči. Také ji nosí ženy v kabelkách."	// changed by wesp
+	"printname"		"Colt Police Positive Special"	// changed by wesp
+	"description"		"Tahle 'osmatřicítka' je levná pistole malé ráže, kterou nosí začínající hrdlořezové v uličkách po celé zemi. Přezdívá se jí také kabelková pistole."	// changed by wesp
 
 	"viewmodel"		"models/weapons/ThirtyEight/view/v_ThirtyEight.mdl"
 	"playermodel"		"models/weapons/ThirtyEight/ground/g_ThirtyEight.mdl"
@@ -71,7 +71,7 @@ WeaponData
 	Magazine
 	{
 		"ammoprintname"		"Náboje do osmatřicítky"	// changed by wesp
-		"ammodescription"	"Šest nábojů do tvé pidipistolky."	// changed by wesp
+		"ammodescription"	"Rychlonabíječ se šesti náboji .38 Special pro tvou pidipistolku."	// changed by wesp
 		"ammo_worth"		"5"	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/thirtyeight/i_thirtyeight_ammo.mdl"
 

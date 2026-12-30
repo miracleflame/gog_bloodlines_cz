@@ -2,7 +2,7 @@
 
 WeaponData
 {
-	"printname"		"Shin Gunto"	// changed by wesp
+	"printname"		"Šin guntó"	// changed by wesp
 	"description"	"Toto je sériově vyráběná replika tradičního japonského meče. Není tak účinná jako skutečná katana, ale je podobně nebezpečná."	// changed by wesp
 
 	"viewmodel"	"models/weapons/w_null.mdl"

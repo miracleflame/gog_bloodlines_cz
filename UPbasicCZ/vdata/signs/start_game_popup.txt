@@ -1,0 +1,24 @@
+SignData
+{
+	BackgroundImage
+	{
+		"Name"		"interface/Pop_Ups/tutorial_popup"
+		"Tiled"		"0"
+		"Wide"		"1024"
+		"Tall"		"768"
+	}
+
+
+	TextBlock
+	{
+		"Text"		"Tvůj úkryt:
+		Princ LaCroix zařídil, abys mohl(a) jako úkryt používat chráněný byt Kamarilly v Santa Monice. Najdeš tam pár nezbytností, například počítač s e-mailem. Bude to tvá základna."	// changed by wesp
+		"Font"		"ParagraphText"
+		"XPos"		"287"
+		"YPos"		"109"
+		"Wide"		"450"
+		"Tall"		"550"
+		"TextRGBA"		"[245, 245, 245, 200]"
+		"BackgroundRGBA"		"[0, 0, 0, 100]"
+	}
+}

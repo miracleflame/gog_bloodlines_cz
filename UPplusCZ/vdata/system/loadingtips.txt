@@ -116,7 +116,8 @@ LoadingTips
 			"Type"		"Game"
 			"StoryState"	"3"
 			"Size"		"Small"
-			"Text"		"Bojová zóna:  Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své schopnosti a disciplíny bez rizika porušení Maškarády. V bojových zónách není téměř nikdo považován za nevinného, nicméně zabíjením nezúčastněných osob můžeš ztratit část své lidskosti."		
+			"Text"		"Bojová zóna:
+			Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své vampírské disciplíny bez rizika porušení Maškarády. V bojových zónách také často nejsou žádní \"nevinní\". Maškarádu tu porušit nemůžeš, někdy tu ale můžeš ztratit Lidskost."		
 		}	// changed by wesp
 
 ////////////////
@@ -353,8 +354,8 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Jedna z nejpozoruhodnějších vampírských schopností je regenerace fyzických zranění. Soustředením krve dokáže vampír zahojit rány od kulek a obnovit ztracené končetiny. 
-Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."	// changed by wesp
+			"Text"		"Jednou z nejúžasnějších vampírských schopností je obnova zničeného těla. Soustředěním krve dokáže vampír zacelit rány po brocích a nechat dorůst ztracené končetiny.
+			Tělo vampírů časem zahojí všechna zranění. Sání krve nebo Léčení krví hojení urychlí."	// changed by wesp
 		}
 
 		Tip
@@ -2312,7 +2313,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"45"
 			"Size"		"Large"
 			"Text"		"Klan Lasombra:
-			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snažší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+			Lasombra pevně věří, že hodní mají vládnout a nehodní sloužit, a udržuje své prastaré tradice, i když přitom využívá Sabbat ke svým účelům. Kvůli náklonnosti k temnotě a ovládání stínů nemají členové Lasombry odraz v zrcadle. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snazší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
 		}
 
 		Tip
@@ -2403,7 +2404,7 @@ Ne všechny palné zbraně mají více režimů střelby."
 			"StoryState"	"50"
 			"Size"		"Large"
 			"Text"		"Klan Lasombra:
-			Lasombra pevně věří v nadřazenost silných, podřazenost slabých, a udržuje své prastaré tradice, kdy využívá Sabbat ke svým účelům. Díky své náchylnosti k ovládání temnoty členové Lasombry nevrhají stíny. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snašží žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
+			Lasombra pevně věří, že hodní mají vládnout a nehodní sloužit, a udržuje své prastaré tradice, i když přitom využívá Sabbat ke svým účelům. Kvůli náklonnosti k temnotě a ovládání stínů nemají členové Lasombry odraz v zrcadle. Jejich bezohledná zvěrstva potvrzují myšlenku, že je snazší žít se svými skutky, když nemusíte čelit svému obrazu v zrcadle."
 		}
 
 		Tip

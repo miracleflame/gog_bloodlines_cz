@@ -698,21 +698,21 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"3" // added by wesp
-			"Description"	"Řekl(a) jsi Izákovi, že se ti podařilo zlikvidovat Andreje v jeho doupěti na Královské stezce 609, a za odměnu ti slíbil dárek."
+			"Description"	"Izák už ví, že se ti podařilo zlikvidovat Tzimisce v jeho doupěti na Královské stezce 609, a slíbil ti za to dárek. Stále se ale musíš dostat zpátky do kanálů a najít Nosferatu."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"4" // added by wesp
-			"Description"	"Řekl(a) jsi Izákovi, že se ti podařilo zlikvidovat Andreje v jeho doupěti na Královské stezce 609, a za odměnu ti dal dárek."
+			"Description"	"Izák už ví, že se ti podařilo zlikvidovat Tzimisce v jeho doupěti na Královské stezce 609, a slíbil ti za to dárek. Stále se ale musíš dostat zpátky do kanálů a najít Nosferatu."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"5" // added by wesp
-			"Description"	"Řekl(a) jsi Izákovi, že se ti podařilo zlikvidovat Andreje v jeho doupěti na Královské stezce 609, a za odměnu ti dal dárek."
+			"Description"	"Izák už ví, že se ti podařilo zlikvidovat Tzimisce v jeho doupěti na Královské stezce 609, a slíbil ti za to dárek. Stále se ale musíš dostat zpátky do kanálů a najít Nosferatu."
 			"Type"		"success"
 		}
 

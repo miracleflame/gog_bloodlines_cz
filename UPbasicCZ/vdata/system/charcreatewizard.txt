@@ -1351,7 +1351,7 @@ CharCreateWizard
 		UNUSED_Popup
 		{
 			// Unarmed vs Armed vs Ranged #5
-			"Text"		"You're heading downtown to meet with some Nosferatu in the alley behind that Chinese restaurant. He has some valuable information to sell. You're not expecting any trouble, but you can never be too careful. Do you..."
+			"Text"		"Máš namířeno do centra, kde se v uličce za čínskou restaurací sejdeš s jedním Nosferatu. Má na prodej cenné informace. Nečekáš potíže, ale opatrnosti není nikdy dost. Co uděláš?"
 
 			"InternalName"	"Trait_Unarmed_vs_Armed_vs_Ranged"
 

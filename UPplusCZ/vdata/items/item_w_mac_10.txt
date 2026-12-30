@@ -3,7 +3,7 @@
 WeaponData
 {
 	"printname"		"Ingram MAC-10"	// changed by wesp
-	"description"		"Tato malá, lehká automatická zbraň na devítimilimetrové náboje nebyla vytvořena až tak na přesnou střelbu, jako spíše na co největší kadenci.  Jednotlivé dávky jsou přesnější, ale právě díky vysoké kadenci a nízké hmotnosti zbraně se na ni stále pohlíží spíše jako na rozprašovač munice."	// changed by wesp
+	"description"		"Tato malá, lehká automatická pistole na devítimilimetrové náboje, přezdívaná 'Braddock', nebyla vytvořena ani tak pro přesnou střelbu, jako spíš proto, aby za co nejkratší dobu vychrlila co nejvíc munice. Krátké dávky jsou přesnější, ale kvůli vysoké kadenci a nízké hmotnosti se na ni stále pohlíží hlavně jako na kropicí konev."	// changed by wesp
 	"viewmodel"		"models/weapons/submachine_mac10/view/v_submachine_mac10.mdl"
 	"playermodel"		"models/weapons/submachine_mac10/ground/g_submachine_mac10.mdl"
 	"wieldmodel_f"		"models/weapons/submachine_mac10/wield/w_f_submachine_mac10.mdl"
@@ -61,8 +61,8 @@ WeaponData
 
 	Magazine
 	{
-		"ammoprintname"		"Zásobník MAC-10 9mm"	// changed by wesp
-		"ammodescription"	"Zásobník devítimilimetrových nábojů do automatické pistole MAC-10."	// changed by wesp
+		"ammoprintname"		"Náboje 9 mm pro MAC-10"	// changed by wesp
+		"ammodescription"	"Zásobník s třiceti dvěma náboji 9 mm Parabellum pro MAC-10."	// changed by wesp
 		"ammoinfomodel"		"models/weapons/ammo/mac_10/i_mac_10_ammo.mdl"
 
 		"ammo_worth"		"11"//"15"

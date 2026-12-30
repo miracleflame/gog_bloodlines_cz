@@ -440,7 +440,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"			"5" // added by wesp
-			"Description"	"You have killed Bruno Giovanni. You still need to deliver the Ankaran Sarcophagus to the prince."
+			"Description"	"Bruno Giovanni je po smrti. Ještě musíš princovi dopravit Ankarský sarkofág."
 			"Type"			"incomplete"
 		}
 	}
@@ -475,82 +475,82 @@ QuestTable
 	Quest	// added by wesp
 	{
 		"Title"		"Prince"
-		"DisplayName"	"Royal Flush"
+		"DisplayName"	"Královská postupka"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"You need to deliver the key to the prince."
+			"Description"	"Musíš princi doručit klíč."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"Deliver the key to the prince, and deal with him."
+			"Description"	"Doruč princi klíč a vypořádej se s ním."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"3"
-			"Description"	"Finish the prince for Ming-Xiao."
+			"Description"	"Skoncuj s princem pro Ming-Xiao."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"4"
-			"Description"	"Ming-Xiao will deal with LaCroix and the sarcophagus."
+			"Description"	"S LaCroixem i sarkofágem se vypořádá Ming-Xiao."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"5"
-			"Description"	"The Sabbat will deal with LaCroix and the sarcophagus."
+			"Description"	"S LaCroixem i sarkofágem se vypořádá Sabbat."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"6"
-			"Description"	"LaCroix and you will open the sarcophagus together."
+			"Description"	"Sarkofág otevřete s LaCroixem společně."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"7"
-			"Description"	"You gave the key to LaCroix. Let him open his precious sarcophagus if he must, you will stay with the Anarchs."
+			"Description"	"LaCroix dostal klíč. Ať si ten svůj vzácný sarkofág otevře, když musí, ty zůstaneš s Anarchy."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"8"
-			"Description"	"The Regent will deal with LaCroix and the sarcophagus."
+			"Description"	"S LaCroixem i sarkofágem se vypořádá regent."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"9"
-			"Description"	"You gave the key to LaCroix. Let him open his precious sarcophagus if he must, you will find your own unlife."
+			"Description"	"LaCroix dostal klíč. Ať si ten svůj vzácný sarkofág otevře, když musí, ty si najdeš vlastní neživot."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"10"
-			"Description"	"You kept the key to open the sarcophagus yourself."
+			"Description"	"Klíč zůstal tobě a sarkofág otevřeš na vlastní pěst."
 			"Type"		"success"
 		}
 
 		CompletionState
 		{
 			"ID"		"11"
-			"Description"	"Congratulations, you found the easter egg ending."
+			"Description"	"Gratulujeme, tohle je velikonoční konec."
 			"Type"		"success"
 		}
 	}

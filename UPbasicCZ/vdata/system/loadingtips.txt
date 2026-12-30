@@ -115,7 +115,8 @@ LoadingTips
 			"Type"		"Game"
 			"StoryState"	"3"
 			"Size"		"Small"
-			"Text"		"Bojová zóna:  Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své schopnosti a disciplíny bez rizika porušení Maškarády. V bojových zónách není téměř nikdo považován za nevinného, nicméně zabíjením nezúčastněných osob můžeš ztratit část své lidskosti."		
+			"Text"		"Bojová zóna:
+			Vstupuješ do bojové zóny. V ní můžeš naplno využívat všechny své vampírské disciplíny bez rizika porušení Maškarády. V bojových zónách také často nejsou žádní \"nevinní\". Maškarádu tu porušit nemůžeš, někdy tu ale můžeš ztratit Lidskost."		
 		}	// basic
 
 ////////////////
@@ -355,7 +356,8 @@ Pokud nejsi v podřepu, žádné výhody z Plížení nezískáš."
 			"Type"		"Game"
 			"StoryState"	"0"
 			"Size"		"Small"
-			"Text"		"Tělo vampírů časem zahojí všechna zranění. Pití krve proces hojení urychlí."	// basic
+			"Text"		"Jednou z nejúžasnějších vampírských schopností je obnova zničeného těla. Soustředěním krve dokáže vampír zacelit rány po brocích a nechat dorůst ztracené končetiny.
+			Tělo vampírů časem zahojí všechna zranění. Sání krve nebo Léčení krví hojení urychlí."	// basic
 		}
 
 		Tip

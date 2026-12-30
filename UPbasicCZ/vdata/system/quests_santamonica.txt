@@ -1041,7 +1041,7 @@ Přijď tam, kde tajemné slunce září."
 		CompletionState
 		{
 			"ID"		"1" // Betram line 561, changed by wesp
-			"Description"	"Bertram Tung by chtěl, abys mu donesl(a) jeho CD z podzemního bludiště. Pokud ho najdeš, naučí tě něco, co se může hodit."
+			"Description"	"Bertram Tung tě požádal, aby ses vrátil(a) do doupěte Nosferatu a našel(a) tam jeho ztracené datové CD. Pokud ho najdeš, slíbil, že tě naučí něco, co se může hodit."
 			"Type"		"incomplete"
 		}
 
@@ -1166,19 +1166,19 @@ Přijď tam, kde tajemné slunce září."
 	Quest	// added by wesp
 	{
 		"Title"		"Hunter Temple"
-		"DisplayName"	"Temple Cleaning"
+		"DisplayName"	"Úklid v chrámu"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Remove the ghost people from the Chinatown temple."
+			"Description"	"Zbav chrám v čínské čtvrti přízračných lidí."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"You did some serious ghost busting at the temple."
+			"Description"	"V chrámu proběhl vydatný lov na duchy."
 			"Type"		"success"
 			"AwardXP"	"Hunter01"
 		}
@@ -1188,19 +1188,19 @@ Přijď tam, kde tajemné slunce září."
 	Quest	// added by wesp
 	{
 		"Title"		"Hunter Hallowbrook"
-		"DisplayName"	"Hotel Service"
+		"DisplayName"	"Hotelový servis"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Kill all evil forces inside the Hallowbrook hotel, from the atrium to the lowest floor."
+			"Description"	"Vyhub všechny síly zla v hotelu Hallowbrook, od atria až po nejnižší patro."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"You swept through the hotel with the fury of God."
+			"Description"	"Hotelem se prohnala tvá spravedlivá zuřivost Boží."
 			"Type"		"success"
 			"AwardXP"	"Hunter02"
 		}
@@ -1210,19 +1210,19 @@ Přijď tam, kde tajemné slunce září."
 	Quest	// added by wesp
 	{
 		"Title"		"Hunter Giovanni"
-		"DisplayName"	"Manic Mansion"
+		"DisplayName"	"Šílený dům"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Expunge undead and other enemies from the Italian mansion, venture into their darkest crypts."
+			"Description"	"Očisti italské sídlo od nemrtvých i jiných nepřátel a odvaž se až do jeho nejtemnějších krypt."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"The Italian mansion is only a nice country house now."
+			"Description"	"Italské sídlo je teď už jen hezký venkovský dům."
 			"Type"		"success"
 			"AwardXP"	"Hunter03"
 		}
@@ -1232,19 +1232,19 @@ Přijď tam, kde tajemné slunce září."
 	Quest	// added by wesp
 	{
 		"Title"		"Hunter Bloodhunt"
-		"DisplayName"	"Street Festival"
+		"DisplayName"	"Pouliční slavnost"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Purge all spawn of demon running amok in Santa Monica, then exit by the underpass near Kilpatrick's Bail Bonds."
+			"Description"	"Zbav Santa Moniku démonova plemene, které v ní řádí, a pak odejdi podchodem poblíž Kilpatrickovy kanceláře kaucí."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"Santa Monica once again is like a Heaven for tourists."
+			"Description"	"Santa Monica je zase pro turisty rájem na zemi."
 			"Type"		"success"
 			"AwardXP"	"Hunter04"
 		}
@@ -1254,26 +1254,26 @@ Přijď tam, kde tajemné slunce září."
 	Quest	// added by wesp
 	{
 		"Title"		"Hunter Society"
-		"DisplayName"	"Home Defense"
+		"DisplayName"	"Obrana domova"
 
 		CompletionState
 		{
 			"ID"		"1"
-			"Description"	"Arm the explosive trap guarding the main way to the monestary, the password is soc."
+			"Description"	"Aktivuj výbušnou past, která střeží hlavní cestu do kláštera, heslo je soc."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"You have armed the explosive trap, now kill all vampires attacking your base and then return to your leader once you are done."
+			"Description"	"Výbušná past je aktivní. Teď pobij všechny vampíry, kteří útočí na tvou základnu, a pak se vrať ke svému veliteli."
 			"Type"		"incomplete"
 		}
 
 		CompletionState
 		{
 			"ID"		"3"
-			"Description"	"You successfully stopped the vampiric onslaught."
+			"Description"	"Nápor vampírů je úspěšně odražen."
 			"Type"		"success"
 			"AwardXP"	"Hunter05"
 		}

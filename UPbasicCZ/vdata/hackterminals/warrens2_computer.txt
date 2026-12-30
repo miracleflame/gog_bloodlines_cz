@@ -89,7 +89,7 @@ TerminalDefinition
 		Subdir
 		{
 			"name"			"Elektro"
-			"description"	"Electrical Control"	// added by wesp
+			"description"	"Ovládání elektřiny"	// added by wesp
 			"password"		"tank"
 			"difficulty"		"7"
 			
