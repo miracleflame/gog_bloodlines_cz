@@ -16,7 +16,7 @@ TerminalDefinition	// added by wesp
 
 	SubDir
 	{
-		"name"			"Poznámky"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
+		"name"			"Poznamky"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
 		"password"		"Ankara"				// password required to run commands in this menu (16 characters)
 		"description"		"Působení Lasombry" 	// This is printed each time the user enters this menu (128 characters)
 

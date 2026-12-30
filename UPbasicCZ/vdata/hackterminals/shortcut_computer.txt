@@ -12,7 +12,7 @@ TerminalDefinition	// added by wesp
 	SubDir
 	{
 		"name"			"Zkratka"
-		"password"		"lilith"
+		"password"		"sezam"
 		"description"		"Zkratka kanalizací"
 		"difficulty"		"7"
 

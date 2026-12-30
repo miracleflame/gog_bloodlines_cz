@@ -15,7 +15,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kamera"	//(128 characters)
-		"password"		"cleopatra"
+		"password"		"kleopatra"
 		"description"		"Síťové kamery"
 
 		Function	// added by wesp

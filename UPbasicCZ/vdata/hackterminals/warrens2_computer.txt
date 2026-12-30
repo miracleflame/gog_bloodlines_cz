@@ -14,7 +14,7 @@ TerminalDefinition
 			"name"			"PUMPA 118A"
 			"description"		"Ovládání pumpy"
 			"difficulty"		"2"
-			"password"		"septic"
+			"password"		"septik"
 
 			Function
 			{

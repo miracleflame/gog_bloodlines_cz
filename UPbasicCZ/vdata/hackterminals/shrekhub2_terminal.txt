@@ -38,7 +38,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Zabezpeceni"	//(128 characters)
-		"password"		"Break a Leg"
+		"password"		"hnata"
 		"description"		"Dostupná spojení"
 		"dependency"		"G.Shubs_Email == 2"
 

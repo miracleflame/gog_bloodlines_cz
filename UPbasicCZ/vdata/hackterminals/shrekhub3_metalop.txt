@@ -15,7 +15,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Bezpecnost"
-		"password"		"Bang Your Head"
+		"password"		"dutahlava"
 		"description"		"dostupná spojení"
 		"difficulty"		"6"
 
@@ -49,7 +49,7 @@ A JE TO V ŘITI. PODAŘILO SE TI TO PARÁDNĚ POSRAT. S TEBOU JSEM SKONČIL.
 	SubDir
 	{
 		"name"			"Sejf"
-		"password"		"Turbo Lover"
+		"password"		"superpichac"
 		"description"		"Co chcete dělat?"
 		"difficulty"		"8"
 

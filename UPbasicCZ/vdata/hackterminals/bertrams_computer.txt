@@ -20,7 +20,7 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"Poznámky"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
+		"name"			"Poznamky"				// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
 		"password"		"obfuscate"			// password required to run commands in this menu (16 characters)
 		"description"		"Poznámky k Santa Monice" 	// This is printed each time the user enters this menu (128 characters)
 

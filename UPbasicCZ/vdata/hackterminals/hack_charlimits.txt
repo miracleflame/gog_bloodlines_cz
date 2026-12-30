@@ -3,7 +3,7 @@ TerminalDefinition	// char limits fixed by psycho-a
 	"screen saver"		"Abramsovo Klenotnictví, Inc."	// 64	<localizable>
 	"brackets"		""			// 2, changed by wesp
 
-	"email_password"	"letmein"		// 32	<localizable>
+	"email_password"	"pustme"		// 32	<localizable>
 	"email_username"	"Abramsovo Klenotnictví"	// 32	<localizable>
 
 	LogonScreen

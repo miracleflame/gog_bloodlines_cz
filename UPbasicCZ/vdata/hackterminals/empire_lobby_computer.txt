@@ -14,7 +14,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"apartmany"
-		"password"		"wealth"
+		"password"		"bohatstvi"
 		"description"		"Obsazení apartmánů"
 		
 		Function
@@ -26,7 +26,7 @@ TerminalDefinition
 		
 		Function	// added by wesp
 		{
-			"name"		"Královna"
+			"name"		"Kralovna"
 			"description"	"Obsazen"
 			"runtext"	"Apartmán Královna (2. podlaží) je OBSAZEN. Host: Anders Johansen. Rezervován do: NA NEURČITO"
 		"dependency"	"G.Patch_Plus == 1"		// added by wesp
@@ -85,7 +85,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"objednavky"
-		"password"		"power"
+		"password"		"mocasila"
 		"description"		"Transakční historie"
 		
 		Function	// changed by wesp

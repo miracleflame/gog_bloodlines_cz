@@ -29,7 +29,7 @@
 {	72	}{	Rádo se stalo.	}{	Rádo se stalo.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mně také díky.	}
 {	75	}{	Díky.	}{	Díky.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	76	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	77	}{	Heslo je jeřáb.	}{	Heslo je jeřáb.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	77	}{	Heslo je 'jerab', bez háčků.	}{	Heslo je 'jerab', bez háčků.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	78	}{	Musíš se Garymu hned ozvat. Potřebuje vědět, že jsi v bezpečí.	}{	Musíš se Garymu hned ozvat. Potřebuje vědět, že jsi v bezpečí.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Urychli svůj příběh do podzemí. BĚŽ!	}
 {	79	}{	Okamžitě Garymu zavolej. Potřebuju informace a tys byl jeho cena.	}{	Okamžitě Garymu zavolej. Potřebuju informace a tys byl jeho cena.	}{	71	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pamatuj, vyměním tebe za informace. Nedrž své osvobození v tajnosti.	}
 {	81	}{	[Attack growl]Drarw!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
@@ -38,7 +38,7 @@
 {	84	}{	[Hurt, angry]Uhrr!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	85	}{	[Bestial growl]Rhooaaarh!	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	Dobře.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	87	}{	Heslo je Jeřáb.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	87	}{	Heslo je 'jerab', bez háčků.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	88	}{	Tak jdem.	}{	Tak jdem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	89	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	90	}{	[Friendly greeting]Čau.	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

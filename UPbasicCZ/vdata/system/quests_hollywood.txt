@@ -509,7 +509,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"2"
-			"Description"	"Máš instrukce na zprovoznění síťového bodu v Santa Monice. Máš jít do provozovny počítačů Megahurtz, vchod je vzadu za klubem Azyl. Ve své schránce máš klíč. Nahoď terminál a v adresáři 'Bezpecnost' spusť příkaz 'shreknet'. Heslo je 'Gil Bates'."
+			"Description"	"Máš instrukce na zprovoznění síťového bodu v Santa Monice. Máš jít do provozovny počítačů Megahurtz, vchod je vzadu za klubem Azyl. Ve své schránce máš klíč. Nahoď terminál a v adresáři 'Bezpecnost' spusť příkaz 'schrecknet'. Heslo je 'Gil Bates'."
 			"Type"		"incomplete"
 		}
 
@@ -524,7 +524,7 @@ QuestTable
 		CompletionState
 		{
 			"ID"		"4"
-			"Description"	"Máš instrukce na zprovoznění síťového bodu v centru L.A. Musíš se dostat do divadla Nocturne skrze kanalizaci, připevnit bezdrátovou kameru na místo s červeným 'X', a aktivovat ji přes síťový terminál. Ten je v suterénu divadla. Kameru máš ve své schránce. Až bude zapnutá, přihlaš se do adresáře 'Bezpecnost' a spusť příkaz 'shrecknet'. Heslo je 'hnata'. Je VELMI důležité, aby tě při této misi nikdo neviděl."
+			"Description"	"Máš instrukce na zprovoznění síťového bodu v centru L.A. Musíš se dostat do divadla Nocturne skrze kanalizaci, připevnit bezdrátovou kameru na místo s červeným 'X', a aktivovat ji přes síťový terminál. Ten je v suterénu divadla. Kameru máš ve své schránce. Až bude zapnutá, přihlaš se do adresáře 'Bezpecnost' a spusť příkaz 'schrecknet'. Heslo je 'hnata'. Je VELMI důležité, aby tě při této misi nikdo neviděl."
 			"Type"		"incomplete"
 		}
 

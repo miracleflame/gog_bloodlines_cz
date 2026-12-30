@@ -19,7 +19,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kamery"
-		"password"		"optometry"
+		"password"		"optometrie"
 		"description"		"Ovládání kamery"
 
 		Function

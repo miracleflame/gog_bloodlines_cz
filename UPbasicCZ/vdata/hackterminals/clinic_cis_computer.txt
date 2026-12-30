@@ -14,7 +14,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"SL dvere"
-		"password"		"dosage"
+		"password"		"davka"
 		"description"		"Dveře od sledovaných látek"
 		
 		Function

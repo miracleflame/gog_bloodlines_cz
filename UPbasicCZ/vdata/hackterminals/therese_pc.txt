@@ -21,7 +21,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kontakty"			// This is what is displayed as the name of this menu, and what the player must type to enter the menu (128 characters)
-		"password"		"business"			// password required to run commands in this menu (16 characters)
+		"password"		"obchod"			// password required to run commands in this menu (16 characters)
 		"description"		"Obchodní partneři"	 	// This is printed each time the user enters this menu (128 characters)
 
 		Function

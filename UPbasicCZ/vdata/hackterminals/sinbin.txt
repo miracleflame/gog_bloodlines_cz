@@ -78,7 +78,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Peepshow"	// changed by wesp
-		"password"		"sinner"	// added by wesp
+		"password"		"hrisnik"	// added by wesp
 		"description"		"Ovládání rolet"
 		"dependency"		"G.Velvet_Quest != 1"
 
@@ -106,7 +106,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Peepshow"
-		"password"		"sinner"
+		"password"		"hrisnik"
 		"description"		"Ovládání rolet"
 		"dependency"		"G.Velvet_Quest == 1"
 
@@ -156,7 +156,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Zurnal"	// changed by wesp
-		"password"		"sinner"
+		"password"		"hrisnik"
 		"description"		"Včerejší obrat"
 		"dependency"		"G.Velvet_Quest < 2"	// changed by wesp
 
@@ -201,7 +201,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Zurnal"	// changed by wesp
-		"password"		"sinner"
+		"password"		"hrisnik"
 		"description"		"Včerejší obrat"
 		"dependency"		"G.Velvet_Quest > 1"	// changed by wesp
 
@@ -243,9 +243,9 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"soukromé"
+		"name"			"soukrome"
 		"description"		"Flynnovy osobní věci: ZMIZ!"
-		"password"		"dirtydog"
+		"password"		"prasivypes"
 		"difficulty"		"4"
 
 		Function
@@ -261,7 +261,7 @@ A nebo děvky, ale to je snad jasný."	// changed by wesp
 
 		Function
 		{
-			"name"		"Farmář John"	// changed by wesp
+			"name"		"Farmar John"	// changed by wesp
 			"description"	"Kontakt na farmáře Johna"
 			"runtext"	"John konečně přestal hrát a začal natáčet. Jak se dalo čekat, zůstal u farmařiny. Číslo na něj je prej 1(888)555-0101.
 

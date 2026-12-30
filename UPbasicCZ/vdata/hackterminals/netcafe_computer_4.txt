@@ -47,7 +47,7 @@ Rapová superstar a podnikatel, který se proslavil platinovými alby I69 - Blin
 
 		Function
 		{
-			"name"		"Bananas, Kapitán"
+			"name"		"Bananas, Kapitan"
 			"description"	"Kapitán Bananas"
 			"runtext"	"Kapitán Bananas
 Kapitán Bananas odstartoval svou kariéru jako šimpanz Olivier v roli parťáka Trenta Taylora v televizním seriálu Dva na stopě. Nyní vystupuje v populárním TV dramatu Opičí detektiv. Je spolumajitelem hollywoodského podniku Fling."	// changed by wesp
@@ -197,7 +197,7 @@ Supermodelka Tawni Sessions má své apartmá přímo zde v Hollywoodu a často 
 			"name"		"Zrzava Labut"
 			"description"	"Zrzavá Labuť"
 			"runtext"	"Zrzavá Labuť
-Pod tímto přízviskem každý zná herečku Ginger Swanovou, která proslula svou krásou a přitažlivostí. Koncem čtyřicátých a začátkem padesátých let prožila hvězdnou kariéru. Mezi její filmy patří Pozlacení kolibříci nebo Když ne znamená ano. Po její smrti v roce 1954 byly její ostatky uloženy do mauzolea na Hřbitově věčnosti."	// changed by wesp
+Pod tímto přízviskem každý zná herečku Ginger Swanovou, která proslula svou krásou a přitažlivostí. Koncem čtyřicátých a začátkem padesátých let prožila hvězdnou kariéru. Mezi její filmy patří Pozlacení kolibříci nebo Když ne znamená ano. Po její smrti v roce 1964 byly její ostatky uloženy do mauzolea na Hřbitově věčnosti."	// changed by wesp
 			"runscript"	"OnGingerSwanEntry()"
 		}
 

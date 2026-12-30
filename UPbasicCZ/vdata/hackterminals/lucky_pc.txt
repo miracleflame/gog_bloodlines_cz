@@ -21,11 +21,11 @@ TerminalDefinition
 	{
 		"name"			"Easter Eggs"
 		"description"		"Tančící vlkodlaci"
-		"password"			"lycans"
+		"password"			"lykani"
 
 		Function
 		{
-			"name"		"Nápověda"
+			"name"		"Napoveda"
 			"runtext"		"Otvírej zde dveře často vlkodlakovi v oblacích.
 A na konci konců bude průchod v rukou tvých..."
 		}

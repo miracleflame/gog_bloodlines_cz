@@ -14,7 +14,7 @@ TerminalDefinition	// added by wesp
 
  	SubDir
 	{
-		"name"			"Důležité"	//(128 characters)
+		"name"			"Dulezite"	//(128 characters)
 		"password"		"master"
 		"description"		"Informace o Sabbatu"	// changed by wesp
 
@@ -73,7 +73,7 @@ TerminalDefinition	// added by wesp
 
 	SubDir
 	{
-		"name"			"Tiskárna"
+		"name"			"Tiskarna"
 		"description"		"Ovládání tiskárny"	
 
 		Function

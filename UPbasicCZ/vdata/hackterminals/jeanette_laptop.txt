@@ -3,7 +3,7 @@ TerminalDefinition
 	"screen saver"		"Koťátka a kachňátka pro mé srdéčko"		// Bounces around on the screen when the terminal is not being used. 
 	"brackets"		""			// these surround the command prompt (2 characters), changed by wesp
 
-	"email_password"	"wishes"		// the user must type this to access email from this terminal
+	"email_password"	"pranicko"		// the user must type this to access email from this terminal
 	"email_username"	"Jeannie"
 
 	LogonScreen	// displayed when the user first logs on
@@ -21,7 +21,7 @@ TerminalDefinition
 	SubDir
 	{
 		"name"			"Kontakty"
-		"password"		"callme"
+		"password"		"zavolej"
 		"description"		"Malá černá kniha"
 
 		Function
@@ -34,7 +34,7 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"Bertík"
+			"name"		"Bertik"
 			"description"	"Bertík"
 			"runtext"	"Bertík
 bertram@schrecknet.vtm - **"	// changed by wesp
@@ -74,7 +74,7 @@ bertram@schrecknet.vtm - **"	// changed by wesp
 
 		Function	// added by wesp
 		{
-			"name"		"Kachňátko"
+			"name"		"Kachnatko"
 			"description"	"Kachňátko"
 			"runtext"	"Mé nové koťátko! - ***"
 			"dependency"	"G.Jeanette_Boink > 0 and G.Patch_Plus == 1"

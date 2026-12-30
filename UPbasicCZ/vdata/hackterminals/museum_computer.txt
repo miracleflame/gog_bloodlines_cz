@@ -27,16 +27,16 @@ TerminalDefinition
 		Function
 		{
 			"name"		"zapnout"			// this is what the player must type in to trigger this function. (16 characters)
-			"description"	"Aktivovat 1.kamerový okruh"		// this is a description of this function  (128 characters)
-			"runtext"	"1.kamerový okruh spuštěn."		// this text is printed when the player triggers this function.  (128 characters)
+			"description"	"Aktivovat 1. kamerový okruh"		// this is a description of this function  (128 characters)
+			"runtext"	"1. kamerový okruh spuštěn."		// this text is printed when the player triggers this function.  (128 characters)
 			"trigger"	"0"				// fires entity output 0 when this command is run
 		}
 
 		Function
 		{
 			"name"		"vypnout"
-			"description"	"Deaktivovat 1.kamerový okruh"
-			"runtext"	"1.kamerový okruh vypnut."
+			"description"	"Deaktivovat 1. kamerový okruh"
+			"runtext"	"1. kamerový okruh vypnut."
 			"trigger"	"1"
 		}
 	}
@@ -51,16 +51,16 @@ TerminalDefinition
 		Function
 		{
 			"name"		"zapnout"
-			"description"	"Aktivovat 2.kamerový okruh"	
-			"runtext"	"2.kamerový okruh spuštěn."
+			"description"	"Aktivovat 2. kamerový okruh"	
+			"runtext"	"2. kamerový okruh spuštěn."
 			"trigger"	"2"
 		}
 
 		Function
 		{
 			"name"		"vypnout"
-			"description"	"Deaktivovat 1.kamerový okruh"	
-			"runtext"	"2.kamerový okruh vypnut."
+			"description"	"Deaktivovat 2. kamerový okruh"	
+			"runtext"	"2. kamerový okruh vypnut."
 			"trigger"	"3"
 		}
 	}

@@ -39,7 +39,7 @@ TerminalDefinition
 
 		Function	// added by wesp
 		{
-			"name"		"nadílka"
+			"name"		"nadilka"
 			"description"	"odměna"
 			"runtext"	"Poblíž jsem ti nechal jednu vychytávku jako odměnu za všechnu pomoc. >m1tn1ck<"
 			"dependency"	"G.Shubfour_Virus == 1 and G.Shubs_Act < 4 and G.PP == 1"
@@ -54,7 +54,7 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"stav systému"	// changed by wesp
+			"name"		"stav systemu"	// changed by wesp
 			"description"	"stav1"	// changed by wesp
 			"runtext"	"Vše v normálu"
 			"dependency"	"G.Shubfour_Virus == 0"
@@ -63,7 +63,7 @@ TerminalDefinition
 
 		Function
 		{
-			"name"		"stav systému"	// changed by wesp
+			"name"		"stav systemu"	// changed by wesp
 			"description"	"stav2"	// changed by wesp
 			"runtext"	"Odhalen virus!! Vypínám systém!!!"
 			"dependency"	"G.Shubfour_Virus == 1"

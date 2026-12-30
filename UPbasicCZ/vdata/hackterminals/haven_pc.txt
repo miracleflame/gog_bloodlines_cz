@@ -3,7 +3,7 @@ TerminalDefinition
 	"screen saver"		"Hezký den, krvesaji!"	// Bounces around on the screen when the terminal is not being used, changed by wesp. 
 	"brackets"		"[]"			// these surround the command prompt (2 characters)
 	"email_username"	"mamlas"		// printed at the top of the email window, not used for log in.
-	"email_password"	"sunrise"		// printed at the top of the email window, not used for log in.
+	"email_password"	"slunicko"		// printed at the top of the email window, not used for log in.
 
 
 	LogonScreen	// displayed when the user first logs on
@@ -207,7 +207,7 @@ AHOJ! Hádej, kdo píše! Hádej! Je to větší zábava! Nebo už vážně nev�
 	{
 		"subject"	"Bezdrátová kamera"
 		"sender"	"m1tn1ck@junktown.vtm"
-		"body"		"Tu kameru máš ve schránce. Nechal jsem to tam agenta omrknout předem, takže máš místo instalace označené červeným 'X'. Nejspíš bude někde u stropu. Až bude na místě, naloguj se do terminálu pod schodama, a ve složce 'Kamera' spusť 'cam1'. Síťový uzel půjde aktivovat teprve tehdy, až poběží ta kamera."
+		"body"		"Tu kameru máš ve schránce. Nechal jsem to tam agenta omrknout předem, takže máš místo instalace označené červeným 'X'. Nejspíš bude někde u stropu. Až bude na místě, naloguj se do terminálu pod schodama, a ve složce 'Kamera' spusť 'net cam'. Síťový uzel půjde aktivovat teprve tehdy, až poběží ta kamera."
 		"dependency"	"G.Shubs_Act == 1"
 		"runscript"	"G.Shubs_Email = 2; mitSetQuestFour(); putStuffInMailBox()"
 	}

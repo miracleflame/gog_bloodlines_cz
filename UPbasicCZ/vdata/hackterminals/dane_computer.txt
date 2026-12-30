@@ -12,12 +12,12 @@ TerminalDefinition
 
 	SubDir
 	{
-		"name"			"Hlášení"
+		"name"			"Hlaseni"
 		"description"		"Lodní hlášení"
 
 		Function
 		{
-			"name"		"Počasí"
+			"name"		"Pocasi"
 			"description"	"STAV LODI" // RM: Old coordinates had it smack dab in the middle of Long Beach Airport
 			"runtext"	"Poloha   33.98N,118.60W
 Moře       KLIDNÉ
@@ -116,7 +116,7 @@ Dveře    Odemčeny"	// changed by wesp
 
 	SubDir
 	{
-		"name"			"Deník"
+		"name"			"Denik"
 		"password"		"AntonioBay"
 		"difficulty"		"6"	// changed by wesp from 9
 		"description"		"Kapitánův deník"
@@ -168,8 +168,8 @@ Jeden námořník s sebou má krátkovlnnou vysílačku, ale všechny pokusy zav
 
 	Subdir
 	{
-		"name"			"Ovládání"
-		"password"		"lighthouse"
+		"name"			"Ovladani"
+		"password"		"majak"
 		"difficulty"		"4"	// changed by wesp from 7
 		"description"		"Palubní funkce"
 
@@ -219,7 +219,7 @@ Jeden námořník s sebou má krátkovlnnou vysílačku, ale všechny pokusy zav
 
 		Function
 		{
-			"name"		"Otevřít dveře"	// changed by wesp
+			"name"		"Otevrit dvere"	// changed by wesp
 			"description"	"Zámky k přepážkám"
 			"runtext"	"Všechny přepážky otevřeny."	// changed by wesp
 			"dependency"	"G.Dane_Locks == 0"
@@ -228,7 +228,7 @@ Jeden námořník s sebou má krátkovlnnou vysílačku, ale všechny pokusy zav
 
 		Function
 		{
-			"name"		"Zamknout dveře"	// changed by wesp
+			"name"		"Zamknout dvere"	// changed by wesp
 			"description"	"Zámky k přepážkám"
 			"runtext"	"Všechny přepážky zamčeny."	// changed by wesp
 			"dependency"	"G.Dane_Locks == 1"
