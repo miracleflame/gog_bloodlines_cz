@@ -20,8 +20,8 @@
 {	29	}{	Nemám u sebe pět dolarů.	}{	Nemám u sebe pět dolarů.	}{	51	}{	pc.CurrentMoney() < 5	}{	}{	}{	}{	}{	}{	}{	}{	Moje pokladnice je prázdná...	}
 {	30	}{	Smůla, nemám zájem. Nashle.	}{	Smůla, nemám zájem. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už to vím a nechci to vědět. Sbohem.	}
 {	31	}{	To je drsné! Budete mlátit starého muže? To ne! Narazil jsem na šampióna v boxování seniorů! Prosím nelamte mi i druhou kyčel, drsná hlavo!	}{	To je drsné! Budete mlátit starého muže? To ne! Narazil jsem na šampióna v boxování seniorů! Prosím nelamte mi i druhou kyčel, drsná hlavo!	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	Klid, takového starce mlátit nebudu.	}{	Klid, takového starce mlátit nebudu.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	33	}{	Ubohost. Nechám čas, ať se o vás postará. Sbohem.	}{	Ubohost. Nechám čas, ať se o vás postará. Sbohem.	}{	35	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	32	}{	Klid, takového starce mlátit nebudu.	}{	Pro vás paní Drsňačka! Ale takového starce mlátit nebudu.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	33	}{	Ubohost. Nechám čas, ať se o vás postará. Sbohem.	}{	Jsem žena, víte? A nechám čas, ať se o vás postará. Sbohem.	}{	35	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	35	}{	Zapomeňte to. Osud vyložím jinému někomu.	}{	Zapomeňte to. Osud vyložím jinému někomu.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	36	}{	(Auto-End)	}{	(Auto-End)	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	41	}{	Tak co tu ještě děláte? Chcete přečíst osud nebo ne?	}{	Tak co tu ještě děláte? Chcete přečíst osud nebo ne?	}{	#	}{	npc.SetDisposition("Anger", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

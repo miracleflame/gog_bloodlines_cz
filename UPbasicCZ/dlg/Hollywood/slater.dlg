@@ -57,7 +57,7 @@
 {	136	}{	Dal bych si spešl.	}{	Dala bych si spešl.	}{	0	}{	G.Slater_Weapons == 1	}{	npc.StartBarter(G.Story_State, 0); preBarter("Slater")	}{	}{	}{	}{	}{	}{	}{	Dej spešl.	}
 {	137	}{	Jak se vede?	}{	Jak se vede?	}{	71	}{	G.Slater_Exciting == 1 and G.Slater_Serial == 1 and G.Special_Heard == 0	}{	}{	}{	}{	}{	}{	}{	}{	Děti jsou vzhůru a rodiče je brzy uloží do postele.	}
 {	140	}{	Zatím se měj...	}{	Zatím se měj...	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nic nepotřebuji. Jsem pryč.	}
-{	141	}{	Seš tu zas? [Sincerely]Už ti tu ježovku vytáhli ze zadku?	}{	Seš tu zas? [Sincerely]Už ti tu ježovku vytáhli ze zadku?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	141	}{	Seš tu zas? [Sincerely]Už ti tu ježovku vytáhli ze zadku?	}{	[Sincerely]Hele, bereš na ty svý dny prášky, že jo?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	142	}{	Za to předtím se omlouvám. Někdy mi ujedou nervy.	}{	Za to předtím se omlouvám. Někdy mi ujedou nervy.	}{	151	}{	}{	G.Slater_Pissed = 0	}{	}{	}{	}{	}{	}{	}{	Má nálada byla splašená, ale už je jí dobře. Přijmi omluvu.	}
 {	143	}{	Proč, chceš k tomu snad něco dodat?	}{	Proč, chceš k tomu snad něco dodat?	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přeješ si snad, aby se tato věc přenesla za hranice pouhých slov?	}
 {	150	}{	Ne, to bude muset počkat na jindy. Nashle.	}{	Ne, to bude muset počkat na jindy. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Nejsem zpět, jsem pryč.	}

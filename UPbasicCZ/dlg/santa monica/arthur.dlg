@@ -102,7 +102,7 @@
 {	211	}{	No tak dobře. Dejte vědět, kdybyste si to rozmyslel.	}{	No tak dobře. Dejte vědět, kdybyste si to rozmyslela.	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	212	}{	Můžu se mezitím na něco zeptat?	}{	Můžu se mezitím na něco zeptat?	}{	81	}{	}{	}{	}{	}{	}{	}{	}{	}{	Z hlavy mi lezou další otázky...	}
 {	213	}{	I když, přece jen bych to mohl udělat...	}{	I když, přece jen bych to mohla udělat...	}{	691	}{	G.Arthur_Knox < 2	}{	}{	}{	}{	}{	}{	}{	}{	Vyhrabu toho lovce odměn.	}
-{	220	}{	Dám. Mějte, se Arthure.	}{	Dám. Mějte, se Arthure.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	V mé hlavě je víc lidí, než je zvykem. Sbohem.	}
+{	220	}{	Jasně. Mějte se, Arthure.	}{	Jasně. Mějte se, Arthure.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	V mé hlavě je víc lidí, než je zvykem. Sbohem.	}
 {	221	}{	Bezva, bezva! U sebe doma nebude a z města neodjel, takže ho nejspíš najdete někde, kde je chlast a ženský. Je docela namakanej a má delší vlasy.	}{	Bezva, bezva! U sebe doma nebude a z města neodjel, takže ho nejspíš najdete někde, kde je chlast a ženský. Je docela namakanej a má delší vlasy.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	222	}{	To udělám.	}{	To udělám.	}{	351	}{	}{	}{	}{	}{	}{	}{	}{	}{	Už se dívám.	}
 {	230	}{	Najdu ho. Nashle.	}{	Najdu ho. Nashle.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

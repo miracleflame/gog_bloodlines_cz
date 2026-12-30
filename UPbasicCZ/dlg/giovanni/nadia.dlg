@@ -39,8 +39,8 @@
 {	81	}{	Um... A vy jste?	}{	Um... A vy jste?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	82	}{	Viktor Rossellini. Těší mě.	}{	Maria Rossellini. Těší mě.	}{	21	}{	Persuasion 5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	83	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Maria Rossellini.	}{	571	}{	Persuasion 5 & (IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	84	}{	Viktor Rose-sel-lini.	}{	Viktor Rose-sel-lini.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	85	}{	Viktor Rossi.	}{	Viktor Rossi.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	84	}{	Viktor Rose-sel-lini.	}{	Maria Rose-sel-lini.	}{	91	}{	Persuasion -5 & (not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1))	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	85	}{	Viktor Rossi.	}{	Maria Rossi.	}{	91	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	86	}{	To ano, jsem...	}{	To ano, jsem...	}{	111	}{	Persuasion -5 & IsClan(pc,"Malkavian")	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	87	}{	Tak se bavte. Omluvte mě.	}{	Tak se bavte. Omluvte mě.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Pluji zpět do večírku.	}
 {	91	}{	Myslíte Rossellini?	}{	Myslíte Rossellini?	}{	#	}{	npc.SetDisposition("Confused", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}

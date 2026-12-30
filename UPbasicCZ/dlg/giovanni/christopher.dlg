@@ -71,9 +71,9 @@
 {	164	}{	Ale to není to, co vás trápí, že ne? Svěřte se mi...	}{	Ale to není to, co vás trápí, že ne? Svěřte se mi...	}{	171	}{	Persuasion 9 & (G.Chris_Secret == 0 and G.Chris_Outdo == 0)	}{	}{	}{	}{	}{	}{	}{	}{	To byl závoj hozený přes oheň...	}
 {	165	}{	Když se mi něco donese, dám vám vědět.	}{	Když se mi něco donese, dám vám vědět.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Znásilním mysli zdejších hostů a navrátím se.	}
 {	171	}{	Ani nevím, kdo jste... Já jsem Chris Giovanni, mimochodem.	}{	Ani nevím, kdo jste... Já jsem Chris Giovanni, mimochodem.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	172	}{	Viktor. Viktor Rossi.	}{	Viktor. Viktor Rossi.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	173	}{	Jsem Viktor Rossellini.	}{	Jsem Viktor Rossellini.	}{	181	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	174	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	181	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	172	}{	Viktor. Viktor Rossi.	}{	Maria. Maria Rossi.	}{	181	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	173	}{	Jsem Viktor Rossellini.	}{	Jsem Maria Rossellini.	}{	181	}{	not IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	174	}{	Na mé pozvánce je napsáno Viktor Rossellini.	}{	Na mé pozvánce je napsáno Maria Rossellini.	}{	181	}{	IsClan(pc,"Malkavian") and (G.Victor_Know == 1 or G.Maria_Know == 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	175	}{	Těší mě, Christophere. A bavte se.	}{	Těší mě, Christophere. A bavte se.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	To zajisté je.	}
 {	181	}{	Možná jsem paranoidní, ale jak mám vědět, že se vám dá věřit?	}{	Možná jsem paranoidní, ale jak mám vědět, že se vám dá věřit?	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	182	}{	Vypadáte mravně. Také mám tajemství, se kterým před lidi nemohu...	}{	Vypadáte mravně. Také mám tajemství, se kterým před lidi nemohu...	}{	191	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jsem přehrada tajemství.	}

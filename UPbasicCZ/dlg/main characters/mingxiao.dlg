@@ -270,7 +270,7 @@
 {	383	}{	Tak vy s těmi urážkami nepřestanete?	}{	Tak vy s těmi urážkami nepřestanete?	}{	401	}{	G.Ming_Sorry < 2	}{	}{	}{	}{	}{	}{	}{	}{	Už neplivejte další jed, démonko!	}
 {	388	}{	Musím už jít. Nashle.	}{	Musím už jít. Nashle.	}{	491	}{	npc.times_talked == 1	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa.	}
 {	389	}{	Musím už jít. Nashle.	}{	Musím už jít. Nashle.	}{	0	}{	npc.times_talked > 1	}{	}{	}{	}{	}{	}{	}{	}{	Můj stín dopadá na jiná místa.	}
-{	390	}{	Jestli těch řečí nenecháte, udělám z vašeho srdce zbytek masa. Zatím.	}{	Jestli těch řečí nenecháte, udělám z vašeho srdce zbytek masa. Zatím.	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
+{	390	}{	Víte co? Tady máte pořádný zbytek masa. Mějte se.	}{	Jestli těch řečí nenecháte, bude zbytek masa z vašeho srdce!	}{	691	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	391	}{	[casual]Zajisté jej také hledáme. Vyslala jsem na tu misi dva své nejlepší agenty. Mohl by to být významný prostředek pro vyjednávání.	}{	[casual]Zajisté jej také hledáme. Vyslala jsem na tu misi dva své nejlepší agenty. Mohl by to být významný prostředek pro vyjednávání.	}{	#	}{	}{	G.Ming_Sarcophagus = 3	}{	}{	}{	}{	}{	}{	}{	}
 {	392	}{	Co je to za agenty?	}{	Co je to za agenty?	}{	411	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	393	}{	Ještě bych se chtěl na něco zeptat...	}{	Ještě bych se chtěla na něco zeptat...	}{	281	}{	}{	}{	}{	}{	}{	}{	}{	}{	Mohu dolovat ve vaší šedé kůře?	}

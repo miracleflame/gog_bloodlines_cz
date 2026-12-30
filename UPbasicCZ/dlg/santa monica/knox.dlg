@@ -3,7 +3,7 @@
 {	3	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	4	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	11	}{	Potřebuješ něco, kámo?	}{	Hej, jak se vede, děvče?	}{	#	}{	}{	G.Knox_TT = 1	}{	}{	}{	}{	}{	}{	}{	}
-{	12	}{	Někoho hledám.	}{	Někoho hledám.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám kotel zlata.	}
+{	12	}{	Někoho hledám.	}{	Neznáme se?	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hledám kotel zlata.	}
 {	13	}{	Potřeboval bych někoho najít.	}{	V pohodě. Jen bych potřebovala někoho najít.	}{	31	}{	}{	}{	}{	}{	}{	}{	}{	}{	Viděl jsi tu toho zlatého lovce?	}
 {	20	}{	Vlastně nepotřebuju. Měj se.	}{	Dobře, ale už musím jít. Čau.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Jen, aby mi ty hlasy daly pokoj. Sbohem.	}
 {	21	}{	Ty- Ty jseš Nosferatu, že jo?	}{	Ty- Ty jseš Nosferatu, že jo?	}{	#	}{	npc.SetDisposition("Neutral",1)	}{	G.Knox_Vamp = 1; G.Knox_TT = 1	}{	}{	}{	}{	}{	}{	}{	}
@@ -11,7 +11,7 @@
 {	23	}{	Nevím, co si myslíte, pane, ale radši na to zapomeňte.	}{	Nevím, co si myslíte, pane, ale radši na to zapomeňte.	}{	61	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	24	}{	Hele, přestaň hulákat, kámo.	}{	Hele, přestaň hulákat, kámo.	}{	921	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	31	}{	[noticed something, focusing sharply on the other person]Počkat. Řekni to ještě jednou.	}{	[noticed something, focusing sharply on the other person]Počkat. Řekni to ještě jednou.	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}
-{	32	}{	Fajn. Někoho hledám.	}{	Fajn. Někoho hledám.	}{	611	}{	}{	}{	}{	}{	}{	}{	}{	}{	To řekl jeden z mých hlasů...	}
+{	32	}{	Fajn. Někoho hledám.	}{	Fajn. Neznáme se?	}{	611	}{	}{	}{	}{	}{	}{	}{	}{	}{	To řekl jeden z mých hlasů...	}
 {	33	}{	Možná bys mě slyšel, kdyby sis vytáhl hlavu z prdele.	}{	Možná bys mě slyšel, kdyby sis vytáhl hlavu z prdele.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Hustota tvé šedé hmoty je udivující.	}
 {	34	}{	Ne.	}{	Ne.	}{	41	}{	}{	}{	}{	}{	}{	}{	}{	}{	Tys něco slyšel?	}
 {	41	}{	[excited]Jo- Ty- Ty jseš vampír, že jo?	}{	[excited]Jo- Ty- Ty jseš vampír, že jo?	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

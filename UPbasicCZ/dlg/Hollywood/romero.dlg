@@ -199,7 +199,7 @@
 {	591	}{	Tohle se mi líbí. Co máš na mysli?	}{	Tohle se mi líbí. Co máš na mysli?	}{	#	}{	npc.SetDisposition("Flirt", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	592	}{	Pojď blíž, chci ti to pošeptat...	}{	Pojď blíž, chci ti to pošeptat...	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Tolik hlasů... Chvíli je budu ignorovat.	}
 {	593	}{	Dezert.	}{	Dezert.	}{	0	}{	}{	G.Seductive_Feed = 1; pc.SeductiveFeed(npc)	}{	}{	}{	}{	}{	}{	}{	Dezert.	}
-{	601	}{	To byl vtip. Fajn, tak si teda seženu karton piv nebo časák. No každopádně--	}{	To byl vtip. Fajn, tak si teda seženu karton piv nebo časák. No každopádně--	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	G.Romero_Kidding = 1	}{	}{	}{	}{	}{	}{	}{	}
+{	601	}{	To byl vtip. Fajn, tak si teda seženu karton piv nebo časák. No každopádně--	}{	To byl vtip. Líbí se ti chlapi se smyslem pro humor? ... Fajn. Tak si teda seženu karton piv a možná časák. No každopádně--	}{	#	}{	npc.SetDisposition("Apathy", 1)	}{	G.Romero_Kidding = 1	}{	}{	}{	}{	}{	}{	}{	}
 {	602	}{	(Auto-Link)	}{	(Auto-Link)	}{	141	}{	G.Romero_Quest != 4	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	603	}{	Tak se bav.	}{	Tak se bav.	}{	0	}{	G.Romero_Quest == 4	}{	}{	}{	}{	}{	}{	}{	}{	Všechny ty obrázečky...	}
 {	611	}{	}{	}{	#	}{	}{	}{	}{	}{	}{	}{	}{	}{	}

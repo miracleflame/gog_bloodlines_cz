@@ -371,7 +371,7 @@
 {	891	}{	Až si z tebe vezme všechno, co bude potřebovat, nebudeš mít čas se zabývat tím, jaký to byl omyl.	}{	Až si z tebe vezme všechno, co bude potřebovat, nebudeš mít čas se zabývat tím, jaký to byl omyl.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	892	}{	A komu mám tedy věřit?	}{	A komu mám tedy věřit?	}{	901	}{	}{	}{	}{	}{	}{	}{	}{	}{	A kde tedy uložit svou důvěru?	}
 {	894	}{	Jsem připraven se vydat do toho domu.	}{	Jsem připravena se vydat do toho domu.	}{	961	}{	}{	}{	}{	}{	}{	}{	}{	}{	Zanechte mě na ďáblových schodech jako opuštěné dítě...	}
-{	895	}{	Budu si to pamatovat. Ještě musím něco zařídit, než se vydám do toho domu.	}{	Budu si to pamatovat. Ještě musím něco zařídit, než se vydám do toho domu.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přeberu si to. A teď jsem pryč... a brzy zpět.	}
+{	895	}{	Budu si to pamatovat. Ještě musím něco zařídit, než se vydám do toho domu.	}{	Budu si to pamatovat. Sbohem, Izáku.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přeberu si to. A teď jsem pryč... a brzy zpět.	}
 {	896	}{	Tady jsem skončil.	}{	Tady jsem skončila.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Toto místo je pro mě vyčerpané.	}
 {	901	}{	To záleží na tobě. Já jen vím, komu se věřit nedá.	}{	To záleží na tobě. Já jen vím, komu se věřit nedá.	}{	#	}{	npc.SetDisposition("Neutral", 1)	}{	}{	}{	}{	}{	}{	}{	}{	}
 {	903	}{	Zapamatuju si to. Nashle, Izáku.	}{	Zapamatuju si to. Nashle, Izáku.	}{	0	}{	}{	}{	}{	}{	}{	}{	}{	}{	Přeberu si to.	}
