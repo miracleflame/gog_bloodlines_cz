@@ -9,7 +9,8 @@ from cz_charset import encode, SLOTS
 
 SETTINGS = {'Translate DLL Texts': 1, 'Translate Effects': 1, 'Fix System Fonts': 0, 'Dollar Position Fix': 0, 'Swap Terminals Menu': 0,
             'Skip Intro X-Shift': 0, 'Use Smaller Fonts': 2, 'Use Localized Fonts': 1}
-TEXTS = {'Loading': ('Načítání...', 100), 'Autosave': ('Automaticky uložená pozice', 35), 'Quick Save': ('Rychle uložená pozice', 35),
+# 'Loading' is drawn in the system Arial, not in the game's fonts: only letters that need no slot (á é í ó ú ý)
+TEXTS = {'Loading': ('Nahrávám...', 100), 'Autosave': ('Automaticky uložená pozice', 35), 'Quick Save': ('Rychle uložená pozice', 35),
          'Current': ('Aktuální', 15), 'Name': ('Jméno:', 15), 'Unnamed': ('Neznámý', 15), 'Cut': ('Vyjmout', 15), 'Copy': ('Kopírovat', 15),
          'Paste': ('Vložit', 15), 'Press 1': ('(pokračujte klávesou 1)', 35), 'Date Days': ('Ne Po Út St Čt Pá So ', 21),
          'Date Months': ('LedÚnoBřeDubKvěČvnČvcSrpZářŘíjLisPro', 36), 'Dlg Error': ('Nemám žádnou platnou odpověď.', 100),
@@ -44,6 +45,7 @@ def grid(ch):
     return [r.replace('.', '_') for r in rows]
 
 def build():
+    assert not set(TEXTS['Loading'][0].lower()) & set('čďěňřšťůžü')
     chars = sorted(SLOTS, key=SLOTS.get); out = ['; Czech texts and terminal letters for the UP 12 loader, made by tools/build_loader_ini.py', '', '[Settings]']
     out += [f'{k} = {v}' for k, v in SETTINGS.items()] + ['', '[Internal Texts]']
     for k, (v, n) in TEXTS.items():

@@ -75,6 +75,7 @@ Type: dirifempty; Name: "{app}\_CZ"
 
 [Code]
 var
+  FoundLabel: AnsiString;
   Added: TStringList;       { soubory, které před češtinou neexistovaly }
 
 function ModDir: String;
@@ -192,12 +193,47 @@ begin
   end;
 end;
 
+{ ---- popisek zapsaný napevno v doplňku patche ----
+  Bin\loader\options-console.vtm zobrazuje v nastavení "Field of View"; žádný textový soubor to nezmění.
+  Přepíše se jen těchto 13 bajtů, a jen když soubor přesně odpovídá verzi z patche 12.0. }
+
+procedure SwapLabel(const FromText, ToText: AnsiString);
+var
+  F: TFileStream;
+  Name: String;
+  Old, New: AnsiString;
+begin
+  Name := ExpandConstant('{app}\Bin\loader\options-console.vtm');
+  if not FileExists(Name) then Exit;
+  Old := FromText;
+  while Length(Old) < 13 do Old := Old + #0;
+  New := ToText;
+  while Length(New) < 13 do New := New + #0;
+  try
+    F := TFileStream.Create(Name, fmOpenReadWrite);
+    try
+      if F.Size <> 178705 then Exit;
+      F.Seek($20DB8, soFromBeginning);
+      SetLength(FoundLabel, 13);
+      F.ReadBuffer(FoundLabel, 13);
+      if FoundLabel <> Old then Exit;
+      F.Seek($20DB8, soFromBeginning);
+      F.WriteBuffer(New, 13);
+    finally
+      F.Free;
+    end;
+  except
+    Log('Popisek zorného pole se nepodařilo změnit: ' + GetExceptionMessage);
+  end;
+end;
+
 { vrátí stav před češtinou; volá se při odinstalaci i před každou další instalací }
 procedure RemoveCzech;
 var
   List: TStringList;
   I: Integer;
 begin
+  SwapLabel('Zorn'#$E9' pole', 'Field of View');
   if FileExists(AddedFile) then
   begin
     List := TStringList.Create;
@@ -314,6 +350,10 @@ end;
 <event('CurStepChanged')>
 procedure AfterFiles(CurStep: TSetupStep);
 begin
-  if (CurStep = ssPostInstall) and (Added <> nil) then Added.SaveToFile(AddedFile);
+  if (CurStep = ssPostInstall) and (Added <> nil) then
+  begin
+    Added.SaveToFile(AddedFile);
+    SwapLabel('Field of View', 'Zorn'#$E9' pole');
+  end;
   if (CurStep = ssPostInstall) and WizardIsTaskSelected('oldfonts') then RemoveOldFonts;
 end;
